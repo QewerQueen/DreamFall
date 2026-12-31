@@ -1,0 +1,29 @@
+- type: entity
+  parent: BaseFloorDecoration
+  id: DreamFallOpening
+  name: floor opening
+  description: Mind the drop.
+  components:
+  - type: DreamFallOpening
+  - type: Appearance
+  - type: Sprite
+    layers:
+    - texture: Tiles/plating.png
+      color: "#252530"
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      opening:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.48,-0.48,0.48,0.48"
+        layer:
+        - WallLayer
+        mask:
+        - ItemMask
+        hard: false
+  - type: StepTrigger
+    requiredTriggeredSpeed: 0
+    intersectRatio: 0.45
+    stepOn: true

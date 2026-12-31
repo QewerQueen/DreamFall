@@ -1,0 +1,12 @@
+dreamfall-title = DreamFall
+dreamfall-description = Life in Ashford, a small walled settlement with an inn, a smithy and an infirmary.
+dreamfall-department = Ashford
+dreamfall-community = the people of Ashford
+dreamfall-settler = Settler
+dreamfall-settler-desc = Keep the inn supplied and the hearth burning.
+dreamfall-warden = Town guard
+dreamfall-warden-desc = Protect the gates and keep order with blade and buckler.
+dreamfall-healer = Healer
+dreamfall-healer-desc = Treat cuts and fractures in the north-east infirmary.
+dreamfall-smith = Smith
+dreamfall-smith-desc = Gather materials and forge tools in the south-east workshop.

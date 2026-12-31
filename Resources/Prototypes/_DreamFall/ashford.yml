@@ -1,0 +1,129 @@
+- type: gamePreset
+  id: DreamFall
+  alias: [dreamfall]
+  name: dreamfall-title
+  description: dreamfall-description
+  supportedMaps: DreamFallPool
+  showInVote: false
+  rules: []
+
+- type: gameMapPool
+  id: DreamFallPool
+  maps: [DreamFallAshford]
+
+- type: gameMap
+  id: DreamFallAshford
+  mapName: Ashford
+  mapPath: /Maps/_DreamFall/ashford.yml
+  minPlayers: 0
+  maxRandomOffset: 0
+  randomRotation: false
+  stations:
+    DreamFall:
+      stationProto: TestStation
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: Ashford
+      - type: StationJobs
+        availableJobs:
+          DreamFallSettler: [-1, -1]
+          DreamFallWarden: [4, 4]
+          DreamFallHealer: [2, 2]
+          DreamFallSmith: [2, 2]
+
+- type: department
+  id: DreamFall
+  name: dreamfall-department
+  description: dreamfall-description
+  color: "#CB9354"
+  ignoreForDepartmentFallback: true
+  roles: [DreamFallSettler, DreamFallWarden, DreamFallHealer, DreamFallSmith]
+
+- type: playTimeTracker
+  id: JobDreamFallSettler
+
+- type: job
+  id: DreamFallSettler
+  name: dreamfall-settler
+  description: dreamfall-settler-desc
+  playTimeTracker: JobDreamFallSettler
+  startingGear: DreamFallSettlerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallSettlerGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorBrown
+    shoes: ClothingShoesLeather
+    back: ClothingBackpackSatchelLeather
+  inhand:
+  - FoodBreadPlain
+  - Torch
+
+- type: playTimeTracker
+  id: JobDreamFallWarden
+
+- type: job
+  id: DreamFallWarden
+  name: dreamfall-warden
+  description: dreamfall-warden-desc
+  playTimeTracker: JobDreamFallWarden
+  startingGear: DreamFallWardenGear
+  icon: JobIconSecurityOfficer
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallWardenGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorDarkBlue
+    shoes: ClothingShoesLeather
+    back: ClothingBackpackSatchelLeather
+  inhand:
+  - DreamFallParryingDagger
+  - WoodenBuckler
+
+- type: playTimeTracker
+  id: JobDreamFallHealer
+
+- type: job
+  id: DreamFallHealer
+  name: dreamfall-healer
+  description: dreamfall-healer-desc
+  playTimeTracker: JobDreamFallHealer
+  startingGear: DreamFallHealerGear
+  icon: JobIconMedicalDoctor
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallHealerGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorGreen
+    shoes: ClothingShoesLeather
+    back: ClothingBackpackSatchelLeather
+  inhand:
+  - Gauze
+  - Brutepack
+
+- type: playTimeTracker
+  id: JobDreamFallSmith
+
+- type: job
+  id: DreamFallSmith
+  name: dreamfall-smith
+  description: dreamfall-smith-desc
+  playTimeTracker: JobDreamFallSmith
+  startingGear: DreamFallSmithGear
+  icon: JobIconStationEngineer
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallSmithGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorLightBrown
+    shoes: ClothingShoesLeather
+    back: ClothingBackpackSatchelLeather
+    outerClothing: ClothingOuterApron
+  inhand:
+  - Pickaxe
+  - SheetSteel1

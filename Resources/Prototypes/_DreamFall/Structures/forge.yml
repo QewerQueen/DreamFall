@@ -1,0 +1,10 @@
+- type: entity
+  parent: BaseBonfire
+  id: DreamFallForge
+  name: smith's hearth
+  description: Add coal, smelt iron ore and use the steel here to forge a dagger.
+  components:
+  - type: DreamFallForge
+  - type: Sprite
+    layers:
+    - state: burning

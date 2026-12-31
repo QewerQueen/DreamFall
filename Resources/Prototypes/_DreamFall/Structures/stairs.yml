@@ -1,0 +1,28 @@
+- type: entity
+  parent: BaseFloorDecoration
+  id: DreamFallStairs
+  name: wooden staircase
+  description: Step onto the stairs to reach the other landing.
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: Structures/stairs.rsi
+    state: stairs_wood
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      portalFixture:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.28,-0.28,0.28,0.28"
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+        hard: false
+  - type: Portal
+    canTeleportToOtherMaps: true
+    randomTeleport: false
+    arrivalSound: /Audio/Effects/Footsteps/wood1.ogg
+    departureSound: /Audio/Effects/Footsteps/wood2.ogg

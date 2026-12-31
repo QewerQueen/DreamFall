@@ -1,0 +1,9 @@
+- type: entity
+  parent: CombatKnife
+  id: DreamFallParryingDagger
+  name: parrying dagger
+  description: Keep it in your active hand in combat mode to parry light strikes. Heavy swings break through.
+  components:
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8

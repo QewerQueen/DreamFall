@@ -1,0 +1,12 @@
+dreamfall-title = DreamFall
+dreamfall-description = Жизнь в Эшфорде, небольшом поселении с таверной, кузницей и лечебницей.
+dreamfall-department = Эшфорд
+dreamfall-community = жители Эшфорда
+dreamfall-settler = Поселенец
+dreamfall-settler-desc = Пополняйте припасы в таверне и поддерживайте огонь в очаге.
+dreamfall-warden = Стражник
+dreamfall-warden-desc = Охраняйте ворота и поддерживайте порядок с клинком и щитом.
+dreamfall-healer = Лекарь
+dreamfall-healer-desc = Лечите порезы и переломы в северо-восточной лечебнице.
+dreamfall-smith = Кузнец
+dreamfall-smith-desc = Добывайте материалы и куйте инструменты в юго-восточной мастерской.

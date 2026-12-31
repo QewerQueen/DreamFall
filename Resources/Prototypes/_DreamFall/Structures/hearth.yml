@@ -1,0 +1,10 @@
+- type: entity
+  parent: BaseBonfire
+  id: DreamFallHearth
+  name: cooking hearth
+  description: Cook meat, eggs, dough or potatoes here. A wooden plank fuels three meals.
+  components:
+  - type: DreamFallHearth
+  - type: Sprite
+    layers:
+    - state: burning
