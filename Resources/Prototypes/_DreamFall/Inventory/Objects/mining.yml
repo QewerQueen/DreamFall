@@ -1,0 +1,326 @@
+- type: entity
+  id: DreamFallGearBlortz
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/blortz.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/blortz.rsi
+    state: icon
+  name: blortz
+- type: entity
+  id: DreamFallGearCinnabarChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/cinnabar.rsi
+    state: orecinnabar
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/cinnabar.rsi
+    state: orecinnabar
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/cinnabar_inhands.rsi
+  name: cinnabar
+- type: entity
+  id: DreamFallGearCoalChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: orecoal1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: orecoal1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/coal_chunk_inhands.rsi
+  name: coal
+- type: entity
+  id: DreamFallGearCopperOreChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: orecop1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: orecop1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/copper_ore_chunk_inhands.rsi
+  name: copper ore
+- type: entity
+  id: DreamFallGearDorpel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/dorpel.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/dorpel.rsi
+    state: icon
+  name: dorpel
+- type: entity
+  id: DreamFallGearElementalMote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/elemental_mote.rsi
+    state: mote
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/elemental_mote.rsi
+    state: mote
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/elemental_mote_inhands.rsi
+  name: elemental mote
+- type: entity
+  id: DreamFallGearGemerald
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/gemerald.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/gemerald.rsi
+    state: icon
+  name: gemerald
+- type: entity
+  id: DreamFallGearGoldOreChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oregold1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oregold1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/gold_ore_chunk_inhands.rsi
+  name: gold ore
+- type: entity
+  id: DreamFallGearIronOreChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oreiron1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oreiron1
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/iron_ore_chunk_inhands.rsi
+  name: iron ore
+- type: entity
+  id: DreamFallGearLithmycOre
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LithmycOre.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LithmycOre.rsi
+    state: icon
+  name: lithmyc ore
+- type: entity
+  id: DreamFallGearLooseBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseBoulder.rsi
+    state: stonebig1
+  name: loose boulder
+- type: entity
+  id: DreamFallGearLooseCoalBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseCoalBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseCoalBoulder.rsi
+    state: stonebig1
+  name: loose coal boulder
+- type: entity
+  id: DreamFallGearLooseGemBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseGemBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseGemBoulder.rsi
+    state: stonebig1
+  name: loose gem boulder
+- type: entity
+  id: DreamFallGearLooseGoldBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseGoldBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseGoldBoulder.rsi
+    state: stonebig1
+  name: loose gold boulder
+- type: entity
+  id: DreamFallGearLooseSaltBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseSaltBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseSaltBoulder.rsi
+    state: stonebig1
+  name: loose salt boulder
+- type: entity
+  id: DreamFallGearLooseSilverBoulder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LooseSilverBoulder.rsi
+    state: stonebig1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LooseSilverBoulder.rsi
+    state: stonebig1
+  name: loose silver boulder
+- type: entity
+  id: DreamFallGearMasonryChisel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/masonry.rsi
+    state: chisel
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/masonry.rsi
+    state: chisel
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/chisel_inhands.rsi
+  name: masonry chisel
+- type: entity
+  id: DreamFallGearRockSalt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/salt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/salt.rsi
+    state: icon
+  name: salt
+- type: entity
+  id: DreamFallGearRontz
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/rontz.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/rontz.rsi
+    state: icon
+  name: rontz
+- type: entity
+  id: DreamFallGearSaffira
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/saffira.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/saffira.rsi
+    state: icon
+  name: saffira
+- type: entity
+  id: DreamFallGearSilverOreChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oresilv1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oresilv1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/silver_ore_chunk_inhands.rsi
+  name: silver ore
+- type: entity
+  id: DreamFallGearStone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stone1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stone1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/natural_stone_inhands.rsi
+  name: stone
+- type: entity
+  id: DreamFallGearStoneBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/masonry.rsi
+    state: stoneblock
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/masonry.rsi
+    state: stoneblock
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/stone_block_inhands.rsi
+  name: stone block
+- type: entity
+  id: DreamFallGearTinOreChunk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oretin1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oretin1
+  - type: Item
+    sprite: _DreamFall/Objects/Mining/tin_ore_chunk_inhands.rsi
+  name: tin ore
+- type: entity
+  id: DreamFallGearToper
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/gems/toper.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/gems/toper.rsi
+    state: icon
+  name: toper
+- type: entity
+  id: DreamFallGearTunnelPickaxe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/tunnel_pickaxe.rsi
+    state: pick
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/tunnel_pickaxe.rsi
+    state: pick
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/tunnel_pickaxe_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 17.0
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/tunnel_pickaxe_inhands.rsi
+  name: tunnel pickaxe

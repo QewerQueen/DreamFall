@@ -1,0 +1,3617 @@
+- type: entity
+  id: DreamFallGearAllfatherAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: allfather amulet
+- type: entity
+  id: DreamFallGearAllfatherAmuletBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_bronze
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_bronze
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: allfather amulet bronze
+- type: entity
+  id: DreamFallGearAllfatherAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_gold
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_gold
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: allfather amulet gold
+- type: entity
+  id: DreamFallGearAllfatherAmuletPurified
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/AllfatherAmuletPurified.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/AllfatherAmuletPurified.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/AllfatherAmuletPurified.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: allfather amulet purified
+- type: entity
+  id: DreamFallGearAllfatherAmuletSilver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_silver
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_silver
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: allfather amulet silver
+- type: entity
+  id: DreamFallGearAllfatherAmuletWood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_wood
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: allfather_wood
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: allfather amulet wood
+- type: entity
+  id: DreamFallGearBandolierSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BandolierSash.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BandolierSash.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BandolierSash.rsi
+    slots:
+    - BACK
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: bandolier sash
+- type: entity
+  id: DreamFallGearBlackOakRangerMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BlackOakRangerMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BlackOakRangerMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/BlackOakRangerMantle.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: black oak ranger mantle
+- type: entity
+  id: DreamFallGearBountyCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: bounty collar
+- type: entity
+  id: DreamFallGearCabbitPawCharm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/CabbitPawCharm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/CabbitPawCharm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/CabbitPawCharm.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: cabbit paw charm
+- type: entity
+  id: DreamFallGearChurchBountyCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Church/BountyCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: church bounty collar
+- type: entity
+  id: DreamFallGearClothingCloakBloodCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakBloodCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakBloodCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakBloodCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak blood cape
+- type: entity
+  id: DreamFallGearClothingCloakCommandantMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCommandantMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCommandantMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCommandantMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak commandant mantle
+- type: entity
+  id: DreamFallGearClothingCloakCourtMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCourtMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCourtMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakCourtMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak court mantle
+- type: entity
+  id: DreamFallGearClothingCloakDarkMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDarkMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDarkMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDarkMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak dark mantle
+- type: entity
+  id: DreamFallGearClothingCloakDrapedToga
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDrapedToga.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDrapedToga.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDrapedToga.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: clothing cloak draped toga
+- type: entity
+  id: DreamFallGearClothingCloakDuelistCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDuelistCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDuelistCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDuelistCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak duelist cape
+- type: entity
+  id: DreamFallGearClothingCloakEasternLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakEasternLeather.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakEasternLeather.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakEasternLeather.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak eastern leather
+- type: entity
+  id: DreamFallGearClothingCloakGoldenMesh
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenMesh.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenMesh.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenMesh.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak golden mesh
+- type: entity
+  id: DreamFallGearClothingCloakGrayRanger
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGrayRanger.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGrayRanger.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGrayRanger.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak gray ranger
+- type: entity
+  id: DreamFallGearClothingCloakLightBearHide
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLightBearHide.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLightBearHide.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLightBearHide.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak light bear hide
+- type: entity
+  id: DreamFallGearClothingCloakLongestNight
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLongestNight.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLongestNight.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLongestNight.rsi
+    slots:
+    - BACK
+    equippedState: equipped-NECK
+  name: clothing cloak longest night
+- type: entity
+  id: DreamFallGearClothingCloakLooseToga
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLooseToga.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLooseToga.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLooseToga.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: clothing cloak loose toga
+- type: entity
+  id: DreamFallGearClothingCloakMaidApron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Aprons/ClothingCloakMaidApron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Aprons/ClothingCloakMaidApron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Aprons/ClothingCloakMaidApron.rsi
+    slots:
+    - BELT
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: clothing cloak maid apron
+- type: entity
+  id: DreamFallGearClothingCloakOvervestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOvervestments.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOvervestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOvervestments.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: clothing cloak overvestments
+- type: entity
+  id: DreamFallGearClothingCloakRegalMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRegalMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRegalMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRegalMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak regal mantle
+- type: entity
+  id: DreamFallGearClothingCloakRiderMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRiderMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRiderMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakRiderMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak rider mantle
+- type: entity
+  id: DreamFallGearClothingCloakScarfedRider
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakScarfedRider.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakScarfedRider.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakScarfedRider.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak scarfed rider
+- type: entity
+  id: DreamFallGearClothingCloakSilverOrder
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverOrder.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverOrder.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverOrder.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak silver order
+- type: entity
+  id: DreamFallGearClothingCloakSunDesertCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSunDesertCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSunDesertCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSunDesertCape.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak sun desert cape
+- type: entity
+  id: DreamFallGearClothingCloakTrailRanger
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakTrailRanger.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakTrailRanger.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakTrailRanger.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak trail ranger
+- type: entity
+  id: DreamFallGearClothingCloakWandererCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWandererCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWandererCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWandererCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak wanderer cape
+- type: entity
+  id: DreamFallGearClothingCloakWolfMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWolfMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWolfMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWolfMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing cloak wolf mantle
+- type: entity
+  id: DreamFallGearClothingCloakWoodlandMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWoodlandMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWoodlandMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWoodlandMantle.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak woodland mantle
+- type: entity
+  id: DreamFallGearClothingCloakWovenSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWovenSash.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWovenSash.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWovenSash.rsi
+    slots:
+    - BACK
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: clothing cloak woven sash
+- type: entity
+  id: DreamFallGearClothingHeadChainCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/chain_coif_inhands.rsi
+  name: clothing head chain coif
+- type: entity
+  id: DreamFallGearClothingNeckAncientGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckAncientGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckAncientGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckAncientGorget.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck ancient gorget
+- type: entity
+  id: DreamFallGearClothingNeckApron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Aprons/apron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Aprons/apron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Aprons/apron.rsi
+    slots:
+    - BELT
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Aprons/apron_inhands.rsi
+  name: clothing neck apron
+- type: entity
+  id: DreamFallGearClothingNeckAproncook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Aprons/aproncook.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Aprons/aproncook.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Aprons/aproncook.rsi
+    slots:
+    - BELT
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Aprons/aproncook_inhands.rsi
+  name: clothing neck aproncook
+- type: entity
+  id: DreamFallGearClothingNeckBearCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/bear_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/bear_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/bear_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/bear_cloak_inhands.rsi
+  name: clothing neck bear cloak
+- type: entity
+  id: DreamFallGearClothingNeckBellCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckBellCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckBellCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckBellCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck bell collar
+- type: entity
+  id: DreamFallGearClothingNeckCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/cape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/cape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/cape.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/cape_inhands.rsi
+  name: clothing neck cape
+- type: entity
+  id: DreamFallGearClothingNeckCarvedSpider
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedSpider.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedSpider.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedSpider.rsi
+    slots:
+    - GLOVES
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck carved spider
+- type: entity
+  id: DreamFallGearClothingNeckCarvedTooth
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedTooth.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedTooth.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCarvedTooth.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck carved tooth
+- type: entity
+  id: DreamFallGearClothingNeckCatBell
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCatBell.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCatBell.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCatBell.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck cat bell
+- type: entity
+  id: DreamFallGearClothingNeckChainCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/chain_coif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/chain_coif_inhands.rsi
+  name: clothing neck chain coif
+- type: entity
+  id: DreamFallGearClothingNeckChainMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckChainMantle.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckChainMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckChainMantle.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck chain mantle
+- type: entity
+  id: DreamFallGearClothingNeckCowBell
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCowBell.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCowBell.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckCowBell.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck cow bell
+- type: entity
+  id: DreamFallGearClothingNeckDefacedSolarEye
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDefacedSolarEye.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDefacedSolarEye.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDefacedSolarEye.rsi
+    slots:
+    - GLOVES
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck defaced solar eye
+- type: entity
+  id: DreamFallGearClothingNeckDoubleChain
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDoubleChain.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDoubleChain.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckDoubleChain.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck double chain
+- type: entity
+  id: DreamFallGearClothingNeckDupatta
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/dupatta.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/dupatta.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/dupatta.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/dupatta_inhands.rsi
+  name: clothing neck dupatta
+- type: entity
+  id: DreamFallGearClothingNeckForestCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/forest_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/forest_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/forest_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/forest_cloak_inhands.rsi
+  name: clothing neck forest cloak
+- type: entity
+  id: DreamFallGearClothingNeckFullChainCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckFullChainCoif.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckFullChainCoif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckFullChainCoif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck full chain coif
+- type: entity
+  id: DreamFallGearClothingNeckFurScarf
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckFurScarf.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckFurScarf.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckFurScarf.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck fur scarf
+- type: entity
+  id: DreamFallGearClothingNeckGoldAmberAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldAmberAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldAmberAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldAmberAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold amber amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldCeruliteAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldCeruliteAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldCeruliteAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldCeruliteAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold cerulite amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldHeartstoneAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldHeartstoneAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldHeartstoneAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldHeartstoneAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold heartstone amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldJadeAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldJadeAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldJadeAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldJadeAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold jade amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldOnyxaAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldOnyxaAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldOnyxaAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldOnyxaAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold onyxa amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldOpalAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldOpalAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldOpalAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGoldOpalAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold opal amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldRosestoneAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldRosestoneAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldRosestoneAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldRosestoneAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold rosestone amulet
+- type: entity
+  id: DreamFallGearClothingNeckGoldShellAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldShellAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldShellAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckGoldShellAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck gold shell amulet
+- type: entity
+  id: DreamFallGearClothingNeckGuardianSeedpouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGuardianSeedpouch.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGuardianSeedpouch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckGuardianSeedpouch.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck guardian seedpouch
+- type: entity
+  id: DreamFallGearClothingNeckHalfCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak_inhands.rsi
+  name: clothing neck half cloak
+- type: entity
+  id: DreamFallGearClothingNeckHeavyPaddedCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckHeavyPaddedCoif.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckHeavyPaddedCoif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckHeavyPaddedCoif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck heavy padded coif
+- type: entity
+  id: DreamFallGearClothingNeckIronBevor
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckIronBevor.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckIronBevor.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckIronBevor.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck iron bevor
+- type: entity
+  id: DreamFallGearClothingNeckLeatherCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckLeatherCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckLeatherCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckLeatherCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck leather collar
+- type: entity
+  id: DreamFallGearClothingNeckLightForlornCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckLightForlornCollar.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckLightForlornCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckLightForlornCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck light forlorn collar
+- type: entity
+  id: DreamFallGearClothingNeckManaBindingCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckManaBindingCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckManaBindingCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckLeatherCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck mana binding collar
+- type: entity
+  id: DreamFallGearClothingNeckOminousCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckOminousCollar.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckOminousCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckOminousCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck ominous collar
+- type: entity
+  id: DreamFallGearClothingNeckPlainCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckPlainCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckPlainCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/ClothingNeckPlainCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck plain collar
+- type: entity
+  id: DreamFallGearClothingNeckPoncho
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/poncho.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/poncho.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/poncho.rsi
+    slots:
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/poncho_inhands.rsi
+  name: clothing neck poncho
+- type: entity
+  id: DreamFallGearClothingNeckRainCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/rain_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/rain_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/rain_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/rain_cloak_inhands.rsi
+  name: clothing neck rain cloak
+- type: entity
+  id: DreamFallGearClothingNeckScoutCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/scout_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/scout_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/scout_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/scout_cloak_inhands.rsi
+  name: clothing neck scout cloak
+- type: entity
+  id: DreamFallGearClothingNeckShadowcloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/shadowcloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/shadowcloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/shadowcloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/shadowcloak_inhands.rsi
+  name: clothing neck shadowcloak
+- type: entity
+  id: DreamFallGearClothingNeckShortCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak_inhands.rsi
+  name: clothing neck short cloak
+- type: entity
+  id: DreamFallGearClothingNeckSilverAmberAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverAmberAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverAmberAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverAmberAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver amber amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverCeruliteAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverCeruliteAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverCeruliteAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverCeruliteAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver cerulite amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverHeartstoneAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverHeartstoneAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverHeartstoneAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverHeartstoneAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver heartstone amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverJadeAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverJadeAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverJadeAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverJadeAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver jade amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverOnyxaAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOnyxaAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOnyxaAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOnyxaAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver onyxa amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverOpalAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOpalAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOpalAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverOpalAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver opal amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverRosestoneAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverRosestoneAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverRosestoneAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverRosestoneAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver rosestone amulet
+- type: entity
+  id: DreamFallGearClothingNeckSilverShellAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverShellAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverShellAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingNeckSilverShellAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: clothing neck silver shell amulet
+- type: entity
+  id: DreamFallGearClothingNeckSnowCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/snow_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/snow_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/snow_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/snow_cloak_inhands.rsi
+  name: clothing neck snow cloak
+- type: entity
+  id: DreamFallGearClothingNeckSteelGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckSteelGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckSteelGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckSteelGorget.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck steel gorget
+- type: entity
+  id: DreamFallGearClothingNeckTalkstone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckTalkstone.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckTalkstone.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckTalkstone.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck talkstone
+- type: entity
+  id: DreamFallGearClothingNeckTearsOfLove
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckTearsOfLove.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckTearsOfLove.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ClothingNeckTearsOfLove.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck tears of love
+- type: entity
+  id: DreamFallGearClothingNeckThiefcloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/thiefcloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/thiefcloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/thiefcloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/thiefcloak_inhands.rsi
+  name: clothing neck thiefcloak
+- type: entity
+  id: DreamFallGearClothingNeckToga
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga_inhands.rsi
+  name: clothing neck toga
+- type: entity
+  id: DreamFallGearClothingNeckTribal
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/tribal.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/tribal.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/tribal.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/tribal_inhands.rsi
+  name: clothing neck tribal
+- type: entity
+  id: DreamFallGearClothingNeckWaistpron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Aprons/waistpron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Aprons/waistpron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Aprons/waistpron.rsi
+    slots:
+    - BELT
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Aprons/waistpron_inhands.rsi
+  name: clothing neck waistpron
+- type: entity
+  id: DreamFallGearClothingNeckWardencloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wardencloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wardencloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wardencloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wardencloak_inhands.rsi
+  name: clothing neck wardencloak
+- type: entity
+  id: DreamFallGearClothingNeckWickerCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wicker_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wicker_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wicker_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/wicker_cloak_inhands.rsi
+  name: clothing neck wicker cloak
+- type: entity
+  id: DreamFallGearClothingNeckWoolenCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckWoolenCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckWoolenCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingNeckWoolenCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: clothing neck woolen collar
+- type: entity
+  id: DreamFallGearConquestAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: conquest
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: conquest
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: conquest amulet
+- type: entity
+  id: DreamFallGearConquestAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: conquest amulet gold
+- type: entity
+  id: DreamFallGearConquestTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ConquestTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: conquest talisman
+- type: entity
+  id: DreamFallGearDeathAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: death
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: death
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: death amulet
+- type: entity
+  id: DreamFallGearDeathAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/DeathAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/DeathAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/DeathAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: death amulet gold
+- type: entity
+  id: DreamFallGearDecrepitCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak_inhands.rsi
+  name: decrepit cloak
+- type: entity
+  id: DreamFallGearDecrepitToga
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/toga_inhands.rsi
+  name: decrepit toga
+- type: entity
+  id: DreamFallGearDesertRiderMedal
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/DesertRiderMedal.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/DesertRiderMedal.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/DesertRiderMedal.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: desert rider medal
+- type: entity
+  id: DreamFallGearDuelistHalfCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/DuelistHalfCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/DuelistHalfCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/DuelistHalfCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: duelist half cape
+- type: entity
+  id: DreamFallGearElvenLongCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenLongCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenLongCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenLongCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: elven long cape
+- type: entity
+  id: DreamFallGearElvenShortCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenShortCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenShortCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ElvenShortCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: elven short cape
+- type: entity
+  id: DreamFallGearEmbroideredSilkPoncho
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/EmbroideredSilkPoncho.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/EmbroideredSilkPoncho.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/EmbroideredSilkPoncho.rsi
+    slots:
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: embroidered silk poncho
+- type: entity
+  id: DreamFallGearFeatherCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/FeatherCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/FeatherCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/FeatherCloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: feather cloak
+- type: entity
+  id: DreamFallGearFencingGuard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/FencingGuard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/FencingGuard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/FencingGuard.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: fencing guard
+- type: entity
+  id: DreamFallGearForgeAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: forge
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: forge
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: forge amulet
+- type: entity
+  id: DreamFallGearForgeAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ForgeAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ForgeAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ForgeAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: forge amulet gold
+- type: entity
+  id: DreamFallGearForgefiendMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ForgefiendMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ForgefiendMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ForgefiendMantle.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: forgefiend mantle
+- type: entity
+  id: DreamFallGearFreedomAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: freedom
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: freedom
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: freedom amulet
+- type: entity
+  id: DreamFallGearFreedomAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/FreedomAmuletGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/FreedomAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/FreedomAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: freedom amulet gold
+- type: entity
+  id: DreamFallGearFreedomTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/FreedomTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/FreedomTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/FreedomTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: freedom talisman
+- type: entity
+  id: DreamFallGearGemeraldSkullAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    state: icon
+    color: '#00FF00'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: gemerald skull amulet
+- type: entity
+  id: DreamFallGearGlimmeringHalfCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/GlimmeringHalfCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/GlimmeringHalfCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/GlimmeringHalfCloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: glimmering half cloak
+- type: entity
+  id: DreamFallGearGoldenSkullAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/GemeraldSkullAmulet.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: golden skull amulet
+- type: entity
+  id: DreamFallGearHammerholdMageCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HammerholdMageCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HammerholdMageCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HammerholdMageCape.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: hammerhold mage cape
+- type: entity
+  id: DreamFallGearHardenedLeatherGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/HardenedLeatherGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/HardenedLeatherGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/HardenedLeatherGorget.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: hardened leather gorget
+- type: entity
+  id: DreamFallGearHeartfeltCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HeartfeltCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HeartfeltCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/HeartfeltCloak.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: heartfelt cloak
+- type: entity
+  id: DreamFallGearJusticeAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: justice
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: justice
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: justice amulet
+- type: entity
+  id: DreamFallGearJusticeAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/JusticeAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/JusticeAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/JusticeAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: justice amulet gold
+- type: entity
+  id: DreamFallGearKazengunGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/KazengunGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/KazengunGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/KazengunGorget.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: kazengun gorget
+- type: entity
+  id: DreamFallGearLadylikeLongCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LadylikeLongCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LadylikeLongCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LadylikeLongCloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: ladylike long cloak
+- type: entity
+  id: DreamFallGearLamplighterCollar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/LamplighterCollar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/LamplighterCollar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/LamplighterCollar.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: lamplighter collar
+- type: entity
+  id: DreamFallGearLeafShroud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LeafShroud.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LeafShroud.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LeafShroud.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: leaf shroud
+- type: entity
+  id: DreamFallGearLoveAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: love
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: love
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: love amulet
+- type: entity
+  id: DreamFallGearLoveAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/LoveAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/LoveAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/LoveAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: love amulet gold
+- type: entity
+  id: DreamFallGearLoveTemplarMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LoveTemplarMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LoveTemplarMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/LoveTemplarMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: love templar mantle
+- type: entity
+  id: DreamFallGearMoonAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: moon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: moon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: moon amulet
+- type: entity
+  id: DreamFallGearMoonAmuletBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletBronze.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletBronze.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletBronze.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: moon amulet bronze
+- type: entity
+  id: DreamFallGearMoonAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/MoonAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: moon amulet gold
+- type: entity
+  id: DreamFallGearMoonAmuletPurified
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletPurified.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletPurified.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletPurified.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: moon amulet purified
+- type: entity
+  id: DreamFallGearMoonAmuletSilver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletSilver.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletSilver.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonAmuletSilver.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: moon amulet silver
+- type: entity
+  id: DreamFallGearOrnateReformedAllfatherCross
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/OrnateReformedAllfatherCross.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/OrnateReformedAllfatherCross.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/OrnateReformedAllfatherCross.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: ornate reformed allfather cross
+- type: entity
+  id: DreamFallGearOtavanFencingGuard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/OtavanFencingGuard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/OtavanFencingGuard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/OtavanFencingGuard.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: otavan fencing guard
+- type: entity
+  id: DreamFallGearPaddedCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Regional/PaddedCoif.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Regional/PaddedCoif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Regional/PaddedCoif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  name: padded coif
+- type: entity
+  id: DreamFallGearPantheonAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: pantheon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: pantheon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: pantheon amulet
+- type: entity
+  id: DreamFallGearPantheonAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: pantheon amulet gold
+- type: entity
+  id: DreamFallGearPantheonAmuletSilver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletSilver.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletSilver.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonAmuletSilver.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: pantheon amulet silver
+- type: entity
+  id: DreamFallGearPiercedFreedomCoin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/PiercedFreedomCoin.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/PiercedFreedomCoin.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/PiercedFreedomCoin.rsi
+    slots:
+    - GLOVES
+    - NECK
+    equippedState: equipped-NECK
+  name: pierced freedom coin
+- type: entity
+  id: DreamFallGearPlagueAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: plague
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: plague
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: plague amulet
+- type: entity
+  id: DreamFallGearPlagueAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/PlagueAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/PlagueAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/PlagueAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: plague amulet gold
+- type: entity
+  id: DreamFallGearPleasureAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: pleasure
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: pleasure
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: pleasure amulet
+- type: entity
+  id: DreamFallGearPleasureAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PleasureAmuletGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PleasureAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PleasureAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: pleasure amulet gold
+- type: entity
+  id: DreamFallGearPleasureTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/PleasureTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/PleasureTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/PleasureTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: pleasure talisman
+- type: entity
+  id: DreamFallGearRedHalfCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/half_cloak_inhands.rsi
+  name: red half cloak
+- type: entity
+  id: DreamFallGearReformedAllfatherCross
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/ReformedAllfatherCross.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/ReformedAllfatherCross.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/ReformedAllfatherCross.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: reformed allfather cross
+- type: entity
+  id: DreamFallGearScaleMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ScaleMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ScaleMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ScaleMantle.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: scale mantle
+- type: entity
+  id: DreamFallGearSeaAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: sea
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: sea
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: sea amulet
+- type: entity
+  id: DreamFallGearSeaTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/SeaTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/SeaTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/SeaTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: sea talisman
+- type: entity
+  id: DreamFallGearSolarGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/SolarGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/SolarGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/SolarGorget.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: solar gorget
+- type: entity
+  id: DreamFallGearSteelBevor
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/SteelBevor.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/SteelBevor.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/SteelBevor.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: steel bevor
+- type: entity
+  id: DreamFallGearSunAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: sun
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: sun
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: sun amulet
+- type: entity
+  id: DreamFallGearSunAmuletBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletBronze.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletBronze.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletBronze.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: sun amulet bronze
+- type: entity
+  id: DreamFallGearSunAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/SunAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: sun amulet gold
+- type: entity
+  id: DreamFallGearTrickeryAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: trickery
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: trickery
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: trickery amulet
+- type: entity
+  id: DreamFallGearTrickeryAmuletOrnate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/TrickeryAmuletOrnate.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/TrickeryAmuletOrnate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/TrickeryAmuletOrnate.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: trickery amulet ornate
+- type: entity
+  id: DreamFallGearTricksterPilferedCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/TricksterPilferedCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/TricksterPilferedCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/TricksterPilferedCloak.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: trickster pilfered cloak
+- type: entity
+  id: DreamFallGearUndeathAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: undeath amulet
+- type: entity
+  id: DreamFallGearUndeathAmuletBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_bronze
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_bronze
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: undeath amulet bronze
+- type: entity
+  id: DreamFallGearUndeathAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_gold
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_gold
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: undeath amulet gold
+- type: entity
+  id: DreamFallGearUndeathAmuletPurified
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/UndeathAmuletPurified.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/UndeathAmuletPurified.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/UndeathAmuletPurified.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: undeath amulet purified
+- type: entity
+  id: DreamFallGearUndeathAmuletWood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_wood
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: undeath_wood
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: undeath amulet wood
+- type: entity
+  id: DreamFallGearUndeathTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/UndeathTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/UndeathTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/UndeathTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: undeath talisman
+- type: entity
+  id: DreamFallGearUnderdwellerApron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Aprons/UnderdwellerApron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Aprons/UnderdwellerApron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Aprons/UnderdwellerApron.rsi
+    slots:
+    - BELT
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: underdweller apron
+- type: entity
+  id: DreamFallGearUnderdwellerPoncho
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/UnderdwellerPoncho.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/UnderdwellerPoncho.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/UnderdwellerPoncho.rsi
+    slots:
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: underdweller poncho
+- type: entity
+  id: DreamFallGearWeatheredAllfatherCross
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredAllfatherCross.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredAllfatherCross.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredAllfatherCross.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: weathered allfather cross
+- type: entity
+  id: DreamFallGearWeatheredUndeathCross
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredUndeathCross.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredUndeathCross.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/WeatheredUndeathCross.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: weathered undeath cross
+- type: entity
+  id: DreamFallGearWhiteKnightCape
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WhiteKnightCape.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WhiteKnightCape.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WhiteKnightCape.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: white knight cape
+- type: entity
+  id: DreamFallGearWildsAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: wilds
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: wilds
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: wilds amulet
+- type: entity
+  id: DreamFallGearWildsAmuletGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsAmuletGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsAmuletGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsAmuletGold.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: wilds amulet gold
+- type: entity
+  id: DreamFallGearWildsTalisman
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsTalisman.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Amulets/WildsTalisman.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: wilds talisman
+- type: entity
+  id: DreamFallGearWovenTravelScarf
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Scarves/WovenTravelScarf.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Scarves/WovenTravelScarf.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Scarves/WovenTravelScarf.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  name: woven travel scarf
+- type: entity
+  id: DreamFallGearWyrdTravelCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WyrdTravelCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WyrdTravelCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/WyrdTravelCloak.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: wyrd travel cloak
+- type: entity
+  id: DreamFallGearZybantineDesertCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ZybantineDesertCloak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ZybantineDesertCloak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/Cloaks/ZybantineDesertCloak.rsi
+    slots:
+    - BACK
+    - NECK
+    equippedState: equipped-NECK
+  name: zybantine desert cloak

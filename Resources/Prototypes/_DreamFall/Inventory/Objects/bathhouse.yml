@@ -1,0 +1,668 @@
+- type: entity
+  id: DreamFallGearBathSmokeBomb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmokeBomb.rsi
+    state: smokebomb
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmokeBomb.rsi
+    state: smokebomb
+  name: bath smoke bomb
+- type: entity
+  id: DreamFallGearBlackLipstick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlackLipstick.rsi
+    state: lipstick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlackLipstick.rsi
+    state: lipstick
+  name: black lipstick
+- type: entity
+  id: DreamFallGearBronzeGrappler
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BronzeGrappler.rsi
+    state: grappler_used
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BronzeGrappler.rsi
+    state: grappler_used
+  name: bronze grappler
+- type: entity
+  id: DreamFallGearCalendulaBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#efb33a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: calendula bath soap
+- type: entity
+  id: DreamFallGearCherryPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: cherry perfume
+- type: entity
+  id: DreamFallGearCinnamonPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: cinnamon perfume
+- type: entity
+  id: DreamFallGearCitrusBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#f4d03f'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: citrus bath soap
+- type: entity
+  id: DreamFallGearCitrusPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: citrus perfume
+- type: entity
+  id: DreamFallGearClimbingHarness
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClimbingHarness.rsi
+    state: climbing_gear
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClimbingHarness.rsi
+    state: climbing_gear
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClimbingHarness.rsi
+    slots:
+    - BACK
+  name: climbing harness
+- type: entity
+  id: DreamFallGearClothingBeltBathSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+    color: '#575160'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth_inhands.rsi
+  name: clothing belt bath sash
+- type: entity
+  id: DreamFallGearFermentedCrabVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: fermented crab vial
+- type: entity
+  id: DreamFallGearFloralBathDiffuser
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#e4a7b1'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: floral bath diffuser
+- type: entity
+  id: DreamFallGearFrankincensePerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: frankincense perfume
+- type: entity
+  id: DreamFallGearGoldHairpin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    state: goldpin
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    state: goldpin
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: gold hairpin
+- type: entity
+  id: DreamFallGearHairDyeCream
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HairDyeCream.rsi
+    state: cream
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HairDyeCream.rsi
+    state: cream
+  name: hair dye cream
+- type: entity
+  id: DreamFallGearHerbalBathDiffuser
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#a7b98d'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: herbal bath diffuser
+- type: entity
+  id: DreamFallGearHerbalSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: herbal soap
+- type: entity
+  id: DreamFallGearHeroziumPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: herozium
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: herozium
+  name: herozium powder
+- type: entity
+  id: DreamFallGearJackberryBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#af91bd'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: jackberry bath soap
+- type: entity
+  id: DreamFallGearJadeLipstick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/JadeLipstick.rsi
+    state: lipstick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/JadeLipstick.rsi
+    state: lipstick
+  name: jade lipstick
+- type: entity
+  id: DreamFallGearJasminePerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: jasmine perfume
+- type: entity
+  id: DreamFallGearLavenderPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: lavender perfume
+- type: entity
+  id: DreamFallGearManabloomBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#8e79c7'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: manabloom bath soap
+- type: entity
+  id: DreamFallGearMintPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: mint perfume
+- type: entity
+  id: DreamFallGearMurkwineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UmeshuBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UmeshuBottle.rsi
+    state: plum_wine
+  name: murkwine bottle
+- type: entity
+  id: DreamFallGearMyrrhPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: myrrh perfume
+- type: entity
+  id: DreamFallGearNocshineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ValmoraBlueBottle.rsi
+    state: valmora_blue
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ValmoraBlueBottle.rsi
+    state: valmora_blue
+  name: nocshine bottle
+- type: entity
+  id: DreamFallGearPearPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: pear perfume
+- type: entity
+  id: DreamFallGearPerfumeBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PerfumeBottle.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PerfumeBottle.rsi
+    state: perfume-bottle-empty
+  name: perfume bottle
+- type: entity
+  id: DreamFallGearPlainSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PlainSoap.rsi
+    state: soap_plain
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PlainSoap.rsi
+    state: soap_plain
+  name: plain soap
+- type: entity
+  id: DreamFallGearPorcelainComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainComb.rsi
+    state: clayporcelaincomb
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainComb.rsi
+    state: clayporcelaincomb
+  name: porcelain comb
+- type: entity
+  id: DreamFallGearPortableHookah
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PortableHookah.rsi
+    state: shisha_hand
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PortableHookah.rsi
+    state: shisha_hand
+  name: portable hookah
+- type: entity
+  id: DreamFallGearPurifiedMoonDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: moondust_purest
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: moondust_purest
+  name: purified moon dust
+- type: entity
+  id: DreamFallGearPurpleLipstick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PurpleLipstick.rsi
+    state: lipstick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PurpleLipstick.rsi
+    state: lipstick
+  name: purple lipstick
+- type: entity
+  id: DreamFallGearRedLipstick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RedLipstick.rsi
+    state: lipstick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RedLipstick.rsi
+    state: lipstick
+  name: red lipstick
+- type: entity
+  id: DreamFallGearRestorativeSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: restorative soap
+- type: entity
+  id: DreamFallGearRoseBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#F33A6A'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: rose bath soap
+- type: entity
+  id: DreamFallGearRosePerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: rose perfume
+- type: entity
+  id: DreamFallGearRosestoneComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestoneComb.rsi
+    state: comb_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestoneComb.rsi
+    state: comb_rose
+  name: rosestone comb
+- type: entity
+  id: DreamFallGearSandalwoodPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: sandalwood perfume
+- type: entity
+  id: DreamFallGearSilverHairpin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    state: silverpin
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    state: silverpin
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DecorativeHairpins.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: silver hairpin
+- type: entity
+  id: DreamFallGearStarsugarPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: starsugar
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: starsugar
+  name: starsugar powder
+- type: entity
+  id: DreamFallGearStrawberryPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: strawberry perfume
+- type: entity
+  id: DreamFallGearThrowingNet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ThrowingNet.rsi
+    state: net
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ThrowingNet.rsi
+    state: net
+  name: throwing net
+- type: entity
+  id: DreamFallGearVanillaBathSoap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+    color: '#dfd8ba'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HerbalSoap.rsi
+    state: soap_herbal
+  name: vanilla bath soap
+- type: entity
+  id: DreamFallGearVanillaPerfume
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FragrantPerfume.rsi
+    state: perfume-bottle-empty
+  name: vanilla perfume
+- type: entity
+  id: DreamFallGearWaterArrow
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: arrow_water
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: arrow_water
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  name: water arrow
+- type: entity
+  id: DreamFallGearWaterBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WaterBolt.rsi
+    state: bolt_water
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WaterBolt.rsi
+    state: bolt_water
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  name: water bolt
+- type: entity
+  id: DreamFallGearZigBox
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: zig box
+- type: entity
+  id: DreamFallGearZigBoxPipeweed
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: zig box pipeweed
+- type: entity
+  id: DreamFallGearZigBoxSwampweed
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZigBox.rsi
+    state: smokebox
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: zig box swampweed
+- type: entity
+  id: DreamFallGearZigdolier
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Zigdolier.rsi
+    state: twstrap0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Zigdolier.rsi
+    state: twstrap0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BACK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: zigdolier

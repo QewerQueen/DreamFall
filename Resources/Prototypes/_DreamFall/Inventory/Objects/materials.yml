@@ -1,0 +1,1902 @@
+- type: entity
+  id: DreamFallGearAmberGem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/AmberGem.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/AmberGem.rsi
+    state: icon
+  name: amber gem
+- type: entity
+  id: DreamFallGearAmythortz
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Amythortz.rsi
+    state: amethyst
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Amythortz.rsi
+    state: amethyst
+  name: amythortz
+- type: entity
+  id: DreamFallGearBamanaClayPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybamanabaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybamanabaked
+  name: bamana clay pot
+- type: entity
+  id: DreamFallGearBlacksteelIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlacksteelIngot.rsi
+    state: ingotblacksteel
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlacksteelIngot.rsi
+    state: ingotblacksteel
+  name: blacksteel ingot
+- type: entity
+  id: DreamFallGearBlessedSilverBullion
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlessedSilverBullion.rsi
+    state: ingotsilvblessed_psy
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlessedSilverBullion.rsi
+    state: ingotsilvblessed_psy
+  name: blessed silver bullion
+- type: entity
+  id: DreamFallGearBlessedSilverIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlessedSilverIngot.rsi
+    state: ingotsilvblessed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlessedSilverIngot.rsi
+    state: ingotsilvblessed
+  name: blessed silver ingot
+- type: entity
+  id: DreamFallGearBluePearl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/BluePearl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/BluePearl.rsi
+    state: icon
+  name: blue pearl
+- type: entity
+  id: DreamFallGearBobcatFur
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/BobcatFur.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/BobcatFur.rsi
+    state: icon
+  name: bobcat fur
+- type: entity
+  id: DreamFallGearBoneBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoneBundle.rsi
+    state: bonestack1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoneBundle.rsi
+    state: bonestack1
+  name: bone bundle
+- type: entity
+  id: DreamFallGearBoneBundleFull
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoneBundleFull.rsi
+    state: bonestack1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoneBundleFull.rsi
+    state: bonestack1
+  name: bone bundle full
+- type: entity
+  id: DreamFallGearCartRailBrakePart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CartRailBrakePart.rsi
+    state: track_break
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CartRailBrakePart.rsi
+    state: track_break
+  name: cart rail brake part
+- type: entity
+  id: DreamFallGearCartRailPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CartRailPart.rsi
+    state: track
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CartRailPart.rsi
+    state: track
+  name: cart rail part
+- type: entity
+  id: DreamFallGearCeramicStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claystatuecooked1
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claystatuecooked1
+  name: ceramic statue
+- type: entity
+  id: DreamFallGearCerulite
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/Cerulite.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/Cerulite.rsi
+    state: icon
+  name: cerulite
+- type: entity
+  id: DreamFallGearClay
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Clay.rsi
+    state: clay
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Clay.rsi
+    state: clay
+  name: clay
+- type: entity
+  id: DreamFallGearClayAmphora
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayamphorabaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayamphorabaked
+  name: clay amphora
+- type: entity
+  id: DreamFallGearClayBrick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickcook
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickcook
+  name: clay brick
+- type: entity
+  id: DreamFallGearClayMug
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claymugbaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claymugbaked
+  name: clay mug
+- type: entity
+  id: DreamFallGearClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvasecook
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvasecook
+  name: clay vase
+- type: entity
+  id: DreamFallGearClothBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothBundle.rsi
+    state: clothroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothBundle.rsi
+    state: clothroll1
+  name: cloth bundle
+- type: entity
+  id: DreamFallGearClothBundleRoll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothBundleRoll.rsi
+    state: clothroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothBundleRoll.rsi
+    state: clothroll1
+  name: cloth bundle roll
+- type: entity
+  id: DreamFallGearCogwheelPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CogwheelPart.rsi
+    state: '1'
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CogwheelPart.rsi
+    state: '1'
+  name: cogwheel part
+- type: entity
+  id: DreamFallGearConstructionNail
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/ConstructionNail.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/ConstructionNail.rsi
+    state: icon
+  name: construction nail
+- type: entity
+  id: DreamFallGearDirebearFur
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/DirebearFur.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/DirebearFur.rsi
+    state: icon
+  name: direbear fur
+- type: entity
+  id: DreamFallGearDyeableClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClayVessel.rsi
+    state: claybottlecook
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClayVessel.rsi
+    state: claybottlecook
+  name: dyeable clay vessel
+- type: entity
+  id: DreamFallGearFancyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvasecook
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvasecook
+  name: fancy clay vase
+- type: entity
+  id: DreamFallGearFancySandFermentationPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: fancypot1
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: fancypot1
+  name: fancy sand fermentation pot
+- type: entity
+  id: DreamFallGearFiberBowstring
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiberBowstring.rsi
+    state: fibers
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiberBowstring.rsi
+    state: fibers
+  name: fiber bowstring
+- type: entity
+  id: DreamFallGearFiberBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiberBundle.rsi
+    state: fibersroll1
+    color: '#575e4a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiberBundle.rsi
+    state: fibersroll1
+  name: fiber bundle
+- type: entity
+  id: DreamFallGearFiberBundleFull
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiberBundleFull.rsi
+    state: fibersroll2
+    color: '#575e4a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiberBundleFull.rsi
+    state: fibersroll2
+  name: fiber bundle full
+- type: entity
+  id: DreamFallGearGear
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Gear.rsi
+    state: gear
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Gear.rsi
+    state: gear
+  name: gear
+- type: entity
+  id: DreamFallGearGearboxPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GearboxPart.rsi
+    state: gearbox-horizontal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GearboxPart.rsi
+    state: gearbox-horizontal
+  name: gearbox part
+- type: entity
+  id: DreamFallGearGlassBatch
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlassBatch.rsi
+    state: glassBatch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlassBatch.rsi
+    state: glassBatch
+  name: glass batch
+- type: entity
+  id: DreamFallGearGlimmeringSlag
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlimmeringSlag.rsi
+    state: ancientslag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlimmeringSlag.rsi
+    state: ancientslag
+  name: glimmering slag
+- type: entity
+  id: DreamFallGearGrenzelHauberk
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/GrenzelHauberk.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/GrenzelHauberk.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Crafting/GrenzelHauberk.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/hauberk_inhands.rsi
+  name: grenzel hauberk
+- type: entity
+  id: DreamFallGearGrenzelHipShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/GrenzelHipShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/GrenzelHipShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Crafting/GrenzelHipShirt.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: grenzel hip shirt
+- type: entity
+  id: DreamFallGearHeartstone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Heartstone.rsi
+    state: raw_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Heartstone.rsi
+    state: raw_coral
+  name: heartstone
+- type: entity
+  id: DreamFallGearImpactGrenade
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/ImpactGrenade.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/ImpactGrenade.rsi
+    state: icon
+  name: impact grenade
+- type: entity
+  id: DreamFallGearIronDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: iron dust
+- type: entity
+  id: DreamFallGearIronScrap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronScrap.rsi
+    state: scrap
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronScrap.rsi
+    state: scrap
+  name: iron scrap
+- type: entity
+  id: DreamFallGearJadeGem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/JadeGem.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/JadeGem.rsi
+    state: icon
+  name: jade gem
+- type: entity
+  id: DreamFallGearJaggedGlassShard
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Materials/glass_shard_inhands.rsi
+    state: inhand-left
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Materials/glass_shard_inhands.rsi
+    state: inhand-left
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 3.0
+  - type: Item
+    sprite: _DreamFall/Objects/Materials/glass_shard_inhands.rsi
+  name: jagged glass shard
+- type: entity
+  id: DreamFallGearLargeCogwheelPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LargeCogwheelPart.rsi
+    state: l1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LargeCogwheelPart.rsi
+    state: l1
+  name: large cogwheel part
+- type: entity
+  id: DreamFallGearLeatherBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LeatherBundle.rsi
+    state: leatherroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LeatherBundle.rsi
+    state: leatherroll1
+  name: leather bundle
+- type: entity
+  id: DreamFallGearLongBowstave
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/LongBowstave.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/LongBowstave.rsi
+    state: icon
+  name: long bowstave
+- type: entity
+  id: DreamFallGearNaturalGlassShard
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/NaturalGlassShard.rsi
+    state: shard1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/NaturalGlassShard.rsi
+    state: shard1
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 3.0
+  name: natural glass shard
+- type: entity
+  id: DreamFallGearObsidianFragment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ObsidianFragment.rsi
+    state: obsidian
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ObsidianFragment.rsi
+    state: obsidian
+  name: obsidian fragment
+- type: entity
+  id: DreamFallGearOnyxa
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/Onyxa.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/Onyxa.rsi
+    state: icon
+  name: onyxa
+- type: entity
+  id: DreamFallGearOpalGem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/OpalGem.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/OpalGem.rsi
+    state: icon
+  name: opal gem
+- type: entity
+  id: DreamFallGearOpenOysterShell
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/OpenOysterShell.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/OpenOysterShell.rsi
+    state: icon
+  name: open oyster shell
+- type: entity
+  id: DreamFallGearOysterShell
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/oyster_shell.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/oyster_shell.rsi
+    state: icon
+  name: oyster shell
+- type: entity
+  id: DreamFallGearPearlOyster
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/PearlOyster.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/PearlOyster.rsi
+    state: icon
+  name: pearl oyster
+- type: entity
+  id: DreamFallGearPlankBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PlankBundle.rsi
+    state: plankbundle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PlankBundle.rsi
+    state: plankbundle1
+  name: plank bundle
+- type: entity
+  id: DreamFallGearPorcelainAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: amulet_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: amulet_porcelain
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Jewelry/PorcelainAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: porcelain amulet
+- type: entity
+  id: DreamFallGearPorcelainBeaver
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbeaver
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbeaver
+  name: porcelain beaver
+- type: entity
+  id: DreamFallGearPorcelainBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbox
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbox
+  name: porcelain box
+- type: entity
+  id: DreamFallGearPorcelainCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincameo
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincameo
+  name: porcelain cameo
+- type: entity
+  id: DreamFallGearPorcelainCarafe
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycarafebaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycarafebaked
+  name: porcelain carafe
+- type: entity
+  id: DreamFallGearPorcelainCarp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincarp
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincarp
+  name: porcelain carp
+- type: entity
+  id: DreamFallGearPorcelainCaryatid
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincaryatid
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincaryatid
+  name: porcelain caryatid
+- type: entity
+  id: DreamFallGearPorcelainCirclet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: circlet_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: circlet_porcelain
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Jewelry/PorcelainCirclet.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: porcelain circlet
+- type: entity
+  id: DreamFallGearPorcelainCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: cup_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: cup_porcelain
+  name: porcelain cup
+- type: entity
+  id: DreamFallGearPorcelainDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainduck
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainduck
+  name: porcelain duck
+- type: entity
+  id: DreamFallGearPorcelainFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfigurine
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfigurine
+  name: porcelain figurine
+- type: entity
+  id: DreamFallGearPorcelainFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfish
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfish
+  name: porcelain fish figurine
+- type: entity
+  id: DreamFallGearPorcelainGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: fancycup_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: fancycup_porcelain
+  name: porcelain goblet
+- type: entity
+  id: DreamFallGearPorcelainHeart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainheart
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainheart
+  name: porcelain heart
+- type: entity
+  id: DreamFallGearPorcelainMoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainmoon
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainmoon
+  name: porcelain moon
+- type: entity
+  id: DreamFallGearPorcelainObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainobelisk
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainobelisk
+  name: porcelain obelisk
+- type: entity
+  id: DreamFallGearPorcelainOctopus
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainoctopus
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainoctopus
+  name: porcelain octopus
+- type: entity
+  id: DreamFallGearPorcelainPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: pot_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: pot_porcelain
+  name: porcelain pot
+- type: entity
+  id: DreamFallGearPorcelainRing
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: ring_porcelain
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: ring_porcelain
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Jewelry/PorcelainRing.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: porcelain ring
+- type: entity
+  id: DreamFallGearPorcelainStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstatue
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstatue
+  name: porcelain statuette
+- type: entity
+  id: DreamFallGearPorcelainSun
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainsun
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainsun
+  name: porcelain sun
+- type: entity
+  id: DreamFallGearPorcelainTablet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaintablet
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaintablet
+  name: porcelain tablet
+- type: entity
+  id: DreamFallGearPorcelainTurtle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainturtle
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainturtle
+  name: porcelain turtle
+- type: entity
+  id: DreamFallGearPorcelainUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainurn
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainurn
+  name: porcelain urn
+- type: entity
+  id: DreamFallGearRosestone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/Rosestone.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/Rosestone.rsi
+    state: icon
+  name: rosestone
+- type: entity
+  id: DreamFallGearRotationShaftPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RotationShaftPart.rsi
+    state: shaft
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RotationShaftPart.rsi
+    state: shaft
+  name: rotation shaft part
+- type: entity
+  id: DreamFallGearSaigaHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SaigaHead.rsi
+    state: saigahead
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SaigaHead.rsi
+    state: saigahead
+  name: saiga head
+- type: entity
+  id: DreamFallGearSandFermentationPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: sandpot1
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: sandpot1
+  name: sand fermentation pot
+- type: entity
+  id: DreamFallGearScrapClayLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: scrap_lamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: scrap_lamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    slots:
+    - BACK
+    - BELT
+    equippedState: worn_xylixmask
+  name: scrap clay lantern
+- type: entity
+  id: DreamFallGearSilkBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilkBundle.rsi
+    state: fibersroll1
+    color: '#e6e3db'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilkBundle.rsi
+    state: fibersroll1
+  name: silk bundle
+- type: entity
+  id: DreamFallGearSkinnyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayskinnybaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayskinnybaked
+  name: skinny clay vase
+- type: entity
+  id: DreamFallGearSmallClayPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: tinypot1
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: tinypot1
+  name: small clay pot
+- type: entity
+  id: DreamFallGearSmeltedGlass
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/SmeltedGlass.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/SmeltedGlass.rsi
+    state: icon
+  name: smelted glass
+- type: entity
+  id: DreamFallGearSparkIronBarrel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkIronBarrel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkIronBarrel.rsi
+    state: icon
+  name: spark iron barrel
+- type: entity
+  id: DreamFallGearSparkLock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkLock.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkLock.rsi
+    state: icon
+  name: spark lock
+- type: entity
+  id: DreamFallGearSparkSimpleStock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSimpleStock.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSimpleStock.rsi
+    state: icon
+  name: spark simple stock
+- type: entity
+  id: DreamFallGearSparkSteelBarrel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSteelBarrel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSteelBarrel.rsi
+    state: icon
+  name: spark steel barrel
+- type: entity
+  id: DreamFallGearSparkSteelStock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSteelStock.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkSteelStock.rsi
+    state: icon
+  name: spark steel stock
+- type: entity
+  id: DreamFallGearStandingClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfeetbaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfeetbaked
+  name: standing clay vase
+- type: entity
+  id: DreamFallGearSteelScrap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/SteelScrap.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/SteelScrap.rsi
+    state: icon
+  name: steel scrap
+- type: entity
+  id: DreamFallGearStickBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StickBundle.rsi
+    state: stickbundle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StickBundle.rsi
+    state: stickbundle1
+  name: stick bundle
+- type: entity
+  id: DreamFallGearStickBundleFull
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StickBundleFull.rsi
+    state: stickbundle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StickBundleFull.rsi
+    state: stickbundle1
+  name: stick bundle full
+- type: entity
+  id: DreamFallGearStoneBlockBundle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StoneBlockBundle.rsi
+    state: stoneblockbundle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StoneBlockBundle.rsi
+    state: stoneblockbundle1
+  name: stone block bundle
+- type: entity
+  id: DreamFallGearTallClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claytallvasebaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claytallvasebaked
+  name: tall clay vase
+- type: entity
+  id: DreamFallGearTallowPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TallowPot.rsi
+    state: tallowpot
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TallowPot.rsi
+    state: tallowpot
+  name: tallow pot
+- type: entity
+  id: DreamFallGearTraditionalClayFlask
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycupbaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycupbaked
+  name: traditional clay flask
+- type: entity
+  id: DreamFallGearTraditionalClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvasebaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvasebaked
+  name: traditional clay vase
+- type: entity
+  id: DreamFallGearTraditionalClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottlebaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottlebaked
+  name: traditional clay vessel
+- type: entity
+  id: DreamFallGearTraditionalFancyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvasebaked
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvasebaked
+  name: traditional fancy clay vase
+- type: entity
+  id: DreamFallGearTricksterClayMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: xylixmask
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: xylixmask
+  - type: Clothing
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: worn_xylixmask
+  name: trickster clay mask
+- type: entity
+  id: DreamFallGearUnfiredBamanaClayPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybamanaraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybamanaraw
+  name: unfired bamana clay pot
+- type: entity
+  id: DreamFallGearUnfiredCeramicStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claystatueraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claystatueraw
+  name: unfired ceramic statue
+- type: entity
+  id: DreamFallGearUnfiredCeramicTeaCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: teacup_raw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: teacup_raw
+  name: unfired ceramic tea cup
+- type: entity
+  id: DreamFallGearUnfiredCeramicTeapot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: teapot_raw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: teapot_raw
+  name: unfired ceramic teapot
+- type: entity
+  id: DreamFallGearUnfiredClayAmphora
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayamphoraraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayamphoraraw
+  name: unfired clay amphora
+- type: entity
+  id: DreamFallGearUnfiredClayBrick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickraw
+  name: unfired clay brick
+- type: entity
+  id: DreamFallGearUnfiredClayFlask
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiredClayFlask.rsi
+    state: claycupraw
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiredClayFlask.rsi
+    state: claycupraw
+  name: unfired clay flask
+- type: entity
+  id: DreamFallGearUnfiredClayMug
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claymugraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claymugraw
+  name: unfired clay mug
+- type: entity
+  id: DreamFallGearUnfiredClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvaseraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvaseraw
+  name: unfired clay vase
+- type: entity
+  id: DreamFallGearUnfiredClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottleraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottleraw
+  name: unfired clay vessel
+- type: entity
+  id: DreamFallGearUnfiredFancyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfiredFancyClayVase.rsi
+    state: clayfancyvaseraw
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfiredFancyClayVase.rsi
+    state: clayfancyvaseraw
+  name: unfired fancy clay vase
+- type: entity
+  id: DreamFallGearUnfiredPorcelainAmulet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainamuletraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainamuletraw
+  name: unfired porcelain amulet
+- type: entity
+  id: DreamFallGearUnfiredPorcelainBauble
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbaubleraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbaubleraw
+  name: unfired porcelain bauble
+- type: entity
+  id: DreamFallGearUnfiredPorcelainBeaver
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbeaverraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbeaverraw
+  name: unfired porcelain beaver
+- type: entity
+  id: DreamFallGearUnfiredPorcelainBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbowlraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbowlraw
+  name: unfired porcelain bowl
+- type: entity
+  id: DreamFallGearUnfiredPorcelainBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainboxraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainboxraw
+  name: unfired porcelain box
+- type: entity
+  id: DreamFallGearUnfiredPorcelainBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbustraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainbustraw
+  name: unfired porcelain bust
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincameoraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincameoraw
+  name: unfired porcelain cameo
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCarafe
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycaraferaw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycaraferaw
+  name: unfired porcelain carafe
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCarp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincarpraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincarpraw
+  name: unfired porcelain carp
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCaryatid
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincaryatidraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincaryatidraw
+  name: unfired porcelain caryatid
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCirclet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincircletraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincircletraw
+  name: unfired porcelain circlet
+- type: entity
+  id: DreamFallGearUnfiredPorcelainComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincombraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincombraw
+  name: unfired porcelain comb
+- type: entity
+  id: DreamFallGearUnfiredPorcelainCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincupraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincupraw
+  name: unfired porcelain cup
+- type: entity
+  id: DreamFallGearUnfiredPorcelainDisplayStand
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstandraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstandraw
+  name: unfired porcelain display stand
+- type: entity
+  id: DreamFallGearUnfiredPorcelainDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainduckraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainduckraw
+  name: unfired porcelain duck
+- type: entity
+  id: DreamFallGearUnfiredPorcelainFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfigurineraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfigurineraw
+  name: unfired porcelain figurine
+- type: entity
+  id: DreamFallGearUnfiredPorcelainFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfishraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainfishraw
+  name: unfired porcelain fish figurine
+- type: entity
+  id: DreamFallGearUnfiredPorcelainFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainforkraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainforkraw
+  name: unfired porcelain fork
+- type: entity
+  id: DreamFallGearUnfiredPorcelainGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincupfancyraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaincupfancyraw
+  name: unfired porcelain goblet
+- type: entity
+  id: DreamFallGearUnfiredPorcelainHeart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainheartraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainheartraw
+  name: unfired porcelain heart
+- type: entity
+  id: DreamFallGearUnfiredPorcelainMoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainmoonraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainmoonraw
+  name: unfired porcelain moon
+- type: entity
+  id: DreamFallGearUnfiredPorcelainObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainobeliskraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainobeliskraw
+  name: unfired porcelain obelisk
+- type: entity
+  id: DreamFallGearUnfiredPorcelainOctopus
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainoctopusraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainoctopusraw
+  name: unfired porcelain octopus
+- type: entity
+  id: DreamFallGearUnfiredPorcelainPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainplatterraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainplatterraw
+  name: unfired porcelain platter
+- type: entity
+  id: DreamFallGearUnfiredPorcelainPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainpotraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainpotraw
+  name: unfired porcelain pot
+- type: entity
+  id: DreamFallGearUnfiredPorcelainRing
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporeclainringraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporeclainringraw
+  name: unfired porcelain ring
+- type: entity
+  id: DreamFallGearUnfiredPorcelainSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainspoonraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainspoonraw
+  name: unfired porcelain spoon
+- type: entity
+  id: DreamFallGearUnfiredPorcelainStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstatueraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainstatueraw
+  name: unfired porcelain statuette
+- type: entity
+  id: DreamFallGearUnfiredPorcelainSun
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainsunraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainsunraw
+  name: unfired porcelain sun
+- type: entity
+  id: DreamFallGearUnfiredPorcelainTablet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaintabletraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelaintabletraw
+  name: unfired porcelain tablet
+- type: entity
+  id: DreamFallGearUnfiredPorcelainTurtle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainturtleraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainturtleraw
+  name: unfired porcelain turtle
+- type: entity
+  id: DreamFallGearUnfiredPorcelainUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainurnraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayporcelainurnraw
+  name: unfired porcelain urn
+- type: entity
+  id: DreamFallGearUnfiredSkinnyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayskinnyraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayskinnyraw
+  name: unfired skinny clay vase
+- type: entity
+  id: DreamFallGearUnfiredStandingClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfeetraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfeetraw
+  name: unfired standing clay vase
+- type: entity
+  id: DreamFallGearUnfiredTallClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claytallvaseraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claytallvaseraw
+  name: unfired tall clay vase
+- type: entity
+  id: DreamFallGearUnfiredTraditionalClayFlask
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycupraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claycupraw
+  name: unfired traditional clay flask
+- type: entity
+  id: DreamFallGearUnfiredTraditionalClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvaseraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayvaseraw
+  name: unfired traditional clay vase
+- type: entity
+  id: DreamFallGearUnfiredTraditionalClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottleraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybottleraw
+  name: unfired traditional clay vessel
+- type: entity
+  id: DreamFallGearUnfiredTraditionalFancyClayVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvaseraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: clayfancyvaseraw
+  name: unfired traditional fancy clay vase
+- type: entity
+  id: DreamFallGearUnfiredTricksterClayMask
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: xylixmaskraw
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: xylixmaskraw
+  name: unfired trickster clay mask
+- type: entity
+  id: DreamFallGearVenardFur
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/VenardFur.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/VenardFur.rsi
+    state: icon
+  name: venard fur
+- type: entity
+  id: DreamFallGearVerticalGearboxPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/VerticalGearboxPart.rsi
+    state: gearbox
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/VerticalGearboxPart.rsi
+    state: gearbox
+  name: vertical gearbox part
+- type: entity
+  id: DreamFallGearVoidstone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/Voidstone.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/Voidstone.rsi
+    state: icon
+  name: voidstone
+- type: entity
+  id: DreamFallGearWaterwheelPart
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WaterwheelPart.rsi
+    state: '1'
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WaterwheelPart.rsi
+    state: '1'
+  name: waterwheel part
+- type: entity
+  id: DreamFallGearWhitePearl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/WhitePearl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/WhitePearl.rsi
+    state: icon
+  name: white pearl
+- type: entity
+  id: DreamFallGearWildernessEssence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Crafting/WildernessEssence.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Crafting/WildernessEssence.rsi
+    state: icon
+  name: wilderness essence
+- type: entity
+  id: DreamFallGearWolfFur
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WolfFur.rsi
+    state: pelt_volf
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WolfFur.rsi
+    state: pelt_volf
+  name: wolf fur
+- type: entity
+  id: DreamFallGearWoodenConstructionPlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WoodenConstructionPlank.rsi
+    state: plank
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WoodenConstructionPlank.rsi
+    state: plank
+  name: wooden construction plank

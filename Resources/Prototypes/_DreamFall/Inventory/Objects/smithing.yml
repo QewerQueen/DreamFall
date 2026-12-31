@@ -1,0 +1,1593 @@
+- type: entity
+  id: DreamFallGearAncientSmithingHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 21.0
+  name: ancient smithing hammer
+- type: entity
+  id: DreamFallGearAncientTongs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientTongs.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientTongs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientTongs.rsi
+    slots:
+    - BELT
+  name: ancient tongs
+- type: entity
+  id: DreamFallGearArcaneBombard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ArcaneBombard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ArcaneBombard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ArcaneBombard.rsi
+    slots:
+    - SUITSTORAGE
+  name: arcane bombard
+- type: entity
+  id: DreamFallGearArtificerHalfplate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ArtificerHalfplate.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ArtificerHalfplate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ArtificerHalfplate.rsi
+    slots:
+    - BELT
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: artificer halfplate
+- type: entity
+  id: DreamFallGearAvantyneWafer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/AvantyneWafer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/AvantyneWafer.rsi
+    state: icon
+  name: avantyne wafer
+- type: entity
+  id: DreamFallGearBerserkerBlade
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BerserkerBlade.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BerserkerBlade.rsi
+    state: icon
+  name: berserker blade
+- type: entity
+  id: DreamFallGearBerserkerGrip
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BerserkerGrip.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BerserkerGrip.rsi
+    state: icon
+  name: berserker grip
+- type: entity
+  id: DreamFallGearBlacksteelSmithingHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelSmithingHammer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelSmithingHammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelSmithingHammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 28.0
+  name: blacksteel smithing hammer
+- type: entity
+  id: DreamFallGearBlacksteelTongs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelTongs.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelTongs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelTongs.rsi
+    slots:
+    - BELT
+  name: blacksteel tongs
+- type: entity
+  id: DreamFallGearBrandingIron
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BrandingIron.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BrandingIron.rsi
+    state: icon
+  name: branding iron
+- type: entity
+  id: DreamFallGearBrandingLetters
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BrandingLetters.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BrandingLetters.rsi
+    state: icon
+  name: branding letters
+- type: entity
+  id: DreamFallGearBronzeIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/bronze_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/bronze_ingot.rsi
+    state: icon
+  name: bronze bar
+- type: entity
+  id: DreamFallGearBronzeKeyBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeKeyBlank.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeKeyBlank.rsi
+    state: icon
+  name: bronze key blank
+- type: entity
+  id: DreamFallGearBronzeLockBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeLockBlank.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeLockBlank.rsi
+    state: icon
+  name: bronze lock blank
+- type: entity
+  id: DreamFallGearBronzeTongs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTongs.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTongs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTongs.rsi
+    slots:
+    - BELT
+  name: bronze tongs
+- type: entity
+  id: DreamFallGearCeremonialAlloyIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CeremonialAlloyIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CeremonialAlloyIngot.rsi
+    state: icon
+  name: ceremonial alloy ingot
+- type: entity
+  id: DreamFallGearClawHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/claw_hammer.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/claw_hammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/claw_hammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 21.0
+  name: claw hammer
+- type: entity
+  id: DreamFallGearClockworkDrill
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClockworkDrill.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClockworkDrill.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClockworkDrill.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: clockwork drill
+- type: entity
+  id: DreamFallGearClockworkShears
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClockworkShears.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClockworkShears.rsi
+    state: icon
+  name: clockwork shears
+- type: entity
+  id: DreamFallGearClusterSparkOrb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClusterSparkOrb.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClusterSparkOrb.rsi
+    state: icon
+  name: cluster spark orb
+- type: entity
+  id: DreamFallGearCoolingBackpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CoolingBackpack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CoolingBackpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CoolingBackpack.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: cooling backpack
+- type: entity
+  id: DreamFallGearCopperIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/copper_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/copper_ingot.rsi
+    state: icon
+  name: copper bar
+- type: entity
+  id: DreamFallGearCopperSmithingHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CopperSmithingHammer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CopperSmithingHammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CopperSmithingHammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 20.0
+  name: copper smithing hammer
+- type: entity
+  id: DreamFallGearCourtCeremonialBracers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialBracers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialBracers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: court ceremonial bracers
+- type: entity
+  id: DreamFallGearCourtCeremonialGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGauntlets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGauntlets.rsi
+    slots:
+    - BELT
+    equippedState: equipped-HAND
+  name: court ceremonial gauntlets
+- type: entity
+  id: DreamFallGearCourtCeremonialGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGorget.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGorget.rsi
+    slots:
+    - BELT
+    equippedState: equipped-NECK
+  name: court ceremonial gorget
+- type: entity
+  id: DreamFallGearCourtCeremonialGreaves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGreaves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGreaves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialGreaves.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: court ceremonial greaves
+- type: entity
+  id: DreamFallGearCourtCeremonialHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: court ceremonial helm
+- type: entity
+  id: DreamFallGearCourtCeremonialMail
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialMail.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialMail.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialMail.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: court ceremonial mail
+- type: entity
+  id: DreamFallGearCourtCeremonialPlate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialPlate.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialPlate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialPlate.rsi
+    slots:
+    - BELT
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: court ceremonial plate
+- type: entity
+  id: DreamFallGearCourtCeremonialSabatons
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialSabatons.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialSabatons.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialSabatons.rsi
+    slots:
+    - BELT
+    equippedState: equipped-FEET
+  name: court ceremonial sabatons
+- type: entity
+  id: DreamFallGearCourtCeremonialVestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialVestments.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialVestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialVestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: court ceremonial vestments
+- type: entity
+  id: DreamFallGearCustomBronzeKey
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeKeyBlank.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeKeyBlank.rsi
+    state: icon
+  name: custom bronze key
+- type: entity
+  id: DreamFallGearCustomBronzeLock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeLockBlank.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeLockBlank.rsi
+    state: icon
+  name: custom bronze lock
+- type: entity
+  id: DreamFallGearDarknessCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/DarknessCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/DarknessCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/DarknessCrown.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: darkness crown
+- type: entity
+  id: DreamFallGearDecrepitSmithingHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    state: icon
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/AncientSmithingHammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 12.0
+  name: decrepit smithing hammer
+- type: entity
+  id: DreamFallGearDenseSparkCapsule
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/DenseSparkCapsule.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/DenseSparkCapsule.rsi
+    state: icon
+  name: dense spark capsule
+- type: entity
+  id: DreamFallGearDraconicIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/DraconicIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/DraconicIngot.rsi
+    state: icon
+  name: draconic ingot
+- type: entity
+  id: DreamFallGearGoldDildo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldDildo.rsi
+    state: icon
+    color: '#A0A075'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldDildo.rsi
+    state: icon
+  name: gold dildo
+- type: entity
+  id: DreamFallGearGoldIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/gold_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/gold_ingot.rsi
+    state: icon
+  name: gold bar
+- type: entity
+  id: DreamFallGearHeavySparkCore
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkCore.rsi
+    state: icon
+    color: '#96745e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkCore.rsi
+    state: icon
+  name: heavy spark core
+- type: entity
+  id: DreamFallGearHeavySparkOrb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkOrb.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkOrb.rsi
+    state: icon
+  name: heavy spark orb
+- type: entity
+  id: DreamFallGearHunterEmberLauncher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/HunterEmberLauncher.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/HunterEmberLauncher.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/HunterEmberLauncher.rsi
+    slots:
+    - SUITSTORAGE
+  name: hunter ember launcher
+- type: entity
+  id: DreamFallGearIgnitedEmberLauncher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/IgnitedEmberLauncher.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/IgnitedEmberLauncher.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/IgnitedEmberLauncher.rsi
+    slots:
+    - SUITSTORAGE
+  name: ignited ember launcher
+- type: entity
+  id: DreamFallGearIgnitedWhetstone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/IgnitedWhetstone.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/IgnitedWhetstone.rsi
+    state: icon
+  name: ignited whetstone
+- type: entity
+  id: DreamFallGearIronIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/iron_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/iron_ingot.rsi
+    state: icon
+  name: iron bar
+- type: entity
+  id: DreamFallGearIrritatingSteam
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  name: irritating steam
+- type: entity
+  id: DreamFallGearLithmycIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LithmycIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LithmycIngot.rsi
+    state: icon
+  name: lithmyc ingot
+- type: entity
+  id: DreamFallGearLockImprover
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LockImprover.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LockImprover.rsi
+    state: icon
+  name: lock improver
+- type: entity
+  id: DreamFallGearMechanicalArrowQuiver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalArrowQuiver.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalArrowQuiver.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalArrowQuiver.rsi
+    slots:
+    - BACK
+  name: mechanical arrow quiver
+- type: entity
+  id: DreamFallGearMechanicalBoltPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    slots:
+    - BACK
+  name: mechanical bolt pouch
+- type: entity
+  id: DreamFallGearMechanicalHeavyBoltPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
+    slots:
+    - BACK
+  name: mechanical heavy bolt pouch
+- type: entity
+  id: DreamFallGearMechanicalOreBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalOreBag.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalOreBag.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MechanicalOreBag.rsi
+    slots:
+    - BACK
+    - BELT
+    equippedState: equipped-BACKPACK
+  name: mechanical ore bag
+- type: entity
+  id: DreamFallGearPocketSparkMortar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PocketSparkMortar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PocketSparkMortar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PocketSparkMortar.rsi
+    slots:
+    - BELT
+    - POCKET
+    - SUITSTORAGE
+  name: pocket spark mortar
+- type: entity
+  id: DreamFallGearRawIronHeap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/RawIronHeap.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/RawIronHeap.rsi
+    state: icon
+  name: raw iron heap
+- type: entity
+  id: DreamFallGearRiddledForgeAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/RiddledForgeAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/RiddledForgeAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/RiddledForgeAmulet.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: equipped-NECK
+  name: riddled forge amulet
+- type: entity
+  id: DreamFallGearRunedSparkCapsule
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/RunedSparkCapsule.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/RunedSparkCapsule.rsi
+    state: icon
+  name: runed spark capsule
+- type: entity
+  id: DreamFallGearShepherdEmberLauncher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ShepherdEmberLauncher.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ShepherdEmberLauncher.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ShepherdEmberLauncher.rsi
+    slots:
+    - SUITSTORAGE
+  name: shepherd ember launcher
+- type: entity
+  id: DreamFallGearSilverIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/silver_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/silver_ingot.rsi
+    state: icon
+  name: silver bar
+- type: entity
+  id: DreamFallGearSilverSparkCapsule
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverSparkCapsule.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverSparkCapsule.rsi
+    state: icon
+  name: silver spark capsule
+- type: entity
+  id: DreamFallGearSkikuldicBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic barbute
+- type: entity
+  id: DreamFallGearSkikuldicBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBoots.rsi
+    slots:
+    - BELT
+    equippedState: equipped-FEET
+  name: skikuldic boots
+- type: entity
+  id: DreamFallGearSkikuldicBreastplate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBreastplate.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBreastplate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicBreastplate.rsi
+    slots:
+    - BELT
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic breastplate
+- type: entity
+  id: DreamFallGearSkikuldicChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicChausses.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic chausses
+- type: entity
+  id: DreamFallGearSkikuldicCrossbow
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    slots:
+    - SUITSTORAGE
+  name: skikuldic crossbow
+- type: entity
+  id: DreamFallGearSkikuldicDirk
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicDirk.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicDirk.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicDirk.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 12.0
+  name: skikuldic dirk
+- type: entity
+  id: DreamFallGearSkikuldicFalx
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicFalx.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicFalx.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicFalx.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  name: skikuldic falx
+- type: entity
+  id: DreamFallGearSkikuldicGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGauntlets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGauntlets.rsi
+    slots:
+    - BELT
+    equippedState: equipped-HAND
+  name: skikuldic gauntlets
+- type: entity
+  id: DreamFallGearSkikuldicGreatflail
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGreatflail.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGreatflail.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGreatflail.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 30.0
+  name: skikuldic greatflail
+- type: entity
+  id: DreamFallGearSkikuldicHalfplate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicHalfplate.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicHalfplate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicHalfplate.rsi
+    slots:
+    - BELT
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic halfplate
+- type: entity
+  id: DreamFallGearSkikuldicIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicIngot.rsi
+    state: icon
+  name: skikuldic ingot
+- type: entity
+  id: DreamFallGearSkikuldicLashkiss
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicLashkiss.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicLashkiss.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicLashkiss.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 21.0
+  name: skikuldic lashkiss
+- type: entity
+  id: DreamFallGearSkikuldicRaiderDagger
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderDagger.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderDagger.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderDagger.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 20.0
+  name: skikuldic raider dagger
+- type: entity
+  id: DreamFallGearSkikuldicRaiderGoggles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderGoggles.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderGoggles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderGoggles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: skikuldic raider goggles
+- type: entity
+  id: DreamFallGearSkikuldicRaiderMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderMantle.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRaiderMantle.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic raider mantle
+- type: entity
+  id: DreamFallGearSkikuldicRelevement
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRelevement.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRelevement.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRelevement.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 14.0
+  name: skikuldic relevement
+- type: entity
+  id: DreamFallGearSkikuldicSabre
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSabre.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSabre.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSabre.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  name: skikuldic sabre
+- type: entity
+  id: DreamFallGearSkikuldicSavoyard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSavoyard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSavoyard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSavoyard.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: skikuldic savoyard
+- type: entity
+  id: DreamFallGearSkikuldicSlurbow
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
+    slots:
+    - SUITSTORAGE
+  name: skikuldic slurbow
+- type: entity
+  id: DreamFallGearSkikuldicSpiderShield
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSpiderShield.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSpiderShield.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSpiderShield.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 6.0
+  name: skikuldic spider shield
+- type: entity
+  id: DreamFallGearSkikuldicSword
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSword.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSword.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSword.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  name: skikuldic sword
+- type: entity
+  id: DreamFallGearSkikuldicWarMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicWarMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicWarMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicWarMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: skikuldic war mask
+- type: entity
+  id: DreamFallGearSmithingHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/hammer.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/hammer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/hammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 21.0
+  name: hammer
+- type: entity
+  id: DreamFallGearSmithingTongs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/tongs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/tongs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/tongs.rsi
+    slots:
+    - BELT
+  name: tongs
+- type: entity
+  id: DreamFallGearSparkChannelRod
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkChannelRod.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkChannelRod.rsi
+    state: icon
+  name: spark channel rod
+- type: entity
+  id: DreamFallGearSparkCulverin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkCulverin.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkCulverin.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SparkCulverin.rsi
+    slots:
+    - SUITSTORAGE
+  name: spark culverin
+- type: entity
+  id: DreamFallGearSpentSparkCore
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkCore.rsi
+    state: icon
+    color: '#5c524b'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/HeavySparkCore.rsi
+    state: icon
+  name: spent spark core
+- type: entity
+  id: DreamFallGearSplitSparkCapsule
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SplitSparkCapsule.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SplitSparkCapsule.rsi
+    state: icon
+  name: split spark capsule
+- type: entity
+  id: DreamFallGearSteamShield
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SteamShield.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SteamShield.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/SteamShield.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 10.0
+  name: steam shield
+- type: entity
+  id: DreamFallGearSteelIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/steel_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/steel_ingot.rsi
+    state: icon
+  name: steel bar
+- type: entity
+  id: DreamFallGearStoneTongs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/stone_tongs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/stone_tongs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/stone_tongs.rsi
+    slots:
+    - BELT
+  name: stone tongs
+- type: entity
+  id: DreamFallGearTabaxiSabatons
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    slots:
+    - BELT
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots_inhands.rsi
+  name: tabaxi sabatons
+- type: entity
+  id: DreamFallGearTinIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/tin_ingot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/tin_ingot.rsi
+    state: icon
+  name: tin bar
+- type: entity
+  id: DreamFallGearTinSparkCapsule
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/TinSparkCapsule.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/TinSparkCapsule.rsi
+    state: icon
+  name: tin spark capsule
+- type: entity
+  id: DreamFallGearUndeathSteelIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/UndeathSteelIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/UndeathSteelIngot.rsi
+    state: icon
+  name: undeath steel ingot
+- type: entity
+  id: DreamFallGearWeepingIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/WeepingIngot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/WeepingIngot.rsi
+    state: icon
+  name: weeping ingot
+- type: entity
+  id: DreamFallGearWeepingPsycross
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/WeepingPsycross.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/WeepingPsycross.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/WeepingPsycross.rsi
+    slots:
+    - GLOVES
+    - NECK
+    equippedState: equipped-NECK
+  name: weeping psycross
+- type: entity
+  id: DreamFallGearWoodMetalizer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/WoodMetalizer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/WoodMetalizer.rsi
+    state: icon
+  name: wood metalizer

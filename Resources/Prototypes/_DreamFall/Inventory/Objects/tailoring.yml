@@ -1,0 +1,57 @@
+- type: entity
+  id: DreamFallGearCuredLeather
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tailoring/cured_leather.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tailoring/cured_leather.rsi
+    state: icon
+  name: cured leather
+- type: entity
+  id: DreamFallGearHide
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tailoring/hide.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tailoring/hide.rsi
+    state: icon
+  name: hide
+- type: entity
+  id: DreamFallGearSpiderSilk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tailoring/silk.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tailoring/silk.rsi
+    state: icon
+  name: silk
+- type: entity
+  id: DreamFallGearTailorNeedle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/tailor_needle.rsi
+    state: tailorneedle
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/tailor_needle.rsi
+    state: tailorneedle
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/tailor_needle_inhands.rsi
+  name: tailor needle
+- type: entity
+  id: DreamFallGearWovenCloth
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tailoring/cloth.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tailoring/cloth.rsi
+    state: icon
+  name: cloth

@@ -1,0 +1,1113 @@
+- type: entity
+  id: DreamFallGearAragnVenomGland
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#d0d7dc'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: aragn venom gland
+- type: entity
+  id: DreamFallGearBandageRoll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+  name: bandage roll
+- type: entity
+  id: DreamFallGearBandageRollFull
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BandageRollFull.rsi
+    state: bandageroll2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BandageRollFull.rsi
+    state: bandageroll2
+  name: bandage roll full
+- type: entity
+  id: DreamFallGearBandageStrip
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+  name: bandage strip
+- type: entity
+  id: DreamFallGearBlackIchor
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#3e2239'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: black ichor
+- type: entity
+  id: DreamFallGearBlessedLeech
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Leech.rsi
+    state: leech
+    color: '#5AB5C4'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Leech.rsi
+    state: leech
+  name: blessed leech
+- type: entity
+  id: DreamFallGearBlindingGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blue
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blue
+  name: blinding gas belcher
+- type: entity
+  id: DreamFallGearBloatedLeechtick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BloatedLeechtick.rsi
+    state: leechthick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BloatedLeechtick.rsi
+    state: leechthick
+  name: bloated leechtick
+- type: entity
+  id: DreamFallGearBronzeProstheticArmLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_arm
+  name: bronze prosthetic arm left
+- type: entity
+  id: DreamFallGearBronzeProstheticArmRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_arm
+  name: bronze prosthetic arm right
+- type: entity
+  id: DreamFallGearBronzeProstheticBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prb_blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prb_blank
+  name: bronze prosthetic blank
+- type: entity
+  id: DreamFallGearBronzeProstheticFootLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_leg
+  name: bronze prosthetic foot left
+- type: entity
+  id: DreamFallGearBronzeProstheticFootRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_leg
+  name: bronze prosthetic foot right
+- type: entity
+  id: DreamFallGearBronzeProstheticHandLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_hand
+  name: bronze prosthetic hand left
+- type: entity
+  id: DreamFallGearBronzeProstheticHandRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_hand
+  name: bronze prosthetic hand right
+- type: entity
+  id: DreamFallGearBronzeProstheticLegLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_leg
+  name: bronze prosthetic leg left
+- type: entity
+  id: DreamFallGearBronzeProstheticLegRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: bp_leg
+  name: bronze prosthetic leg right
+- type: entity
+  id: DreamFallGearCaleechtarOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#bc6599'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: caleechtar ointment
+- type: entity
+  id: DreamFallGearCaleleafOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#717b45'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: caleleaf ointment
+- type: entity
+  id: DreamFallGearCalendulaOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#a9a658'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: calendula ointment
+- type: entity
+  id: DreamFallGearClothBandage
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
+    state: bandageroll1
+  name: cloth bandage
+- type: entity
+  id: DreamFallGearCorpsDustDose
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+    color: '#e7967b'
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+  name: corps dust dose
+- type: entity
+  id: DreamFallGearEmptySurgeonsBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    slots:
+    - BACK
+    - BELT
+  name: empty surgeons bag
+- type: entity
+  id: DreamFallGearEnclosedSteelMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/inscribed_steel_mask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/inscribed_steel_mask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/inscribed_steel_mask.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: enclosed steel mask
+- type: entity
+  id: DreamFallGearExaminationHammer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ExaminationHammer.rsi
+    state: kneehammer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ExaminationHammer.rsi
+    state: kneehammer
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ExaminationHammer.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 10.0
+  name: examination hammer
+- type: entity
+  id: DreamFallGearFullReanimationElixirBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: full reanimation elixir bottle
+- type: entity
+  id: DreamFallGearFullSurgeonsBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    slots:
+    - BACK
+    - BELT
+  name: full surgeons bag
+- type: entity
+  id: DreamFallGearGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blue
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blue
+  name: gas belcher
+- type: entity
+  id: DreamFallGearGasBelcherShell
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_blank
+  name: gas belcher shell
+- type: entity
+  id: DreamFallGearGoldenProstheticArmLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_arm
+  name: golden prosthetic arm left
+- type: entity
+  id: DreamFallGearGoldenProstheticArmRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_arm
+  name: golden prosthetic arm right
+- type: entity
+  id: DreamFallGearGoldenProstheticBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_blank
+  name: golden prosthetic blank
+- type: entity
+  id: DreamFallGearGoldenProstheticFootLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_l_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_l_leg
+  name: golden prosthetic foot left
+- type: entity
+  id: DreamFallGearGoldenProstheticFootRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_r_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_r_leg
+  name: golden prosthetic foot right
+- type: entity
+  id: DreamFallGearGoldenProstheticHandLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_l_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_l_hand
+  name: golden prosthetic hand left
+- type: entity
+  id: DreamFallGearGoldenProstheticHandRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_r_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prc_r_hand
+  name: golden prosthetic hand right
+- type: entity
+  id: DreamFallGearGoldenProstheticLegLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prc_leg
+  name: golden prosthetic leg left
+- type: entity
+  id: DreamFallGearGoldenProstheticLegRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenProstheticLegRight.rsi
+    state: prc_leg
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenProstheticLegRight.rsi
+    state: prc_leg
+  name: golden prosthetic leg right
+- type: entity
+  id: DreamFallGearGravePowderDose
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+    color: '#822b32'
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+  name: grave powder dose
+- type: entity
+  id: DreamFallGearHealingGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_red
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_red
+  name: healing gas belcher
+- type: entity
+  id: DreamFallGearHealingNeedle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HealingNeedle.rsi
+    state: pestraneedle
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HealingNeedle.rsi
+    state: pestraneedle
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/HealingNeedle.rsi
+    slots:
+    - BELT
+  name: healing needle
+- type: entity
+  id: DreamFallGearImprovisedClamp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedClamp.rsi
+    state: forceps_wood
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedClamp.rsi
+    state: forceps_wood
+  name: improvised clamp
+- type: entity
+  id: DreamFallGearImprovisedSurgeonsBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    slots:
+    - BACK
+    - BELT
+  name: improvised surgeons bag
+- type: entity
+  id: DreamFallGearImprovisedSurgicalRetractor
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalRetractor.rsi
+    state: speculum_wood
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalRetractor.rsi
+    state: speculum_wood
+  name: improvised surgical retractor
+- type: entity
+  id: DreamFallGearImprovisedSurgicalSaw
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalSaw.rsi
+    state: bonesaw_wood
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalSaw.rsi
+    state: bonesaw_wood
+  name: improvised surgical saw
+- type: entity
+  id: DreamFallGearIncendiaryGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_orange
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_orange
+  name: incendiary gas belcher
+- type: entity
+  id: DreamFallGearInferrumDose
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+    color: '#fd9400'
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+  name: inferrum dose
+- type: entity
+  id: DreamFallGearIronProstheticArmLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_arm
+  name: iron prosthetic arm left
+- type: entity
+  id: DreamFallGearIronProstheticArmRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_arm
+  name: iron prosthetic arm right
+- type: entity
+  id: DreamFallGearIronProstheticBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_blank
+  name: iron prosthetic blank
+- type: entity
+  id: DreamFallGearIronProstheticFootLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_l_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_l_leg
+  name: iron prosthetic foot left
+- type: entity
+  id: DreamFallGearIronProstheticFootRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_r_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_r_leg
+  name: iron prosthetic foot right
+- type: entity
+  id: DreamFallGearIronProstheticHandLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_l_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_l_hand
+  name: iron prosthetic hand left
+- type: entity
+  id: DreamFallGearIronProstheticHandRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_r_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pri_r_hand
+  name: iron prosthetic hand right
+- type: entity
+  id: DreamFallGearIronProstheticLegLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronProstheticLegLeft.rsi
+    state: pri_leg
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronProstheticLegLeft.rsi
+    state: pri_leg
+  name: iron prosthetic leg left
+- type: entity
+  id: DreamFallGearIronProstheticLegRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pri_leg
+  name: iron prosthetic leg right
+- type: entity
+  id: DreamFallGearLeech
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Leech.rsi
+    state: leech
+    color: '#985544'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Leech.rsi
+    state: leech
+  name: leech
+- type: entity
+  id: DreamFallGearLeechOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#8778b9'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: leech ointment
+- type: entity
+  id: DreamFallGearLeechtick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Leechtick.rsi
+    state: leechtick
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Leechtick.rsi
+    state: leechtick
+  name: leechtick
+- type: entity
+  id: DreamFallGearMedicinalSmokeVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: medicinal smoke vial
+- type: entity
+  id: DreamFallGearMedicinePouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: medicine pouch
+- type: entity
+  id: DreamFallGearMutingGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_purple
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_purple
+  name: muting gas belcher
+- type: entity
+  id: DreamFallGearParalyticAragnVenomVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#cf7797'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: paralytic aragn venom vial
+- type: entity
+  id: DreamFallGearPhysicianSurgeonsBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    state: surgery_bag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/EmptySurgeonsBag.rsi
+    slots:
+    - BACK
+    - BELT
+  name: physician surgeons bag
+- type: entity
+  id: DreamFallGearPoisonGasBelcher
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_green
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: smokeshell_green
+  name: poison gas belcher
+- type: entity
+  id: DreamFallGearRotfang
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  name: rotfang
+- type: entity
+  id: DreamFallGearRusticBoneForceps
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticBoneForceps.rsi
+    state: bonesetter
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticBoneForceps.rsi
+    state: bonesetter
+  name: rustic bone forceps
+- type: entity
+  id: DreamFallGearRusticCauteryIron
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticCauteryIron.rsi
+    state: cauteryiron
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticCauteryIron.rsi
+    state: cauteryiron
+  name: rustic cautery iron
+- type: entity
+  id: DreamFallGearRusticHemostat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticHemostat.rsi
+    state: forceps
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticHemostat.rsi
+    state: forceps
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/RusticHemostat.rsi
+    slots:
+    - BELT
+  name: rustic hemostat
+- type: entity
+  id: DreamFallGearRusticSurgicalRetractor
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalRetractor.rsi
+    state: speculum
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalRetractor.rsi
+    state: speculum
+  name: rustic surgical retractor
+- type: entity
+  id: DreamFallGearRusticSurgicalSaw
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalSaw.rsi
+    state: bonesaw
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalSaw.rsi
+    state: bonesaw
+  name: rustic surgical saw
+- type: entity
+  id: DreamFallGearRusticSurgicalScalpel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalScalpel.rsi
+    state: scalpel
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticSurgicalScalpel.rsi
+    state: scalpel
+  name: rustic surgical scalpel
+- type: entity
+  id: DreamFallGearSmartiumDose
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+    color: '#74f9ec'
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: moondust
+  name: smartium dose
+- type: entity
+  id: DreamFallGearSteelProstheticArmLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SteelProstheticArmLeft.rsi
+    state: prs_arm
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SteelProstheticArmLeft.rsi
+    state: prs_arm
+  name: steel prosthetic arm left
+- type: entity
+  id: DreamFallGearSteelProstheticArmRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_arm
+  name: steel prosthetic arm right
+- type: entity
+  id: DreamFallGearSteelProstheticBlank
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_blank
+  name: steel prosthetic blank
+- type: entity
+  id: DreamFallGearSteelProstheticFootLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_leg
+  name: steel prosthetic foot left
+- type: entity
+  id: DreamFallGearSteelProstheticFootRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_leg
+  name: steel prosthetic foot right
+- type: entity
+  id: DreamFallGearSteelProstheticHandLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_l_hand
+  name: steel prosthetic hand left
+- type: entity
+  id: DreamFallGearSteelProstheticHandRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: prs_r_hand
+  name: steel prosthetic hand right
+- type: entity
+  id: DreamFallGearSteelProstheticLegLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_leg
+  name: steel prosthetic leg left
+- type: entity
+  id: DreamFallGearSteelProstheticLegRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_leg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prs_leg
+  name: steel prosthetic leg right
+- type: entity
+  id: DreamFallGearTaraxacumOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#c1944d'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: taraxacum ointment
+- type: entity
+  id: DreamFallGearTaraxaleafOintment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+    color: '#817145'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: taraxaleaf ointment
+- type: entity
+  id: DreamFallGearWoodenProstheticArmLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pr_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pr_arm
+  name: wooden prosthetic arm left
+- type: entity
+  id: DreamFallGearWoodenProstheticArmRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pr_arm
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: pr_arm
+  name: wooden prosthetic arm right
+- type: entity
+  id: DreamFallGearWoodenProstheticFootLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_l_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_l_leg
+  name: wooden prosthetic foot left
+- type: entity
+  id: DreamFallGearWoodenProstheticFootRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_r_leg
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_r_leg
+  name: wooden prosthetic foot right
+- type: entity
+  id: DreamFallGearWoodenProstheticHandLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_l_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_l_hand
+  name: wooden prosthetic hand left
+- type: entity
+  id: DreamFallGearWoodenProstheticHandRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_r_hand
+  - type: Icon
+    sprite: _DreamFall/Mobs/Prosthetics/body.rsi
+    state: pr_r_hand
+  name: wooden prosthetic hand right
+- type: entity
+  id: DreamFallGearWoodenProstheticLegLeft
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prleg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prleg
+  name: wooden prosthetic leg left
+- type: entity
+  id: DreamFallGearWoodenProstheticLegRight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prleg
+  - type: Icon
+    sprite: _DreamFall/Objects/Medical/prosthetics.rsi
+    state: prleg
+  name: wooden prosthetic leg right

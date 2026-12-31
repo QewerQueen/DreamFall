@@ -124,7 +124,8 @@ public sealed partial class GameMapManager : IGameMapManager
                     continue;
                 }
 
-                yield return mapProto;
+                if (mapProto.ID == "DreamFallAshford")
+                    yield return mapProto;
             }
         }
         else
@@ -136,7 +137,7 @@ public sealed partial class GameMapManager : IGameMapManager
     /// <inheritdoc/>
     public IEnumerable<GameMapPrototype> AllMaps()
     {
-        return _prototypeManager.EnumeratePrototypes<GameMapPrototype>();
+        return _prototypeManager.EnumeratePrototypes<GameMapPrototype>().Where(map => map.ID == "DreamFallAshford");
     }
 
     /// <inheritdoc/>

@@ -1,0 +1,1600 @@
+- type: entity
+  id: DreamFallGearAzureRoseBloom
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/AzureRoseBloom.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/AzureRoseBloom.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Decoration/Flowers/AzureRoseBloom.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: azure rose bloom
+- type: entity
+  id: DreamFallGearAzureRoseBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/AzureRoseBouquet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/AzureRoseBouquet.rsi
+    state: icon
+  name: azure rose bouquet
+- type: entity
+  id: DreamFallGearBlackTulipBloom
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlackTulipBloom.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlackTulipBloom.rsi
+    state: icon
+  name: black tulip bloom
+- type: entity
+  id: DreamFallGearBlackTulipBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlackTulipBouquet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlackTulipBouquet.rsi
+    state: icon
+  name: black tulip bouquet
+- type: entity
+  id: DreamFallGearBlacksmithMiniFlagpole
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlacksmithMiniFlagpole.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlacksmithMiniFlagpole.rsi
+    state: flagpole
+  name: blacksmith mini flagpole
+- type: entity
+  id: DreamFallGearBlacksteelStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlacksteelStatuette.rsi
+    state: bsstatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlacksteelStatuette.rsi
+    state: bsstatue1
+  name: blacksteel statuette
+- type: entity
+  id: DreamFallGearBlueTulipBloom
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlueTulipBloom.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlueTulipBloom.rsi
+    state: icon
+  name: blue tulip bloom
+- type: entity
+  id: DreamFallGearBlueTulipBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlueTulipBouquet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/Flowers/BlueTulipBouquet.rsi
+    state: icon
+  name: blue tulip bouquet
+- type: entity
+  id: DreamFallGearBronzeAshtray
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BronzeAshtray.rsi
+    state: ashtray_bronze
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BronzeAshtray.rsi
+    state: ashtray_bronze
+  name: bronze ashtray
+- type: entity
+  id: DreamFallGearBronzeBalanceScales
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBalanceScales.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBalanceScales.rsi
+    state: icon
+  name: bronze balance scales
+- type: entity
+  id: DreamFallGearBronzeBeetle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBeetle.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBeetle.rsi
+    state: icon
+  name: bronze beetle
+- type: entity
+  id: DreamFallGearBronzeBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBust.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeBust.rsi
+    state: icon
+  name: bronze bust
+- type: entity
+  id: DreamFallGearBronzeCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCameo.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCameo.rsi
+    state: icon
+  name: bronze cameo
+- type: entity
+  id: DreamFallGearBronzeCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCanister.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCanister.rsi
+    state: icon
+  name: bronze canister
+- type: entity
+  id: DreamFallGearBronzeCaryatid
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCaryatid.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeCaryatid.rsi
+    state: icon
+  name: bronze caryatid
+- type: entity
+  id: DreamFallGearBronzeComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeComb.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeComb.rsi
+    state: icon
+  name: bronze comb
+- type: entity
+  id: DreamFallGearBronzeDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeDuck.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeDuck.rsi
+    state: icon
+  name: bronze duck
+- type: entity
+  id: DreamFallGearBronzeElvenTotem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeElvenTotem.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeElvenTotem.rsi
+    state: icon
+  name: bronze elven totem
+- type: entity
+  id: DreamFallGearBronzeFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeFigurine.rsi
+    state: icon
+  name: bronze figurine
+- type: entity
+  id: DreamFallGearBronzeFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeFishFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeFishFigurine.rsi
+    state: icon
+  name: bronze fish figurine
+- type: entity
+  id: DreamFallGearBronzeObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeObelisk.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeObelisk.rsi
+    state: icon
+  name: bronze obelisk
+- type: entity
+  id: DreamFallGearBronzeSaigaFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeSaigaFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeSaigaFigurine.rsi
+    state: icon
+  name: bronze saiga figurine
+- type: entity
+  id: DreamFallGearBronzeStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeStatuette.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeStatuette.rsi
+    state: icon
+  name: bronze statuette
+- type: entity
+  id: DreamFallGearBronzeTablet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTablet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTablet.rsi
+    state: icon
+  name: bronze tablet
+- type: entity
+  id: DreamFallGearBronzeTalisman
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTalisman.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeTalisman.rsi
+    state: icon
+  name: bronze talisman
+- type: entity
+  id: DreamFallGearBronzeUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeUrn.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeUrn.rsi
+    state: icon
+  name: bronze urn
+- type: entity
+  id: DreamFallGearBronzeVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeVase.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BronzeVase.rsi
+    state: icon
+  name: bronze vase
+- type: entity
+  id: DreamFallGearCalendulaBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CalendulaBouquet.rsi
+    state: bouquet_calendula
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CalendulaBouquet.rsi
+    state: bouquet_calendula
+  name: calendula bouquet
+- type: entity
+  id: DreamFallGearCarriedFineChair
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CarriedFineChair.rsi
+    state: chair1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CarriedFineChair.rsi
+    state: chair1
+  name: carried fine chair
+- type: entity
+  id: DreamFallGearCarriedPlainChair
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CarriedPlainChair.rsi
+    state: chair3
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CarriedPlainChair.rsi
+    state: chair3
+  name: carried plain chair
+- type: entity
+  id: DreamFallGearCarriedStool
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CarriedStool.rsi
+    state: baritem
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CarriedStool.rsi
+    state: baritem
+  name: carried stool
+- type: entity
+  id: DreamFallGearCarriedWoodenChair
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CarriedWoodenChair.rsi
+    state: chair2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CarriedWoodenChair.rsi
+    state: chair2
+  name: carried wooden chair
+- type: entity
+  id: DreamFallGearCarvedShellAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/CarvedShellAmulet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/CarvedShellAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/CarvedShellAmulet.rsi
+    slots:
+    - BELT
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: carved shell amulet
+- type: entity
+  id: DreamFallGearCarvedShellMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/CarvedShellMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/CarvedShellMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/CarvedShellMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: carved shell mask
+- type: entity
+  id: DreamFallGearChurchMiniFlagpole
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ChurchMiniFlagpole.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ChurchMiniFlagpole.rsi
+    state: flagpole
+  name: church mini flagpole
+- type: entity
+  id: DreamFallGearClothBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothBedsheet.rsi
+    state: cloth_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothBedsheet.rsi
+    state: cloth_bedsheet
+  name: cloth bedsheet
+- type: entity
+  id: DreamFallGearDecrepitStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecrepitStatuette.rsi
+    state: astatue1
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecrepitStatuette.rsi
+    state: astatue1
+  name: decrepit statuette
+- type: entity
+  id: DreamFallGearDoubleFabricBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DoubleFabricBedsheet.rsi
+    state: double_fabric_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DoubleFabricBedsheet.rsi
+    state: double_fabric_bedsheet
+  name: double fabric bedsheet
+- type: entity
+  id: DreamFallGearDoublePeltBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DoublePeltBedsheet.rsi
+    state: double_pelt_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DoublePeltBedsheet.rsi
+    state: double_pelt_bedsheet
+  name: double pelt bedsheet
+- type: entity
+  id: DreamFallGearDukeMiniFlagpole
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DukeMiniFlagpole.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DukeMiniFlagpole.rsi
+    state: flagpole
+  name: duke mini flagpole
+- type: entity
+  id: DreamFallGearFabricBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FabricBedsheet.rsi
+    state: fabric_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FabricBedsheet.rsi
+    state: fabric_bedsheet
+  name: fabric bedsheet
+- type: entity
+  id: DreamFallGearFancyRosestoneVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/FancyRosestoneVase.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/FancyRosestoneVase.rsi
+    state: icon
+  name: fancy rosestone vase
+- type: entity
+  id: DreamFallGearFoldedRusticFoldingTable
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/gadgets.rsi
+    state: foldingtableDeployed
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/gadgets.rsi
+    state: foldingtableDeployed
+  name: folded rustic folding table
+- type: entity
+  id: DreamFallGearFreeformMiniFlagpole
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    state: flagpole
+  name: freeform mini flagpole
+- type: entity
+  id: DreamFallGearFreeformMiniFlagpoleAlt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpoleAlt.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpoleAlt.rsi
+    state: flagpole
+  name: freeform mini flagpole alt
+- type: entity
+  id: DreamFallGearGlassStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlassStatuette.rsi
+    state: statueglass1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlassStatuette.rsi
+    state: statueglass1
+  name: glass statuette
+- type: entity
+  id: DreamFallGearGoldStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldStatuette.rsi
+    state: gstatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldStatuette.rsi
+    state: gstatue1
+  name: gold statuette
+- type: entity
+  id: DreamFallGearGoldenAshtray
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenAshtray.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenAshtray.rsi
+    state: icon
+  name: golden ashtray
+- type: entity
+  id: DreamFallGearGoldenBalanceScales
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenBalanceScales.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenBalanceScales.rsi
+    state: icon
+  name: golden balance scales
+- type: entity
+  id: DreamFallGearGoldenBeetle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenBeetle.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenBeetle.rsi
+    state: icon
+  name: golden beetle
+- type: entity
+  id: DreamFallGearGoldenBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenBust.rsi
+    state: bust_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenBust.rsi
+    state: bust_gold
+  name: golden bust
+- type: entity
+  id: DreamFallGearGoldenCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenCameo.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenCameo.rsi
+    state: icon
+  name: golden cameo
+- type: entity
+  id: DreamFallGearGoldenCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenCanister.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenCanister.rsi
+    state: icon
+  name: golden canister
+- type: entity
+  id: DreamFallGearGoldenCaryatid
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenCaryatid.rsi
+    state: caryatid_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenCaryatid.rsi
+    state: caryatid_gold
+  name: golden caryatid
+- type: entity
+  id: DreamFallGearGoldenComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenComb.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenComb.rsi
+    state: icon
+  name: golden comb
+- type: entity
+  id: DreamFallGearGoldenDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenDuck.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenDuck.rsi
+    state: icon
+  name: golden duck
+- type: entity
+  id: DreamFallGearGoldenElvenTotem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenElvenTotem.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenElvenTotem.rsi
+    state: icon
+  name: golden elven totem
+- type: entity
+  id: DreamFallGearGoldenFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenFigurine.rsi
+    state: icon
+  name: golden figurine
+- type: entity
+  id: DreamFallGearGoldenFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenFishFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenFishFigurine.rsi
+    state: icon
+  name: golden fish figurine
+- type: entity
+  id: DreamFallGearGoldenObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenObelisk.rsi
+    state: obelisk_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenObelisk.rsi
+    state: obelisk_gold
+  name: golden obelisk
+- type: entity
+  id: DreamFallGearGoldenSaigaFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenSaigaFigurine.rsi
+    state: saiga_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenSaigaFigurine.rsi
+    state: saiga_gold
+  name: golden saiga figurine
+- type: entity
+  id: DreamFallGearGoldenTablet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenTablet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenTablet.rsi
+    state: icon
+  name: golden tablet
+- type: entity
+  id: DreamFallGearGoldenTalisman
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenTalisman.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenTalisman.rsi
+    state: icon
+  name: golden talisman
+- type: entity
+  id: DreamFallGearGoldenUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenUrn.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldenUrn.rsi
+    state: icon
+  name: golden urn
+- type: entity
+  id: DreamFallGearGoldenVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldenVase.rsi
+    state: vase_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldenVase.rsi
+    state: vase_gold
+  name: golden vase
+- type: entity
+  id: DreamFallGearHeartstoneFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneFishFigurine.rsi
+    state: fish_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneFishFigurine.rsi
+    state: fish_coral
+  name: heartstone fish figurine
+- type: entity
+  id: DreamFallGearHeartstoneObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneObelisk.rsi
+    state: obelisk_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneObelisk.rsi
+    state: obelisk_coral
+  name: heartstone obelisk
+- type: entity
+  id: DreamFallGearHeartstoneSharkJaw
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneSharkJaw.rsi
+    state: jaw_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneSharkJaw.rsi
+    state: jaw_coral
+  name: heartstone shark jaw
+- type: entity
+  id: DreamFallGearHeartstoneSharkStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneSharkStatue.rsi
+    state: shark_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneSharkStatue.rsi
+    state: shark_coral
+  name: heartstone shark statue
+- type: entity
+  id: DreamFallGearIronStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronStatuette.rsi
+    state: istatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronStatuette.rsi
+    state: istatue1
+  name: iron statuette
+- type: entity
+  id: DreamFallGearJadeBracelets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeBracelets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeBracelets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/JadeBracelets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: jade bracelets
+- type: entity
+  id: DreamFallGearJadeDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeDuck.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeDuck.rsi
+    state: icon
+  name: jade duck
+- type: entity
+  id: DreamFallGearJadeFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeFishFigurine.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeFishFigurine.rsi
+    state: icon
+  name: jade fish figurine
+- type: entity
+  id: DreamFallGearJadeFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeFork.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeFork.rsi
+    state: icon
+  name: jade fork
+- type: entity
+  id: DreamFallGearJadeKukri
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeKukri.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeKukri.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/JadeKukri.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: jade kukri
+- type: entity
+  id: DreamFallGearJadeWyrm
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/JadeWyrm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/JadeWyrm.rsi
+    state: icon
+  name: jade wyrm
+- type: entity
+  id: DreamFallGearLargeBronzeUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LargeBronzeUrn.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LargeBronzeUrn.rsi
+    state: icon
+  name: large bronze urn
+- type: entity
+  id: DreamFallGearLargeGoldenUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LargeGoldenUrn.rsi
+    state: bigurn_gold
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LargeGoldenUrn.rsi
+    state: bigurn_gold
+  name: large golden urn
+- type: entity
+  id: DreamFallGearLargeSilverUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LargeSilverUrn.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LargeSilverUrn.rsi
+    state: icon
+  name: large silver urn
+- type: entity
+  id: DreamFallGearMatricariaBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/MatricariaBouquet.rsi
+    state: bouquet_matricaria
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/MatricariaBouquet.rsi
+    state: bouquet_matricaria
+  name: matricaria bouquet
+- type: entity
+  id: DreamFallGearOnyxaCirclet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/OnyxaCirclet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/OnyxaCirclet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/OnyxaCirclet.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: onyxa circlet
+- type: entity
+  id: DreamFallGearOnyxaDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/OnyxaDuck.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/OnyxaDuck.rsi
+    state: icon
+  name: onyxa duck
+- type: entity
+  id: DreamFallGearOnyxaFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OnyxaFishFigurine.rsi
+    state: fish_onyxa
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OnyxaFishFigurine.rsi
+    state: fish_onyxa
+  name: onyxa fish figurine
+- type: entity
+  id: DreamFallGearOnyxaObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OnyxaObelisk.rsi
+    state: obelisk_onyxa
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OnyxaObelisk.rsi
+    state: obelisk_onyxa
+  name: onyxa obelisk
+- type: entity
+  id: DreamFallGearOnyxaSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/OnyxaSpoon.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/OnyxaSpoon.rsi
+    state: icon
+  name: onyxa spoon
+- type: entity
+  id: DreamFallGearOnyxaStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/OnyxaStatue.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/OnyxaStatue.rsi
+    state: icon
+  name: onyxa statue
+- type: entity
+  id: DreamFallGearOpalBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OpalBust.rsi
+    state: bust_opal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OpalBust.rsi
+    state: bust_opal
+  name: opal bust
+- type: entity
+  id: DreamFallGearPeltBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PeltBedsheet.rsi
+    state: pelt_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PeltBedsheet.rsi
+    state: pelt_bedsheet
+  name: pelt bedsheet
+- type: entity
+  id: DreamFallGearPorcelainBauble
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBauble.rsi
+    state: clayporcelainbauble
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBauble.rsi
+    state: clayporcelainbauble
+  name: porcelain bauble
+- type: entity
+  id: DreamFallGearPorcelainBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBust.rsi
+    state: clayporcelainbust
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBust.rsi
+    state: clayporcelainbust
+  name: porcelain bust
+- type: entity
+  id: DreamFallGearPorcelainDisplayStand
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainDisplayStand.rsi
+    state: clayporcelainstand
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainDisplayStand.rsi
+    state: clayporcelainstand
+  name: porcelain display stand
+- type: entity
+  id: DreamFallGearRolledBedroll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RolledBedroll.rsi
+    state: bedroll_r
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RolledBedroll.rsi
+    state: bedroll_r
+  name: rolled bedroll
+- type: entity
+  id: DreamFallGearRosaBouquet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosaBouquet.rsi
+    state: bouquet_rosa
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosaBouquet.rsi
+    state: bouquet_rosa
+  name: rosa bouquet
+- type: entity
+  id: DreamFallGearRosestoneCarp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/RosestoneCarp.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/RosestoneCarp.rsi
+    state: icon
+  name: rosestone carp
+- type: entity
+  id: DreamFallGearRosestoneDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/RosestoneDuck.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/RosestoneDuck.rsi
+    state: icon
+  name: rosestone duck
+- type: entity
+  id: DreamFallGearRosestoneFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/RosestoneFishFigurine.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/RosestoneFishFigurine.rsi
+    state: icon
+  name: rosestone fish figurine
+- type: entity
+  id: DreamFallGearRosestoneObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestoneObelisk.rsi
+    state: obelisk_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestoneObelisk.rsi
+    state: obelisk_rose
+  name: rosestone obelisk
+- type: entity
+  id: DreamFallGearRosestoneStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/RosestoneStatue.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/RosestoneStatue.rsi
+    state: icon
+  name: rosestone statue
+- type: entity
+  id: DreamFallGearShellBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellBowl.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellBowl.rsi
+    state: icon
+  name: shell bowl
+- type: entity
+  id: DreamFallGearShellCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellCameo.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellCameo.rsi
+    state: icon
+  name: shell cameo
+- type: entity
+  id: DreamFallGearShellDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellDuck.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellDuck.rsi
+    state: icon
+  name: shell duck
+- type: entity
+  id: DreamFallGearShellRungu
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellRungu.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellRungu.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Coastal/ShellRungu.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 23.0
+  name: shell rungu
+- type: entity
+  id: DreamFallGearShellStatue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellStatue.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellStatue.rsi
+    state: icon
+  name: shell statue
+- type: entity
+  id: DreamFallGearShellTeapot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Coastal/ShellTeapot.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Coastal/ShellTeapot.rsi
+    state: icon
+  name: shell teapot
+- type: entity
+  id: DreamFallGearShellTurtleCarving
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ShellTurtleCarving.rsi
+    state: turtle_shell
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ShellTurtleCarving.rsi
+    state: turtle_shell
+  name: shell turtle carving
+- type: entity
+  id: DreamFallGearSilkTablecloth
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilkTablecloth.rsi
+    state: tablecloth_silk
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilkTablecloth.rsi
+    state: tablecloth_silk
+  name: silk tablecloth
+- type: entity
+  id: DreamFallGearSilverAshtray
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverAshtray.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverAshtray.rsi
+    state: icon
+  name: silver ashtray
+- type: entity
+  id: DreamFallGearSilverBalanceScales
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBalanceScales.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBalanceScales.rsi
+    state: icon
+  name: silver balance scales
+- type: entity
+  id: DreamFallGearSilverBeetle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBeetle.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBeetle.rsi
+    state: icon
+  name: silver beetle
+- type: entity
+  id: DreamFallGearSilverBust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBust.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverBust.rsi
+    state: icon
+  name: silver bust
+- type: entity
+  id: DreamFallGearSilverCameo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCameo.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCameo.rsi
+    state: icon
+  name: silver cameo
+- type: entity
+  id: DreamFallGearSilverCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCanister.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCanister.rsi
+    state: icon
+  name: silver canister
+- type: entity
+  id: DreamFallGearSilverCaryatid
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCaryatid.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCaryatid.rsi
+    state: icon
+  name: silver caryatid
+- type: entity
+  id: DreamFallGearSilverComb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverComb.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverComb.rsi
+    state: icon
+  name: silver comb
+- type: entity
+  id: DreamFallGearSilverDuck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverDuck.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverDuck.rsi
+    state: icon
+  name: silver duck
+- type: entity
+  id: DreamFallGearSilverElvenTotem
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverElvenTotem.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverElvenTotem.rsi
+    state: icon
+  name: silver elven totem
+- type: entity
+  id: DreamFallGearSilverFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverFigurine.rsi
+    state: icon
+  name: silver figurine
+- type: entity
+  id: DreamFallGearSilverFishFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverFishFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverFishFigurine.rsi
+    state: icon
+  name: silver fish figurine
+- type: entity
+  id: DreamFallGearSilverObelisk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverObelisk.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverObelisk.rsi
+    state: icon
+  name: silver obelisk
+- type: entity
+  id: DreamFallGearSilverSaigaFigurine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverSaigaFigurine.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverSaigaFigurine.rsi
+    state: icon
+  name: silver saiga figurine
+- type: entity
+  id: DreamFallGearSilverStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverStatuette.rsi
+    state: sstatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverStatuette.rsi
+    state: sstatue1
+  name: silver statuette
+- type: entity
+  id: DreamFallGearSilverTablet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverTablet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverTablet.rsi
+    state: icon
+  name: silver tablet
+- type: entity
+  id: DreamFallGearSilverTalisman
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverTalisman.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverTalisman.rsi
+    state: icon
+  name: silver talisman
+- type: entity
+  id: DreamFallGearSilverUrn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverUrn.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverUrn.rsi
+    state: icon
+  name: silver urn
+- type: entity
+  id: DreamFallGearSilverVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverVase.rsi
+    state: vase_silver
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverVase.rsi
+    state: vase_silver
+  name: silver vase
+- type: entity
+  id: DreamFallGearSmallGoldStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmallGoldStatuette.rsi
+    state: lstatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmallGoldStatuette.rsi
+    state: lstatue1
+  name: small gold statuette
+- type: entity
+  id: DreamFallGearSmallPainting
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmallPainting.rsi
+    state: painting
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmallPainting.rsi
+    state: painting
+  name: small painting
+- type: entity
+  id: DreamFallGearSteelStatuette
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SteelStatuette.rsi
+    state: ststatue1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SteelStatuette.rsi
+    state: ststatue1
+  name: steel statuette
+- type: entity
+  id: DreamFallGearUniversityMiniFlagpole
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UniversityMiniFlagpole.rsi
+    state: flagpole
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UniversityMiniFlagpole.rsi
+    state: flagpole
+  name: university mini flagpole
+- type: entity
+  id: DreamFallGearWindingSheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WindingSheet.rsi
+    state: shroud_folded
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WindingSheet.rsi
+    state: shroud_folded
+  name: winding sheet
+- type: entity
+  id: DreamFallGearWoolBedsheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WoolBedsheet.rsi
+    state: wool_bedsheet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WoolBedsheet.rsi
+    state: wool_bedsheet
+  name: wool bedsheet

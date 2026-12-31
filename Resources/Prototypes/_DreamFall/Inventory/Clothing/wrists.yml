@@ -1,0 +1,33 @@
+- type: entity
+  id: DreamFallGearWristbow
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/Wristbow.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/Wristbow.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/Wristbow.rsi
+    slots:
+    - SUITSTORAGE
+  name: wristbow
+- type: entity
+  id: DreamFallGearWristbowBracers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Wrists/WristbowBracers.rsi
+    state: folded
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Wrists/WristbowBracers.rsi
+    state: folded
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: wristbow bracers

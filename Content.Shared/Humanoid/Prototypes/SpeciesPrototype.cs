@@ -32,8 +32,10 @@ public sealed partial class SpeciesPrototype : IPrototype
     /// <summary>
     /// Whether the species is available "at round start" (In the character editor)
     /// </summary>
-    [DataField(required: true)]
-    public bool RoundStart { get; private set; } = false;
+    [DataField("roundStart", required: true)]
+    private bool _roundStart;
+
+    public bool RoundStart => _roundStart && ID.StartsWith("DreamFall", StringComparison.Ordinal);
 
     /// <summary>
     ///     Default skin tone for this species. This applies for non-human skin tones.

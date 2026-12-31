@@ -1,0 +1,1029 @@
+- type: entity
+  id: DreamFallGearAncientAlloyBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyBowl.rsi
+    state: abowl
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyBowl.rsi
+    state: abowl
+  name: ancient alloy bowl
+- type: entity
+  id: DreamFallGearAncientAlloyCookingPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyCookingPot.rsi
+    state: apote
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyCookingPot.rsi
+    state: apote
+  name: ancient alloy cooking pot
+- type: entity
+  id: DreamFallGearAncientAlloyGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyGoblet.rsi
+    state: agoblet
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyGoblet.rsi
+    state: agoblet
+  name: ancient alloy goblet
+- type: entity
+  id: DreamFallGearAncientAlloyMug
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyMug.rsi
+    state: amug
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientAlloyMug.rsi
+    state: amug
+  name: ancient alloy mug
+- type: entity
+  id: DreamFallGearBakersPeel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bakers_peel.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bakers_peel.rsi
+    state: icon
+  name: baker's peel
+- type: entity
+  id: DreamFallGearBlacksteelFryingPan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelFryingPan.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelFryingPan.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: blacksteel frying pan
+- type: entity
+  id: DreamFallGearBronzeBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bowls/bronze.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bowls/bronze.rsi
+    state: icon
+  name: bronze bowl
+- type: entity
+  id: DreamFallGearBronzeFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: bronze
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: bronze
+  name: bronze fork
+- type: entity
+  id: DreamFallGearBronzeGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/bronze_goblet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/bronze_goblet.rsi
+    state: icon
+  name: bronze goblet
+- type: entity
+  id: DreamFallGearBronzeMug
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/bronze_mug.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/bronze_mug.rsi
+    state: icon
+  name: bronze mug
+- type: entity
+  id: DreamFallGearBronzePan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: bronze
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: bronze
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: bronze pan
+- type: entity
+  id: DreamFallGearBronzePlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: bronze
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: bronze
+  name: bronze platter
+- type: entity
+  id: DreamFallGearBronzePot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pots/bronze.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pots/bronze.rsi
+    state: icon
+  name: bronze pot
+- type: entity
+  id: DreamFallGearBronzeSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: bronze
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: bronze
+  name: bronze spoon
+- type: entity
+  id: DreamFallGearCeramicTeaCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CeramicTeaCup.rsi
+    state: cup
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CeramicTeaCup.rsi
+    state: cup
+  name: ceramic tea cup
+- type: entity
+  id: DreamFallGearCeramicTeapot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CeramicTeapot.rsi
+    state: teapot
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CeramicTeapot.rsi
+    state: teapot
+  name: ceramic teapot
+- type: entity
+  id: DreamFallGearChefKnife
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/kitchen_knives.rsi
+    state: chef
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/kitchen_knives.rsi
+    state: chef
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/hunting_knife_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 12.0
+  name: chef's knife
+- type: entity
+  id: DreamFallGearCleaver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/kitchen_knives.rsi
+    state: cleaver
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/kitchen_knives.rsi
+    state: cleaver
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/hunting_knife_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 12.0
+  name: cleaver
+- type: entity
+  id: DreamFallGearCookingPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pot.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pot.rsi
+    state: icon
+  name: pot
+- type: entity
+  id: DreamFallGearCopperPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: copper
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: copper
+  name: copper platter
+- type: entity
+  id: DreamFallGearCopperPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pots/copper.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pots/copper.rsi
+    state: icon
+  name: copper pot
+- type: entity
+  id: DreamFallGearCorrugatedTinpot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CorrugatedTinpot.rsi
+    state: acan_s
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CorrugatedTinpot.rsi
+    state: acan_s
+  name: corrugated tinpot
+- type: entity
+  id: DreamFallGearDecrepitFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecrepitFork.rsi
+    state: afork
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecrepitFork.rsi
+    state: afork
+  name: decrepit fork
+- type: entity
+  id: DreamFallGearDecrepitPan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecrepitPan.rsi
+    state: apan
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecrepitPan.rsi
+    state: apan
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: decrepit pan
+- type: entity
+  id: DreamFallGearDecrepitPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecrepitPlatter.rsi
+    state: aplatter
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecrepitPlatter.rsi
+    state: aplatter
+  name: decrepit platter
+- type: entity
+  id: DreamFallGearDecrepitSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DecrepitSpoon.rsi
+    state: aspoon
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DecrepitSpoon.rsi
+    state: aspoon
+  name: decrepit spoon
+- type: entity
+  id: DreamFallGearFancyCeramicTeaCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FancyCeramicTeaCup.rsi
+    state: cup_fancy
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FancyCeramicTeaCup.rsi
+    state: cup_fancy
+  name: fancy ceramic tea cup
+- type: entity
+  id: DreamFallGearFancyCeramicTeapot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FancyCeramicTeapot.rsi
+    state: teapot_fancy
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FancyCeramicTeapot.rsi
+    state: teapot_fancy
+  name: fancy ceramic teapot
+- type: entity
+  id: DreamFallGearFancyRosestoneCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FancyRosestoneCup.rsi
+    state: fancycup_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FancyRosestoneCup.rsi
+    state: fancycup_rose
+  name: fancy rosestone cup
+- type: entity
+  id: DreamFallGearFryingPan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: frypan
+- type: entity
+  id: DreamFallGearGlassFlute
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlassFlute.rsi
+    state: glassflute
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlassFlute.rsi
+    state: glassflute
+  name: glass flute
+- type: entity
+  id: DreamFallGearGlassGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlassGoblet.rsi
+    state: glassgoblet
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlassGoblet.rsi
+    state: glassgoblet
+  name: glass goblet
+- type: entity
+  id: DreamFallGearGoldBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bowls/gold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bowls/gold.rsi
+    state: icon
+  name: gold bowl
+- type: entity
+  id: DreamFallGearGoldCarafe
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldCarafe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/GoldCarafe.rsi
+    state: icon
+  name: gold carafe
+- type: entity
+  id: DreamFallGearGoldFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: gold
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: gold
+  name: gold fork
+- type: entity
+  id: DreamFallGearGoldPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: gold
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: gold
+  name: gold platter
+- type: entity
+  id: DreamFallGearGoldSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: gold
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: gold
+  name: gold spoon
+- type: entity
+  id: DreamFallGearGoldenCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/golden_small.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/golden_small.rsi
+    state: icon
+  name: golden cup
+- type: entity
+  id: DreamFallGearGoldenGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/golden.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/golden.rsi
+    state: icon
+  name: golden goblet
+- type: entity
+  id: DreamFallGearHeartstoneCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneCup.rsi
+    state: cup_coral
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartstoneCup.rsi
+    state: cup_coral
+  name: heartstone cup
+- type: entity
+  id: DreamFallGearHotRock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HotRock.rsi
+    state: stonepan
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HotRock.rsi
+    state: stonepan
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: hot rock
+- type: entity
+  id: DreamFallGearIronBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bowls/iron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bowls/iron.rsi
+    state: icon
+  name: iron bowl
+- type: entity
+  id: DreamFallGearIronCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/iron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/iron.rsi
+    state: icon
+  name: metal cup
+- type: entity
+  id: DreamFallGearIronFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: iron
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: iron
+  name: iron fork
+- type: entity
+  id: DreamFallGearIronSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: iron
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: iron
+  name: iron spoon
+- type: entity
+  id: DreamFallGearKettle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pots/kettle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pots/kettle.rsi
+    state: icon
+  name: kettle
+- type: entity
+  id: DreamFallGearPackedMobileStove
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hobostovep
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hobostovep
+  name: packed stove
+- type: entity
+  id: DreamFallGearPepperMill
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PepperMill.rsi
+    state: peppermill
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PepperMill.rsi
+    state: peppermill
+  name: pepper mill
+- type: entity
+  id: DreamFallGearPewterFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: iron
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: iron
+  name: pewter fork
+- type: entity
+  id: DreamFallGearPewterGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/silver.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/silver.rsi
+    state: icon
+  name: pewter goblet
+- type: entity
+  id: DreamFallGearPewterPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: pewter
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: pewter
+  name: pewter platter
+- type: entity
+  id: DreamFallGearPewterSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: iron
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: iron
+  name: pewter spoon
+- type: entity
+  id: DreamFallGearPorcelainBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBowl.rsi
+    state: bowl_porcelain
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainBowl.rsi
+    state: bowl_porcelain
+  name: porcelain bowl
+- type: entity
+  id: DreamFallGearPorcelainFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainFork.rsi
+    state: fork_porcelain
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainFork.rsi
+    state: fork_porcelain
+  name: porcelain fork
+- type: entity
+  id: DreamFallGearPorcelainPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainPlatter.rsi
+    state: platter_porcelain
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainPlatter.rsi
+    state: platter_porcelain
+  name: porcelain platter
+- type: entity
+  id: DreamFallGearPorcelainSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PorcelainSpoon.rsi
+    state: spoon_porcelain
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PorcelainSpoon.rsi
+    state: spoon_porcelain
+  name: porcelain spoon
+- type: entity
+  id: DreamFallGearRationLootbox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/ration.rsi
+    state: large
+    color: '#b58fe6'
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/ration.rsi
+    state: large
+  name: mysterious ration package
+- type: entity
+  id: DreamFallGearRationWrapper
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/ration.rsi
+    state: wrapper
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/ration.rsi
+    state: wrapper
+  name: ration wrapping paper
+- type: entity
+  id: DreamFallGearRosestoneBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestoneBowl.rsi
+    state: bowl_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestoneBowl.rsi
+    state: bowl_rose
+  name: rosestone bowl
+- type: entity
+  id: DreamFallGearRosestoneFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestoneFork.rsi
+    state: fork_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestoneFork.rsi
+    state: fork_rose
+  name: rosestone fork
+- type: entity
+  id: DreamFallGearRosestonePlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestonePlatter.rsi
+    state: platter_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestonePlatter.rsi
+    state: platter_rose
+  name: rosestone platter
+- type: entity
+  id: DreamFallGearRosestoneSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RosestoneSpoon.rsi
+    state: spoon_rose
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RosestoneSpoon.rsi
+    state: spoon_rose
+  name: rosestone spoon
+- type: entity
+  id: DreamFallGearRusticServingTray
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticServingTray.rsi
+    state: tray
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticServingTray.rsi
+    state: tray
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/RusticServingTray.rsi
+    slots:
+    - BELT
+  name: rustic serving tray
+- type: entity
+  id: DreamFallGearSilverBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverBowl.rsi
+    state: bowl_silver
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverBowl.rsi
+    state: bowl_silver
+  name: silver bowl
+- type: entity
+  id: DreamFallGearSilverCarafe
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCarafe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/SilverCarafe.rsi
+    state: icon
+  name: silver carafe
+- type: entity
+  id: DreamFallGearSilverCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/silver_small.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/silver_small.rsi
+    state: icon
+  name: silver cup
+- type: entity
+  id: DreamFallGearSilverFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: silver
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: silver
+  name: silver fork
+- type: entity
+  id: DreamFallGearSilverGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/silver.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/silver.rsi
+    state: icon
+  name: silver goblet
+- type: entity
+  id: DreamFallGearSilverPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: silver
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: silver
+  name: silver platter
+- type: entity
+  id: DreamFallGearSilverSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: silver
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: silver
+  name: silver spoon
+- type: entity
+  id: DreamFallGearSkewer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/skewer.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/skewer.rsi
+    state: icon
+  name: skewer
+- type: entity
+  id: DreamFallGearSkullGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SkullGoblet.rsi
+    state: skull
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SkullGoblet.rsi
+    state: skull
+  name: skull goblet
+- type: entity
+  id: DreamFallGearSteelGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/cups/steel.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/cups/steel.rsi
+    state: icon
+  name: goblet
+- type: entity
+  id: DreamFallGearStoneCookingPot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StoneCookingPot.rsi
+    state: pote_stone
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StoneCookingPot.rsi
+    state: pote_stone
+  name: stone cooking pot
+- type: entity
+  id: DreamFallGearTinCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TinCup.rsi
+    state: tcup
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TinCup.rsi
+    state: tcup
+  name: tin cup
+- type: entity
+  id: DreamFallGearTinGoblet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/TinGoblet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/TinGoblet.rsi
+    state: icon
+  name: tin goblet
+- type: entity
+  id: DreamFallGearTravelFryingPan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pan.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: travel frying pan
+- type: entity
+  id: DreamFallGearTravelKettle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/pots/kettle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/pots/kettle.rsi
+    state: icon
+  name: travel kettle
+- type: entity
+  id: DreamFallGearWoodenBowl
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
+    state: icon
+  name: wooden bowl
+- type: entity
+  id: DreamFallGearWoodenBucket
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bucket.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bucket.rsi
+    state: icon
+  name: bucket
+- type: entity
+  id: DreamFallGearWoodenBucketMilk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/bucket.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/bucket.rsi
+    state: icon
+  name: wooden bucket milk
+- type: entity
+  id: DreamFallGearWoodenCup
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/wooden_cup.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/wooden_cup.rsi
+    state: icon
+  name: wooden cup
+- type: entity
+  id: DreamFallGearWoodenFork
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: wooden
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/fork.rsi
+    state: wooden
+  name: wooden fork
+- type: entity
+  id: DreamFallGearWoodenPlatter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: wooden
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/platter.rsi
+    state: wooden
+  name: platter
+- type: entity
+  id: DreamFallGearWoodenRollingPin
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/rolling_pin.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/rolling_pin.rsi
+    state: icon
+  name: rolling pin
+- type: entity
+  id: DreamFallGearWoodenSpoon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: spoon
+  - type: Icon
+    sprite: _DreamFall/Objects/Cookware/spoon.rsi
+    state: spoon
+  name: wooden spoon

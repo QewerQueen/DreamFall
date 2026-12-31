@@ -1,0 +1,1196 @@
+- type: entity
+  id: DreamFallGearAllfatherLeatherGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/AllfatherLeatherGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/AllfatherLeatherGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/AllfatherLeatherGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: allfather leather gloves
+- type: entity
+  id: DreamFallGearAllfatherThornBracers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Wrists/Regional/AllfatherThornBracers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Wrists/Regional/AllfatherThornBracers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Wrists/Regional/AllfatherThornBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: allfather thorn bracers
+- type: entity
+  id: DreamFallGearAriaHandWraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/AriaHandWraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/AriaHandWraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/AriaHandWraps.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: aria hand wraps
+- type: entity
+  id: DreamFallGearAristocraticGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: aristocratic gloves
+- type: entity
+  id: DreamFallGearBlacksteelKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/BlacksteelKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/BlacksteelKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/BlacksteelKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: blacksteel knuckle gloves
+- type: entity
+  id: DreamFallGearBronzeKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/BronzeKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/BronzeKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/BronzeKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: bronze knuckle gloves
+- type: entity
+  id: DreamFallGearBronzeWristguards
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Wrists/Regional/BronzeWristguards.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Wrists/Regional/BronzeWristguards.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Wrists/Regional/BronzeWristguards.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: bronze wristguards
+- type: entity
+  id: DreamFallGearClothingHandsAgauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/agauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/agauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/agauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/agauntlets_inhands.rsi
+  name: clothing hands agauntlets
+- type: entity
+  id: DreamFallGearClothingHandsAllfatherChainGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsAllfatherChainGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsAllfatherChainGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsAllfatherChainGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands allfather chain gloves
+- type: entity
+  id: DreamFallGearClothingHandsBcgloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/bcgloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/bcgloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/bcgloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/bcgloves_inhands.rsi
+  name: clothing hands bcgloves
+- type: entity
+  id: DreamFallGearClothingHandsBlacksteelGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsBlacksteelGauntlets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsBlacksteelGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsBlacksteelGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands blacksteel gauntlets
+- type: entity
+  id: DreamFallGearClothingHandsBplategloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/bplategloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/bplategloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/bplategloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/bplategloves_inhands.rsi
+  name: clothing hands bplategloves
+- type: entity
+  id: DreamFallGearClothingHandsChainGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/chain_gloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/chain_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/chain_gloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/chain_gloves_inhands.rsi
+  name: clothing hands chain gloves
+- type: entity
+  id: DreamFallGearClothingHandsClothwraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/clothwraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/clothwraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/clothwraps.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/clothwraps_inhands.rsi
+  name: clothing hands clothwraps
+- type: entity
+  id: DreamFallGearClothingHandsCourtlyCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsCourtlyCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsCourtlyCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsCourtlyCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands courtly court gloves
+- type: entity
+  id: DreamFallGearClothingHandsFeldgloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/feldgloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/feldgloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/feldgloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/feldgloves_inhands.rsi
+  name: clothing hands feldgloves
+- type: entity
+  id: DreamFallGearClothingHandsFingerlessGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/fingerless_gloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/fingerless_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/fingerless_gloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/fingerless_gloves_inhands.rsi
+  name: clothing hands fingerless gloves
+- type: entity
+  id: DreamFallGearClothingHandsGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/gauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/gauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/gauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/gauntlets_inhands.rsi
+  name: clothing hands gauntlets
+- type: entity
+  id: DreamFallGearClothingHandsHardenedLeatherGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsHardenedLeatherGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsHardenedLeatherGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsHardenedLeatherGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands hardened leather gloves
+- type: entity
+  id: DreamFallGearClothingHandsInquisitorGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsInquisitorGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsInquisitorGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsInquisitorGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands inquisitor gloves
+- type: entity
+  id: DreamFallGearClothingHandsIronChainGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsIronChainGauntlets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsIronChainGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsIronChainGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands iron chain gauntlets
+- type: entity
+  id: DreamFallGearClothingHandsIronGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/iron_gauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/iron_gauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/iron_gauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/iron_gauntlets_inhands.rsi
+  name: clothing hands iron gauntlets
+- type: entity
+  id: DreamFallGearClothingHandsIvoryCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsIvoryCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsIvoryCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsIvoryCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands ivory court gloves
+- type: entity
+  id: DreamFallGearClothingHandsLeatherGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/leather_gloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/leather_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/leather_gloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/leather_gloves_inhands.rsi
+  name: clothing hands leather gloves
+- type: entity
+  id: DreamFallGearClothingHandsObsidianCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsObsidianCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsObsidianCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsObsidianCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands obsidian court gloves
+- type: entity
+  id: DreamFallGearClothingHandsPaddedmitts
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/paddedmitts.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/paddedmitts.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/paddedmitts.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/paddedmitts_inhands.rsi
+  name: clothing hands paddedmitts
+- type: entity
+  id: DreamFallGearClothingHandsRegalCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsRegalCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsRegalCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsRegalCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands regal court gloves
+- type: entity
+  id: DreamFallGearClothingHandsRoguegloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/roguegloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/roguegloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/roguegloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/roguegloves_inhands.rsi
+  name: clothing hands roguegloves
+- type: entity
+  id: DreamFallGearClothingHandsSableCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSableCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSableCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSableCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands sable court gloves
+- type: entity
+  id: DreamFallGearClothingHandsSanguineSleeves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSanguineSleeves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSanguineSleeves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSanguineSleeves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands sanguine sleeves
+- type: entity
+  id: DreamFallGearClothingHandsScarletCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsScarletCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsScarletCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsScarletCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands scarlet court gloves
+- type: entity
+  id: DreamFallGearClothingHandsSilveredCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSilveredCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSilveredCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsSilveredCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands silvered court gloves
+- type: entity
+  id: DreamFallGearClothingHandsStatelyCourtGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsStatelyCourtGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsStatelyCourtGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/ClothingHandsStatelyCourtGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands stately court gloves
+- type: entity
+  id: DreamFallGearClothingHandsVolticGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsVolticGauntlets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsVolticGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHandsVolticGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: clothing hands voltic gauntlets
+- type: entity
+  id: DreamFallGearDominionCestus
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus
+- type: entity
+  id: DreamFallGearDominionCestusFromBlacksteel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from blacksteel
+- type: entity
+  id: DreamFallGearDominionCestusFromBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from bronze
+- type: entity
+  id: DreamFallGearDominionCestusFromChain
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from chain
+- type: entity
+  id: DreamFallGearDominionCestusFromHardenedLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from hardened leather
+- type: entity
+  id: DreamFallGearDominionCestusFromIron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from iron
+- type: entity
+  id: DreamFallGearDominionCestusFromLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from leather
+- type: entity
+  id: DreamFallGearDominionCestusFromPlate
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from plate
+- type: entity
+  id: DreamFallGearDominionCestusFromPugilist
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from pugilist
+- type: entity
+  id: DreamFallGearDominionCestusFromSilver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from silver
+- type: entity
+  id: DreamFallGearDominionCestusFromWeighted
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/DominionCestus.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: dominion cestus from weighted
+- type: entity
+  id: DreamFallGearEasternBlackGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternBlackGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternBlackGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternBlackGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: eastern black gloves
+- type: entity
+  id: DreamFallGearEasternStylishGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternStylishGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternStylishGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/EasternStylishGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: eastern stylish gloves
+- type: entity
+  id: DreamFallGearFreifechterGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/FreifechterGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/FreifechterGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/FreifechterGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: freifechter gloves
+- type: entity
+  id: DreamFallGearGronnicBoneGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicBoneGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicBoneGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicBoneGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: gronnic bone gloves
+- type: entity
+  id: DreamFallGearGronnicByrnieGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicByrnieGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicByrnieGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicByrnieGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: gronnic byrnie gloves
+- type: entity
+  id: DreamFallGearGronnicFurLinedGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicFurLinedGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicFurLinedGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/GronnicFurLinedGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: gronnic fur lined gloves
+- type: entity
+  id: DreamFallGearHardenedAristocraticGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/AristocraticGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: hardened aristocratic gloves
+- type: entity
+  id: DreamFallGearIronKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/IronKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/IronKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/IronKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: iron knuckle gloves
+- type: entity
+  id: DreamFallGearJjajeungnaGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/JjajeungnaGauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/JjajeungnaGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/JjajeungnaGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: jjajeungna gauntlets
+- type: entity
+  id: DreamFallGearNightmareGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/NightmareGauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/NightmareGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/NightmareGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND_f
+  name: nightmare gauntlets
+- type: entity
+  id: DreamFallGearNorsiiIronBracers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Wrists/Regional/NorsiiIronBracers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Wrists/Regional/NorsiiIronBracers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Wrists/Regional/NorsiiIronBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: norsii iron bracers
+- type: entity
+  id: DreamFallGearNorsiiIronGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/NorsiiIronGauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/NorsiiIronGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/NorsiiIronGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: norsii iron gauntlets
+- type: entity
+  id: DreamFallGearOtavanLeatherGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/OtavanLeatherGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/OtavanLeatherGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/OtavanLeatherGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: otavan leather gloves
+- type: entity
+  id: DreamFallGearPugilistHandwraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/PugilistHandwraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/PugilistHandwraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/PugilistHandwraps.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: pugilist handwraps
+- type: entity
+  id: DreamFallGearRangerDemigauntsFromHardenedLeatherGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromHardenedLeatherGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromHardenedLeatherGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromHardenedLeatherGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: ranger demigaunts from hardened leather gloves
+- type: entity
+  id: DreamFallGearRangerDemigauntsFromWoadElvenGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromWoadElvenGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromWoadElvenGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/RangerDemigauntsFromWoadElvenGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: ranger demigaunts from woad elven gloves
+- type: entity
+  id: DreamFallGearSanguineGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/SanguineGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/SanguineGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/SanguineGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: sanguine gloves
+- type: entity
+  id: DreamFallGearSilverKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/SilverKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/SilverKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/SilverKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: silver knuckle gloves
+- type: entity
+  id: DreamFallGearSolarGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/SolarGauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/SolarGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/SolarGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: solar gauntlets
+- type: entity
+  id: DreamFallGearSpymasterGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/SpymasterGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/SpymasterGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/SpymasterGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: spymaster gloves
+- type: entity
+  id: DreamFallGearSteelKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: steel knuckle gloves
+- type: entity
+  id: DreamFallGearThinGronnicBoneGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Regional/ThinGronnicBoneGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Regional/ThinGronnicBoneGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Regional/ThinGronnicBoneGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: thin gronnic bone gloves
+- type: entity
+  id: DreamFallGearUnderdwellerGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/UnderdwellerGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/UnderdwellerGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/UnderdwellerGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: underdweller gloves
+- type: entity
+  id: DreamFallGearWeightedHandwraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/WeightedHandwraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/WeightedHandwraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/WeightedHandwraps.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: weighted handwraps
+- type: entity
+  id: DreamFallGearWhiteKnightGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/WhiteKnightGauntlets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/WhiteKnightGauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/WhiteKnightGauntlets.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: white knight gauntlets
+- type: entity
+  id: DreamFallGearWoadElvenGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/WoadElvenGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/WoadElvenGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/WoadElvenGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: woad elven gloves
+- type: entity
+  id: DreamFallGearWorkshopCourtArmoryForSteelKnuckleGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/SteelKnuckleGloves.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-HAND
+  name: workshop court armory for steel knuckle gloves

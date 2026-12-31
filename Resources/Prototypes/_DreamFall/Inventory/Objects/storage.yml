@@ -1,0 +1,729 @@
+- type: entity
+  id: DreamFallGearAshSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: ash sack
+- type: entity
+  id: DreamFallGearAzureRoseSeedPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: azure rose seed pouch
+- type: entity
+  id: DreamFallGearBeltedBackpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/BeltedBackpack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/BeltedBackpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/BeltedBackpack.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: belted backpack
+- type: entity
+  id: DreamFallGearBerryPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: berrypowder
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: berrypowder
+  name: berry powder
+- type: entity
+  id: DreamFallGearBlackShortSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/BlackShortSatchel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/BlackShortSatchel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/BlackShortSatchel.rsi
+    slots:
+    - BACK
+    - POCKET
+  name: black short satchel
+- type: entity
+  id: DreamFallGearBlackTravelSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlackTravelSatchel.rsi
+    state: bsatchel
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlackTravelSatchel.rsi
+    state: bsatchel
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    - SUITSTORAGE
+    equippedState: equipped-BACKPACK
+  name: black travel satchel
+- type: entity
+  id: DreamFallGearBlackTulipSeedPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: black tulip seed pouch
+- type: entity
+  id: DreamFallGearBlueTulipSeedPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: blue tulip seed pouch
+- type: entity
+  id: DreamFallGearBoneMeal
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: bonemeal
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: bonemeal
+  name: bone meal
+- type: entity
+  id: DreamFallGearCasedBackpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: cased backpack
+- type: entity
+  id: DreamFallGearCasedRucksack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: open
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: open
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: cased rucksack
+- type: entity
+  id: DreamFallGearCasedSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/CasedBackpack.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BACKPACK
+  name: cased satchel
+- type: entity
+  id: DreamFallGearClothCarrySack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: cloth carry sack
+- type: entity
+  id: DreamFallGearClothCarrySackTransparent
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySackTransparent.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySackTransparent.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: cloth carry sack transparent
+- type: entity
+  id: DreamFallGearClothKnapsack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    state: icon
+    color: '#d5c7ac'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BACKPACK
+  - type: Item
+    sprite: _DreamFall/Clothing/Back/satchel_inhands.rsi
+  name: cloth knapsack
+- type: entity
+  id: DreamFallGearClothPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#d5c7ac'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: cloth pouch
+- type: entity
+  id: DreamFallGearDrawstringPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: drawstring pouch
+- type: entity
+  id: DreamFallGearFishingGrub
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fishing/bait.rsi
+    state: worm1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fishing/bait.rsi
+    state: worm1
+  name: fishing grub
+- type: entity
+  id: DreamFallGearFishingWorm
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fishing/bait.rsi
+    state: worm1
+    color: '#985544'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fishing/bait.rsi
+    state: worm1
+  name: fishing worm
+- type: entity
+  id: DreamFallGearHerbSeedsArtemisia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds artemisia
+- type: entity
+  id: DreamFallGearHerbSeedsAtropa
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds atropa
+- type: entity
+  id: DreamFallGearHerbSeedsBenedictus
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds benedictus
+- type: entity
+  id: DreamFallGearHerbSeedsCalendula
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds calendula
+- type: entity
+  id: DreamFallGearHerbSeedsEuphrasia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds euphrasia
+- type: entity
+  id: DreamFallGearHerbSeedsHypericum
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds hypericum
+- type: entity
+  id: DreamFallGearHerbSeedsManabloom
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds manabloom
+- type: entity
+  id: DreamFallGearHerbSeedsMatricaria
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds matricaria
+- type: entity
+  id: DreamFallGearHerbSeedsMentha
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds mentha
+- type: entity
+  id: DreamFallGearHerbSeedsParis
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds paris
+- type: entity
+  id: DreamFallGearHerbSeedsRosa
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds rosa
+- type: entity
+  id: DreamFallGearHerbSeedsSalvia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds salvia
+- type: entity
+  id: DreamFallGearHerbSeedsSymphitum
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds symphitum
+- type: entity
+  id: DreamFallGearHerbSeedsTaraxacum
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds taraxacum
+- type: entity
+  id: DreamFallGearHerbSeedsUrtica
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds urtica
+- type: entity
+  id: DreamFallGearHerbSeedsValeriana
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: herb seeds valeriana
+- type: entity
+  id: DreamFallGearHuntersGameSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HuntersGameSatchel.rsi
+    state: gamesatchel
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HuntersGameSatchel.rsi
+    state: gamesatchel
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-BACKPACK
+  name: hunters game satchel
+- type: entity
+  id: DreamFallGearIronSalvageSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: iron salvage sack
+- type: entity
+  id: DreamFallGearLeatherTravelBackpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LeatherTravelBackpack.rsi
+    state: backpack
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LeatherTravelBackpack.rsi
+    state: backpack
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LeatherTravelBackpack.rsi
+    slots:
+    - BACK
+  name: leather travel backpack
+- type: entity
+  id: DreamFallGearLeechBaitSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: leech bait sack
+- type: entity
+  id: DreamFallGearLuncheonPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: luncheon pouch
+- type: entity
+  id: DreamFallGearMilkWaterskin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    state: waterskin
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    state: waterskin
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    slots:
+    - BELT
+    - NECK
+  name: milk waterskin
+- type: entity
+  id: DreamFallGearOtavanTravelSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OtavanTravelSatchel.rsi
+    state: osatchel
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OtavanTravelSatchel.rsi
+    state: osatchel
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: otavan travel satchel
+- type: entity
+  id: DreamFallGearProvisionsSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: provisions sack
+- type: entity
+  id: DreamFallGearRopeRucksack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/RopeRucksack.rsi
+    state: open
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/RopeRucksack.rsi
+    state: open
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/RopeRucksack.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  name: rope rucksack
+- type: entity
+  id: DreamFallGearShortTravelSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ShortTravelSatchel.rsi
+    state: satchelshort
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ShortTravelSatchel.rsi
+    state: satchelshort
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-BACKPACK
+  name: short travel satchel
+- type: entity
+  id: DreamFallGearSolarRegaliaPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: solar regalia pouch
+- type: entity
+  id: DreamFallGearSteelSalvageSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    state: cbag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ClothCarrySack.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: steel salvage sack
+- type: entity
+  id: DreamFallGearTailSatchel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/TailSatchel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/TailSatchel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Storage/Bags/TailSatchel.rsi
+    slots:
+    - BACK
+  name: tail satchel
+- type: entity
+  id: DreamFallGearTravelMessKit
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Storage/Bags/TravelMessKit.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Storage/Bags/TravelMessKit.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - POCKET
+    equippedState: equipped-NECK
+  name: travel mess kit

@@ -1,0 +1,484 @@
+- type: entity
+  id: DreamFallGearAbyssCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: jacksberries cheroot
+- type: entity
+  id: DreamFallGearAppleCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: apple cheroot
+- type: entity
+  id: DreamFallGearBlackberryCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: blackberry cheroot
+- type: entity
+  id: DreamFallGearCalendulaCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: calendula cheroot
+- type: entity
+  id: DreamFallGearCarrotCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: carrot cheroot
+- type: entity
+  id: DreamFallGearCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: cheroot
+- type: entity
+  id: DreamFallGearChocolateCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: chocolate cheroot
+- type: entity
+  id: DreamFallGearClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClayVessel.rsi
+    state: claybottlecook
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClayVessel.rsi
+    state: claybottlecook
+  name: clay vessel
+- type: entity
+  id: DreamFallGearClearGlassBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: clear glass bottle
+- type: entity
+  id: DreamFallGearClothingMouthLongPipe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthLongPipe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthLongPipe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthLongPipe.rsi
+    slots:
+    - BELT
+    equippedState: equipped-MOUTH
+  name: clothing mouth long pipe
+- type: entity
+  id: DreamFallGearClothingMouthOrnateEasternPipe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/Smoke/ClothingMouthOrnateEasternPipe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/Smoke/ClothingMouthOrnateEasternPipe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/Smoke/ClothingMouthOrnateEasternPipe.rsi
+    slots:
+    - BELT
+    equippedState: equipped-MOUTH
+  name: clothing mouth ornate eastern pipe
+- type: entity
+  id: DreamFallGearClothingMouthPipe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthPipe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthPipe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMouthPipe.rsi
+    slots:
+    - BELT
+    equippedState: equipped-MOUTH
+  name: clothing mouth pipe
+- type: entity
+  id: DreamFallGearFancyOilCeramicVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FancyOilCeramicVase.rsi
+    state: clayfancyvasebaked
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FancyOilCeramicVase.rsi
+    state: clayfancyvasebaked
+  name: fancy oil ceramic vase
+- type: entity
+  id: DreamFallGearFancyWaterCeramicVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FancyWaterCeramicVase.rsi
+    state: clayfancyvasebaked
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FancyWaterCeramicVase.rsi
+    state: clayfancyvasebaked
+  name: fancy water ceramic vase
+- type: entity
+  id: DreamFallGearFiredClayFlask
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiredClayFlask.rsi
+    state: claycupcook
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiredClayFlask.rsi
+    state: claycupcook
+  name: fired clay flask
+- type: entity
+  id: DreamFallGearJacksberriesCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: jacksberries cheroot
+- type: entity
+  id: DreamFallGearJacksberriesPoisonCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: jacksberries cheroot
+- type: entity
+  id: DreamFallGearKingsfieldWaterClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/KingsfieldWaterClayVessel.rsi
+    state: claybottlebaked
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/KingsfieldWaterClayVessel.rsi
+    state: claybottlebaked
+  name: kingsfield water clay vessel
+- type: entity
+  id: DreamFallGearLimeCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: lime cheroot
+- type: entity
+  id: DreamFallGearMenthaAppleCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: mentha-apple cheroot
+- type: entity
+  id: DreamFallGearMenthaCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: mentha cheroot
+- type: entity
+  id: DreamFallGearNorwandineRedClayVessel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/NorwandineRedClayVessel.rsi
+    state: claybottlecook
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/NorwandineRedClayVessel.rsi
+    state: claybottlecook
+  name: norwandine red clay vessel
+- type: entity
+  id: DreamFallGearPurifyingWaterskin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PurifyingWaterskin.rsi
+    state: waterpurifier
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PurifyingWaterskin.rsi
+    state: waterpurifier
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/PurifyingWaterskin.rsi
+    slots:
+    - BELT
+    - NECK
+  name: purifying waterskin
+- type: entity
+  id: DreamFallGearSalviaCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: salvia cheroot
+- type: entity
+  id: DreamFallGearSalviaValerianaCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: salvia-valeriana cheroot
+- type: entity
+  id: DreamFallGearSpentRollie
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: burnt-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: burnt-icon
+  name: spent rollie
+- type: entity
+  id: DreamFallGearStrawberryCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: strawberry cheroot
+- type: entity
+  id: DreamFallGearSwampCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: swampleaf cheroot
+- type: entity
+  id: DreamFallGearSwampZig
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: swampleaf zig
+- type: entity
+  id: DreamFallGearWaterskin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    state: waterskin
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    state: waterskin
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Waterskin.rsi
+    slots:
+    - BELT
+    - NECK
+  name: waterskin
+- type: entity
+  id: DreamFallGearZig
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: zig
+- type: entity
+  id: DreamFallGearZigarCheroot
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    state: unlit-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Consumable/rollie.rsi
+    slots:
+    - BELT
+    equippedState: unlit-equipped-MASK
+  name: zigar cheroot

@@ -1,0 +1,634 @@
+- type: entity
+  id: DreamFallGearAppleCore
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AppleCore.rsi
+    state: applecore
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AppleCore.rsi
+    state: applecore
+  name: apple core
+- type: entity
+  id: DreamFallGearAzureRoseSeeds
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: azure rose seeds
+- type: entity
+  id: DreamFallGearBlackTulipSeeds
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: black tulip seeds
+- type: entity
+  id: DreamFallGearBlueTulipSeeds
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: seeds
+  name: blue tulip seeds
+- type: entity
+  id: DreamFallGearCompost
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/compost.rsi
+    state: ash
+    color: '#ffac38'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/compost.rsi
+    state: ash
+  name: compost
+- type: entity
+  id: DreamFallGearCowDung
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CowDung.rsi
+    state: cowpoo
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CowDung.rsi
+    state: cowpoo
+  name: cow dung
+- type: entity
+  id: DreamFallGearDeadCrow
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DeadCrow.rsi
+    state: crow
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DeadCrow.rsi
+    state: crow
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 4.0
+  name: dead crow
+- type: entity
+  id: DreamFallGearDeadMouse
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DeadMouse.rsi
+    state: mouse_gray_dead
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DeadMouse.rsi
+    state: mouse_gray_dead
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5.0
+  name: dead mouse
+- type: entity
+  id: DreamFallGearDeadRat
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DeadRat.rsi
+    state: srat
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DeadRat.rsi
+    state: srat
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5.0
+  name: dead rat
+- type: entity
+  id: DreamFallGearFieldHoe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/field_hoe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/field_hoe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/field_hoe_inhands.rsi
+    slots:
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/field_hoe_inhands.rsi
+  name: field hoe
+- type: entity
+  id: DreamFallGearNightsoil
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Nightsoil.rsi
+    state: humpoo
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Nightsoil.rsi
+    state: humpoo
+  name: nightsoil
+- type: entity
+  id: DreamFallGearPlantFibers
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/fibers.rsi
+    state: icon
+    color: '#575e4a'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/fibers.rsi
+    state: icon
+  name: fibers
+- type: entity
+  id: DreamFallGearSeedsApple
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#f3c877'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: apple seeds
+- type: entity
+  id: DreamFallGearSeedsBeans
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: beans seeds
+- type: entity
+  id: DreamFallGearSeedsBlackberry
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: blackberry seeds
+- type: entity
+  id: DreamFallGearSeedsCabbage
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#5e533e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: cabbage seeds
+- type: entity
+  id: DreamFallGearSeedsCarrot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#db7f62'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: carrot seeds
+- type: entity
+  id: DreamFallGearSeedsCoffee
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: coffee seeds
+- type: entity
+  id: DreamFallGearSeedsCucumber
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: cucumber seeds
+- type: entity
+  id: DreamFallGearSeedsEggplant
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: eggplant seeds
+- type: entity
+  id: DreamFallGearSeedsFyritius
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: fyritiusflower seeds
+- type: entity
+  id: DreamFallGearSeedsGarlick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: garlick seeds
+- type: entity
+  id: DreamFallGearSeedsJacksberry
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#f39945'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: berry seeds
+- type: entity
+  id: DreamFallGearSeedsJacksberryPoison
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: berry poison seeds
+- type: entity
+  id: DreamFallGearSeedsLemon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: lemon seeds
+- type: entity
+  id: DreamFallGearSeedsLentils
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: lentils seeds
+- type: entity
+  id: DreamFallGearSeedsLime
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: lime seeds
+- type: entity
+  id: DreamFallGearSeedsMaize
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: maize seeds
+- type: entity
+  id: DreamFallGearSeedsNut
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: nut seeds
+- type: entity
+  id: DreamFallGearSeedsOat
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#fffbf7'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: oat seeds
+- type: entity
+  id: DreamFallGearSeedsOnion
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#5e533e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: onion seeds
+- type: entity
+  id: DreamFallGearSeedsPear
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: pear seeds
+- type: entity
+  id: DreamFallGearSeedsPlum
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: plum seeds
+- type: entity
+  id: DreamFallGearSeedsPoppy
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: poppy seeds
+- type: entity
+  id: DreamFallGearSeedsPotato
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#f39945'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: potato seeds
+- type: entity
+  id: DreamFallGearSeedsPumpkin
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: pumpkin seeds
+- type: entity
+  id: DreamFallGearSeedsRaspberry
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: raspberry seeds
+- type: entity
+  id: DreamFallGearSeedsRice
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: rice seeds
+- type: entity
+  id: DreamFallGearSeedsStrawberry
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: strawberry seeds
+- type: entity
+  id: DreamFallGearSeedsSugarcane
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: sugarcane seeds
+- type: entity
+  id: DreamFallGearSeedsSunflower
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: sunflower seeds
+- type: entity
+  id: DreamFallGearSeedsSwampweed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: swampweed seeds
+- type: entity
+  id: DreamFallGearSeedsTangerine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: tangerine seeds
+- type: entity
+  id: DreamFallGearSeedsTea
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: tea seeds
+- type: entity
+  id: DreamFallGearSeedsTomato
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: tomato seeds
+- type: entity
+  id: DreamFallGearSeedsTurnip
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#db7f62'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: turnip seeds
+- type: entity
+  id: DreamFallGearSeedsWestleach
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#c8a46e'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: westleach seeds
+- type: entity
+  id: DreamFallGearSeedsWheat
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+    color: '#f3c877'
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+  name: wheat seeds
+- type: entity
+  id: DreamFallGearStick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/stick.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/stick.rsi
+    state: icon
+  name: stick
+- type: entity
+  id: DreamFallGearThorn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/natural.rsi
+    state: thorn
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/natural.rsi
+    state: thorn
+  name: thorn
+- type: entity
+  id: DreamFallGearWoodAsh
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WoodAsh.rsi
+    state: ash
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WoodAsh.rsi
+    state: ash
+  name: wood ash

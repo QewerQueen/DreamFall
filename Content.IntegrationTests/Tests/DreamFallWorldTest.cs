@@ -1,4 +1,8 @@
 using System.Linq;
+using Robust.Shared.Prototypes;
+using Content.Server._DreamFall.World;
+using Content.Shared.Interaction;
+using Content.Shared.Humanoid.Prototypes;
 using Content.IntegrationTests.Fixtures;
 using Content.Server._DreamFall.Crafting;
 using Content.Server._DreamFall.Levels;
@@ -19,6 +23,26 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class DreamFallWorldTest : GameTest
 {
+    [Test]
+    public async Task SpawnInventory()
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var inventory = Server.ProtoMan.EnumeratePrototypes<EntityPrototype>()
+                .Where(p => p.ID.StartsWith("DreamFallGear", System.StringComparison.Ordinal) &&
+                            p.ID != "DreamFallGearbox" && !p.Abstract)
+                .ToArray();
+            Assert.That(inventory.Length, Is.GreaterThanOrEqualTo(5495));
+            foreach (var prototype in inventory)
+            {
+                var item = SSpawnAtPosition(prototype.ID, map.GridCoords);
+                Assert.That(SEntMan.HasComponent<Content.Shared.Item.ItemComponent>(item), Is.True, prototype.ID);
+                SDeleteNow(item);
+            }
+        });
+    }
+
     [TestCase("DreamFallWoodenStorageChest")]
     [TestCase("DreamFallWoodenStorageCloset")]
     public async Task StoreAndReleaseItem(string prototype)
@@ -52,8 +76,10 @@ public sealed class DreamFallWorldTest : GameTest
             foreach (var (level, x, y) in new[] { (grid, -1, -1), (grid, -9, 8), (floors.Above.Value, -9, 6), (floors.Below.Value, 8, -7) })
             {
                 Assert.That(SEntMan.HasComponent<ImplicitRoofComponent>(level), Is.False);
+                Assert.That(atmos.IsSimulatedGrid(level), Is.False);
                 var air = atmos.GetTileMixture(level, Server.Transform(level).MapUid, new Robust.Shared.Maths.Vector2i(x, y));
                 Assert.That(air, Is.Not.Null);
+                Assert.That(air.Immutable, Is.True);
                 Assert.That(air.Pressure, Is.InRange(95f, 110f));
                 Assert.That(air.GetMoles(Gas.Oxygen), Is.GreaterThan(19f));
             }
@@ -65,6 +91,33 @@ public sealed class DreamFallWorldTest : GameTest
                 var mob = spawner.SpawnPlayerCharacterOnStation(station, role, new HumanoidCharacterProfile());
                 Assert.That(mob, Is.Not.Null, role);
                 Assert.That(Server.Transform(mob.Value).GridUid, Is.EqualTo(grid), role);
+            }
+
+            var species = Server.ProtoMan.EnumeratePrototypes<SpeciesPrototype>().Where(s => s.RoundStart).ToArray();
+            Assert.That(species.Length, Is.EqualTo(26));
+            foreach (var race in species)
+            {
+                Assert.That(race.ID, Does.StartWith("DreamFall"));
+                var resident = spawner.SpawnPlayerCharacterOnStation(station, "DreamFallSettler",
+                    new HumanoidCharacterProfile().WithSpecies(race.ID));
+                Assert.That(resident, Is.Not.Null, race.ID);
+                SDeleteNow(resident.Value);
+            }
+
+            var traveler = spawner.SpawnPlayerCharacterOnStation(station, "DreamFallSettler", new HumanoidCharacterProfile())!.Value;
+            var landings = SEntMan.EntityQuery<DreamFallLandingComponent>().ToArray();
+            Assert.That(landings.Length, Is.EqualTo(8));
+            foreach (var entry in landings.Where(l => Server.Transform(l.Owner).GridUid == grid))
+            {
+                var go = new InteractHandEvent(traveler, entry.Owner);
+                SEntMan.EventBus.RaiseLocalEvent(entry.Owner, go);
+                Assert.That(go.Handled, Is.True);
+                var next = Server.Transform(traveler).GridUid;
+                Assert.That(next == floors.Above || next == floors.Below, Is.True);
+                var back = landings.Single(l => Server.Transform(l.Owner).GridUid == next &&
+                    Server.Transform(l.Owner).LocalPosition == Server.Transform(entry.Owner).LocalPosition);
+                SEntMan.EventBus.RaiseLocalEvent(back.Owner, new InteractHandEvent(traveler, back.Owner));
+                Assert.That(Server.Transform(traveler).GridUid, Is.EqualTo(grid));
             }
 
             SDeleteNow(Server.Transform(floors.Above.Value).MapUid.Value);

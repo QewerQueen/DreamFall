@@ -1,0 +1,804 @@
+- type: entity
+  id: DreamFallGearArtificersHandbook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ArtificersHandbook.rsi
+    state: book4_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ArtificersHandbook.rsi
+    state: book4_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ArtificersHandbook.rsi
+    slots:
+    - BELT
+  name: artificers handbook
+- type: entity
+  id: DreamFallGearAssortedTales
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AssortedTales.rsi
+    state: book_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AssortedTales.rsi
+    state: book_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/AssortedTales.rsi
+    slots:
+    - BELT
+  name: assorted tales
+- type: entity
+  id: DreamFallGearBirdFeather
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BirdFeather.rsi
+    state: feather
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BirdFeather.rsi
+    state: feather
+  name: bird feather
+- type: entity
+  id: DreamFallGearBlackMountainSaga
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlackMountainSaga.rsi
+    state: book6_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlackMountainSaga.rsi
+    state: book6_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BlackMountainSaga.rsi
+    slots:
+    - BELT
+  name: black mountain saga
+- type: entity
+  id: DreamFallGearBoarSignsMap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+  name: boar signs map
+- type: entity
+  id: DreamFallGearBookOfFestus
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BookOfFestus.rsi
+    state: book2_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BookOfFestus.rsi
+    state: book2_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BookOfFestus.rsi
+    slots:
+    - BELT
+  name: book of festus
+- type: entity
+  id: DreamFallGearBookOfKnowledge
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    slots:
+    - BELT
+  name: book of knowledge
+- type: entity
+  id: DreamFallGearBrewersCompendium
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BrewersCompendium.rsi
+    state: book2_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BrewersCompendium.rsi
+    state: book2_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BrewersCompendium.rsi
+    slots:
+    - BELT
+  name: brewers compendium
+- type: entity
+  id: DreamFallGearBurialRites
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BurialRites.rsi
+    state: book6_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BurialRites.rsi
+    state: book6_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BurialRites.rsi
+    slots:
+    - BELT
+  name: burial rites
+- type: entity
+  id: DreamFallGearCabbitBurrowsMap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+  name: cabbit burrows map
+- type: entity
+  id: DreamFallGearChalkStick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ChalkStick.rsi
+    state: chalk
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ChalkStick.rsi
+    state: chalk
+  name: chalk stick
+- type: entity
+  id: DreamFallGearCulinaryCodex
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CulinaryCodex.rsi
+    state: book2_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CulinaryCodex.rsi
+    state: book2_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/CulinaryCodex.rsi
+    slots:
+    - BELT
+  name: culinary codex
+- type: entity
+  id: DreamFallGearDreamseeker
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Dreamseeker.rsi
+    state: book6_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Dreamseeker.rsi
+    state: book6_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Dreamseeker.rsi
+    slots:
+    - BELT
+  name: dreamseeker
+- type: entity
+  id: DreamFallGearFisheryGuide
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FisheryGuide.rsi
+    state: book2_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FisheryGuide.rsi
+    state: book2_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/FisheryGuide.rsi
+    slots:
+    - BELT
+  name: fishery guide
+- type: entity
+  id: DreamFallGearForgottenJournal
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ForgottenJournal.rsi
+    state: book7_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ForgottenJournal.rsi
+    state: book7_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ForgottenJournal.rsi
+    slots:
+    - BELT
+  name: forgotten journal
+- type: entity
+  id: DreamFallGearGoatSignsMap
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoarSignsMap.rsi
+    state: hunt_map
+  name: goat signs map
+- type: entity
+  id: DreamFallGearGraystonesTormentRules
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GraystonesTormentRules.rsi
+    state: basic_book_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GraystonesTormentRules.rsi
+    state: basic_book_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/GraystonesTormentRules.rsi
+    slots:
+    - BELT
+  name: graystones torment rules
+- type: entity
+  id: DreamFallGearHandboundBook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HandboundBook.rsi
+    state: basic_book_0
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HandboundBook.rsi
+    state: basic_book_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/HandboundBook.rsi
+    slots:
+    - BELT
+  name: handbound book
+- type: entity
+  id: DreamFallGearImaginedParchment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ImaginedParchment.rsi
+    state: paper
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ImaginedParchment.rsi
+    state: paper
+  name: imagined parchment
+- type: entity
+  id: DreamFallGearInquisitionAccusation
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InquisitionAccusation.rsi
+    state: slip
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InquisitionAccusation.rsi
+    state: slip
+  name: inquisition accusation
+- type: entity
+  id: DreamFallGearInquisitionConfession
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InquisitionConfession.rsi
+    state: confession
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InquisitionConfession.rsi
+    state: confession
+  name: inquisition confession
+- type: entity
+  id: DreamFallGearInquisitorialMissive
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InquisitorialMissive.rsi
+    state: paper
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InquisitorialMissive.rsi
+    state: paper
+  name: inquisitorial missive
+- type: entity
+  id: DreamFallGearLatentMagicks
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LatentMagicks.rsi
+    state: book4_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LatentMagicks.rsi
+    state: book4_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LatentMagicks.rsi
+    slots:
+    - BELT
+  name: latent magicks
+- type: entity
+  id: DreamFallGearLegendOfTheNitebeast
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LegendOfTheNitebeast.rsi
+    state: book8_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LegendOfTheNitebeast.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LegendOfTheNitebeast.rsi
+    slots:
+    - BELT
+  name: legend of the nitebeast
+- type: entity
+  id: DreamFallGearLitanyOfTheTen
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LitanyOfTheTen.rsi
+    state: litany
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LitanyOfTheTen.rsi
+    state: litany
+  name: litany of the ten
+- type: entity
+  id: DreamFallGearMagistersGrimoire
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/MagistersGrimoire.rsi
+    state: book4_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/MagistersGrimoire.rsi
+    state: book4_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/MagistersGrimoire.rsi
+    slots:
+    - BELT
+  name: magisters grimoire
+- type: entity
+  id: DreamFallGearMythsOfThePeaks
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/MythsOfThePeaks.rsi
+    state: book3_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/MythsOfThePeaks.rsi
+    state: book3_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/MythsOfThePeaks.rsi
+    slots:
+    - BELT
+  name: myths of the peaks
+- type: entity
+  id: DreamFallGearOldWaysOfCooking
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OldWaysOfCooking.rsi
+    state: book8_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OldWaysOfCooking.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/OldWaysOfCooking.rsi
+    slots:
+    - BELT
+  name: old ways of cooking
+- type: entity
+  id: DreamFallGearPapyrusScroll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PapyrusScroll.rsi
+    state: scroll
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PapyrusScroll.rsi
+    state: scroll
+  name: papyrus scroll
+- type: entity
+  id: DreamFallGearParchmentSheet
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+  name: parchment sheet
+- type: entity
+  id: DreamFallGearPatronageWrit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  name: patronage writ
+- type: entity
+  id: DreamFallGearPersonalJournal
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Paper/Books/PersonalJournal.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Paper/Books/PersonalJournal.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Paper/Books/PersonalJournal.rsi
+    slots:
+    - BELT
+  name: personal journal
+- type: entity
+  id: DreamFallGearPersonalLoanContract
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  name: personal loan contract
+- type: entity
+  id: DreamFallGearPottersHandbook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PottersHandbook.rsi
+    state: book5_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PottersHandbook.rsi
+    state: book5_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/PottersHandbook.rsi
+    slots:
+    - BELT
+  name: potters handbook
+- type: entity
+  id: DreamFallGearPriestsHolyGuide
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PriestsHolyGuide.rsi
+    state: knowledge_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PriestsHolyGuide.rsi
+    state: knowledge_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/PriestsHolyGuide.rsi
+    slots:
+    - BELT
+  name: priests holy guide
+- type: entity
+  id: DreamFallGearReadingForRobbers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ReadingForRobbers.rsi
+    state: basic_book_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ReadingForRobbers.rsi
+    state: basic_book_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ReadingForRobbers.rsi
+    slots:
+    - BELT
+  name: reading for robbers
+- type: entity
+  id: DreamFallGearResidencyLetter
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paperwrite
+  name: residency letter
+- type: entity
+  id: DreamFallGearRitualChalk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RitualChalk.rsi
+    state: chalk
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RitualChalk.rsi
+    state: chalk
+  name: ritual chalk
+- type: entity
+  id: DreamFallGearRockAndStonePrimer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RockAndStonePrimer.rsi
+    state: book8_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RockAndStonePrimer.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/RockAndStonePrimer.rsi
+    slots:
+    - BELT
+  name: rock and stone primer
+- type: entity
+  id: DreamFallGearSecretsOfAlchemy
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SecretsOfAlchemy.rsi
+    state: book3_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SecretsOfAlchemy.rsi
+    state: book3_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SecretsOfAlchemy.rsi
+    slots:
+    - BELT
+  name: secrets of alchemy
+- type: entity
+  id: DreamFallGearSheafOfParchment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SheafOfParchment.rsi
+    state: manuscript
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SheafOfParchment.rsi
+    state: manuscript
+  name: sheaf of parchment
+- type: entity
+  id: DreamFallGearSixFollies
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SixFollies.rsi
+    state: book5_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SixFollies.rsi
+    state: book5_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SixFollies.rsi
+    slots:
+    - BELT
+  name: six follies
+- type: entity
+  id: DreamFallGearSmithsLegacy
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmithsLegacy.rsi
+    state: book3_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmithsLegacy.rsi
+    state: book3_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SmithsLegacy.rsi
+    slots:
+    - BELT
+  name: smiths legacy
+- type: entity
+  id: DreamFallGearTailorsCodex
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TailorsCodex.rsi
+    state: book7_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TailorsCodex.rsi
+    state: book7_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TailorsCodex.rsi
+    slots:
+    - BELT
+  name: tailors codex
+- type: entity
+  id: DreamFallGearTaleOfThoseAtSea
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TaleOfThoseAtSea.rsi
+    state: book2_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TaleOfThoseAtSea.rsi
+    state: book2_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TaleOfThoseAtSea.rsi
+    slots:
+    - BELT
+  name: tale of those at sea
+- type: entity
+  id: DreamFallGearTannedHideTome
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TannedHideTome.rsi
+    state: book8_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TannedHideTome.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TannedHideTome.rsi
+    slots:
+    - BELT
+  name: tanned hide tome
+- type: entity
+  id: DreamFallGearTastesFitForTheLord
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TastesFitForTheLord.rsi
+    state: book_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TastesFitForTheLord.rsi
+    state: book_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TastesFitForTheLord.rsi
+    slots:
+    - BELT
+  name: tastes fit for the lord
+- type: entity
+  id: DreamFallGearTheFireIsGone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TheFireIsGone.rsi
+    state: book7_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TheFireIsGone.rsi
+    state: book7_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TheFireIsGone.rsi
+    slots:
+    - BELT
+  name: the fire is gone
+- type: entity
+  id: DreamFallGearTomeOfJustice
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TomeOfJustice.rsi
+    state: lawtome_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TomeOfJustice.rsi
+    state: lawtome_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/TomeOfJustice.rsi
+    slots:
+    - BELT
+  name: tome of justice
+- type: entity
+  id: DreamFallGearTrailSurvivalHandbook
+  parent: BookBase
+  components: []
+  name: Trail Survival Handbook
+- type: entity
+  id: DreamFallGearTreasuryMorningReport
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+  name: treasury morning report
+- type: entity
+  id: DreamFallGearUnfinishedSkillbook
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSkillbook.rsi
+    state: grudge
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSkillbook.rsi
+    state: grudge
+  name: unfinished skillbook
+- type: entity
+  id: DreamFallGearWarScholarVolumeOne
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeOne.rsi
+    state: knowledge_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeOne.rsi
+    state: knowledge_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeOne.rsi
+    slots:
+    - BELT
+  name: war scholar volume one
+- type: entity
+  id: DreamFallGearWarScholarVolumeSeven
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeSeven.rsi
+    state: book7_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeSeven.rsi
+    state: book7_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeSeven.rsi
+    slots:
+    - BELT
+  name: war scholar volume seven
+- type: entity
+  id: DreamFallGearWarScholarVolumeThree
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeThree.rsi
+    state: book8_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeThree.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeThree.rsi
+    slots:
+    - BELT
+  name: war scholar volume three
+- type: entity
+  id: DreamFallGearWarScholarVolumeTwenty
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeTwenty.rsi
+    state: book6_0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeTwenty.rsi
+    state: book6_0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WarScholarVolumeTwenty.rsi
+    slots:
+    - BELT
+  name: war scholar volume twenty

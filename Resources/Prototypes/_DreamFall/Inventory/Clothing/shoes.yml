@@ -1,0 +1,1135 @@
+- type: entity
+  id: DreamFallGearAriaFootWraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/AriaFootWraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/AriaFootWraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/AriaFootWraps.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: aria foot wraps
+- type: entity
+  id: DreamFallGearAristocraticBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: aristocratic boots
+- type: entity
+  id: DreamFallGearArmoredSandals
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/ArmoredSandals.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/ArmoredSandals.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/ArmoredSandals.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: armored sandals
+- type: entity
+  id: DreamFallGearClothingShoesAllfatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAllfatherBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAllfatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAllfatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes allfather boots
+- type: entity
+  id: DreamFallGearClothingShoesAncientboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/ancientboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/ancientboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/ancientboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/ancientboots_inhands.rsi
+  name: clothing shoes ancientboots
+- type: entity
+  id: DreamFallGearClothingShoesAtgerviBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAtgerviBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAtgerviBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesAtgerviBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes atgervi boots
+- type: entity
+  id: DreamFallGearClothingShoesBabouche
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesBabouche.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesBabouche.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesBabouche.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes babouche
+- type: entity
+  id: DreamFallGearClothingShoesBlackboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/blackboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/blackboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/blackboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/blackboots_inhands.rsi
+  name: clothing shoes blackboots
+- type: entity
+  id: DreamFallGearClothingShoesBlacksteelPlateBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesBlacksteelPlateBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesBlacksteelPlateBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesBlacksteelPlateBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes blacksteel plate boots
+- type: entity
+  id: DreamFallGearClothingShoesBronzegreaves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/bronzegreaves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/bronzegreaves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/bronzegreaves.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/bronzegreaves_inhands.rsi
+  name: clothing shoes bronzegreaves
+- type: entity
+  id: DreamFallGearClothingShoesClothLinedAnklets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesClothLinedAnklets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesClothLinedAnklets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesClothLinedAnklets.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes cloth lined anklets
+- type: entity
+  id: DreamFallGearClothingShoesCourtlyCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesCourtlyCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesCourtlyCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesCourtlyCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes courtly court shoes
+- type: entity
+  id: DreamFallGearClothingShoesFootwraps
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/footwraps.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/footwraps.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/footwraps.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Misc/footwraps_inhands.rsi
+  name: clothing shoes footwraps
+- type: entity
+  id: DreamFallGearClothingShoesFurLinedAnklets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesFurLinedAnklets.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesFurLinedAnklets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesFurLinedAnklets.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes fur lined anklets
+- type: entity
+  id: DreamFallGearClothingShoesFurlinedboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/furlinedboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/furlinedboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/furlinedboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/furlinedboots_inhands.rsi
+  name: clothing shoes furlinedboots
+- type: entity
+  id: DreamFallGearClothingShoesGladiatorSandals
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesGladiatorSandals.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesGladiatorSandals.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesGladiatorSandals.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes gladiator sandals
+- type: entity
+  id: DreamFallGearClothingShoesGoldenAnklets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesGoldenAnklets.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesGoldenAnklets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesGoldenAnklets.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes golden anklets
+- type: entity
+  id: DreamFallGearClothingShoesHammerhold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesHammerhold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesHammerhold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesHammerhold.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes hammerhold
+- type: entity
+  id: DreamFallGearClothingShoesHammerholdBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/ClothingShoesHammerholdBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/ClothingShoesHammerholdBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/ClothingShoesHammerholdBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes hammerhold boots
+- type: entity
+  id: DreamFallGearClothingShoesHardenedLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesHardenedLeatherBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesHardenedLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesHardenedLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes hardened leather boots
+- type: entity
+  id: DreamFallGearClothingShoesIronPlatedBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesIronPlatedBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesIronPlatedBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesIronPlatedBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes iron plated boots
+- type: entity
+  id: DreamFallGearClothingShoesIvoryCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesIvoryCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesIvoryCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesIvoryCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes ivory court shoes
+- type: entity
+  id: DreamFallGearClothingShoesLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/leather_boots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/leather_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/leather_boots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/leather_boots_inhands.rsi
+  name: clothing shoes leather boots
+- type: entity
+  id: DreamFallGearClothingShoesMaroonCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesMaroonCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesMaroonCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesMaroonCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes maroon court shoes
+- type: entity
+  id: DreamFallGearClothingShoesNobleboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/nobleboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/nobleboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/nobleboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/nobleboots_inhands.rsi
+  name: clothing shoes nobleboots
+- type: entity
+  id: DreamFallGearClothingShoesObsidianCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesObsidianCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesObsidianCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesObsidianCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes obsidian court shoes
+- type: entity
+  id: DreamFallGearClothingShoesPlateBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/plate_boots_inhands.rsi
+  name: clothing shoes plate boots
+- type: entity
+  id: DreamFallGearClothingShoesRaisedSandals
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRaisedSandals.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRaisedSandals.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRaisedSandals.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes raised sandals
+- type: entity
+  id: DreamFallGearClothingShoesRegalCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRegalCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRegalCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesRegalCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes regal court shoes
+- type: entity
+  id: DreamFallGearClothingShoesRidingboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesRidingboots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesRidingboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingShoesRidingboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes ridingboots
+- type: entity
+  id: DreamFallGearClothingShoesSableCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSableCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSableCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSableCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes sable court shoes
+- type: entity
+  id: DreamFallGearClothingShoesSanguine
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSanguine.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSanguine.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSanguine.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes sanguine
+- type: entity
+  id: DreamFallGearClothingShoesScarletCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesScarletCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesScarletCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesScarletCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes scarlet court shoes
+- type: entity
+  id: DreamFallGearClothingShoesShortBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/short_boots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/short_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/short_boots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/short_boots_inhands.rsi
+  name: clothing shoes short boots
+- type: entity
+  id: DreamFallGearClothingShoesSilveredCourtShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSilveredCourtShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSilveredCourtShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/ClothingShoesSilveredCourtShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: clothing shoes silvered court shoes
+- type: entity
+  id: DreamFallGearClothingShoesSimpleLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/simple_leather_shoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/simple_leather_shoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/simple_leather_shoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Misc/simple_leather_shoes_inhands.rsi
+  name: clothing shoes simple leather
+- type: entity
+  id: DreamFallGearClothingShoesSoldierboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/soldierboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/soldierboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/soldierboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Boots/soldierboots_inhands.rsi
+  name: clothing shoes soldierboots
+- type: entity
+  id: DreamFallGearClothingShoesTogasandals
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/togasandals.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/togasandals.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/togasandals.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Misc/togasandals_inhands.rsi
+  name: clothing shoes togasandals
+- type: entity
+  id: DreamFallGearClothingShoesTravelSandals
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/travel_sandals.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/travel_sandals.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/travel_sandals.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  - type: Item
+    sprite: _DreamFall/Clothing/Shoes/Misc/travel_sandals_inhands.rsi
+  name: clothing shoes travel sandals
+- type: entity
+  id: DreamFallGearDressBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/DressBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/DressBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/DressBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: dress boots
+- type: entity
+  id: DreamFallGearEtruscanJackboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: etruscan jackboots
+- type: entity
+  id: DreamFallGearFreifechterBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/FreifechterBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/FreifechterBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/FreifechterBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: freifechter boots
+- type: entity
+  id: DreamFallGearGildedHeelShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/GildedHeelShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/GildedHeelShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/GildedHeelShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: gilded heel shoes
+- type: entity
+  id: DreamFallGearGrenzelhoftBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrenzelhoftBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrenzelhoftBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrenzelhoftBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: grenzelhoft boots
+- type: entity
+  id: DreamFallGearGrudgebearerBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrudgebearerBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrudgebearerBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/GrudgebearerBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: grudgebearer boots
+- type: entity
+  id: DreamFallGearHussarCavalryBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/HussarCavalryBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/HussarCavalryBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/HussarCavalryBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: hussar cavalry boots
+- type: entity
+  id: DreamFallGearInquisitorialBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/InquisitorialBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/InquisitorialBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/InquisitorialBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: inquisitorial boots
+- type: entity
+  id: DreamFallGearInquisitorialHeels
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/InquisitorialHeels.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/InquisitorialHeels.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/InquisitorialHeels.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: inquisitorial heels
+- type: entity
+  id: DreamFallGearNightmareBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/NightmareBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/NightmareBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/NightmareBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET_f
+  name: nightmare boots
+- type: entity
+  id: DreamFallGearNobleAristocraticBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/AristocraticBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: noble aristocratic boots
+- type: entity
+  id: DreamFallGearNorsiiIronBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Regional/NorsiiIronBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Regional/NorsiiIronBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Regional/NorsiiIronBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: norsii iron boots
+- type: entity
+  id: DreamFallGearOtavanLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/OtavanLeatherBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/OtavanLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/OtavanLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: otavan leather boots
+- type: entity
+  id: DreamFallGearRaisedHeelShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/RaisedHeelShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/RaisedHeelShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/RaisedHeelShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: raised heel shoes
+- type: entity
+  id: DreamFallGearRangerSchynbaldsFromHardenedLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromHardenedLeatherBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromHardenedLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromHardenedLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: ranger schynbalds from hardened leather boots
+- type: entity
+  id: DreamFallGearRangerSchynbaldsFromWoadElvenBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromWoadElvenBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromWoadElvenBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/RangerSchynbaldsFromWoadElvenBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: ranger schynbalds from woad elven boots
+- type: entity
+  id: DreamFallGearSabatons
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/Sabatons.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/Sabatons.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/Sabatons.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: sabatons
+- type: entity
+  id: DreamFallGearSanguineHeels
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: sanguine heels
+- type: entity
+  id: DreamFallGearSilverHeelShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/SilverHeelShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/SilverHeelShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/SilverHeelShoes.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: silver heel shoes
+- type: entity
+  id: DreamFallGearSoftEtruscanJackboots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/EtruscanJackboots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: soft etruscan jackboots
+- type: entity
+  id: DreamFallGearSolarPlateBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/SolarPlateBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/SolarPlateBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/SolarPlateBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: solar plate boots
+- type: entity
+  id: DreamFallGearSplitToeTabiFromAllfatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: split toe tabi from allfather boots
+- type: entity
+  id: DreamFallGearSplitToeTabiFromHardenedLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromHardenedLeatherBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromHardenedLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromHardenedLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: split toe tabi from hardened leather boots
+- type: entity
+  id: DreamFallGearSplitToeTabiFromInquisitorialBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromInquisitorialBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: split toe tabi from inquisitorial boots
+- type: entity
+  id: DreamFallGearSplitToeTabiFromLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromLeatherBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/SplitToeTabiFromLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: split toe tabi from leather boots
+- type: entity
+  id: DreamFallGearUnderdwellerBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/UnderdwellerBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/UnderdwellerBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/UnderdwellerBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: underdweller boots
+- type: entity
+  id: DreamFallGearWandererLeatherBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/WandererLeatherBoots.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/WandererLeatherBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/WandererLeatherBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: wanderer leather boots
+- type: entity
+  id: DreamFallGearWhiteKnightGreaves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/WhiteKnightGreaves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/WhiteKnightGreaves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/WhiteKnightGreaves.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: white knight greaves
+- type: entity
+  id: DreamFallGearWoadElvenBoots
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Boots/WoadElvenBoots.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Boots/WoadElvenBoots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Boots/WoadElvenBoots.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: woad elven boots

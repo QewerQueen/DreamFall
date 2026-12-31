@@ -1,0 +1,836 @@
+- type: entity
+  id: DreamFallGearAbscondSmoke
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  name: abscond smoke
+- type: entity
+  id: DreamFallGearAetherknife
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Melee/aetherknife.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Melee/aetherknife.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SteelTossblade.rsi
+    slots:
+    - BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: aetherknife
+- type: entity
+  id: DreamFallGearArcanaPrimer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: arcana
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: arcana
+  - type: Clothing
+    sprite: _DreamFall/Objects/Magic/arcana_book_inhands.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/arcana_book_inhands.rsi
+  name: arcana primer
+- type: entity
+  id: DreamFallGearArcaneProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  name: arcane projectile
+- type: entity
+  id: DreamFallGearArcyneLanceProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_lance
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_lance
+  name: arcyne lance projectile
+- type: entity
+  id: DreamFallGearArrowWardBarrier
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/arrow_ward.rsi
+    state: arrow_ward
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/arrow_ward.rsi
+    state: arrow_ward
+  name: arrow ward barrier
+- type: entity
+  id: DreamFallGearAuricParchment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AuricParchment.rsi
+    state: tier2_open
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AuricParchment.rsi
+    state: tier2_open
+  name: auric parchment
+- type: entity
+  id: DreamFallGearBeastClaws
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/claws.rsi
+    state: claw_r
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/claws.rsi
+    state: claw_r
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/hunting_knife_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 10.0
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/claws_inhands.rsi
+  name: beast claws
+- type: entity
+  id: DreamFallGearBloodProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
+    state: magicm_red
+  - type: Icon
+    sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
+    state: magicm_red
+  name: blood projectile
+- type: entity
+  id: DreamFallGearBoneChillScroll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BoneChillScroll.rsi
+    state: scrolldarkred
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BoneChillScroll.rsi
+    state: scrolldarkred
+  name: bone chill scroll
+- type: entity
+  id: DreamFallGearBoulderProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: boulder
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: boulder
+  name: boulder projectile
+- type: entity
+  id: DreamFallGearBurningHand
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/miracle_hands.rsi
+    state: flame
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/miracle_hands.rsi
+    state: flame
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/miracle_hands_inhands.rsi
+  name: burning hand
+- type: entity
+  id: DreamFallGearDebugSpellbook
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: arcana
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: arcana
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/arcana_book_inhands.rsi
+  name: debug spellbook
+- type: entity
+  id: DreamFallGearDistantShards
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DistantShards.rsi
+    state: shards
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DistantShards.rsi
+    state: shards
+  name: distant shards
+- type: entity
+  id: DreamFallGearDivineBlastProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  name: divine blast projectile
+- type: entity
+  id: DreamFallGearDrakkynFireWarning
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+    color: '#ff6600'
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  name: drakkyn fire warning
+- type: entity
+  id: DreamFallGearDrakkynFireballProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+    color: '#ff6600'
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  name: drakkyn fireball projectile
+- type: entity
+  id: DreamFallGearDrakkynLightningWarning
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+    color: '#8888ff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  name: drakkyn lightning warning
+- type: entity
+  id: DreamFallGearDruidSpellBook
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: druidism
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: druidism
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: druid spell book
+- type: entity
+  id: DreamFallGearElementalFragment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ElementalFragment.rsi
+    state: fragment
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ElementalFragment.rsi
+    state: fragment
+  name: elemental fragment
+- type: entity
+  id: DreamFallGearElementalRelic
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ElementalRelic.rsi
+    state: relic
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ElementalRelic.rsi
+    state: relic
+  name: elemental relic
+- type: entity
+  id: DreamFallGearElementalShard
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ElementalShard.rsi
+    state: shard
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ElementalShard.rsi
+    state: shard
+  name: elemental shard
+- type: entity
+  id: DreamFallGearFoundRelic
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/relic.rsi
+    state: relic
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/relic.rsi
+    state: relic
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/relic_inhands.rsi
+  name: found relic
+- type: entity
+  id: DreamFallGearGlitteringEffigy
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GlitteringEffigy.rsi
+    state: effigy
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GlitteringEffigy.rsi
+    state: effigy
+  name: glittering effigy
+- type: entity
+  id: DreamFallGearGreaterArcyneBoltScroll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/scrolls.rsi
+    state: arcane
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/scrolls.rsi
+    state: arcane
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/scroll_inhands.rsi
+  name: greater arcyne bolt scroll
+- type: entity
+  id: DreamFallGearHoundstone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Houndstone.rsi
+    state: ring_houndscom
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Houndstone.rsi
+    state: ring_houndscom
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Houndstone.rsi
+    slots:
+    - GLOVES
+  name: houndstone
+- type: entity
+  id: DreamFallGearIndexer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Indexer.rsi
+    state: indexer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Indexer.rsi
+    state: indexer
+  name: indexer
+- type: entity
+  id: DreamFallGearJusticeHand
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/miracle_hands.rsi
+    state: justice
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/miracle_hands.rsi
+    state: justice
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 1.0
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/miracle_hands_inhands.rsi
+  name: justice hand
+- type: entity
+  id: DreamFallGearListeningStone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ListeningStone.rsi
+    state: listenstone
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ListeningStone.rsi
+    state: listenstone
+  name: listening stone
+- type: entity
+  id: DreamFallGearMagicBook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: book
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: book
+  - type: Clothing
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: magic book
+- type: entity
+  id: DreamFallGearMagicCampfire
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stonefire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stonefire0
+  name: magic campfire
+- type: entity
+  id: DreamFallGearMagicHearth
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hearth0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hearth0
+  name: magic hearth
+- type: entity
+  id: DreamFallGearMagicOven
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: oven0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: oven0
+  name: magic oven
+- type: entity
+  id: DreamFallGearMagicScroll
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/scrolls.rsi
+    state: blank
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/scrolls.rsi
+    state: blank
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/scroll_inhands.rsi
+  name: magic scroll
+- type: entity
+  id: DreamFallGearMagicStone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/conjurations.rsi
+    state: basalt1
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/conjurations.rsi
+    state: basalt1
+  name: magic stone
+- type: entity
+  id: DreamFallGearMagiciansBrick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickcook
+  - type: Icon
+    sprite: _DreamFall/Objects/Pottery/32x32.rsi
+    state: claybrickcook
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: magicians brick
+- type: entity
+  id: DreamFallGearMockeryNoteProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mockery_note
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mockery_note
+  name: mockery note projectile
+- type: entity
+  id: DreamFallGearMoltenGoldProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  name: molten gold projectile
+- type: entity
+  id: DreamFallGearMoonOwlProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: nite_owl
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: nite_owl
+  name: moon owl projectile
+- type: entity
+  id: DreamFallGearPeoplesBanner
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/peoples_banner.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/peoples_banner.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
+    slots:
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
+  name: people's banner
+- type: entity
+  id: DreamFallGearPocketSand
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/pocket_sand.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/pocket_sand.rsi
+    state: icon
+  name: pocket sand
+- type: entity
+  id: DreamFallGearPrimordialFlameBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: spitfire
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: spitfire
+  name: primordial flame bolt
+- type: entity
+  id: DreamFallGearPrimordialFrostBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/SpectralFrostBolt.rsi
+    state: ice_2
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/SpectralFrostBolt.rsi
+    state: ice_2
+  name: primordial frost bolt
+- type: entity
+  id: DreamFallGearPrimordialGaleBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  name: primordial gale bolt
+- type: entity
+  id: DreamFallGearProfaneShardProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: profane_shard
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: profane_shard
+  name: profane shard projectile
+- type: entity
+  id: DreamFallGearQuicksilverParchment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/QuicksilverParchment.rsi
+    state: tier1_open
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/QuicksilverParchment.rsi
+    state: tier1_open
+  name: quicksilver parchment
+- type: entity
+  id: DreamFallGearRosaRing
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: peaceflower
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    state: peaceflower
+  - type: Clothing
+    sprite: _DreamFall/Objects/Food/Twilight/ingredients_extra.rsi
+    slots:
+    - GLOVES
+    equippedState: peaceflower-equipped-HELMET
+  name: rosa ring
+- type: entity
+  id: DreamFallGearRunedArtifact
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RunedArtifact.rsi
+    state: runedartifact
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RunedArtifact.rsi
+    state: runedartifact
+  name: runed artifact
+- type: entity
+  id: DreamFallGearScomstone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Scomstone.rsi
+    state: ring_scom
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Scomstone.rsi
+    state: ring_scom
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Scomstone.rsi
+    slots:
+    - GLOVES
+  name: scomstone
+- type: entity
+  id: DreamFallGearScryingOrb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ScryingOrb.rsi
+    state: scrying
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ScryingOrb.rsi
+    state: scrying
+  name: scrying orb
+- type: entity
+  id: DreamFallGearSecretWhisperer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    state: scomite
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    state: scomite
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    slots:
+    - GLOVES
+  name: secret whisperer
+- type: entity
+  id: DreamFallGearSerfstone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Serfstone.rsi
+    state: ring_serfscom
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Serfstone.rsi
+    state: ring_serfscom
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Serfstone.rsi
+    slots:
+    - GLOVES
+  name: serfstone
+- type: entity
+  id: DreamFallGearShatteredBlade
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ShatteredBlade.rsi
+    state: blade
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ShatteredBlade.rsi
+    state: blade
+  name: shattered blade
+- type: entity
+  id: DreamFallGearSolarPyre
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/pyre.rsi
+    state: pyre1
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/pyre.rsi
+    state: pyre1
+  name: solar pyre
+- type: entity
+  id: DreamFallGearSpectralLockpick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: lockpick
+    color: '#3FBAFD'
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: lockpick
+  name: spectral lockpick
+- type: entity
+  id: DreamFallGearSpiralingEels
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SpiralingEels.rsi
+    state: fishes
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SpiralingEels.rsi
+    state: fishes
+  name: spiraling eels
+- type: entity
+  id: DreamFallGearSpiritCross
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+    color: '#C9C8BCB0'
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+  name: spirit cross
+- type: entity
+  id: DreamFallGearSpiritCrossExpert
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+    color: '#C9C8BCB0'
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+  name: spirit cross expert
+- type: entity
+  id: DreamFallGearSpiritCrossMaster
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+    color: '#C9C8BCB0'
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+  name: spirit cross master
+- type: entity
+  id: DreamFallGearSpitfireProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: spitfire
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: spitfire
+  name: spitfire projectile
+- type: entity
+  id: DreamFallGearStoneProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: stone
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: stone
+  name: stone projectile
+- type: entity
+  id: DreamFallGearSylvericParchment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SylvericParchment.rsi
+    state: tier3_open
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SylvericParchment.rsi
+    state: tier3_open
+  name: sylveric parchment
+- type: entity
+  id: DreamFallGearUnholyDustProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  name: unholy dust projectile
+- type: entity
+  id: DreamFallGearVisceraNetProjectile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: viscera_net
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: viscera_net
+  name: viscera net projectile
+- type: entity
+  id: DreamFallGearWrongedStar
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WrongedStar.rsi
+    state: star
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WrongedStar.rsi
+    state: star
+  name: wronged star

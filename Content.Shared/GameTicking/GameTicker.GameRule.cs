@@ -144,6 +144,9 @@ public abstract partial class GameTicker
         if (!RuleQuery.Resolve(rule, ref rule.Comp, false))
             return false;
 
+        if (HasComp<Content.Shared.StationEvents.Components.StationEventComponent>(rule.Owner))
+            return false;
+
         // can't start an already active rule
         if (ActiveRuleQuery.HasComp(rule))
             return false;

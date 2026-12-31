@@ -242,7 +242,11 @@ public partial class AtmosphereSystem
         Vector2i gridTile,
         bool excite = false)
     {
-        // If we've been passed a grid, try to let it handle it.
+        // All DreamFall levels share their immutable outdoor air, including sealed rooms.
+        if (map is { } outdoors && HasComp<Content.Server._DreamFall.World.DreamFallAirComponent>(outdoors.Owner)
+            && _mapAtmosQuery.Resolve(outdoors, ref outdoors.Comp, false))
+            return outdoors.Comp.Mixture;
+
         if (grid is { } gridEnt
             && _gridAtmosQuery.Resolve(gridEnt, ref gridEnt.Comp1, false)
             && gridEnt.Comp1.Tiles.TryGetValue(gridTile, out var tile))

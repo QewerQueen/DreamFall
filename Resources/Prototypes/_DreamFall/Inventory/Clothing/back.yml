@@ -1,0 +1,18 @@
+- type: entity
+  id: DreamFallGearClothingBackTravelSatchel
+  parent: ClothingBackpack
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    equippedState: equipped-BACKPACK
+  - type: Item
+    sprite: _DreamFall/Clothing/Back/satchel_inhands.rsi
+  name: clothing back travel satchel

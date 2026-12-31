@@ -1,0 +1,147 @@
+- type: entity
+  id: DreamFallGearCrownstone
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Crownstone.rsi
+    state: ring_crownscom
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Crownstone.rsi
+    state: ring_crownscom
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Crownstone.rsi
+    slots:
+    - GLOVES
+  name: crownstone
+- type: entity
+  id: DreamFallGearEmeraldChoker
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EmeraldChoker.rsi
+    state: listenstone
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EmeraldChoker.rsi
+    state: listenstone
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/EmeraldChoker.rsi
+    slots:
+    - NECK
+    equippedState: equipped-NECK
+  name: emerald choker
+- type: entity
+  id: DreamFallGearHandpin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Handpin.rsi
+    state: handpin
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Handpin.rsi
+    state: handpin
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Handpin.rsi
+    slots:
+    - GLOVES
+  name: handpin
+- type: entity
+  id: DreamFallGearPortableBathhouseZadcote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  name: portable bathhouse zadcote
+- type: entity
+  id: DreamFallGearPortableHandZadcote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  name: portable hand zadcote
+- type: entity
+  id: DreamFallGearPortableStewardryZadcote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  name: portable stewardry zadcote
+- type: entity
+  id: DreamFallGearPortableTradingZadcote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  name: portable trading zadcote
+- type: entity
+  id: DreamFallGearRontzring
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingRingGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingRingGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingRingGold.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: rontzring
+- type: entity
+  id: DreamFallGearZadBomb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZadBomb.rsi
+    state: bbomb
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZadBomb.rsi
+    state: bbomb
+  name: zad bomb
+- type: entity
+  id: DreamFallGearZadcage
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Zadcage.rsi
+    state: zadcage
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Zadcage.rsi
+    state: zadcage
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Zadcage.rsi
+    slots:
+    - BELT
+  name: zadcage
+- type: entity
+  id: DreamFallGearZadpack
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Zadpack.rsi
+    state: deliverypackage3
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Zadpack.rsi
+    state: deliverypackage3
+  name: zadpack

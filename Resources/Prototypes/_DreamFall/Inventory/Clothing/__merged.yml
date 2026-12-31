@@ -1,0 +1,1158 @@
+- type: entity
+  id: DreamFallGearAthleticLeotard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AthleticLeotard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AthleticLeotard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/AthleticLeotard.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: athletic leotard
+- type: entity
+  id: DreamFallGearBathBikini
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathBikini.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathBikini.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BathBikini.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: bath bikini
+- type: entity
+  id: DreamFallGearBathLeotard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathLeotard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathLeotard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BathLeotard.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: bath leotard
+- type: entity
+  id: DreamFallGearBeastInnerSanctumKey
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Keepers/InnerKey.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Keepers/InnerKey.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Keepers/InnerKey.rsi
+    slots:
+    - INNERCLOTHING
+  - type: DreamFallKey
+    code: keeper2
+  name: beast inner sanctum key
+- type: entity
+  id: DreamFallGearBlueLoveRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/BlueLoveRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/BlueLoveRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/BlueLoveRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: blue love robe
+- type: entity
+  id: DreamFallGearClothingRingAllfatherSignetGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetGold.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring allfather signet gold
+- type: entity
+  id: DreamFallGearClothingRingAllfatherSignetSilver
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetSilver.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetSilver.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetSilver.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring allfather signet silver
+- type: entity
+  id: DreamFallGearClothingRingBlacksteel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBlacksteel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBlacksteel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBlacksteel.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring blacksteel
+- type: entity
+  id: DreamFallGearClothingRingBronze
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBronze.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBronze.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBronze.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring bronze
+- type: entity
+  id: DreamFallGearClothingRingGoldBlortz
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldBlortz.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldBlortz.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldBlortz.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold blortz
+- type: entity
+  id: DreamFallGearClothingRingGoldDorpel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldDorpel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldDorpel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldDorpel.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold dorpel
+- type: entity
+  id: DreamFallGearClothingRingGoldGemerald
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldGemerald.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldGemerald.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldGemerald.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold gemerald
+- type: entity
+  id: DreamFallGearClothingRingGoldRontz
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldRontz.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldRontz.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldRontz.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold rontz
+- type: entity
+  id: DreamFallGearClothingRingGoldSaffira
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldSaffira.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldSaffira.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldSaffira.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold saffira
+- type: entity
+  id: DreamFallGearClothingRingGoldToper
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldToper.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldToper.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldToper.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring gold toper
+- type: entity
+  id: DreamFallGearClothingRingSilverBlortz
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverBlortz.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverBlortz.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverBlortz.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver blortz
+- type: entity
+  id: DreamFallGearClothingRingSilverDorpel
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverDorpel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverDorpel.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverDorpel.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver dorpel
+- type: entity
+  id: DreamFallGearClothingRingSilverGemerald
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverGemerald.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverGemerald.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverGemerald.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver gemerald
+- type: entity
+  id: DreamFallGearClothingRingSilverRontz
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverRontz.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverRontz.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverRontz.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver rontz
+- type: entity
+  id: DreamFallGearClothingRingSilverSaffira
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSaffira.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSaffira.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSaffira.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver saffira
+- type: entity
+  id: DreamFallGearClothingRingSilverSignet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSignet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSignet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSignet.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver signet
+- type: entity
+  id: DreamFallGearClothingRingSilverToper
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverToper.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverToper.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverToper.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-RING
+  name: clothing ring silver toper
+- type: entity
+  id: DreamFallGearDeathMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMourningRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMourningRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMourningRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: death monastic robe
+- type: entity
+  id: DreamFallGearFlowerTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/FlowerTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/FlowerTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/FlowerTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: flower temple helm
+- type: entity
+  id: DreamFallGearFlowerTempleHelmElixir
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/Restyling/RestylingKit.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/Restyling/RestylingKit.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/Restyling/RestylingKit.rsi
+    slots:
+    - INNERCLOTHING
+  name: flower temple helm elixir
+- type: entity
+  id: DreamFallGearGiltsilkBra
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkBra.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkBra.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkBra.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: giltsilk bra
+- type: entity
+  id: DreamFallGearGiltsilkMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/GiltsilkMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: worn
+  name: giltsilk mask
+- type: entity
+  id: DreamFallGearGrenzelhoftGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+  name: grenzelhoft gloves
+- type: entity
+  id: DreamFallGearHardenedLeatherCoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/HardenedLeatherCoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/HardenedLeatherCoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/HardenedLeatherCoat.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: hardened leather coat
+- type: entity
+  id: DreamFallGearHolyMonasticVestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: holy monastic vestments
+- type: entity
+  id: DreamFallGearJusticeTabardGorget
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/JusticeTabardGorget.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/JusticeTabardGorget.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/JusticeTabardGorget.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: justice tabard gorget
+- type: entity
+  id: DreamFallGearKeeperKeyring
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    slots:
+    - INNERCLOTHING
+  name: keeper keyring
+- type: entity
+  id: DreamFallGearKeeperLeatherTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants_inhands.rsi
+  name: keeper leather trousers
+- type: entity
+  id: DreamFallGearKeeperStoneMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Keepers/StoneMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Keepers/StoneMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Keepers/StoneMask.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: keeper stone mask
+- type: entity
+  id: DreamFallGearKneeHighStockings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/KneeHighStockings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/KneeHighStockings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/KneeHighStockings.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: knee high stockings
+- type: entity
+  id: DreamFallGearLightBoltPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FilledBoltPouch.rsi
+    state: boltpouch0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FilledBoltPouch.rsi
+    state: boltpouch0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/FilledBoltPouch.rsi
+    slots:
+    - BACK
+    - POCKET
+  name: light bolt pouch
+- type: entity
+  id: DreamFallGearLinenBraies
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LinenBraies.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LinenBraies.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LinenBraies.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: linen braies
+- type: entity
+  id: DreamFallGearLinenBriefs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LinenBriefs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LinenBriefs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LinenBriefs.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: linen briefs
+- type: entity
+  id: DreamFallGearLinenPanties
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LinenPanties.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LinenPanties.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LinenPanties.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: linen panties
+- type: entity
+  id: DreamFallGearLinenStockings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LinenStockings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LinenStockings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/LinenStockings.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: linen stockings
+- type: entity
+  id: DreamFallGearLoveMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterLoveRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterLoveRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterLoveRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: love monastic robe
+- type: entity
+  id: DreamFallGearMonkHeadband
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/MonkHeadband.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/MonkHeadband.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/MonkHeadband.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: monk headband
+- type: entity
+  id: DreamFallGearMonkMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/MonasticVestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: monk monastic robe
+- type: entity
+  id: DreamFallGearMoonMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMoonRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMoonRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterMoonRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: moon monastic robe
+- type: entity
+  id: DreamFallGearPaddedUndervestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: padded undervestments
+- type: entity
+  id: DreamFallGearPhysickerGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Keepers/PhysickerGloves.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Keepers/PhysickerGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Keepers/PhysickerGloves.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HAND
+  name: physicker gloves
+- type: entity
+  id: DreamFallGearPinkLoveRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/PinkLoveRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/PinkLoveRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/PinkLoveRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: pink love robe
+- type: entity
+  id: DreamFallGearPlagueHeels
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Shoes/Misc/SanguineHeels.rsi
+    slots:
+    - FEET
+    equippedState: equipped-FEET
+  name: plague heels
+- type: entity
+  id: DreamFallGearPlaguebringerKris
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Keepers/Kris.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Keepers/Kris.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+    slots:
+    - POCKET
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  name: plaguebringer kris
+- type: entity
+  id: DreamFallGearPouchedRopeBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/rope_inhands.rsi
+  name: pouched rope belt
+- type: entity
+  id: DreamFallGearSeaMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: sea monastic robe
+- type: entity
+  id: DreamFallGearSeaPainterMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaPainterRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaPainterRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSeaPainterRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: sea painter monastic robe
+- type: entity
+  id: DreamFallGearSilkenSmallclothes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/SilkenSmallclothes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/SilkenSmallclothes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/SilkenSmallclothes.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: silken smallclothes
+- type: entity
+  id: DreamFallGearSmithGauntlets
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HAND
+  - type: Item
+    sprite: _DreamFall/Clothing/Hands/Gloves/GrenzelhoftGloves.rsi
+  name: smith gauntlets
+- type: entity
+  id: DreamFallGearStargazerMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/ClothingUniformStargazerRobe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/ClothingUniformStargazerRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/ClothingUniformStargazerRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: stargazer monastic robe
+- type: entity
+  id: DreamFallGearSunMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSunRobe.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSunRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterSunRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: sun monastic robe
+- type: entity
+  id: DreamFallGearThighHighStockings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ThighHighStockings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ThighHighStockings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/ThighHighStockings.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: thigh high stockings
+- type: entity
+  id: DreamFallGearUndervestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/Undervestments.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/Undervestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/Undervestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/Undervestments.rsi
+  name: undervestments
+- type: entity
+  id: DreamFallGearUndividedClericRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+  name: undivided cleric robe
+- type: entity
+  id: DreamFallGearUndividedMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/UndividedClericRobe.rsi
+  name: undivided monastic robe
+- type: entity
+  id: DreamFallGearWhiteFishnetStockings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WhiteFishnetStockings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WhiteFishnetStockings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WhiteFishnetStockings.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: white fishnet stockings
+- type: entity
+  id: DreamFallGearWhiteSilkStockings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WhiteSilkStockings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WhiteSilkStockings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WhiteSilkStockings.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: worn
+  name: white silk stockings
+- type: entity
+  id: DreamFallGearWildsMonasticRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/dendorrobe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/dendorrobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/dendorrobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Robes/dendorrobe_inhands.rsi
+  name: wilds monastic robe
+- type: entity
+  id: DreamFallGearWildsPathfinderAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: wilds
+  - type: Icon
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    state: wilds
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Neck/amulets.rsi
+    slots:
+    - BACK
+    - BELT
+    - FEET
+    - GLOVES
+    - HEAD
+    - INNERCLOTHING
+    - LEGS
+    - MASK
+    - NECK
+    - OUTERCLOTHING
+    - POCKET
+    equippedState: pantheon-equipped-NECK
+  name: wilds pathfinder amulet

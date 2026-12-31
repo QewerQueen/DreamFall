@@ -1,0 +1,1219 @@
+- type: entity
+  id: DreamFallGearApothecaryTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/ApothecaryTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/ApothecaryTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/ApothecaryTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: apothecary trousers
+- type: entity
+  id: DreamFallGearAriaLeatherTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/AriaLeatherTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/AriaLeatherTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/AriaLeatherTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: aria leather trousers
+- type: entity
+  id: DreamFallGearAtgerviFurPants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/AtgerviFurPants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/AtgerviFurPants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/AtgerviFurPants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: atgervi fur pants
+- type: entity
+  id: DreamFallGearBanneretChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/BanneretChausses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/BanneretChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/BanneretChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: banneret chausses
+- type: entity
+  id: DreamFallGearBlackTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights_inhands.rsi
+  name: black tights
+- type: entity
+  id: DreamFallGearClothingPantsBaggy
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/baggy_trousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/baggy_trousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/baggy_trousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/baggy_trousers_inhands.rsi
+  name: clothing pants baggy
+- type: entity
+  id: DreamFallGearClothingPantsBaothaskirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/baothaskirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/baothaskirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/baothaskirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Skirts/baothaskirt_inhands.rsi
+  name: clothing pants baothaskirt
+- type: entity
+  id: DreamFallGearClothingPantsBplatelegs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Armor/bplatelegs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Armor/bplatelegs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Armor/bplatelegs.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Armor/bplatelegs_inhands.rsi
+  name: clothing pants bplatelegs
+- type: entity
+  id: DreamFallGearClothingPantsChainLeggings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/chain_leggings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/chain_leggings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/chain_leggings.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/chain_leggings_inhands.rsi
+  name: clothing pants chain leggings
+- type: entity
+  id: DreamFallGearClothingPantsChainSkirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/chain_skirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/chain_skirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/chain_skirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Skirts/chain_skirt_inhands.rsi
+  name: clothing pants chain skirt
+- type: entity
+  id: DreamFallGearClothingPantsChainhose
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainhose.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainhose.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainhose.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainhose_inhands.rsi
+  name: clothing pants chainhose
+- type: entity
+  id: DreamFallGearClothingPantsChainkilt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainkilt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainkilt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainkilt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/chainkilt_inhands.rsi
+  name: clothing pants chainkilt
+- type: entity
+  id: DreamFallGearClothingPantsCloth
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/cloth_trousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/cloth_trousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/cloth_trousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/cloth_trousers_inhands.rsi
+  name: clothing pants cloth
+- type: entity
+  id: DreamFallGearClothingPantsCourtShorts
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsCourtShorts.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsCourtShorts.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsCourtShorts.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants court shorts
+- type: entity
+  id: DreamFallGearClothingPantsDesertSkirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsDesertSkirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsDesertSkirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsDesertSkirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants desert skirt
+- type: entity
+  id: DreamFallGearClothingPantsDhoti
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/dhoti.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/dhoti.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/dhoti.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/dhoti_inhands.rsi
+  name: clothing pants dhoti
+- type: entity
+  id: DreamFallGearClothingPantsExplorer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsExplorer.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsExplorer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsExplorer.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants explorer
+- type: entity
+  id: DreamFallGearClothingPantsFormal
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsFormal.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsFormal.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsFormal.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants formal
+- type: entity
+  id: DreamFallGearClothingPantsFormalskirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/formalskirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/formalskirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/formalskirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Skirts/formalskirt_inhands.rsi
+  name: clothing pants formalskirt
+- type: entity
+  id: DreamFallGearClothingPantsHakama
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHakama.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHakama.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHakama.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: clothing pants hakama
+- type: entity
+  id: DreamFallGearClothingPantsHardenedShorts
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHardenedShorts.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHardenedShorts.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/ClothingPantsHardenedShorts.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: clothing pants hardened shorts
+- type: entity
+  id: DreamFallGearClothingPantsHose
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/hose.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/hose.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/hose.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/hose_inhands.rsi
+  name: clothing pants hose
+- type: entity
+  id: DreamFallGearClothingPantsIronsplintlegs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Armor/ironsplintlegs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Armor/ironsplintlegs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Armor/ironsplintlegs.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Armor/ironsplintlegs_inhands.rsi
+  name: clothing pants ironsplintlegs
+- type: entity
+  id: DreamFallGearClothingPantsLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/leather_trousers_inhands.rsi
+  name: clothing pants leather
+- type: entity
+  id: DreamFallGearClothingPantsLeathertights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/leathertights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/leathertights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/leathertights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/leathertights_inhands.rsi
+  name: clothing pants leathertights
+- type: entity
+  id: DreamFallGearClothingPantsMonkpants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/monkpants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/monkpants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/monkpants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/monkpants_inhands.rsi
+  name: clothing pants monkpants
+- type: entity
+  id: DreamFallGearClothingPantsPaddedchausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/paddedchausses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/paddedchausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/paddedchausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/paddedchausses_inhands.rsi
+  name: clothing pants paddedchausses
+- type: entity
+  id: DreamFallGearClothingPantsPlateLeggings
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/plate_leggings.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/plate_leggings.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/plate_leggings.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/plate_leggings_inhands.rsi
+  name: clothing pants plate leggings
+- type: entity
+  id: DreamFallGearClothingPantsRoguepants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/roguepants_inhands.rsi
+  name: clothing pants roguepants
+- type: entity
+  id: DreamFallGearClothingPantsSailorpants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/sailorpants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/sailorpants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/sailorpants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/sailorpants_inhands.rsi
+  name: clothing pants sailorpants
+- type: entity
+  id: DreamFallGearClothingPantsSanguineSkirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsSanguineSkirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsSanguineSkirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsSanguineSkirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants sanguine skirt
+- type: entity
+  id: DreamFallGearClothingPantsShalwar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/shalwar.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/shalwar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/shalwar.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/shalwar_inhands.rsi
+  name: clothing pants shalwar
+- type: entity
+  id: DreamFallGearClothingPantsShortSkirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsShortSkirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsShortSkirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/ClothingPantsShortSkirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: clothing pants short skirt
+- type: entity
+  id: DreamFallGearClothingPantsSkirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt_inhands.rsi
+  name: clothing pants skirt
+- type: entity
+  id: DreamFallGearClothingPantsSplintlegs
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Armor/splintlegs.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Armor/splintlegs.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Armor/splintlegs.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Armor/splintlegs_inhands.rsi
+  name: clothing pants splintlegs
+- type: entity
+  id: DreamFallGearClothingPantsTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights_inhands.rsi
+  name: clothing pants tights
+- type: entity
+  id: DreamFallGearClothingPantsUpchainhose
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/upchainhose.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/upchainhose.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/upchainhose.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/upchainhose_inhands.rsi
+  name: clothing pants upchainhose
+- type: entity
+  id: DreamFallGearCutthroatPants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/CutthroatPants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/CutthroatPants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/CutthroatPants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: cutthroat pants
+- type: entity
+  id: DreamFallGearDecrepitChainHose
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/DecrepitChainHose.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/DecrepitChainHose.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/DecrepitChainHose.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/upchainhose_inhands.rsi
+  name: decrepit chain hose
+- type: entity
+  id: DreamFallGearFencingBreeches
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/FencingBreeches.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/FencingBreeches.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/FencingBreeches.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: fencing breeches
+- type: entity
+  id: DreamFallGearGrenzelhoftPaumpers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/GrenzelhoftPaumpers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/GrenzelhoftPaumpers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/GrenzelhoftPaumpers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: grenzelhoft paumpers
+- type: entity
+  id: DreamFallGearGronnicByrnieChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicByrnieChausses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicByrnieChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicByrnieChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gronnic byrnie chausses
+- type: entity
+  id: DreamFallGearGronnicFurPants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicFurPants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicFurPants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/GronnicFurPants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: gronnic fur pants
+- type: entity
+  id: DreamFallGearHussarBreeches
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/HussarBreeches.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/HussarBreeches.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/HussarBreeches.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: hussar breeches
+- type: entity
+  id: DreamFallGearMourningTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/leather_trousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/leather_trousers_inhands.rsi
+  name: mourning trousers
+- type: entity
+  id: DreamFallGearNightmareChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Armor/NightmareChausses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Armor/NightmareChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Armor/NightmareChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: nightmare chausses
+- type: entity
+  id: DreamFallGearNorsiiIronChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/NorsiiIronChausses.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/NorsiiIronChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/NorsiiIronChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: norsii iron chausses
+- type: entity
+  id: DreamFallGearOtavanLeatherTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/OtavanLeatherTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/OtavanLeatherTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/OtavanLeatherTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: otavan leather trousers
+- type: entity
+  id: DreamFallGearReinforcedSilkTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/ReinforcedSilkTights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/ReinforcedSilkTights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/ReinforcedSilkTights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: reinforced silk tights
+- type: entity
+  id: DreamFallGearRippedEasternPants
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/RippedEasternPants.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/RippedEasternPants.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/RippedEasternPants.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: ripped eastern pants
+- type: entity
+  id: DreamFallGearSanguineTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/SanguineTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/SanguineTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/SanguineTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: sanguine trousers
+- type: entity
+  id: DreamFallGearSilkMagosKilt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Skirts/skirt_inhands.rsi
+  name: silk magos kilt
+- type: entity
+  id: DreamFallGearSilkTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/SilkTights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/SilkTights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/SilkTights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: silk tights
+- type: entity
+  id: DreamFallGearSolarPlateChausses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Armor/SolarPlateChausses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Armor/SolarPlateChausses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Armor/SolarPlateChausses.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: solar plate chausses
+- type: entity
+  id: DreamFallGearSpymasterTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Regional/SpymasterTights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Regional/SpymasterTights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Regional/SpymasterTights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: spymaster tights
+- type: entity
+  id: DreamFallGearUnderdwellerTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/UnderdwellerTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/UnderdwellerTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/UnderdwellerTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: underdweller trousers
+- type: entity
+  id: DreamFallGearWandererTravelTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTravelTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTravelTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTravelTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  name: wanderer travel trousers
+- type: entity
+  id: DreamFallGearWandererTrousers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTrousers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTrousers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Pants/Trousers/WandererTrousers.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: wanderer trousers

@@ -1,0 +1,1281 @@
+- type: entity
+  id: DreamFallGearBishopMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/BishopMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/BishopMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/BishopMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: bishop mask
+- type: entity
+  id: DreamFallGearBrassBeakMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/BrassBeakMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/BrassBeakMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/BrassBeakMask.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: brass beak mask
+- type: entity
+  id: DreamFallGearBronzeFaceMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/BronzeFaceMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/BronzeFaceMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/BronzeFaceMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: bronze face mask
+- type: entity
+  id: DreamFallGearCarvedJadeMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/CarvedJadeMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/CarvedJadeMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/CarvedJadeMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: carved jade mask
+- type: entity
+  id: DreamFallGearChiefPhysicianMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ChiefPhysicianMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ChiefPhysicianMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ChiefPhysicianMask.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: chief physician mask
+- type: entity
+  id: DreamFallGearClothingMaskAllfather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfather.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfather.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfather.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask allfather
+- type: entity
+  id: DreamFallGearClothingMaskAllfatherSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask allfather sack
+- type: entity
+  id: DreamFallGearClothingMaskAncient
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAncient.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAncient.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAncient.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask ancient
+- type: entity
+  id: DreamFallGearClothingMaskAriaNecklace
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskAriaNecklace.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskAriaNecklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskAriaNecklace.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask aria necklace
+- type: entity
+  id: DreamFallGearClothingMaskBlindfold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskBlindfold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskBlindfold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskBlindfold.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask blindfold
+- type: entity
+  id: DreamFallGearClothingMaskCarvedOwl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskCarvedOwl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskCarvedOwl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskCarvedOwl.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask carved owl
+- type: entity
+  id: DreamFallGearClothingMaskDecoratedRunes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskDecoratedRunes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskDecoratedRunes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskDecoratedRunes.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask decorated runes
+- type: entity
+  id: DreamFallGearClothingMaskDuelist
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskDuelist.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskDuelist.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskDuelist.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask duelist
+- type: entity
+  id: DreamFallGearClothingMaskEyepatchLeft
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskEyepatchLeft.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskEyepatchLeft.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskEyepatchLeft.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask eyepatch left
+- type: entity
+  id: DreamFallGearClothingMaskFancySpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFancySpectacles.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFancySpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFancySpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask fancy spectacles
+- type: entity
+  id: DreamFallGearClothingMaskFiredClay
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFiredClay.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFiredClay.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFiredClay.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask fired clay
+- type: entity
+  id: DreamFallGearClothingMaskFool
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFool.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFool.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskFool.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask fool
+- type: entity
+  id: DreamFallGearClothingMaskGildedHalf
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskGildedHalf.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskGildedHalf.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskGildedHalf.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask gilded half
+- type: entity
+  id: DreamFallGearClothingMaskGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGold.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGold.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask gold
+- type: entity
+  id: DreamFallGearClothingMaskGoldenSpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGoldenSpectacles.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGoldenSpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskGoldenSpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask golden spectacles
+- type: entity
+  id: DreamFallGearClothingMaskIron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskIron.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskIron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskIron.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask iron
+- type: entity
+  id: DreamFallGearClothingMaskKitsune
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskKitsune.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskKitsune.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskKitsune.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask kitsune
+- type: entity
+  id: DreamFallGearClothingMaskLooseBlindfold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseBlindfold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseBlindfold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseBlindfold.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask loose blindfold
+- type: entity
+  id: DreamFallGearClothingMaskLooseEyepatch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatch.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatch.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask loose eyepatch
+- type: entity
+  id: DreamFallGearClothingMaskLooseEyepatchLeft
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatchLeft.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatchLeft.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseEyepatchLeft.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask loose eyepatch left
+- type: entity
+  id: DreamFallGearClothingMaskLooseVisor
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseVisor.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseVisor.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskLooseVisor.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask loose visor
+- type: entity
+  id: DreamFallGearClothingMaskModifiedMoonLenses
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskModifiedMoonLenses.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskModifiedMoonLenses.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskModifiedMoonLenses.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask modified moon lenses
+- type: entity
+  id: DreamFallGearClothingMaskOni
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOni.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOni.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOni.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask oni
+- type: entity
+  id: DreamFallGearClothingMaskOnyxa
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskOnyxa.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskOnyxa.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskOnyxa.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask onyxa
+- type: entity
+  id: DreamFallGearClothingMaskOnyxaSpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOnyxaSpectacles.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOnyxaSpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOnyxaSpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask onyxa spectacles
+- type: entity
+  id: DreamFallGearClothingMaskOrnateGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOrnateGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOrnateGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskOrnateGold.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask ornate gold
+- type: entity
+  id: DreamFallGearClothingMaskPaintedPorcelain
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPaintedPorcelain.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPaintedPorcelain.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPaintedPorcelain.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask painted porcelain
+- type: entity
+  id: DreamFallGearClothingMaskPlaguebearer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskPlaguebearer.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskPlaguebearer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskPlaguebearer.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  - type: Item
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskPlaguebearer.rsi
+  name: clothing mask plaguebearer
+- type: entity
+  id: DreamFallGearClothingMaskPurpleHalf
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPurpleHalf.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPurpleHalf.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskPurpleHalf.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask purple half
+- type: entity
+  id: DreamFallGearClothingMaskRadiantGold
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRadiantGold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRadiantGold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRadiantGold.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask radiant gold
+- type: entity
+  id: DreamFallGearClothingMaskRagWrap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRagWrap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRagWrap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskRagWrap.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask rag wrap
+- type: entity
+  id: DreamFallGearClothingMaskSack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSack.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask sack
+- type: entity
+  id: DreamFallGearClothingMaskShepherd
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskShepherd.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskShepherd.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskShepherd.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask shepherd
+- type: entity
+  id: DreamFallGearClothingMaskSilverMonocle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSilverMonocle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSilverMonocle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSilverMonocle.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask silver monocle
+- type: entity
+  id: DreamFallGearClothingMaskSimpleVeil
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSimpleVeil.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSimpleVeil.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSimpleVeil.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask simple veil
+- type: entity
+  id: DreamFallGearClothingMaskSkikuldicGoggles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSkikuldicGoggles.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSkikuldicGoggles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSkikuldicGoggles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask skikuldic goggles
+- type: entity
+  id: DreamFallGearClothingMaskSolarRunes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSolarRunes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSolarRunes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskSolarRunes.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask solar runes
+- type: entity
+  id: DreamFallGearClothingMaskSpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSpectacles.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskSpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask spectacles
+- type: entity
+  id: DreamFallGearClothingMaskThinSpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskThinSpectacles.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskThinSpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskThinSpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask thin spectacles
+- type: entity
+  id: DreamFallGearClothingMaskTintedSpectacles
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskTintedSpectacles.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskTintedSpectacles.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskTintedSpectacles.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-MASK
+  name: clothing mask tinted spectacles
+- type: entity
+  id: DreamFallGearClothingMaskWeatheredFool
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskWeatheredFool.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskWeatheredFool.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ClothingMaskWeatheredFool.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask weathered fool
+- type: entity
+  id: DreamFallGearClothingMaskWildGuard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskWildGuard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskWildGuard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskWildGuard.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: clothing mask wild guard
+- type: entity
+  id: DreamFallGearElegantJadeHalfMaskFromBronzeFaceMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: elegant jade half mask from bronze face mask
+- type: entity
+  id: DreamFallGearElegantJadeHalfMaskFromCarvedJadeMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: elegant jade half mask from carved jade mask
+- type: entity
+  id: DreamFallGearElegantJadeHalfMaskFromIron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: elegant jade half mask from iron
+- type: entity
+  id: DreamFallGearElegantJadeHalfMaskFromSteelFaceMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ElegantJadeHalfMaskFromCarvedJadeMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: elegant jade half mask from steel face mask
+- type: entity
+  id: DreamFallGearFlutedMailFaceCover
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/FlutedMailFaceCover.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/FlutedMailFaceCover.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/FlutedMailFaceCover.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: fluted mail face cover
+- type: entity
+  id: DreamFallGearGildedLeftHalfMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/GildedLeftHalfMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/GildedLeftHalfMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/GildedLeftHalfMask.rsi
+    slots:
+    - MASK
+    equippedState: equipped-MASK
+  name: gilded left half mask
+- type: entity
+  id: DreamFallGearGoldenConfessorMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/GoldenConfessorMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/GoldenConfessorMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/GoldenConfessorMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: golden confessor mask
+- type: entity
+  id: DreamFallGearLamplighterBeakedMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterBeakedMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterBeakedMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterBeakedMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: lamplighter beaked mask
+- type: entity
+  id: DreamFallGearLamplighterMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/LamplighterMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: lamplighter mask
+- type: entity
+  id: DreamFallGearMagpiePlateMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/MagpiePlateMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/MagpiePlateMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/MagpiePlateMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: magpie plate mask
+- type: entity
+  id: DreamFallGearOgreMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/OgreMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/OgreMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/OgreMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: ogre mask
+- type: entity
+  id: DreamFallGearPhysickerMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/PhysickerMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/PhysickerMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/PhysickerMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: physicker mask
+- type: entity
+  id: DreamFallGearProwlerHalfMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/ProwlerHalfMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/ProwlerHalfMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/ProwlerHalfMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: down-equipped-MASK
+  name: prowler half mask
+- type: entity
+  id: DreamFallGearRadiantGoldMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/RadiantGoldMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/RadiantGoldMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/RadiantGoldMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: radiant gold mask
+- type: entity
+  id: DreamFallGearSilverConfessorMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/SilverConfessorMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/SilverConfessorMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/SilverConfessorMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: silver confessor mask
+- type: entity
+  id: DreamFallGearSkullMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SkullMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SkullMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SkullMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: skull mask
+- type: entity
+  id: DreamFallGearSoldierHalfMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierHalfMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierHalfMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierHalfMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: soldier half mask
+- type: entity
+  id: DreamFallGearSoldierOgreMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierOgreMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierOgreMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SoldierOgreMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: soldier ogre mask
+- type: entity
+  id: DreamFallGearSteelFaceMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/SteelFaceMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/SteelFaceMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/SteelFaceMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steel face mask
+- type: entity
+  id: DreamFallGearSteelHalfMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelHalfMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelHalfMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelHalfMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steel half mask
+- type: entity
+  id: DreamFallGearSteelKitsuneMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelKitsuneMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelKitsuneMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelKitsuneMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steel kitsune mask
+- type: entity
+  id: DreamFallGearSteelMailFaceCover
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/SteelMailFaceCover.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/SteelMailFaceCover.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/SteelMailFaceCover.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steel mail face cover
+- type: entity
+  id: DreamFallGearSteelOniMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelOniMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelOniMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SteelOniMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steel oni mask
+- type: entity
+  id: DreamFallGearSteppesmanBeastMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanBeastMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanBeastMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanBeastMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steppesman beast mask
+- type: entity
+  id: DreamFallGearSteppesmanWarMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanWarMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanWarMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/Regional/SteppesmanWarMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: steppesman war mask
+- type: entity
+  id: DreamFallGearWarScholarMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Masks/WarScholarMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Masks/WarScholarMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Masks/WarScholarMask.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: war scholar mask

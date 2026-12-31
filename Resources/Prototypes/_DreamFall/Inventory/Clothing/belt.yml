@@ -1,0 +1,862 @@
+- type: entity
+  id: DreamFallGearAriaSilkBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/AriaSilkBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/AriaSilkBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/AriaSilkBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: aria silk belt
+- type: entity
+  id: DreamFallGearBeltHooks
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltHooks.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltHooks.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltHooks.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: belt hooks
+- type: entity
+  id: DreamFallGearBeltShawl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltShawl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltShawl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BeltShawl.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: belt shawl
+- type: entity
+  id: DreamFallGearBlackBreechclothBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BlackBreechclothBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BlackBreechclothBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BlackBreechclothBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: black breechcloth belt
+- type: entity
+  id: DreamFallGearBoltPouchSkirmisher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  name: bolt pouch skirmisher
+- type: entity
+  id: DreamFallGearBreechclothBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BreechclothBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BreechclothBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BreechclothBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: breechcloth belt
+- type: entity
+  id: DreamFallGearBronzeMailBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzeMailBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzeMailBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzeMailBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: bronze mail belt
+- type: entity
+  id: DreamFallGearBronzePlackartBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzePlackartBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzePlackartBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/BronzePlackartBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: bronze plackart belt
+- type: entity
+  id: DreamFallGearClothingBeltBlackbelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/blackbelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/blackbelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/blackbelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/blackbelt_inhands.rsi
+  name: clothing belt blackbelt
+- type: entity
+  id: DreamFallGearClothingBeltCloth
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth_inhands.rsi
+  name: clothing belt cloth
+- type: entity
+  id: DreamFallGearClothingBeltLeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/leather_belt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/leather_belt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/leather_belt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/leather_belt_inhands.rsi
+  name: clothing belt leather
+- type: entity
+  id: DreamFallGearClothingBeltRope
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/rope.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/rope_inhands.rsi
+  name: clothing belt rope
+- type: entity
+  id: DreamFallGearClothingBeltSilkbelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/silkbelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/silkbelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/silkbelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/silkbelt_inhands.rsi
+  name: clothing belt silkbelt
+- type: entity
+  id: DreamFallGearClothingBeltStewardbelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/stewardbelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/stewardbelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/stewardbelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/stewardbelt_inhands.rsi
+  name: clothing belt stewardbelt
+- type: entity
+  id: DreamFallGearClothingBeltSuspenders
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/suspenders.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/suspenders.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/suspenders.rsi
+    slots:
+    - BELT
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/suspenders_inhands.rsi
+  name: clothing belt suspenders
+- type: entity
+  id: DreamFallGearCommandantHolsterBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: CommandantHolsterBelt-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: CommandantHolsterBelt-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: commandant holster belt
+- type: entity
+  id: DreamFallGearDoubleBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/DoubleBelt.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/DoubleBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/DoubleBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: double belt
+- type: entity
+  id: DreamFallGearFauldBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/FauldBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/FauldBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/FauldBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: fauld belt
+- type: entity
+  id: DreamFallGearFineSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/FineSash.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/FineSash.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Regional/FineSash.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: fine sash
+- type: entity
+  id: DreamFallGearFurSkirtBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/FurSkirtBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/FurSkirtBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/FurSkirtBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: fur skirt belt
+- type: entity
+  id: DreamFallGearGoldPlaqueBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/GoldPlaqueBelt.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/GoldPlaqueBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/GoldPlaqueBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: gold plaque belt
+- type: entity
+  id: DreamFallGearHammerholdSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/HammerholdSash.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/HammerholdSash.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/HammerholdSash.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: hammerhold sash
+- type: entity
+  id: DreamFallGearHushedPistolHolsterBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/HushedPistolHolsterBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/HushedPistolHolsterBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: hushed pistol holster belt
+- type: entity
+  id: DreamFallGearHussarHolsterSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: HussarHolsterSash-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: HussarHolsterSash-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: hussar holster sash
+- type: entity
+  id: DreamFallGearIronHeadHook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/IronHeadHook.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/IronHeadHook.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/IronHeadHook.rsi
+    slots:
+    - BELT
+    - POCKET
+  name: iron head hook
+- type: entity
+  id: DreamFallGearIronMailBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/IronMailBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/IronMailBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/IronMailBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: iron mail belt
+- type: entity
+  id: DreamFallGearIronPlackartBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/IronPlackartBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/IronPlackartBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/IronPlackartBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: iron plackart belt
+- type: entity
+  id: DreamFallGearLeatherBeltpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherBeltpack.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherBeltpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherBeltpack.rsi
+    slots:
+    - BELT
+    - NECK
+    equippedState: equipped-BELT
+  name: leather beltpack
+- type: entity
+  id: DreamFallGearLeatherPlackartBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherPlackartBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherPlackartBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherPlackartBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: leather plackart belt
+- type: entity
+  id: DreamFallGearLeatherSkirtBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSkirtBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSkirtBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSkirtBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: leather skirt belt
+- type: entity
+  id: DreamFallGearLeatherSuspenders
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSuspenders.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSuspenders.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/LeatherSuspenders.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: leather suspenders
+- type: entity
+  id: DreamFallGearLoinclothBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LoinclothBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LoinclothBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/LoinclothBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: loincloth belt
+- type: entity
+  id: DreamFallGearMilitarySkirtBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/MilitarySkirtBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/MilitarySkirtBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/MilitarySkirtBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: military skirt belt
+- type: entity
+  id: DreamFallGearOrderHolsterBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/OrderHolsterBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/OrderHolsterBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: order holster belt
+- type: entity
+  id: DreamFallGearPotionKeeperBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/PotionKeeperBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/PotionKeeperBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/PotionKeeperBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: potion keeper belt
+- type: entity
+  id: DreamFallGearPouchedClothSash
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Clothing/Belt/Belts/cloth_inhands.rsi
+  name: pouched cloth sash
+- type: entity
+  id: DreamFallGearQuiverSkirmisher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/quivers.rsi
+    state: quiver0
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/quivers.rsi
+    state: quiver0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/quivers.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/quiver_inhands.rsi
+  name: quiver skirmisher
+- type: entity
+  id: DreamFallGearRuggedDwarvenBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/RuggedDwarvenBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/RuggedDwarvenBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Regional/RuggedDwarvenBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT_dwarf
+  name: rugged dwarven belt
+- type: entity
+  id: DreamFallGearRunedPistolHolsterBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/RunedPistolHolsterBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/RunedPistolHolsterBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: runed pistol holster belt
+- type: entity
+  id: DreamFallGearSilverPlaqueBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/SilverPlaqueBelt.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/SilverPlaqueBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/SilverPlaqueBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: silver plaque belt
+- type: entity
+  id: DreamFallGearSlingPouchSkirmisher
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/sling_pouch.rsi
+    state: slingpouch
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/sling_pouch.rsi
+    state: slingpouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/sling_pouch.rsi
+    slots:
+    - NECK
+    - POCKET
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/sling_pouch_inhands.rsi
+  name: sling pouch skirmisher
+- type: entity
+  id: DreamFallGearSmokeBombBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/SmokeBombBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/SmokeBombBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Regional/SmokeBombBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: smoke bomb belt
+- type: entity
+  id: DreamFallGearSparkHolsterBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: SparkHolsterBelt-icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    state: SparkHolsterBelt-icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkLaunchers.rsi
+    slots:
+    - BELT
+  name: spark holster belt
+- type: entity
+  id: DreamFallGearSteelMailBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelMailBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelMailBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelMailBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: steel mail belt
+- type: entity
+  id: DreamFallGearSteelPlackartBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlackartBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlackartBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlackartBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: steel plackart belt
+- type: entity
+  id: DreamFallGearSteelPlaqueBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlaqueBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlaqueBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/SteelPlaqueBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: steel plaque belt
+- type: entity
+  id: DreamFallGearSteelTassetBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/SteelTassetBelt.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/SteelTassetBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/SteelTassetBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: steel tasset belt
+- type: entity
+  id: DreamFallGearTassetedBeltpack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    slots:
+    - BELT
+    - NECK
+    equippedState: equipped-BELT
+  name: tasseted beltpack
+- type: entity
+  id: DreamFallGearTassetedBeltpackFromBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Beltpacks/TassetedBeltpack.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: tasseted beltpack from belt
+- type: entity
+  id: DreamFallGearTomahawkBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Regional/TomahawkBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Regional/TomahawkBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Regional/TomahawkBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: tomahawk belt
+- type: entity
+  id: DreamFallGearTossbladeBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/LoopedBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/LoopedBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/blackbelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: tossblade belt
+- type: entity
+  id: DreamFallGearUntidyPotionKeeperBelt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Belt/Belts/UntidyPotionKeeperBelt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Belt/Belts/UntidyPotionKeeperBelt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Belt/Belts/UntidyPotionKeeperBelt.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  name: untidy potion keeper belt

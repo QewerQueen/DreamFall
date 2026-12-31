@@ -54,9 +54,9 @@
 - type: startingGear
   id: DreamFallSettlerGear
   equipment:
-    jumpsuit: ClothingUniformJumpsuitColorBrown
-    shoes: ClothingShoesLeather
-    back: ClothingBackpackSatchelLeather
+    jumpsuit: DreamFallGearClothingUniformTravelTunic
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
   inhand:
   - FoodBreadPlain
   - Torch
@@ -76,9 +76,9 @@
 - type: startingGear
   id: DreamFallWardenGear
   equipment:
-    jumpsuit: ClothingUniformJumpsuitColorDarkBlue
-    shoes: ClothingShoesLeather
-    back: ClothingBackpackSatchelLeather
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
   inhand:
   - DreamFallParryingDagger
   - WoodenBuckler
@@ -98,9 +98,9 @@
 - type: startingGear
   id: DreamFallHealerGear
   equipment:
-    jumpsuit: ClothingUniformJumpsuitColorGreen
-    shoes: ClothingShoesLeather
-    back: ClothingBackpackSatchelLeather
+    jumpsuit: DreamFallGearClothingUniformForeignShirtWhite
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
   inhand:
   - Gauze
   - Brutepack
@@ -120,10 +120,10 @@
 - type: startingGear
   id: DreamFallSmithGear
   equipment:
-    jumpsuit: ClothingUniformJumpsuitColorLightBrown
-    shoes: ClothingShoesLeather
-    back: ClothingBackpackSatchelLeather
-    outerClothing: ClothingOuterApron
+    jumpsuit: DreamFallGearClothingUniformEasternShirt
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearBlacksmithLeatherApron
   inhand:
   - Pickaxe
   - SheetSteel1

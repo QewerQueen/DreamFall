@@ -1,0 +1,4293 @@
+- type: species
+  id: DreamFallAasimar
+  name: dreamfall-species-aasimar
+  roundStart: true
+  prototype: MobDreamFallAasimar
+  dollPrototype: AppearanceDreamFallAasimar
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallAasimarTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAasimarFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Aasimar/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallAasimar
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallAasimarTorso
+      Head: OrganDreamFallAasimarHead
+      ArmLeft: OrganDreamFallAasimarArmLeft
+      ArmRight: OrganDreamFallAasimarArmRight
+      HandLeft: OrganDreamFallAasimarHandLeft
+      HandRight: OrganDreamFallAasimarHandRight
+      LegLeft: OrganDreamFallAasimarLegLeft
+      LegRight: OrganDreamFallAasimarLegRight
+      FootLeft: OrganDreamFallAasimarFootLeft
+      FootRight: OrganDreamFallAasimarFootRight
+  - type: HumanoidProfile
+    species: DreamFallAasimar
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallAasimar
+  parent:
+  - AppearanceDreamFallAasimar
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Aasimar
+- type: species
+  id: DreamFallAuRa
+  name: dreamfall-species-aura
+  roundStart: true
+  prototype: MobDreamFallAuRa
+  dollPrototype: AppearanceDreamFallAuRa
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallAuRaTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAuRaFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/AuRa/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallAuRa
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallAuRaTorso
+      Head: OrganDreamFallAuRaHead
+      ArmLeft: OrganDreamFallAuRaArmLeft
+      ArmRight: OrganDreamFallAuRaArmRight
+      HandLeft: OrganDreamFallAuRaHandLeft
+      HandRight: OrganDreamFallAuRaHandRight
+      LegLeft: OrganDreamFallAuRaLegLeft
+      LegRight: OrganDreamFallAuRaLegRight
+      FootLeft: OrganDreamFallAuRaFootLeft
+      FootRight: OrganDreamFallAuRaFootRight
+  - type: HumanoidProfile
+    species: DreamFallAuRa
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallAuRa
+  parent:
+  - AppearanceDreamFallAuRa
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Au Ra
+- type: species
+  id: DreamFallAxian
+  name: dreamfall-species-axian
+  roundStart: true
+  prototype: MobDreamFallAxian
+  dollPrototype: AppearanceDreamFallAxian
+  skinColoration: Hues
+  defaultSkinTone: '#869FA9'
+- type: entity
+  id: OrganDreamFallAxianTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallAxianFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Axian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Axian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallAxian
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallAxianTorso
+      Head: OrganDreamFallAxianHead
+      ArmLeft: OrganDreamFallAxianArmLeft
+      ArmRight: OrganDreamFallAxianArmRight
+      HandLeft: OrganDreamFallAxianHandLeft
+      HandRight: OrganDreamFallAxianHandRight
+      LegLeft: OrganDreamFallAxianLegLeft
+      LegRight: OrganDreamFallAxianLegRight
+      FootLeft: OrganDreamFallAxianFootLeft
+      FootRight: OrganDreamFallAxianFootRight
+  - type: HumanoidProfile
+    species: DreamFallAxian
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallAxian
+  parent:
+  - AppearanceDreamFallAxian
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Axian
+- type: species
+  id: DreamFallDarkElf
+  name: dreamfall-species-darkelf
+  roundStart: true
+  prototype: MobDreamFallDarkElf
+  dollPrototype: AppearanceDreamFallDarkElf
+  skinColoration: Hues
+  defaultSkinTone: '#74617F'
+- type: entity
+  id: OrganDreamFallDarkElfTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDarkElfFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/DarkElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallDarkElf
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallDarkElfTorso
+      Head: OrganDreamFallDarkElfHead
+      ArmLeft: OrganDreamFallDarkElfArmLeft
+      ArmRight: OrganDreamFallDarkElfArmRight
+      HandLeft: OrganDreamFallDarkElfHandLeft
+      HandRight: OrganDreamFallDarkElfHandRight
+      LegLeft: OrganDreamFallDarkElfLegLeft
+      LegRight: OrganDreamFallDarkElfLegRight
+      FootLeft: OrganDreamFallDarkElfFootLeft
+      FootRight: OrganDreamFallDarkElfFootRight
+  - type: HumanoidProfile
+    species: DreamFallDarkElf
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallDarkElf
+  parent:
+  - AppearanceDreamFallDarkElf
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Dark Elf
+- type: species
+  id: DreamFallDrakian
+  name: dreamfall-species-drakian
+  roundStart: true
+  prototype: MobDreamFallDrakian
+  dollPrototype: AppearanceDreamFallDrakian
+  skinColoration: Hues
+  defaultSkinTone: '#9B5656'
+- type: entity
+  id: OrganDreamFallDrakianTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallDrakianFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Drakian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallDrakian
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallDrakianTorso
+      Head: OrganDreamFallDrakianHead
+      ArmLeft: OrganDreamFallDrakianArmLeft
+      ArmRight: OrganDreamFallDrakianArmRight
+      HandLeft: OrganDreamFallDrakianHandLeft
+      HandRight: OrganDreamFallDrakianHandRight
+      LegLeft: OrganDreamFallDrakianLegLeft
+      LegRight: OrganDreamFallDrakianLegRight
+      FootLeft: OrganDreamFallDrakianFootLeft
+      FootRight: OrganDreamFallDrakianFootRight
+  - type: HumanoidProfile
+    species: DreamFallDrakian
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallDrakian
+  parent:
+  - AppearanceDreamFallDrakian
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Drakian
+- type: species
+  id: DreamFallFluvian
+  name: dreamfall-species-fluvian
+  roundStart: true
+  prototype: MobDreamFallFluvian
+  dollPrototype: AppearanceDreamFallFluvian
+  skinColoration: Hues
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallFluvianTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallFluvianFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Fluvian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallFluvian
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallFluvianTorso
+      Head: OrganDreamFallFluvianHead
+      ArmLeft: OrganDreamFallFluvianArmLeft
+      ArmRight: OrganDreamFallFluvianArmRight
+      HandLeft: OrganDreamFallFluvianHandLeft
+      HandRight: OrganDreamFallFluvianHandRight
+      LegLeft: OrganDreamFallFluvianLegLeft
+      LegRight: OrganDreamFallFluvianLegRight
+      FootLeft: OrganDreamFallFluvianFootLeft
+      FootRight: OrganDreamFallFluvianFootRight
+  - type: HumanoidProfile
+    species: DreamFallFluvian
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallFluvian
+  parent:
+  - AppearanceDreamFallFluvian
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Fluvian
+- type: species
+  id: DreamFallGnome
+  name: dreamfall-species-gnome
+  roundStart: true
+  prototype: MobDreamFallGnome
+  dollPrototype: AppearanceDreamFallGnome
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallGnomeTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGnomeFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Gnome/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallGnome
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallGnomeTorso
+      Head: OrganDreamFallGnomeHead
+      ArmLeft: OrganDreamFallGnomeArmLeft
+      ArmRight: OrganDreamFallGnomeArmRight
+      HandLeft: OrganDreamFallGnomeHandLeft
+      HandRight: OrganDreamFallGnomeHandRight
+      LegLeft: OrganDreamFallGnomeLegLeft
+      LegRight: OrganDreamFallGnomeLegRight
+      FootLeft: OrganDreamFallGnomeFootLeft
+      FootRight: OrganDreamFallGnomeFootRight
+  - type: HumanoidProfile
+    species: DreamFallGnome
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallGnome
+  parent:
+  - AppearanceDreamFallGnome
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Gnome
+- type: species
+  id: DreamFallGoblin
+  name: dreamfall-species-goblin
+  roundStart: true
+  prototype: MobDreamFallGoblin
+  dollPrototype: AppearanceDreamFallGoblin
+  skinColoration: Hues
+  defaultSkinTone: '#7B8D54'
+- type: entity
+  id: OrganDreamFallGoblinTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallGoblinFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Goblin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallGoblin
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallGoblinTorso
+      Head: OrganDreamFallGoblinHead
+      ArmLeft: OrganDreamFallGoblinArmLeft
+      ArmRight: OrganDreamFallGoblinArmRight
+      HandLeft: OrganDreamFallGoblinHandLeft
+      HandRight: OrganDreamFallGoblinHandRight
+      LegLeft: OrganDreamFallGoblinLegLeft
+      LegRight: OrganDreamFallGoblinLegRight
+      FootLeft: OrganDreamFallGoblinFootLeft
+      FootRight: OrganDreamFallGoblinFootRight
+  - type: HumanoidProfile
+    species: DreamFallGoblin
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallGoblin
+  parent:
+  - AppearanceDreamFallGoblin
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Goblin
+- type: species
+  id: DreamFallHalfElf
+  name: dreamfall-species-halfelf
+  roundStart: true
+  prototype: MobDreamFallHalfElf
+  dollPrototype: AppearanceDreamFallHalfElf
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallHalfElfTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfElfFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallHalfElf
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallHalfElfTorso
+      Head: OrganDreamFallHalfElfHead
+      ArmLeft: OrganDreamFallHalfElfArmLeft
+      ArmRight: OrganDreamFallHalfElfArmRight
+      HandLeft: OrganDreamFallHalfElfHandLeft
+      HandRight: OrganDreamFallHalfElfHandRight
+      LegLeft: OrganDreamFallHalfElfLegLeft
+      LegRight: OrganDreamFallHalfElfLegRight
+      FootLeft: OrganDreamFallHalfElfFootLeft
+      FootRight: OrganDreamFallHalfElfFootRight
+  - type: HumanoidProfile
+    species: DreamFallHalfElf
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallHalfElf
+  parent:
+  - AppearanceDreamFallHalfElf
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Half Elf
+- type: species
+  id: DreamFallHalfKin
+  name: dreamfall-species-halfkin
+  roundStart: true
+  prototype: MobDreamFallHalfKin
+  dollPrototype: AppearanceDreamFallHalfKin
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallHalfKinTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfKinFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallHalfKin
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallHalfKinTorso
+      Head: OrganDreamFallHalfKinHead
+      ArmLeft: OrganDreamFallHalfKinArmLeft
+      ArmRight: OrganDreamFallHalfKinArmRight
+      HandLeft: OrganDreamFallHalfKinHandLeft
+      HandRight: OrganDreamFallHalfKinHandRight
+      LegLeft: OrganDreamFallHalfKinLegLeft
+      LegRight: OrganDreamFallHalfKinLegRight
+      FootLeft: OrganDreamFallHalfKinFootLeft
+      FootRight: OrganDreamFallHalfKinFootRight
+  - type: HumanoidProfile
+    species: DreamFallHalfKin
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallHalfKin
+  parent:
+  - AppearanceDreamFallHalfKin
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Half Kin
+- type: species
+  id: DreamFallHalfOrc
+  name: dreamfall-species-halforc
+  roundStart: true
+  prototype: MobDreamFallHalfOrc
+  dollPrototype: AppearanceDreamFallHalfOrc
+  skinColoration: Hues
+  defaultSkinTone: '#83915C'
+- type: entity
+  id: OrganDreamFallHalfOrcTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHalfOrcFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/HalfOrc/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallHalfOrc
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallHalfOrcTorso
+      Head: OrganDreamFallHalfOrcHead
+      ArmLeft: OrganDreamFallHalfOrcArmLeft
+      ArmRight: OrganDreamFallHalfOrcArmRight
+      HandLeft: OrganDreamFallHalfOrcHandLeft
+      HandRight: OrganDreamFallHalfOrcHandRight
+      LegLeft: OrganDreamFallHalfOrcLegLeft
+      LegRight: OrganDreamFallHalfOrcLegRight
+      FootLeft: OrganDreamFallHalfOrcFootLeft
+      FootRight: OrganDreamFallHalfOrcFootRight
+  - type: HumanoidProfile
+    species: DreamFallHalfOrc
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallHalfOrc
+  parent:
+  - AppearanceDreamFallHalfOrc
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Half Orc
+- type: species
+  id: DreamFallHuman
+  name: dreamfall-species-human
+  roundStart: true
+  prototype: MobDreamFallHuman
+  dollPrototype: AppearanceDreamFallHuman
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallHumanTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallHumanFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Human/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Human/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallHuman
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallHumanTorso
+      Head: OrganDreamFallHumanHead
+      ArmLeft: OrganDreamFallHumanArmLeft
+      ArmRight: OrganDreamFallHumanArmRight
+      HandLeft: OrganDreamFallHumanHandLeft
+      HandRight: OrganDreamFallHumanHandRight
+      LegLeft: OrganDreamFallHumanLegLeft
+      LegRight: OrganDreamFallHumanLegRight
+      FootLeft: OrganDreamFallHumanFootLeft
+      FootRight: OrganDreamFallHumanFootRight
+  - type: HumanoidProfile
+    species: DreamFallHuman
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallHuman
+  parent:
+  - AppearanceDreamFallHuman
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Human
+- type: species
+  id: DreamFallKobold
+  name: dreamfall-species-kobold
+  roundStart: true
+  prototype: MobDreamFallKobold
+  dollPrototype: AppearanceDreamFallKobold
+  skinColoration: Hues
+  defaultSkinTone: '#9A7452'
+- type: entity
+  id: OrganDreamFallKoboldTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallKoboldFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Kobold/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallKobold
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallKoboldTorso
+      Head: OrganDreamFallKoboldHead
+      ArmLeft: OrganDreamFallKoboldArmLeft
+      ArmRight: OrganDreamFallKoboldArmRight
+      HandLeft: OrganDreamFallKoboldHandLeft
+      HandRight: OrganDreamFallKoboldHandRight
+      LegLeft: OrganDreamFallKoboldLegLeft
+      LegRight: OrganDreamFallKoboldLegRight
+      FootLeft: OrganDreamFallKoboldFootLeft
+      FootRight: OrganDreamFallKoboldFootRight
+  - type: HumanoidProfile
+    species: DreamFallKobold
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallKobold
+  parent:
+  - AppearanceDreamFallKobold
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Kobold
+- type: species
+  id: DreamFallLupian
+  name: dreamfall-species-lupian
+  roundStart: true
+  prototype: MobDreamFallLupian
+  dollPrototype: AppearanceDreamFallLupian
+  skinColoration: Hues
+  defaultSkinTone: '#85817E'
+- type: entity
+  id: OrganDreamFallLupianTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallLupianFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Lupian/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallLupian
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallLupianTorso
+      Head: OrganDreamFallLupianHead
+      ArmLeft: OrganDreamFallLupianArmLeft
+      ArmRight: OrganDreamFallLupianArmRight
+      HandLeft: OrganDreamFallLupianHandLeft
+      HandRight: OrganDreamFallLupianHandRight
+      LegLeft: OrganDreamFallLupianLegLeft
+      LegRight: OrganDreamFallLupianLegRight
+      FootLeft: OrganDreamFallLupianFootLeft
+      FootRight: OrganDreamFallLupianFootRight
+  - type: HumanoidProfile
+    species: DreamFallLupian
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallLupian
+  parent:
+  - AppearanceDreamFallLupian
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Lupian
+- type: species
+  id: DreamFallMetalConstruct
+  name: dreamfall-species-metalconstruct
+  roundStart: true
+  prototype: MobDreamFallMetalConstruct
+  dollPrototype: AppearanceDreamFallMetalConstruct
+  skinColoration: Hues
+  defaultSkinTone: '#BABBB9'
+- type: entity
+  id: OrganDreamFallMetalConstructTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMetalConstructFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MetalConstruct/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallMetalConstruct
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallMetalConstructTorso
+      Head: OrganDreamFallMetalConstructHead
+      ArmLeft: OrganDreamFallMetalConstructArmLeft
+      ArmRight: OrganDreamFallMetalConstructArmRight
+      HandLeft: OrganDreamFallMetalConstructHandLeft
+      HandRight: OrganDreamFallMetalConstructHandRight
+      LegLeft: OrganDreamFallMetalConstructLegLeft
+      LegRight: OrganDreamFallMetalConstructLegRight
+      FootLeft: OrganDreamFallMetalConstructFootLeft
+      FootRight: OrganDreamFallMetalConstructFootRight
+  - type: HumanoidProfile
+    species: DreamFallMetalConstruct
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallMetalConstruct
+  parent:
+  - AppearanceDreamFallMetalConstruct
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Metal Construct
+- type: species
+  id: DreamFallMountainDwarf
+  name: dreamfall-species-mountaindwarf
+  roundStart: true
+  prototype: MobDreamFallMountainDwarf
+  dollPrototype: AppearanceDreamFallMountainDwarf
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallMountainDwarfTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMountainDwarfFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/MountainDwarf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallMountainDwarf
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallMountainDwarfTorso
+      Head: OrganDreamFallMountainDwarfHead
+      ArmLeft: OrganDreamFallMountainDwarfArmLeft
+      ArmRight: OrganDreamFallMountainDwarfArmRight
+      HandLeft: OrganDreamFallMountainDwarfHandLeft
+      HandRight: OrganDreamFallMountainDwarfHandRight
+      LegLeft: OrganDreamFallMountainDwarfLegLeft
+      LegRight: OrganDreamFallMountainDwarfLegRight
+      FootLeft: OrganDreamFallMountainDwarfFootLeft
+      FootRight: OrganDreamFallMountainDwarfFootRight
+  - type: HumanoidProfile
+    species: DreamFallMountainDwarf
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallMountainDwarf
+  parent:
+  - AppearanceDreamFallMountainDwarf
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Mountain Dwarf
+- type: species
+  id: DreamFallMurkling
+  name: dreamfall-species-murkling
+  roundStart: true
+  prototype: MobDreamFallMurkling
+  dollPrototype: AppearanceDreamFallMurkling
+  skinColoration: Hues
+  defaultSkinTone: '#79F299'
+- type: entity
+  id: OrganDreamFallMurklingTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallMurklingFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Murkling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallMurkling
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallMurklingTorso
+      Head: OrganDreamFallMurklingHead
+      ArmLeft: OrganDreamFallMurklingArmLeft
+      ArmRight: OrganDreamFallMurklingArmRight
+      HandLeft: OrganDreamFallMurklingHandLeft
+      HandRight: OrganDreamFallMurklingHandRight
+      LegLeft: OrganDreamFallMurklingLegLeft
+      LegRight: OrganDreamFallMurklingLegRight
+      FootLeft: OrganDreamFallMurklingFootLeft
+      FootRight: OrganDreamFallMurklingFootRight
+  - type: HumanoidProfile
+    species: DreamFallMurkling
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallMurkling
+  parent:
+  - AppearanceDreamFallMurkling
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Murkling
+- type: species
+  id: DreamFallRevenant
+  name: dreamfall-species-revenant
+  roundStart: true
+  prototype: MobDreamFallRevenant
+  dollPrototype: AppearanceDreamFallRevenant
+  skinColoration: Hues
+  defaultSkinTone: '#B5BDC4'
+- type: entity
+  id: OrganDreamFallRevenantTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallRevenantFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Revenant/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallRevenant
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallRevenantTorso
+      Head: OrganDreamFallRevenantHead
+      ArmLeft: OrganDreamFallRevenantArmLeft
+      ArmRight: OrganDreamFallRevenantArmRight
+      HandLeft: OrganDreamFallRevenantHandLeft
+      HandRight: OrganDreamFallRevenantHandRight
+      LegLeft: OrganDreamFallRevenantLegLeft
+      LegRight: OrganDreamFallRevenantLegRight
+      FootLeft: OrganDreamFallRevenantFootLeft
+      FootRight: OrganDreamFallRevenantFootRight
+  - type: HumanoidProfile
+    species: DreamFallRevenant
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallRevenant
+  parent:
+  - AppearanceDreamFallRevenant
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Revenant
+- type: species
+  id: DreamFallSkeleton
+  name: dreamfall-species-skeleton
+  roundStart: false
+  prototype: MobDreamFallSkeleton
+  dollPrototype: AppearanceDreamFallSkeleton
+  skinColoration: Hues
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallSkeletonTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSkeletonFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Skeleton/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallSkeleton
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallSkeletonTorso
+      Head: OrganDreamFallSkeletonHead
+      ArmLeft: OrganDreamFallSkeletonArmLeft
+      ArmRight: OrganDreamFallSkeletonArmRight
+      HandLeft: OrganDreamFallSkeletonHandLeft
+      HandRight: OrganDreamFallSkeletonHandRight
+      LegLeft: OrganDreamFallSkeletonLegLeft
+      LegRight: OrganDreamFallSkeletonLegRight
+      FootLeft: OrganDreamFallSkeletonFootLeft
+      FootRight: OrganDreamFallSkeletonFootRight
+  - type: HumanoidProfile
+    species: DreamFallSkeleton
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallSkeleton
+  parent:
+  - AppearanceDreamFallSkeleton
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Skeleton
+- type: species
+  id: DreamFallSunElf
+  name: dreamfall-species-sunelf
+  roundStart: true
+  prototype: MobDreamFallSunElf
+  dollPrototype: AppearanceDreamFallSunElf
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallSunElfTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallSunElfFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/SunElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallSunElf
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallSunElfTorso
+      Head: OrganDreamFallSunElfHead
+      ArmLeft: OrganDreamFallSunElfArmLeft
+      ArmRight: OrganDreamFallSunElfArmRight
+      HandLeft: OrganDreamFallSunElfHandLeft
+      HandRight: OrganDreamFallSunElfHandRight
+      LegLeft: OrganDreamFallSunElfLegLeft
+      LegRight: OrganDreamFallSunElfLegRight
+      FootLeft: OrganDreamFallSunElfFootLeft
+      FootRight: OrganDreamFallSunElfFootRight
+  - type: HumanoidProfile
+    species: DreamFallSunElf
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallSunElf
+  parent:
+  - AppearanceDreamFallSunElf
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Sun Elf
+- type: species
+  id: DreamFallTabaxi
+  name: dreamfall-species-tabaxi
+  roundStart: true
+  prototype: MobDreamFallTabaxi
+  dollPrototype: AppearanceDreamFallTabaxi
+  skinColoration: Hues
+  defaultSkinTone: '#C99E6C'
+- type: entity
+  id: OrganDreamFallTabaxiTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTabaxiFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tabaxi/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallTabaxi
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallTabaxiTorso
+      Head: OrganDreamFallTabaxiHead
+      ArmLeft: OrganDreamFallTabaxiArmLeft
+      ArmRight: OrganDreamFallTabaxiArmRight
+      HandLeft: OrganDreamFallTabaxiHandLeft
+      HandRight: OrganDreamFallTabaxiHandRight
+      LegLeft: OrganDreamFallTabaxiLegLeft
+      LegRight: OrganDreamFallTabaxiLegRight
+      FootLeft: OrganDreamFallTabaxiFootLeft
+      FootRight: OrganDreamFallTabaxiFootRight
+  - type: HumanoidProfile
+    species: DreamFallTabaxi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallTabaxi
+  parent:
+  - AppearanceDreamFallTabaxi
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Tabaxi
+- type: species
+  id: DreamFallTiefling
+  name: dreamfall-species-tiefling
+  roundStart: true
+  prototype: MobDreamFallTiefling
+  dollPrototype: AppearanceDreamFallTiefling
+  skinColoration: Hues
+  defaultSkinTone: '#BF594D'
+- type: entity
+  id: OrganDreamFallTieflingTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallTieflingFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Tiefling/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallTiefling
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallTieflingTorso
+      Head: OrganDreamFallTieflingHead
+      ArmLeft: OrganDreamFallTieflingArmLeft
+      ArmRight: OrganDreamFallTieflingArmRight
+      HandLeft: OrganDreamFallTieflingHandLeft
+      HandRight: OrganDreamFallTieflingHandRight
+      LegLeft: OrganDreamFallTieflingLegLeft
+      LegRight: OrganDreamFallTieflingLegRight
+      FootLeft: OrganDreamFallTieflingFootLeft
+      FootRight: OrganDreamFallTieflingFootRight
+  - type: HumanoidProfile
+    species: DreamFallTiefling
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallTiefling
+  parent:
+  - AppearanceDreamFallTiefling
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Tiefling
+- type: species
+  id: DreamFallVenardine
+  name: dreamfall-species-venardine
+  roundStart: true
+  prototype: MobDreamFallVenardine
+  dollPrototype: AppearanceDreamFallVenardine
+  skinColoration: Hues
+  defaultSkinTone: '#C68C63'
+- type: entity
+  id: OrganDreamFallVenardineTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVenardineFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Venardine/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallVenardine
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallVenardineTorso
+      Head: OrganDreamFallVenardineHead
+      ArmLeft: OrganDreamFallVenardineArmLeft
+      ArmRight: OrganDreamFallVenardineArmRight
+      HandLeft: OrganDreamFallVenardineHandLeft
+      HandRight: OrganDreamFallVenardineHandRight
+      LegLeft: OrganDreamFallVenardineLegLeft
+      LegRight: OrganDreamFallVenardineLegRight
+      FootLeft: OrganDreamFallVenardineFootLeft
+      FootRight: OrganDreamFallVenardineFootRight
+  - type: HumanoidProfile
+    species: DreamFallVenardine
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallVenardine
+  parent:
+  - AppearanceDreamFallVenardine
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Venardine
+- type: species
+  id: DreamFallVerminvolk
+  name: dreamfall-species-verminvolk
+  roundStart: true
+  prototype: MobDreamFallVerminvolk
+  dollPrototype: AppearanceDreamFallVerminvolk
+  skinColoration: Hues
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallVerminvolkTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallVerminvolkFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Verminvolk/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallVerminvolk
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallVerminvolkTorso
+      Head: OrganDreamFallVerminvolkHead
+      ArmLeft: OrganDreamFallVerminvolkArmLeft
+      ArmRight: OrganDreamFallVerminvolkArmRight
+      HandLeft: OrganDreamFallVerminvolkHandLeft
+      HandRight: OrganDreamFallVerminvolkHandRight
+      LegLeft: OrganDreamFallVerminvolkLegLeft
+      LegRight: OrganDreamFallVerminvolkLegRight
+      FootLeft: OrganDreamFallVerminvolkFootLeft
+      FootRight: OrganDreamFallVerminvolkFootRight
+  - type: HumanoidProfile
+    species: DreamFallVerminvolk
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallVerminvolk
+  parent:
+  - AppearanceDreamFallVerminvolk
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Verminvolk
+- type: species
+  id: DreamFallWildKin
+  name: dreamfall-species-wildkin
+  roundStart: true
+  prototype: MobDreamFallWildKin
+  dollPrototype: AppearanceDreamFallWildKin
+  skinColoration: Hues
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallWildKinTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWildKinFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WildKin/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallWildKin
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallWildKinTorso
+      Head: OrganDreamFallWildKinHead
+      ArmLeft: OrganDreamFallWildKinArmLeft
+      ArmRight: OrganDreamFallWildKinArmRight
+      HandLeft: OrganDreamFallWildKinHandLeft
+      HandRight: OrganDreamFallWildKinHandRight
+      LegLeft: OrganDreamFallWildKinLegLeft
+      LegRight: OrganDreamFallWildKinLegRight
+      FootLeft: OrganDreamFallWildKinFootLeft
+      FootRight: OrganDreamFallWildKinFootRight
+  - type: HumanoidProfile
+    species: DreamFallWildKin
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallWildKin
+  parent:
+  - AppearanceDreamFallWildKin
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Wild Kin
+- type: species
+  id: DreamFallWoodElf
+  name: dreamfall-species-woodelf
+  roundStart: true
+  prototype: MobDreamFallWoodElf
+  dollPrototype: AppearanceDreamFallWoodElf
+  skinColoration: HumanToned
+  defaultSkinTone: '#FFFFFF'
+- type: entity
+  id: OrganDreamFallWoodElfTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallWoodElfFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/WoodElf/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallWoodElf
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallWoodElfTorso
+      Head: OrganDreamFallWoodElfHead
+      ArmLeft: OrganDreamFallWoodElfArmLeft
+      ArmRight: OrganDreamFallWoodElfArmRight
+      HandLeft: OrganDreamFallWoodElfHandLeft
+      HandRight: OrganDreamFallWoodElfHandRight
+      LegLeft: OrganDreamFallWoodElfLegLeft
+      LegRight: OrganDreamFallWoodElfLegRight
+      FootLeft: OrganDreamFallWoodElfFootLeft
+      FootRight: OrganDreamFallWoodElfFootRight
+  - type: HumanoidProfile
+    species: DreamFallWoodElf
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallWoodElf
+  parent:
+  - AppearanceDreamFallWoodElf
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Wood Elf
+- type: species
+  id: DreamFallZardman
+  name: dreamfall-species-zardman
+  roundStart: true
+  prototype: MobDreamFallZardman
+  dollPrototype: AppearanceDreamFallZardman
+  skinColoration: Hues
+  defaultSkinTone: '#789360'
+- type: entity
+  id: OrganDreamFallZardmanTorso
+  parent: OrganHumanTorso
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanHead
+  parent: OrganHumanHead
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanArmLeft
+  parent: OrganHumanArmLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanArmRight
+  parent: OrganHumanArmRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanHandLeft
+  parent: OrganHumanHandLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanHandRight
+  parent: OrganHumanHandRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanLegLeft
+  parent: OrganHumanLegLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanLegRight
+  parent: OrganHumanLegRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanFootLeft
+  parent: OrganHumanFootLeft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: OrganDreamFallZardmanFootRight
+  parent: OrganHumanFootRight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _DreamFall/Mobs/Zardman/parts.rsi
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: AppearanceDreamFallZardman
+  parent: AppearanceHuman
+  components:
+  - type: InitialBody
+    organs:
+      Eyes: OrganHumanEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+      Torso: OrganDreamFallZardmanTorso
+      Head: OrganDreamFallZardmanHead
+      ArmLeft: OrganDreamFallZardmanArmLeft
+      ArmRight: OrganDreamFallZardmanArmRight
+      HandLeft: OrganDreamFallZardmanHandLeft
+      HandRight: OrganDreamFallZardmanHandRight
+      LegLeft: OrganDreamFallZardmanLegLeft
+      LegRight: OrganDreamFallZardmanLegRight
+      FootLeft: OrganDreamFallZardmanFootLeft
+      FootRight: OrganDreamFallZardmanFootRight
+  - type: HumanoidProfile
+    species: DreamFallZardman
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: MobDreamFallZardman
+  parent:
+  - AppearanceDreamFallZardman
+  - BaseSpeciesMobOrganic
+  components:
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatHuman
+      amount: 5
+  name: Zardman

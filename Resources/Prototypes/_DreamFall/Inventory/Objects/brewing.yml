@@ -1,0 +1,473 @@
+- type: entity
+  id: DreamFallGearApfelweinheimCiderBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ApfelweinheimCiderBottle.rsi
+    state: ale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ApfelweinheimCiderBottle.rsi
+    state: ale
+  name: apfelweinheim cider bottle
+- type: entity
+  id: DreamFallGearAurorianHerbalBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AurorianHerbalBeerBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AurorianHerbalBeerBottle.rsi
+    state: beer
+  name: aurorian herbal beer bottle
+- type: entity
+  id: DreamFallGearBlackgoatBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlackgoatBeerBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlackgoatBeerBottle.rsi
+    state: beer
+  name: blackgoat beer bottle
+- type: entity
+  id: DreamFallGearBottledWater
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: bottled water
+- type: entity
+  id: DreamFallGearBottlingKit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Brewing/bottling_kit.rsi
+    state: bottler_box
+  - type: Icon
+    sprite: _DreamFall/Objects/Brewing/bottling_kit.rsi
+    state: bottler_box
+  - type: Item
+    sprite: _DreamFall/Objects/Brewing/bottling_kit_inhands.rsi
+  name: bottling kit
+- type: entity
+  id: DreamFallGearBrewBottleBlue
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_bottle
+  - type: Icon
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_bottle
+  - type: Item
+    sprite: _DreamFall/Objects/Brewing/bottle_blue_inhands.rsi
+  name: brew bottle blue
+- type: entity
+  id: DreamFallGearBrewBottleGreen
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_green_bottle
+  - type: Icon
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_green_bottle
+  - type: Item
+    sprite: _DreamFall/Objects/Brewing/bottle_green_inhands.rsi
+  name: brew bottle green
+- type: entity
+  id: DreamFallGearBrewBottleRed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_red_bottle
+  - type: Icon
+    sprite: _DreamFall/Objects/Brewing/bottles.rsi
+    state: brew_red_bottle
+  - type: Item
+    sprite: _DreamFall/Objects/Brewing/bottle_red_inhands.rsi
+  name: brew bottle red
+- type: entity
+  id: DreamFallGearBrewedSaigaMilkBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BrewedSaigaMilkBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BrewedSaigaMilkBottle.rsi
+    state: plum_wine
+  name: brewed saiga milk bottle
+- type: entity
+  id: DreamFallGearButterhairsBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ButterhairsBeerBottle.rsi
+    state: ale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ButterhairsBeerBottle.rsi
+    state: ale
+  name: butterhairs beer bottle
+- type: entity
+  id: DreamFallGearDivineSnakeWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DivineSnakeWineBottle.rsi
+    state: rice_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DivineSnakeWineBottle.rsi
+    state: rice_wine
+  name: divine snake wine bottle
+- type: entity
+  id: DreamFallGearElvenRedWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ElvenRedWineBottle.rsi
+    state: elven_red
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ElvenRedWineBottle.rsi
+    state: elven_red
+  name: elven red wine bottle
+- type: entity
+  id: DreamFallGearFireleafBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FireleafBeerBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FireleafBeerBottle.rsi
+    state: beer
+  name: fireleaf beer bottle
+- type: entity
+  id: DreamFallGearGrenzelhoftSourWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GrenzelhoftSourWineBottle.rsi
+    state: red_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GrenzelhoftSourWineBottle.rsi
+    state: red_wine
+  name: grenzelhoft sour wine bottle
+- type: entity
+  id: DreamFallGearHagwoodBittersBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HagwoodBittersBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HagwoodBittersBottle.rsi
+    state: beer
+  name: hagwood bitters bottle
+- type: entity
+  id: DreamFallGearHouseBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HouseBeerBottle.rsi
+    state: beer_2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HouseBeerBottle.rsi
+    state: beer_2
+  name: house beer bottle
+- type: entity
+  id: DreamFallGearJagdtrunkSchnappsBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/JagdtrunkSchnappsBottle.rsi
+    state: red_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/JagdtrunkSchnappsBottle.rsi
+    state: red_wine
+  name: jagdtrunk schnapps bottle
+- type: entity
+  id: DreamFallGearJunmaiGinjoBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/JunmaiGinjoBottle.rsi
+    state: white_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/JunmaiGinjoBottle.rsi
+    state: white_wine
+  name: junmai ginjo bottle
+- type: entity
+  id: DreamFallGearLirvasCiderBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LirvasCiderBottle.rsi
+    state: ale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LirvasCiderBottle.rsi
+    state: ale
+  name: lirvas cider bottle
+- type: entity
+  id: DreamFallGearMakkolirBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/MakkolirBottle.rsi
+    state: white_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/MakkolirBottle.rsi
+    state: white_wine
+  name: makkolir bottle
+- type: entity
+  id: DreamFallGearNorwandineAleBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/NorwandineAleBottle.rsi
+    state: ale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/NorwandineAleBottle.rsi
+    state: ale
+  name: norwandine ale bottle
+- type: entity
+  id: DreamFallGearNorwandineVoddenaBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/NorwandineVoddenaBottle.rsi
+    state: beer_2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/NorwandineVoddenaBottle.rsi
+    state: beer_2
+  name: norwandine voddena bottle
+- type: entity
+  id: DreamFallGearOtavanRedWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OtavanRedWineBottle.rsi
+    state: otavan_red
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OtavanRedWineBottle.rsi
+    state: otavan_red
+  name: otavan red wine bottle
+- type: entity
+  id: DreamFallGearOtavanWhiteWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OtavanWhiteWineBottle.rsi
+    state: white_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OtavanWhiteWineBottle.rsi
+    state: white_wine
+  name: otavan white wine bottle
+- type: entity
+  id: DreamFallGearPossumtailSwampweedWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PossumtailSwampweedWineBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PossumtailSwampweedWineBottle.rsi
+    state: plum_wine
+  name: possumtail swampweed wine bottle
+- type: entity
+  id: DreamFallGearRaneshenWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RaneshenWineBottle.rsi
+    state: red_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RaneshenWineBottle.rsi
+    state: red_wine
+  name: raneshen wine bottle
+- type: entity
+  id: DreamFallGearRatkeptBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RatkeptBeerBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RatkeptBeerBottle.rsi
+    state: beer
+  name: ratkept beer bottle
+- type: entity
+  id: DreamFallGearShieldmaidenMeadBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ShieldmaidenMeadBottle.rsi
+    state: red_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ShieldmaidenMeadBottle.rsi
+    state: red_wine
+  name: shieldmaiden mead bottle
+- type: entity
+  id: DreamFallGearStonebeardsReserveBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StonebeardsReserveBottle.rsi
+    state: ale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StonebeardsReserveBottle.rsi
+    state: ale
+  name: stonebeards reserve bottle
+- type: entity
+  id: DreamFallGearStoutensonSazdistalBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StoutensonSazdistalBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StoutensonSazdistalBottle.rsi
+    state: plum_wine
+  name: stoutenson sazdistal bottle
+- type: entity
+  id: DreamFallGearTavernTankard
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Brewing/tankard.rsi
+    state: stein
+  - type: Icon
+    sprite: _DreamFall/Objects/Brewing/tankard.rsi
+    state: stein
+  - type: Item
+    sprite: _DreamFall/Objects/Brewing/tankard_inhands.rsi
+  name: tavern tankard
+- type: entity
+  id: DreamFallGearTravelBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HouseBeerBottle.rsi
+    state: beer_2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HouseBeerBottle.rsi
+    state: beer_2
+  name: travel beer bottle
+- type: entity
+  id: DreamFallGearUmeshuBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UmeshuBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UmeshuBottle.rsi
+    state: plum_wine
+  name: umeshu bottle
+- type: entity
+  id: DreamFallGearValmoraBlueBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ValmoraBlueBottle.rsi
+    state: valmora_blue
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ValmoraBlueBottle.rsi
+    state: valmora_blue
+  name: valmora blue bottle
+- type: entity
+  id: DreamFallGearWhipwineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WhipwineBottle.rsi
+    state: beer_2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WhipwineBottle.rsi
+    state: beer_2
+  name: whipwine bottle
+- type: entity
+  id: DreamFallGearYamaguchiTeaLagerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/YamaguchiTeaLagerBottle.rsi
+    state: beer
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/YamaguchiTeaLagerBottle.rsi
+    state: beer
+  name: yamaguchi tea lager bottle
+- type: entity
+  id: DreamFallGearYaojiuRiceWineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/YaojiuRiceWineBottle.rsi
+    state: rice_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/YaojiuRiceWineBottle.rsi
+    state: rice_wine
+  name: yaojiu rice wine bottle
+- type: entity
+  id: DreamFallGearZagulBeerBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZagulBeerBottle.rsi
+    state: beer_2
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZagulBeerBottle.rsi
+    state: beer_2
+  name: zagul beer bottle
+- type: entity
+  id: DreamFallGearZogiinBalMeadBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ZogiinBalMeadBottle.rsi
+    state: plum_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ZogiinBalMeadBottle.rsi
+    state: plum_wine
+  name: zogiin bal mead bottle

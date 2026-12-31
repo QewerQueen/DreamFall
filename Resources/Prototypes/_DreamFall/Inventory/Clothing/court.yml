@@ -1,0 +1,868 @@
+- type: entity
+  id: DreamFallGearAdvisorGambeson
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/AdvisorGambeson.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/AdvisorGambeson.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/AdvisorGambeson.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: advisor gambeson
+- type: entity
+  id: DreamFallGearAdvisorSpellbook
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: book
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/books.rsi
+    state: book
+  - type: Clothing
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-SUITSTORAGE
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: advisor spellbook
+- type: entity
+  id: DreamFallGearAzurefyre
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/Azurefyre.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/Azurefyre.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+    slots:
+    - BACK
+    - POCKET
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 25.0
+  name: azurefyre
+- type: entity
+  id: DreamFallGearClerkCourtDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/ClerkCourtDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/ClerkCourtDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/ClerkCourtDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clerk court dress
+- type: entity
+  id: DreamFallGearCoffererDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/CoffererDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/CoffererDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/CoffererDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: cofferer dress
+- type: entity
+  id: DreamFallGearConsortCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/ConsortCrown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/ConsortCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/ConsortCrown.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HEAD
+  name: consort crown
+- type: entity
+  id: DreamFallGearConsortNoblecoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat_inhands.rsi
+  name: consort noblecoat
+- type: entity
+  id: DreamFallGearCouncilIvoryDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/CouncilIvoryDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/CouncilIvoryDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/CouncilIvoryDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: council ivory dress
+- type: entity
+  id: DreamFallGearCouncilRoseCoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/CouncilRoseCoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/CouncilRoseCoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/CouncilRoseCoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: council rose coat
+- type: entity
+  id: DreamFallGearDarkSister
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/DarkSister.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/DarkSister.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/DarkSister.rsi
+    slots:
+    - BACK
+    - POCKET
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 22.0
+  name: dark sister
+- type: entity
+  id: DreamFallGearGallantRoseCoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/GallantRoseCoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/GallantRoseCoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/GallantRoseCoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: gallant rose coat
+- type: entity
+  id: DreamFallGearHandBracers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: hand bracers
+- type: entity
+  id: DreamFallGearHandGambeson
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HandGambeson.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HandGambeson.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HandGambeson.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: hand gambeson
+- type: entity
+  id: DreamFallGearHandKey
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: bosskey
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: bosskey
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    slots:
+    - INNERCLOTHING
+  - type: DreamFallKey
+    code: hand
+  name: hand key
+- type: entity
+  id: DreamFallGearHandKeyring
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    slots:
+    - INNERCLOTHING
+  name: hand keyring
+- type: entity
+  id: DreamFallGearHeadMaidApron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HeadMaidApron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HeadMaidApron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HeadMaidApron.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Aprons/apron_inhands.rsi
+  name: head maid apron
+- type: entity
+  id: DreamFallGearHeirHennin
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HeirHennin.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HeirHennin.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HeirHennin.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HEAD
+  name: heir hennin
+- type: entity
+  id: DreamFallGearHeirKey
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: bosskey
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: bosskey
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    slots:
+    - INNERCLOTHING
+  - type: DreamFallKey
+    code: heir
+  name: heir key
+- type: entity
+  id: DreamFallGearHeirKeyring
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: keyring0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    slots:
+    - INNERCLOTHING
+  name: heir keyring
+- type: entity
+  id: DreamFallGearHeirRoseCoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HeirRoseCoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HeirRoseCoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HeirRoseCoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: heir rose coat
+- type: entity
+  id: DreamFallGearHeirRoseDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HeirRoseDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HeirRoseDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HeirRoseDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: heir rose dress
+- type: entity
+  id: DreamFallGearHuntmasterTabard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/HuntmasterTabard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/HuntmasterTabard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/HuntmasterTabard.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: huntmaster tabard
+- type: entity
+  id: DreamFallGearJesterCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/JesterCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/JesterCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/JesterCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HEAD
+  name: jester cap
+- type: entity
+  id: DreamFallGearJesterCoif
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/JesterCoif.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/JesterCoif.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/JesterCoif.rsi
+    slots:
+    - HEAD
+    - NECK
+    equippedState: equipped-NECK
+  name: jester coif
+- type: entity
+  id: DreamFallGearJesterShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/JesterShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/JesterShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/JesterShoes.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-FEET
+  name: jester shoes
+- type: entity
+  id: DreamFallGearLadyShortCloak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LadyShortCloak.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LadyShortCloak.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/LadyShortCloak.rsi
+    slots:
+    - NECK
+    - SUITSTORAGE
+    equippedState: equipped-NECK
+  - type: Item
+    sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak_inhands.rsi
+  name: lady short cloak
+- type: entity
+  id: DreamFallGearLordDoublet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LordDoublet.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LordDoublet.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/LordDoublet.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: lord doublet
+- type: entity
+  id: DreamFallGearLordRoyalGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: lord royal gown
+- type: entity
+  id: DreamFallGearLordScepter
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/LordScepter.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/LordScepter.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/maces/iron_mace_inhands.rsi
+    slots:
+    - POCKET
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 20.0
+  name: lord scepter
+- type: entity
+  id: DreamFallGearMonarchWinterDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/MonarchWinterDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/MonarchWinterDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/MonarchWinterDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: monarch winter dress
+- type: entity
+  id: DreamFallGearNobleHeirloomAmulet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/NobleHeirloomAmulet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/NobleHeirloomAmulet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/NobleHeirloomAmulet.rsi
+    slots:
+    - GLOVES
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: noble heirloom amulet
+- type: entity
+  id: DreamFallGearPuritanTights
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/PuritanTights.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/PuritanTights.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/PuritanTights.rsi
+    slots:
+    - LEGS
+    equippedState: equipped-LEGS
+  - type: Item
+    sprite: _DreamFall/Clothing/Pants/Trousers/tights_inhands.rsi
+  name: puritan tights
+- type: entity
+  id: DreamFallGearRoyalArmingShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterArmingJacket.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterArmingJacket.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterArmingJacket.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: royal arming shirt
+- type: entity
+  id: DreamFallGearRoyalDressGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/RoyalDressGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/RoyalDressGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/RoyalDressGloves.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HAND
+  name: royal dress gloves
+- type: entity
+  id: DreamFallGearRoyalGloves
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/RoyalGloves.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/RoyalGloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/RoyalGloves.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-HAND
+  name: royal gloves
+- type: entity
+  id: DreamFallGearRoyalPaddedShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterPaddedArmingJacket.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterPaddedArmingJacket.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingOuterPaddedArmingJacket.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: royal padded shirt
+- type: entity
+  id: DreamFallGearRoyalShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/RoyalShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/RoyalShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/RoyalShoes.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-FEET
+  name: royal shoes
+- type: entity
+  id: DreamFallGearSeneschalTailcoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/SeneschalTailcoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/SeneschalTailcoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/SeneschalTailcoat.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/leathercoat_inhands.rsi
+  name: seneschal tailcoat
+- type: entity
+  id: DreamFallGearSilkenMailShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon_inhands.rsi
+  name: silken mail shirt
+- type: entity
+  id: DreamFallGearSpymasterGambeson
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/SpymasterGambeson.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/SpymasterGambeson.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/SpymasterGambeson.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: spymaster gambeson
+- type: entity
+  id: DreamFallGearStatelyShoes
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/StatelyShoes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/StatelyShoes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/StatelyShoes.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-FEET
+  name: stately shoes
+- type: entity
+  id: DreamFallGearStewardCourtDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/StewardCourtDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/StewardCourtDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/StewardCourtDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: steward court dress
+- type: entity
+  id: DreamFallGearStewardCourtJacket
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/StewardCourtJacket.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/StewardCourtJacket.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/StewardCourtJacket.rsi
+    slots:
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: steward court jacket
+- type: entity
+  id: DreamFallGearStewardTopHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/StewardTopHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/StewardTopHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/StewardTopHat_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HEAD
+  name: steward top hat
+- type: entity
+  id: DreamFallGearSuitorRoseDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Court/SuitorRoseDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Court/SuitorRoseDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Court/SuitorRoseDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  name: suitor rose dress
+- type: entity
+  id: DreamFallGearVeryRichCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: very rich coin pouch

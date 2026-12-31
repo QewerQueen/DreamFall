@@ -1,0 +1,90 @@
+- type: entity
+  id: DreamFallGearBowstave
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Bowstave.rsi
+    state: bow_stave
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Bowstave.rsi
+    state: bow_stave
+  name: bowstave
+- type: entity
+  id: DreamFallGearCarpentersSaw
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/carpenters_saw.rsi
+    state: handsaw
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/carpenters_saw.rsi
+    state: handsaw
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/carpenters_saw_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/carpenters_saw_inhands.rsi
+  name: carpenters saw
+- type: entity
+  id: DreamFallGearRecurveBowstave
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RecurveBowstave.rsi
+    state: recurve_stave
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RecurveBowstave.rsi
+    state: recurve_stave
+  name: recurve bowstave
+- type: entity
+  id: DreamFallGearUnfinishedIronDildo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedIronDildo.rsi
+    state: unfinished
+    color: '#9EA48E'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedIronDildo.rsi
+    state: unfinished
+  name: unfinished iron dildo
+- type: entity
+  id: DreamFallGearUnfinishedSilverDildo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSilverDildo.rsi
+    state: unfinished
+    color: '#C6D5E1'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSilverDildo.rsi
+    state: unfinished
+  name: unfinished silver dildo
+- type: entity
+  id: DreamFallGearUnfinishedSteelDildo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSteelDildo.rsi
+    state: unfinished
+    color: '#9BADB7'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedSteelDildo.rsi
+    state: unfinished
+  name: unfinished steel dildo
+- type: entity
+  id: DreamFallGearUnfinishedWoodenDildo
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedWoodenDildo.rsi
+    state: unfinished
+    color: '#7D4033'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/UnfinishedWoodenDildo.rsi
+    state: unfinished
+  name: unfinished wooden dildo

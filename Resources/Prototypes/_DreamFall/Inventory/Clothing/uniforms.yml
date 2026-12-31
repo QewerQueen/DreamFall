@@ -1,0 +1,1894 @@
+- type: entity
+  id: DreamFallGearAriaPaddedTop
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/AriaPaddedTop.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/AriaPaddedTop.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/AriaPaddedTop.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: aria padded top
+- type: entity
+  id: DreamFallGearBronzeLamellarAdornment
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/BronzeLamellarAdornment.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/BronzeLamellarAdornment.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/BronzeLamellarAdornment.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: bronze lamellar adornment
+- type: entity
+  id: DreamFallGearClothingUniformApothshirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/apothshirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/apothshirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/apothshirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/apothshirt_inhands.rsi
+  name: clothing uniform apothshirt
+- type: entity
+  id: DreamFallGearClothingUniformArchivist
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/archivist.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/archivist.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/archivist.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/archivist_inhands.rsi
+  name: clothing uniform archivist
+- type: entity
+  id: DreamFallGearClothingUniformArtishirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/artishirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/artishirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/artishirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/artishirt_inhands.rsi
+  name: clothing uniform artishirt
+- type: entity
+  id: DreamFallGearClothingUniformBlackTabard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformBlackTabard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformBlackTabard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformBlackTabard.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform black tabard
+- type: entity
+  id: DreamFallGearClothingUniformBlouse
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/blouse.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/blouse.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/blouse.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/blouse_inhands.rsi
+  name: clothing uniform blouse
+- type: entity
+  id: DreamFallGearClothingUniformBluedress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/bluedress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/bluedress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/bluedress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/bluedress_inhands.rsi
+  name: clothing uniform bluedress
+- type: entity
+  id: DreamFallGearClothingUniformButlershirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/butlershirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/butlershirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/butlershirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/butlershirt_inhands.rsi
+  name: clothing uniform butlershirt
+- type: entity
+  id: DreamFallGearClothingUniformChemise
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemise.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemise.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemise.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise
+- type: entity
+  id: DreamFallGearClothingUniformChemiseCoral
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseCoral.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseCoral.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseCoral.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise coral
+- type: entity
+  id: DreamFallGearClothingUniformChemiseGreen
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseGreen.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseGreen.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseGreen.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise green
+- type: entity
+  id: DreamFallGearClothingUniformChemiseLilac
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseLilac.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseLilac.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseLilac.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise lilac
+- type: entity
+  id: DreamFallGearClothingUniformChemiseSky
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseSky.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseSky.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseSky.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise sky
+- type: entity
+  id: DreamFallGearClothingUniformChemiseWhite
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseWhite.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseWhite.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformChemiseWhite.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform chemise white
+- type: entity
+  id: DreamFallGearClothingUniformCourtesandress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/courtesandress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/courtesandress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/courtesandress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/courtesandress_inhands.rsi
+  name: clothing uniform courtesandress
+- type: entity
+  id: DreamFallGearClothingUniformCrierGarb
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformCrierGarb.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformCrierGarb.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformCrierGarb.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform crier garb
+- type: entity
+  id: DreamFallGearClothingUniformDendorRobe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/dendorrobe.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/dendorrobe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/dendorrobe.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-JUMPSUIT
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/dendorrobe_inhands.rsi
+  name: clothing uniform dendor robe
+- type: entity
+  id: DreamFallGearClothingUniformDesertTop
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformDesertTop.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformDesertTop.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformDesertTop.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform desert top
+- type: entity
+  id: DreamFallGearClothingUniformDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress
+- type: entity
+  id: DreamFallGearClothingUniformDressBlack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlack.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress black
+- type: entity
+  id: DreamFallGearClothingUniformDressBlue
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlue.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlue.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressBlue.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress blue
+- type: entity
+  id: DreamFallGearClothingUniformDressGreen
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressGreen.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressGreen.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressGreen.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress green
+- type: entity
+  id: DreamFallGearClothingUniformDressRed
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressRed.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressRed.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressRed.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress red
+- type: entity
+  id: DreamFallGearClothingUniformDressYellow
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressYellow.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressYellow.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformDressYellow.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform dress yellow
+- type: entity
+  id: DreamFallGearClothingUniformEasternShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEasternShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEasternShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEasternShirt.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform eastern shirt
+- type: entity
+  id: DreamFallGearClothingUniformEtruscanDoublet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEtruscanDoublet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEtruscanDoublet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformEtruscanDoublet.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform etruscan doublet
+- type: entity
+  id: DreamFallGearClothingUniformExplorer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/explorer_clothes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/explorer_clothes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/explorer_clothes.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/explorer_clothes_inhands.rsi
+  name: clothing uniform explorer
+- type: entity
+  id: DreamFallGearClothingUniformFallGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFallGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFallGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFallGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform fall gown
+- type: entity
+  id: DreamFallGearClothingUniformFittedDoublet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformFittedDoublet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformFittedDoublet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformFittedDoublet.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform fitted doublet
+- type: entity
+  id: DreamFallGearClothingUniformForeignShirtWhite
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformForeignShirtWhite.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformForeignShirtWhite.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformForeignShirtWhite.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform foreign shirt white
+- type: entity
+  id: DreamFallGearClothingUniformFormalSilks
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFormalSilks.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFormalSilks.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformFormalSilks.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform formal silks
+- type: entity
+  id: DreamFallGearClothingUniformGildedDressShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformGildedDressShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformGildedDressShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformGildedDressShirt.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform gilded dress shirt
+- type: entity
+  id: DreamFallGearClothingUniformGreendress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/greendress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/greendress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/greendress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/greendress_inhands.rsi
+  name: clothing uniform greendress
+- type: entity
+  id: DreamFallGearClothingUniformGuildGarb
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformGuildGarb.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformGuildGarb.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformGuildGarb.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform guild garb
+- type: entity
+  id: DreamFallGearClothingUniformHaubergeon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/haubergeon_inhands.rsi
+  name: clothing uniform haubergeon
+- type: entity
+  id: DreamFallGearClothingUniformHauberk
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/hauberk.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/hauberk.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/hauberk.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/hauberk_inhands.rsi
+  name: clothing uniform hauberk
+- type: entity
+  id: DreamFallGearClothingUniformHeavyGambeson
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-OUTERCLOTHING
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  - type: Item
+    sprite: _DreamFall/Clothing/OuterClothing/Armor/gambesonp_inhands.rsi
+  name: clothing uniform heavy gambeson
+- type: entity
+  id: DreamFallGearClothingUniformJestershirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/ClothingUniformJestershirt.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/ClothingUniformJestershirt.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/ClothingUniformJestershirt.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/jestershirt_inhands.rsi
+  name: clothing uniform jestershirt
+- type: entity
+  id: DreamFallGearClothingUniformKamishimo
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformKamishimo.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformKamishimo.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformKamishimo.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform kamishimo
+- type: entity
+  id: DreamFallGearClothingUniformLacedStraplessDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLacedStraplessDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLacedStraplessDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLacedStraplessDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform laced strapless dress
+- type: entity
+  id: DreamFallGearClothingUniformLinedGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLinedGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLinedGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformLinedGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform lined gown
+- type: entity
+  id: DreamFallGearClothingUniformLinenShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/linen_shirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/linen_shirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/linen_shirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/linen_shirt_inhands.rsi
+  name: clothing uniform linen shirt
+- type: entity
+  id: DreamFallGearClothingUniformLowcut
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/lowcut.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/lowcut.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/lowcut.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/lowcut_inhands.rsi
+  name: clothing uniform lowcut
+- type: entity
+  id: DreamFallGearClothingUniformMaiddressfancy
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maiddressfancy.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maiddressfancy.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maiddressfancy.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maiddressfancy_inhands.rsi
+  name: clothing uniform maiddressfancy
+- type: entity
+  id: DreamFallGearClothingUniformMaidgown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maidgown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maidgown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maidgown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/maidgown_inhands.rsi
+  name: clothing uniform maidgown
+- type: entity
+  id: DreamFallGearClothingUniformNightgown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nightgown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nightgown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nightgown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nightgown_inhands.rsi
+  name: clothing uniform nightgown
+- type: entity
+  id: DreamFallGearClothingUniformNoblecoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/noblecoat_inhands.rsi
+  name: clothing uniform noblecoat
+- type: entity
+  id: DreamFallGearClothingUniformNobledress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nobledress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nobledress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nobledress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/nobledress_inhands.rsi
+  name: clothing uniform nobledress
+- type: entity
+  id: DreamFallGearClothingUniformOrnateSilkDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformOrnateSilkDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformOrnateSilkDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformOrnateSilkDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform ornate silk dress
+- type: entity
+  id: DreamFallGearClothingUniformPristineDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformPristineDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformPristineDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformPristineDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform pristine dress
+- type: entity
+  id: DreamFallGearClothingUniformQuiltedGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformQuiltedGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformQuiltedGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformQuiltedGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform quilted gown
+- type: entity
+  id: DreamFallGearClothingUniformRags
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ragged_clothes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ragged_clothes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ragged_clothes.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ragged_clothes_inhands.rsi
+  name: clothing uniform rags
+- type: entity
+  id: DreamFallGearClothingUniformRegalSilks
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformRegalSilks.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformRegalSilks.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformRegalSilks.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform regal silks
+- type: entity
+  id: DreamFallGearClothingUniformRoyalGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/ClothingUniformRoyalGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform royal gown
+- type: entity
+  id: DreamFallGearClothingUniformSableCourtDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformSableCourtDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformSableCourtDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformSableCourtDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sable court dress
+- type: entity
+  id: DreamFallGearClothingUniformSailorShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSailorShirt.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSailorShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSailorShirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sailor shirt
+- type: entity
+  id: DreamFallGearClothingUniformSanguineBlouse
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformSanguineBlouse.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformSanguineBlouse.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/ClothingUniformSanguineBlouse.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sanguine blouse
+- type: entity
+  id: DreamFallGearClothingUniformSari
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformSari.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformSari.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformSari.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sari
+- type: entity
+  id: DreamFallGearClothingUniformScarletCourtDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformScarletCourtDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformScarletCourtDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformScarletCourtDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform scarlet court dress
+- type: entity
+  id: DreamFallGearClothingUniformScarletTabard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformScarletTabard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformScarletTabard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformScarletTabard.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform scarlet tabard
+- type: entity
+  id: DreamFallGearClothingUniformSheerDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sheer dress
+- type: entity
+  id: DreamFallGearClothingUniformSheerDressBlack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDressBlack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDressBlack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSheerDressBlack.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sheer dress black
+- type: entity
+  id: DreamFallGearClothingUniformShortShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/short_shirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/short_shirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/short_shirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/short_shirt_inhands.rsi
+  name: clothing uniform short shirt
+- type: entity
+  id: DreamFallGearClothingUniformSilkydress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/silkydress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/silkydress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/silkydress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/silkydress_inhands.rsi
+  name: clothing uniform silkydress
+- type: entity
+  id: DreamFallGearClothingUniformSleevelessSilkShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/shadowshirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/shadowshirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/shadowshirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform sleeveless silk shirt
+- type: entity
+  id: DreamFallGearClothingUniformSlittedDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSlittedDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSlittedDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSlittedDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform slitted dress
+- type: entity
+  id: DreamFallGearClothingUniformSpringGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSpringGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSpringGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSpringGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform spring gown
+- type: entity
+  id: DreamFallGearClothingUniformStewardtunic
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/stewardtunic.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/stewardtunic.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/stewardtunic.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/stewardtunic_inhands.rsi
+  name: clothing uniform stewardtunic
+- type: entity
+  id: DreamFallGearClothingUniformStraplessDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform strapless dress
+- type: entity
+  id: DreamFallGearClothingUniformStraplessDressBlack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlack.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform strapless dress black
+- type: entity
+  id: DreamFallGearClothingUniformStraplessDressBlue
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlue.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlue.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressBlue.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform strapless dress blue
+- type: entity
+  id: DreamFallGearClothingUniformStraplessDressPurple
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressPurple.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressPurple.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformStraplessDressPurple.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform strapless dress purple
+- type: entity
+  id: DreamFallGearClothingUniformSummerGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSummerGown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSummerGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformSummerGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform summer gown
+- type: entity
+  id: DreamFallGearClothingUniformTavernDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformTavernDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformTavernDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformTavernDress.rsi
+    slots:
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform tavern dress
+- type: entity
+  id: DreamFallGearClothingUniformTaverndress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/taverndress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/taverndress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/taverndress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/taverndress_inhands.rsi
+  name: clothing uniform taverndress
+- type: entity
+  id: DreamFallGearClothingUniformTravelTunic
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/travel_tunic.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/travel_tunic.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/travel_tunic.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/travel_tunic_inhands.rsi
+  name: clothing uniform travel tunic
+- type: entity
+  id: DreamFallGearClothingUniformTraveler
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/traveler_clothes.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/traveler_clothes.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/traveler_clothes.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/traveler_clothes_inhands.rsi
+  name: clothing uniform traveler
+- type: entity
+  id: DreamFallGearClothingUniformUndervestments
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformUndervestments.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform undervestments
+- type: entity
+  id: DreamFallGearClothingUniformVelvetdress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/velvetdress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/velvetdress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/velvetdress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/velvetdress_inhands.rsi
+  name: clothing uniform velvetdress
+- type: entity
+  id: DreamFallGearClothingUniformVioletSilkGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformVioletSilkGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformVioletSilkGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ClothingUniformVioletSilkGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform violet silk gown
+- type: entity
+  id: DreamFallGearClothingUniformWeddingDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWeddingDress.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWeddingDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWeddingDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform wedding dress
+- type: entity
+  id: DreamFallGearClothingUniformWhiteTabard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformWhiteTabard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformWhiteTabard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformWhiteTabard.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform white tabard
+- type: entity
+  id: DreamFallGearClothingUniformWinterGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWinterGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWinterGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingUniformWinterGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform winter gown
+- type: entity
+  id: DreamFallGearClothingUniformWintercoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/wintercoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/wintercoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/wintercoat.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  - type: Item
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/wintercoat_inhands.rsi
+  name: clothing uniform wintercoat
+- type: entity
+  id: DreamFallGearClothingUniformYoroiHitatare
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformYoroiHitatare.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformYoroiHitatare.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ClothingUniformYoroiHitatare.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: clothing uniform yoroi hitatare
+- type: entity
+  id: DreamFallGearElvenTravelSuit
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ElvenTravelSuit.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ElvenTravelSuit.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/ElvenTravelSuit.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: elven travel suit
+- type: entity
+  id: DreamFallGearEmbroideredTravelDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmbroideredTravelDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmbroideredTravelDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmbroideredTravelDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: embroidered travel dress
+- type: entity
+  id: DreamFallGearEmeraldLaceDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmeraldLaceDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmeraldLaceDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/EmeraldLaceDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: emerald lace dress
+- type: entity
+  id: DreamFallGearFencingShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/FencingShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/FencingShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/FencingShirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: fencing shirt
+- type: entity
+  id: DreamFallGearGildedLoungeDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GildedLoungeDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GildedLoungeDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GildedLoungeDress.rsi
+    slots:
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-NECK
+  name: gilded lounge dress
+- type: entity
+  id: DreamFallGearGiltSilkDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GiltSilkDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GiltSilkDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/GiltSilkDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING_f
+  name: gilt silk dress
+- type: entity
+  id: DreamFallGearHammerholdDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/HammerholdDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/HammerholdDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/HammerholdDress.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: hammerhold dress
+- type: entity
+  id: DreamFallGearHammerholdMageGarb
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/HammerholdMageGarb.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/HammerholdMageGarb.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/HammerholdMageGarb.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: hammerhold mage garb
+- type: entity
+  id: DreamFallGearHammerholdShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/HammerholdShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/HammerholdShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/HammerholdShirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: hammerhold shirt
+- type: entity
+  id: DreamFallGearIronLamellarAdornment
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/IronLamellarAdornment.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/IronLamellarAdornment.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Jumpsuit/IronLamellarAdornment.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: iron lamellar adornment
+- type: entity
+  id: DreamFallGearLowCutTravelDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/LowCutTravelDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/LowCutTravelDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/LowCutTravelDress.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: low cut travel dress
+- type: entity
+  id: DreamFallGearLowCutTravelShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/LowCutTravelShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/LowCutTravelShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/LowCutTravelShirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: low cut travel shirt
+- type: entity
+  id: DreamFallGearMaidServingDress
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/MaidServingDress.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/MaidServingDress.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/MaidServingDress.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: maid serving dress
+- type: entity
+  id: DreamFallGearPlungingSilkGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/PlungingSilkGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/PlungingSilkGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/PlungingSilkGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: plunging silk gown
+- type: entity
+  id: DreamFallGearSanguineWaistcoat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/SanguineWaistcoat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/SanguineWaistcoat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/SanguineWaistcoat.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: sanguine waistcoat
+- type: entity
+  id: DreamFallGearStraplessEmbroideredGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/StraplessEmbroideredGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/StraplessEmbroideredGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/StraplessEmbroideredGown.rsi
+    slots:
+    - INNERCLOTHING
+    - NECK
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: strapless embroidered gown
+- type: entity
+  id: DreamFallGearSunriseSilkGown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/SunriseSilkGown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/SunriseSilkGown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/SunriseSilkGown.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: sunrise silk gown
+- type: entity
+  id: DreamFallGearThinWinterFrock
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ThinWinterFrock.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ThinWinterFrock.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Dresses/ThinWinterFrock.rsi
+    slots:
+    - INNERCLOTHING
+    - OUTERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: thin winter frock
+- type: entity
+  id: DreamFallGearUnderdwellerShirt
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/UnderdwellerShirt.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/UnderdwellerShirt.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Uniforms/Shirts/UnderdwellerShirt.rsi
+    slots:
+    - INNERCLOTHING
+    equippedState: equipped-INNERCLOTHING
+  name: underdweller shirt

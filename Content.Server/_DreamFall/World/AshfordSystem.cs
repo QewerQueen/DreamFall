@@ -3,6 +3,9 @@ using Content.Server._DreamFall.Levels;
 using Content.Server.Atmos.EntitySystems;
 using Content.Server.GameTicking;
 using Content.Shared.Atmos;
+using Content.Shared.Interaction;
+using Content.Shared.Buckle.Components;
+using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.GameTicking;
 using Content.Shared.Gravity;
 using Content.Shared.Atmos.Components;
@@ -14,9 +17,19 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DreamFall.World;
 
+[RegisterComponent]
+public sealed partial class DreamFallAirComponent : Component { }
+
+[RegisterComponent]
+public sealed partial class DreamFallLandingComponent : Component
+{
+    public EntityCoordinates Exit;
+}
+
 /// <summary>Builds the village on the grid that owns the job and late-join markers.</summary>
 public sealed partial class AshfordSystem : EntitySystem
 {
+    [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedMapSystem _maps = default!;
     [Dependency] private ITileDefinitionManager _tiles = default!;
     [Dependency] private AtmosphereSystem _atmos = default!;
@@ -26,6 +39,7 @@ public sealed partial class AshfordSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
+        SubscribeLocalEvent<DreamFallLandingComponent, InteractHandEvent>(Climb);
         SubscribeLocalEvent<PostGameMapLoad>(OnLoad);
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawn);
     }
@@ -157,7 +171,7 @@ public sealed partial class AshfordSystem : EntitySystem
         for (var x = -15; x <= -13; x++)
         for (var y = -2; y <= 2; y++)
             Place(village, "DreamFallPondWater", x, y);
-        Place(village, "DreamFallRusticWoodenBench", -2, 2);
+        Place(village, "DreamFallRusticWoodenBench", -2, 3);
         Place(village, "DreamFallRusticWoodenBench", 2, -2);
         Place(village, "MobChicken", -3, 6);
         Place(village, "MobGoat", -3, -7);
@@ -204,14 +218,14 @@ public sealed partial class AshfordSystem : EntitySystem
         Place(village, "Torch", 7, -7);
 
         Fill(loft, -13, 3, -5, 11, "DreamFallBoards");
-        Border(loft, -13, 3, -5, 11, "DreamFallWallRoughWood");
+        Border(loft, -13, 3, -5, 11, "DreamFallWallRoughWood", -5, 4);
         Place(loft, "DreamFallInnBed", -10, 5);
         Place(loft, "DreamFallInnBed", -8, 5);
         Place(loft, "DreamFallOpening", -7, 9);
         Place(loft, "DreamFallOpening", -7, 8);
 
         Fill(mine, 1, -12, 15, -2, "DreamFallMine");
-        Border(mine, 1, -12, 15, -2, "DreamFallWallNaturalRock");
+        Border(mine, 1, -12, 15, -2, "DreamFallWallNaturalRock", 2, -2);
         for (var x = 3; x <= 13; x++)
         {
             Place(mine, "DreamFallWallIronOre", x, -11);
@@ -236,9 +250,14 @@ public sealed partial class AshfordSystem : EntitySystem
             throw new InvalidOperationException("Ashford floor links are invalid.");
         Stairs(village, loft, -12, 9);
         Stairs(village, mine, 12, -9);
-        // Enclosed rooms need their own air even on a breathable map.
+        // Direct access to both levels from the main road.
+        Fill(loft, -4, 3, -2, 5, "DreamFallBoards");
+        Fill(loft, -3, 2, -2, 2, "DreamFallBoards");
+        Fill(mine, 2, -1, 3, -1, "DreamFallMine");
+        Stairs(village, loft, -3, 2);
+        Stairs(village, mine, 2, -1);
         foreach (var grid in new[] { village, loft, mine })
-            _atmos.RebuildGridAtmosphere((grid.Owner, EnsureComp<GridAtmosphereComponent>(grid.Owner), grid.Comp));
+            _atmos.SetAtmosphereSimulation((grid.Owner, EnsureComp<GridAtmosphereComponent>(grid.Owner)), false);
         return (loft.Owner, mine.Owner);
     }
 
@@ -251,6 +270,7 @@ public sealed partial class AshfordSystem : EntitySystem
         var moles = new float[Atmospherics.AdjustedNumberOfGases];
         moles[(int)Gas.Oxygen] = 21.824779f;
         moles[(int)Gas.Nitrogen] = 82.10312f;
+        EnsureComp<DreamFallAirComponent>(xform.MapUid!.Value);
         _atmos.SetMapAtmosphere(xform.MapUid!.Value, false, new GasMixture(moles, Atmospherics.T20C));
         var gravity = EnsureComp<GravityComponent>(grid.Owner);
         gravity.Enabled = gravity.Inherent = true;
@@ -286,7 +306,24 @@ public sealed partial class AshfordSystem : EntitySystem
 
     private void Stairs(Entity<MapGridComponent> first, Entity<MapGridComponent> second, int x, int y)
     {
-        if (!_links.TryLink(Place(first, "DreamFallWoodenLadder", x, y), Place(second, "DreamFallWoodenLadder", x, y)))
+        var top = Place(first, "DreamFallWoodenLadder", x, y);
+        var bottom = Place(second, "DreamFallWoodenLadder", x, y);
+        if (!_links.TryLink(top, bottom))
             throw new InvalidOperationException("Ashford stair link failed.");
+        // Exit next to the trigger so clicking a ladder cannot immediately send the player back.
+        var exit = new Vector2i(x == 12 ? x - 1 : x + 1, y);
+        EnsureComp<DreamFallLandingComponent>(top).Exit = _maps.GridTileToLocal(second.Owner, second.Comp, exit);
+        EnsureComp<DreamFallLandingComponent>(bottom).Exit = _maps.GridTileToLocal(first.Owner, first.Comp, exit);
+    }
+
+    private void Climb(EntityUid uid, DreamFallLandingComponent landing, InteractHandEvent args)
+    {
+        if (args.Handled || Transform(args.User).Anchored || !landing.Exit.IsValid(EntityManager) ||
+            TryComp<BuckleComponent>(args.User, out var buckle) && buckle.Buckled ||
+            TryComp<PullableComponent>(args.User, out var pulled) && pulled.BeingPulled ||
+            TryComp<PullerComponent>(args.User, out var puller) && puller.Pulling != null)
+            return;
+        args.Handled = true;
+        _transform.SetCoordinates(args.User, landing.Exit);
     }
 }

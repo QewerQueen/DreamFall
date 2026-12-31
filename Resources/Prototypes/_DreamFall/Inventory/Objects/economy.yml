@@ -1,0 +1,313 @@
+- type: entity
+  id: DreamFallGearCoinAncient
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+  name: coin ancient
+- type: entity
+  id: DreamFallGearCoinAncientRandomPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+  name: coin ancient random pile
+- type: entity
+  id: DreamFallGearCoinAncientRichPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CoinAncient.rsi
+    state: a1
+  name: coin ancient rich pile
+- type: entity
+  id: DreamFallGearCoinCopper
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_copper_inhands.rsi
+  name: coin copper
+- type: entity
+  id: DreamFallGearCoinCopper10
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_copper_inhands.rsi
+  name: coin copper10
+- type: entity
+  id: DreamFallGearCoinCopper20
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_copper_inhands.rsi
+  name: coin copper20
+- type: entity
+  id: DreamFallGearCoinCopperPoorPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_copper_inhands.rsi
+  name: coin copper poor pile
+- type: entity
+  id: DreamFallGearCoinCopperRandomPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_copper_inhands.rsi
+  name: coin copper random pile
+- type: entity
+  id: DreamFallGearCoinGold
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_gold_inhands.rsi
+  name: coin gold
+- type: entity
+  id: DreamFallGearCoinGold20
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_gold_inhands.rsi
+  name: coin gold20
+- type: entity
+  id: DreamFallGearCoinGold5
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_gold_inhands.rsi
+  name: coin gold5
+- type: entity
+  id: DreamFallGearCoinGoldRandomPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_gold_inhands.rsi
+  name: coin gold random pile
+- type: entity
+  id: DreamFallGearCoinSilver
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_silver_inhands.rsi
+  name: coin silver
+- type: entity
+  id: DreamFallGearCoinSilver10
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_silver_inhands.rsi
+  name: coin silver10
+- type: entity
+  id: DreamFallGearCoinSilver16
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_silver_inhands.rsi
+  name: coin silver16
+- type: entity
+  id: DreamFallGearCoinSilver4
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_silver_inhands.rsi
+  name: coin silver4
+- type: entity
+  id: DreamFallGearCoinSilverRandomPile
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Icon
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    sprite: _DreamFall/Objects/Economy/coins_silver_inhands.rsi
+  name: coin silver random pile
+- type: entity
+  id: DreamFallGearEarlyRiserCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ModestCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ModestCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: early riser coin pouch
+- type: entity
+  id: DreamFallGearMerchantCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: merchant coin pouch
+- type: entity
+  id: DreamFallGearModestCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ModestCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ModestCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: modest coin pouch
+- type: entity
+  id: DreamFallGearPoorCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PoorCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PoorCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: poor coin pouch
+- type: entity
+  id: DreamFallGearRichCoinPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RichCoinPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: rich coin pouch

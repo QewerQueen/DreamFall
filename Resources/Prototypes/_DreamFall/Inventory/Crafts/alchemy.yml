@@ -1,0 +1,2517 @@
+- type: entity
+  id: DreamFallGearAbsolvingSilverPoultice
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
+    state: quicksilverlux
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
+    state: quicksilverlux
+  name: absolving silver poultice
+- type: entity
+  id: DreamFallGearAbyssalFlame
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AbyssalFlame.rsi
+    state: abyssalflame
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AbyssalFlame.rsi
+    state: abyssalflame
+  name: abyssal flame
+- type: entity
+  id: DreamFallGearAeneicCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#a58e65'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: aeneic catalyst
+- type: entity
+  id: DreamFallGearAetherStabilizer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#7ca4df'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: aether stabilizer
+- type: entity
+  id: DreamFallGearAirEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: air_runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: air_runedust
+  name: air essentia
+- type: entity
+  id: DreamFallGearAlbedoCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#cfd3d3'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: albedo catalyst
+- type: entity
+  id: DreamFallGearAlbedoMateria
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#cfd3d3'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: albedo materia
+- type: entity
+  id: DreamFallGearAlchemicalCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalCanister.rsi
+    state: canister_empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalCanister.rsi
+    state: canister_empty
+  name: alchemical canister
+- type: entity
+  id: DreamFallGearAlchemicalMortar
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalMortar.rsi
+    state: mortar
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalMortar.rsi
+    state: mortar
+  name: alchemical mortar
+- type: entity
+  id: DreamFallGearAlchemicalPestle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalPestle.rsi
+    state: pestle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalPestle.rsi
+    state: pestle
+  name: alchemical pestle
+- type: entity
+  id: DreamFallGearAlchemicalVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: alchemical vial
+- type: entity
+  id: DreamFallGearAlchemyPrimer
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+  name: alchemy primer
+- type: entity
+  id: DreamFallGearAlteredMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#534734'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: altered moss
+- type: entity
+  id: DreamFallGearAntidoteBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: antidote bottle
+- type: entity
+  id: DreamFallGearArgyropoeiaCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#d0d7dc'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: argyropoeia catalyst
+- type: entity
+  id: DreamFallGearAshenAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: ashen
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: ashen
+  name: ashen aril
+- type: entity
+  id: DreamFallGearAzureEssence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#686edb'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: azure essence
+- type: entity
+  id: DreamFallGearBlastpowderSatchel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlastpowderSatchel.rsi
+    state: satchel_bomb
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlastpowderSatchel.rsi
+    state: satchel_bomb
+  name: blastpowder satchel
+- type: entity
+  id: DreamFallGearBlemishedSacredPomegranate
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: blemished
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: blemished
+  name: blemished sacred pomegranate
+- type: entity
+  id: DreamFallGearBlessedSeedPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#bfffc4'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: blessed seed powder
+- type: entity
+  id: DreamFallGearBlessedSilverDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/blessed_silver.rsi
+    state: powder
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/blessed_silver.rsi
+    state: powder
+  name: blessed silver dust
+- type: entity
+  id: DreamFallGearBlessedTimberLog
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/timber_log.rsi
+    state: log
+    color: '#88ffaa'
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/timber_log.rsi
+    state: log
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/timber_log_inhands.rsi
+  name: blessed timber log
+- type: entity
+  id: DreamFallGearBlessedWaterVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: blessed water vial
+- type: entity
+  id: DreamFallGearBoneBalm
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#dfc2ac'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: bone balm
+- type: entity
+  id: DreamFallGearBonedMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#596d7a'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: boned moss
+- type: entity
+  id: DreamFallGearBottleBomb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: bbomb
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: bbomb
+  name: bottle bomb
+- type: entity
+  id: DreamFallGearBoundlessEffervescence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: boundless_effervescence
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: boundless_effervescence
+  name: boundless effervescence
+- type: entity
+  id: DreamFallGearBrewedDrinkBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: brewed drink bottle
+- type: entity
+  id: DreamFallGearBriarEssence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: redpowder
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: redpowder
+  name: briar essence
+- type: entity
+  id: DreamFallGearCallOfTheAbyss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: call_of_the_abyss
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: call_of_the_abyss
+  name: call of the abyss
+- type: entity
+  id: DreamFallGearCarewornRespite
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: careworn_respite
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: careworn_respite
+  name: careworn respite
+- type: entity
+  id: DreamFallGearCaringMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#ff0cff'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: caring moss
+- type: entity
+  id: DreamFallGearCatalystReagentPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    state: pouch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    - NECK
+    - POCKET
+    equippedState: equipped-NECK
+  name: catalyst reagent pouch
+- type: entity
+  id: DreamFallGearCatalyzingReagent
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: catreagent
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: catreagent
+  name: catalyzing reagent
+- type: entity
+  id: DreamFallGearCeruleanAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: cerulean
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: cerulean
+  name: cerulean aril
+- type: entity
+  id: DreamFallGearChrysopoeiaCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#ddbc55'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: chrysopoeia catalyst
+- type: entity
+  id: DreamFallGearClearWaterBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: clear water bottle
+- type: entity
+  id: DreamFallGearCoalDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: coaldust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: coaldust
+  name: coal dust
+- type: entity
+  id: DreamFallGearConstitutionPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: constitution potion vial
+- type: entity
+  id: DreamFallGearCorrosiveMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#683700'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: corrosive moss
+- type: entity
+  id: DreamFallGearCrawlingMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#34401c'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: crawling moss
+- type: entity
+  id: DreamFallGearCreepingMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#74b945'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: creeping moss
+- type: entity
+  id: DreamFallGearCrimsonAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: crimson
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: crimson
+  name: crimson aril
+- type: entity
+  id: DreamFallGearCrystallineGlut
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/CrystallineGlut.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/CrystallineGlut.rsi
+    state: icon
+  name: crystalline glut
+- type: entity
+  id: DreamFallGearDecrepitAlloyIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/ancient_alloy_ingot.rsi
+    state: ingotancient
+    color: '#bb9696'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/ancient_alloy_ingot.rsi
+    state: ingotancient
+  name: decrepit alloy ingot
+- type: entity
+  id: DreamFallGearDreamSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+  name: dream seed
+- type: entity
+  id: DreamFallGearDrownedMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#037981'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: drowned moss
+- type: entity
+  id: DreamFallGearEarthEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: earth_runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: earth_runedust
+  name: earth essentia
+- type: entity
+  id: DreamFallGearEmberwineBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RaneshenWineBottle.rsi
+    state: red_wine
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RaneshenWineBottle.rsi
+    state: red_wine
+  name: emberwine bottle
+- type: entity
+  id: DreamFallGearEndurancePotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: endurance potion vial
+- type: entity
+  id: DreamFallGearEnvyMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#a4c639'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: envy moss
+- type: entity
+  id: DreamFallGearFadedMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  name: faded moss
+- type: entity
+  id: DreamFallGearFairyDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FairyDust.rsi
+    state: fairy_dust
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FairyDust.rsi
+    state: fairy_dust
+  name: fairy dust
+- type: entity
+  id: DreamFallGearFeatherstepTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FeatherstepTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FeatherstepTincture.rsi
+    state: arcink
+  name: featherstep tincture
+- type: entity
+  id: DreamFallGearFeralNature
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: feral_nature
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: feral_nature
+  name: feral nature
+- type: entity
+  id: DreamFallGearFilledHeartbloodCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FilledHeartbloodCanister.rsi
+    state: blood_canister_filled
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FilledHeartbloodCanister.rsi
+    state: blood_canister_filled
+  name: filled heartblood canister
+- type: entity
+  id: DreamFallGearFilledHeartbloodVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FilledHeartbloodVial.rsi
+    state: blood_vial_filled
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FilledHeartbloodVial.rsi
+    state: blood_vial_filled
+  name: filled heartblood vial
+- type: entity
+  id: DreamFallGearFireEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: fire_runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: fire_runedust
+  name: fire essentia
+- type: entity
+  id: DreamFallGearFloridCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#97ad55'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: florid catalyst
+- type: entity
+  id: DreamFallGearFoldedAlchemyCauldron
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyCauldron.rsi
+    state: FoldingCauldronStored
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyCauldron.rsi
+    state: FoldingCauldronStored
+  name: folded alchemy cauldron
+- type: entity
+  id: DreamFallGearFoldedAlchemyStation
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyStation.rsi
+    state: foldingAlchstationStored
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyStation.rsi
+    state: foldingAlchstationStored
+  name: folded alchemy station
+- type: entity
+  id: DreamFallGearFoldedWyrdCauldron
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyCauldron.rsi
+    state: FoldingCauldronStored
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyCauldron.rsi
+    state: FoldingCauldronStored
+  name: folded wyrd cauldron
+- type: entity
+  id: DreamFallGearFoldedWyrdWorkbench
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyStation.rsi
+    state: foldingAlchstationStored
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FoldedAlchemyStation.rsi
+    state: foldingAlchstationStored
+  name: folded wyrd workbench
+- type: entity
+  id: DreamFallGearForestMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#9e7b43'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: forest moss
+- type: entity
+  id: DreamFallGearFortitudePotionBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: fortitude potion bottle
+- type: entity
+  id: DreamFallGearFractalAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: fractal
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: fractal
+  name: fractal aril
+- type: entity
+  id: DreamFallGearFuryMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#610202'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: fury moss
+- type: entity
+  id: DreamFallGearFyrebloomPreparation
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/herbal_blends.rsi
+    state: fyrebloom
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/herbal_blends.rsi
+    state: fyrebloom
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 2.0
+  name: fyrebloom preparation
+- type: entity
+  id: DreamFallGearGeyserSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GeyserSeed.rsi
+    state: seed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GeyserSeed.rsi
+    state: seed
+  name: geyser seed
+- type: entity
+  id: DreamFallGearGildedMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#eca202'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: gilded moss
+- type: entity
+  id: DreamFallGearGlut
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/glut.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/glut.rsi
+    state: icon
+  name: glut
+- type: entity
+  id: DreamFallGearGoldDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: golddust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: golddust
+  name: gold dust
+- type: entity
+  id: DreamFallGearGoldFixative
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#dfb33f'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: gold fixative
+- type: entity
+  id: DreamFallGearGoldSlag
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#beaf50'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: gold slag
+- type: entity
+  id: DreamFallGearGoldenAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: auric
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: auric
+  name: golden aril
+- type: entity
+  id: DreamFallGearGoldenSacredPomegranate
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: golden
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: golden
+  name: golden sacred pomegranate
+- type: entity
+  id: DreamFallGearGravesPremonition
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: graves_premonition
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: graves_premonition
+  name: graves premonition
+- type: entity
+  id: DreamFallGearGriefMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#2c2c2c'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: grief moss
+- type: entity
+  id: DreamFallGearHagGrimoire
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: book7_0
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: book7_0
+  - type: Clothing
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    slots:
+    - BELT
+  name: hag grimoire
+- type: entity
+  id: DreamFallGearHagHeartSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#651e38'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: hag heart seed
+- type: entity
+  id: DreamFallGearHarvestBloomstone
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ManaCrystal.rsi
+    state: manacrystal
+    color: '#228b22'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ManaCrystal.rsi
+    state: manacrystal
+  name: harvest bloomstone
+- type: entity
+  id: DreamFallGearHealthPotionBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: health potion bottle
+- type: entity
+  id: DreamFallGearHealthPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: health potion vial
+- type: entity
+  id: DreamFallGearHeartbloodCanister
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartbloodCanister.rsi
+    state: blood_canister_empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartbloodCanister.rsi
+    state: blood_canister_empty
+  name: heartblood canister
+- type: entity
+  id: DreamFallGearHeartbloodVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartbloodVial.rsi
+    state: blood_vial_empty
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartbloodVial.rsi
+    state: blood_vial_empty
+  name: heartblood vial
+- type: entity
+  id: DreamFallGearHeartrootSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#627840'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: heartroot seed
+- type: entity
+  id: DreamFallGearHeartwoodCore
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HeartwoodCore.rsi
+    state: heartwood_core
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HeartwoodCore.rsi
+    state: heartwood_core
+  name: heartwood core
+- type: entity
+  id: DreamFallGearHellhoundFang
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HellhoundFang.rsi
+    state: hellhound_fang
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HellhoundFang.rsi
+    state: hellhound_fang
+  name: hellhound fang
+- type: entity
+  id: DreamFallGearHolyWaterCeramicVase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HolyWaterCeramicVase.rsi
+    state: clayvasebaked
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HolyWaterCeramicVase.rsi
+    state: clayvasebaked
+  name: holy water ceramic vase
+- type: entity
+  id: DreamFallGearIncandescentAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: incandescent
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: incandescent
+  name: incandescent aril
+- type: entity
+  id: DreamFallGearInfernalAsh
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InfernalAsh.rsi
+    state: infernalash
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InfernalAsh.rsi
+    state: infernalash
+  name: infernal ash
+- type: entity
+  id: DreamFallGearInfernalCore
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InfernalCore.rsi
+    state: infernal_core
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InfernalCore.rsi
+    state: infernal_core
+  name: infernal core
+- type: entity
+  id: DreamFallGearInfernalDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InfernalDust.rsi
+    state: infernaldust
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InfernalDust.rsi
+    state: infernaldust
+  name: infernal dust
+- type: entity
+  id: DreamFallGearInfernalFlameTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InfernalFlameTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InfernalFlameTincture.rsi
+    state: arcink
+  name: infernal flame tincture
+- type: entity
+  id: DreamFallGearIntelligencePotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: intelligence potion vial
+- type: entity
+  id: DreamFallGearInvigoratingGeyserSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/InvigoratingGeyserSeed.rsi
+    state: seed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/InvigoratingGeyserSeed.rsi
+    state: seed
+  name: invigorating geyser seed
+- type: entity
+  id: DreamFallGearIridescentScales
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IridescentScales.rsi
+    state: iridescent_scale
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IridescentScales.rsi
+    state: iridescent_scale
+  name: iridescent scales
+- type: entity
+  id: DreamFallGearIronTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#b4ada7'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: iron tincture
+- type: entity
+  id: DreamFallGearKillersIceBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: killers ice bottle
+- type: entity
+  id: DreamFallGearLadysMercy
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: ladys_mercy
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: ladys_mercy
+  name: ladys mercy
+- type: entity
+  id: DreamFallGearLifestealTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LifestealTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LifestealTincture.rsi
+    state: arcink
+  name: lifesteal tincture
+- type: entity
+  id: DreamFallGearLightningTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LightningTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LightningTincture.rsi
+    state: arcink
+  name: lightning tincture
+- type: entity
+  id: DreamFallGearLuckPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: luck potion vial
+- type: entity
+  id: DreamFallGearLullabyMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#301a3a'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: lullaby moss
+- type: entity
+  id: DreamFallGearLunarQuintessence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: lunar_quintessence
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: lunar_quintessence
+  name: lunar quintessence
+- type: entity
+  id: DreamFallGearLunarSalt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#b7c7eb'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: lunar salt
+- type: entity
+  id: DreamFallGearLustrousMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  name: lustrous moss
+- type: entity
+  id: DreamFallGearLuxMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux
+    color: '#00e2d7'
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux
+  name: lux moss
+- type: entity
+  id: DreamFallGearManaCrystal
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ManaCrystal.rsi
+    state: manacrystal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ManaCrystal.rsi
+    state: manacrystal
+  name: mana crystal
+- type: entity
+  id: DreamFallGearManaPotionBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: mana potion bottle
+- type: entity
+  id: DreamFallGearManaPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: mana potion vial
+- type: entity
+  id: DreamFallGearMarshPreservative
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#6fa347'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: marsh preservative
+- type: entity
+  id: DreamFallGearMercyMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#e0ffd1'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: mercy moss
+- type: entity
+  id: DreamFallGearMineralDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: mineraldust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: mineraldust
+  name: mineral dust
+- type: entity
+  id: DreamFallGearMossLedger
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: book8_0
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: book8_0
+  - type: Clothing
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    slots:
+    - BELT
+  name: moss ledger
+- type: entity
+  id: DreamFallGearMossmotherSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#627840'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: mossmother seed
+- type: entity
+  id: DreamFallGearNigredoCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#54484a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: nigredo catalyst
+- type: entity
+  id: DreamFallGearNigredoMateria
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#4c4547'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: nigredo materia
+- type: entity
+  id: DreamFallGearNocturnalGrace
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: nocturnal_grace
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: nocturnal_grace
+  name: nocturnal grace
+- type: entity
+  id: DreamFallGearOchreAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: ochre
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: ochre
+  name: ochre aril
+- type: entity
+  id: DreamFallGearOddCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: catalyst
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: catalyst
+  name: odd catalyst
+- type: entity
+  id: DreamFallGearOpalescentAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: opalescent
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: opalescent
+  name: opalescent aril
+- type: entity
+  id: DreamFallGearOziumPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/OziumPowder.rsi
+    state: ozium
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/OziumPowder.rsi
+    state: ozium
+  name: ozium powder
+- type: entity
+  id: DreamFallGearPearlescentAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: pearlescent
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: pearlescent
+  name: pearlescent aril
+- type: entity
+  id: DreamFallGearPerceptionPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: perception potion vial
+- type: entity
+  id: DreamFallGearPlantMutationReagent
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#8faf6d'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: plant mutation reagent
+- type: entity
+  id: DreamFallGearPoisonedIronArrow
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  name: poisoned iron arrow
+- type: entity
+  id: DreamFallGearPoisonedStoneArrow
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  name: poisoned stone arrow
+- type: entity
+  id: DreamFallGearPowderedOzium
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: darkredpowder
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: darkredpowder
+  name: powdered ozium
+- type: entity
+  id: DreamFallGearPowerMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#0099ff'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: power moss
+- type: entity
+  id: DreamFallGearPrideMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#ffc400'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: pride moss
+- type: entity
+  id: DreamFallGearPrismaticMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss_blank
+  name: prismatic moss
+- type: entity
+  id: DreamFallGearPureEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: magic_runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: magic_runedust
+  name: pure essentia
+- type: entity
+  id: DreamFallGearPureSalt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: puresalt
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: puresalt
+  name: pure salt
+- type: entity
+  id: DreamFallGearPurifiedAncientAlloyIngot
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/ancient_alloy_ingot.rsi
+    state: ingotancient
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/ancient_alloy_ingot.rsi
+    state: ingotancient
+  name: purified ancient alloy ingot
+- type: entity
+  id: DreamFallGearQuicksilverPoultice
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
+    state: quicksilver
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
+    state: quicksilver
+  name: quicksilver poultice
+- type: entity
+  id: DreamFallGearRageMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#ff0000'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: rage moss
+- type: entity
+  id: DreamFallGearRawEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: runedust
+  name: raw essentia
+- type: entity
+  id: DreamFallGearReanimationElixirBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: reanimation elixir bottle
+- type: entity
+  id: DreamFallGearRevivalBalmVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: revival balm vial
+- type: entity
+  id: DreamFallGearRiddleOfSteel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/RiddleOfSteel.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/RiddleOfSteel.rsi
+    state: icon
+  name: riddle of steel
+- type: entity
+  id: DreamFallGearRootedMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#019715'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: rooted moss
+- type: entity
+  id: DreamFallGearRoseateAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: roseate
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: roseate
+  name: roseate aril
+- type: entity
+  id: DreamFallGearRotCureVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: rot cure vial
+- type: entity
+  id: DreamFallGearRottenSacredPomegranate
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: rotten
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: rotten
+  name: rotten sacred pomegranate
+- type: entity
+  id: DreamFallGearRubedoCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#a64f43'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: rubedo catalyst
+- type: entity
+  id: DreamFallGearRubedoMateria
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#a64f43'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: rubedo materia
+- type: entity
+  id: DreamFallGearSacredPomegranate
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: pom
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: pom
+  name: sacred pomegranate
+- type: entity
+  id: DreamFallGearSanctifiedOilBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: sanctified oil bottle
+- type: entity
+  id: DreamFallGearSatinAril
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: roseate
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/love_pomegranate.rsi
+    state: roseate
+  name: satin aril
+- type: entity
+  id: DreamFallGearScarletEssence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#e34b51'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: scarlet essence
+- type: entity
+  id: DreamFallGearSecretMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#43589e'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: secret moss
+- type: entity
+  id: DreamFallGearSeedDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: seeddust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: seeddust
+  name: seed dust
+- type: entity
+  id: DreamFallGearSerpentCatalysate
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#9774a3'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: serpent catalysate
+- type: entity
+  id: DreamFallGearSilverDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: silverdust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: silverdust
+  name: silver dust
+- type: entity
+  id: DreamFallGearSilverSorbent
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#788296'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: silver sorbent
+- type: entity
+  id: DreamFallGearSkysugar
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: lux_powder
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: lux_powder
+  name: skysugar
+- type: entity
+  id: DreamFallGearSkysugarPanacea
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: starsugar
+    color: '#8baed0'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BathPowders.rsi
+    state: starsugar
+  name: skysugar panacea
+- type: entity
+  id: DreamFallGearSkysugarSlab
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: lux_slab
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/Twilight/produce.rsi
+    state: lux_slab
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 6.0
+  name: skysugar slab
+- type: entity
+  id: DreamFallGearSleepPowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: zizodust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: zizodust
+  name: sleep powder
+- type: entity
+  id: DreamFallGearSleepSporeMushroom
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: zizo_bane
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: zizo_bane
+  name: sleep spore mushroom
+- type: entity
+  id: DreamFallGearSmokeRoach
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmokeRoach.rsi
+    state: roach
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmokeRoach.rsi
+    state: roach
+  name: smoke roach
+- type: entity
+  id: DreamFallGearSolarAmplifier
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#f6e2ae'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: solar amplifier
+- type: entity
+  id: DreamFallGearSolarDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: solardust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: solardust
+  name: solar dust
+- type: entity
+  id: DreamFallGearSolarWax
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#f7d875'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: solar wax
+- type: entity
+  id: DreamFallGearSoothingGeyserSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SoothingGeyserSeed.rsi
+    state: seed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SoothingGeyserSeed.rsi
+    state: seed
+  name: soothing geyser seed
+- type: entity
+  id: DreamFallGearSorrowMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#668447'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: sorrow moss
+- type: entity
+  id: DreamFallGearSpeedPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: speed potion vial
+- type: entity
+  id: DreamFallGearSpicePowder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SpicePowder.rsi
+    state: spice
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SpicePowder.rsi
+    state: spice
+  name: spice powder
+- type: entity
+  id: DreamFallGearSpikedGeyserSeed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SpikedGeyserSeed.rsi
+    state: seed
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SpikedGeyserSeed.rsi
+    state: seed
+  name: spiked geyser seed
+- type: entity
+  id: DreamFallGearSproutingMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#3cd300'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: sprouting moss
+- type: entity
+  id: DreamFallGearSteelboundMight
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: steelbound_might
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: steelbound_might
+  name: steelbound might
+- type: entity
+  id: DreamFallGearStoneArrow
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: ironarrow
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  name: stone arrow
+- type: entity
+  id: DreamFallGearStorageTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StorageTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StorageTincture.rsi
+    state: arcink
+  name: storage tincture
+- type: entity
+  id: DreamFallGearStormyMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#fffb00'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: stormy moss
+- type: entity
+  id: DreamFallGearStrangeVarnish
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: varnish
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: varnish
+  name: strange varnish
+- type: entity
+  id: DreamFallGearStrengthPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: strength potion vial
+- type: entity
+  id: DreamFallGearStrongAntidoteBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: strong antidote bottle
+- type: entity
+  id: DreamFallGearStrongFortitudePotionBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: strong fortitude potion bottle
+- type: entity
+  id: DreamFallGearStrongHealthPotionVial
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AlchemicalVial.rsi
+    state: vial_bottle
+  name: strong health potion vial
+- type: entity
+  id: DreamFallGearStrongPoisonBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: strong poison bottle
+- type: entity
+  id: DreamFallGearStrongStaminaPoisonBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: strong stamina poison bottle
+- type: entity
+  id: DreamFallGearSummoningBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: summoning
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: summoning
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Back/satchel.rsi
+    slots:
+    - BACK
+    - SUITSTORAGE
+    equippedState: equipped-BACKPACK
+  name: summoning bag
+- type: entity
+  id: DreamFallGearSwampDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: swampdust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: swampdust
+  name: swamp dust
+- type: entity
+  id: DreamFallGearSylvanEssence
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SylvanEssence.rsi
+    state: sylvanessence
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SylvanEssence.rsi
+    state: sylvanessence
+  name: sylvan essence
+- type: entity
+  id: DreamFallGearTerranCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#847358'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: terran catalyst
+- type: entity
+  id: DreamFallGearTobaccoDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: tobaccodust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: tobaccodust
+  name: tobacco dust
+- type: entity
+  id: DreamFallGearTransisDust
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: transisdust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: transisdust
+  name: transis dust
+- type: entity
+  id: DreamFallGearTransmutationKit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ArmorPlatesKit.rsi
+    state: armorkit
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ArmorPlatesKit.rsi
+    state: armorkit
+  name: transmutation kit
+- type: entity
+  id: DreamFallGearTrollHorn
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/troll_horn.rsi
+    state: horn
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/troll_horn.rsi
+    state: horn
+  name: troll horn
+- type: entity
+  id: DreamFallGearVibrantMoss
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+    color: '#00ff00'
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: moss
+  name: vibrant moss
+- type: entity
+  id: DreamFallGearWaterEssentia
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: water_runedust
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: water_runedust
+  name: water essentia
+- type: entity
+  id: DreamFallGearWeaveOfTheTragedian
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: weave_of_the_tragedian
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: weave_of_the_tragedian
+  name: weave of the tragedian
+- type: entity
+  id: DreamFallGearWeftOfTheTragedian
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: weft_of_the_tragedian
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: weft_of_the_tragedian
+  name: weft of the tragedian
+- type: entity
+  id: DreamFallGearWestleachTarBrick
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/tar_brick.rsi
+    state: tar_brick4
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/tar_brick.rsi
+    state: tar_brick4
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 1.0
+  name: westleach tar brick
+- type: entity
+  id: DreamFallGearWestleachTarSlice
+  parent: FoodBase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Food/tar_brick.rsi
+    state: tar_slice
+  - type: Icon
+    sprite: _DreamFall/Objects/Food/tar_brick.rsi
+    state: tar_slice
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 1.0
+  name: westleach tar slice
+- type: entity
+  id: DreamFallGearWoundClosingTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WoundClosingTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WoundClosingTincture.rsi
+    state: arcink
+  name: wound closing tincture
+- type: entity
+  id: DreamFallGearWyldNourishment
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: wyld_nourishment
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/powders.rsi
+    state: wyld_nourishment
+  name: wyld nourishment
+- type: entity
+  id: DreamFallGearWyrdAxe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe.rsi
+    state: icon
+    color: '#667357'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 25.0
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
+  name: wyrd axe
+- type: entity
+  id: DreamFallGearWyrdBoonManifestation
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: boon
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: boon
+  name: wyrd boon manifestation
+- type: entity
+  id: DreamFallGearWyrdCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: catalyst_gold
+  - type: Icon
+    sprite: _DreamFall/Hag/sanctuary.rsi
+    state: catalyst_gold
+  name: wyrd catalyst
+- type: entity
+  id: DreamFallGearWyrdMirror
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/Household/HandMirrors/PocketLookingGlass.rsi
+    state: icon
+    color: '#667357'
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/Household/HandMirrors/PocketLookingGlass.rsi
+    state: icon
+  name: wyrd mirror
+- type: entity
+  id: DreamFallGearWyrdPolearm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd.rsi
+    state: icon
+    color: '#667357'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
+    slots:
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
+  name: wyrd polearm
+- type: entity
+  id: DreamFallGearWyrdSword
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword.rsi
+    state: icon
+    color: '#667357'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+    slots:
+    - BELT
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 25.0
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  name: wyrd sword
+- type: entity
+  id: DreamFallGearXanthosisCatalyst
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#c9ab5a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: xanthosis catalyst
+- type: entity
+  id: DreamFallGearXanthosisMateria
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+    color: '#c9ab5a'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronDust.rsi
+    state: irondust
+  name: xanthosis materia
+- type: entity
+  id: DreamFallGearXylixGraceTincture
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/XylixGraceTincture.rsi
+    state: arcink
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/XylixGraceTincture.rsi
+    state: arcink
+  name: xylix grace tincture
+- type: entity
+  id: DreamFallGearZarumBottle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ClearGlassBottle.rsi
+    state: clear_bottle1
+  name: zarum bottle

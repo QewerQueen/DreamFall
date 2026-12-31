@@ -14,16 +14,33 @@ errors = []
 assets = {}
 licenses = collections.Counter()
 for f in root.rglob("*.rsic"):
-    meta = f.read_bytes().partition(b"robusttoolbox_rsic_meta\0")[2]
-    if meta.startswith(b"\0"):
-        meta = zlib.decompress(meta[1:])
-    info = json.JSONDecoder().raw_decode(meta.decode(errors="ignore"))[0]
+    raw = f.read_bytes()
+    offset = 8
+    while offset+12 <= len(raw):
+        size = int.from_bytes(raw[offset:offset+4],'big')
+        kind = raw[offset+4:offset+8]
+        chunk = raw[offset+8:offset+8+size]
+        offset += size+12
+        if not chunk.startswith(b'robusttoolbox_rsic_meta\0'):
+            continue
+        data = chunk.split(b'\0',1)[1]
+        if kind==b'zTXt':
+            data = zlib.decompress(data[1:])
+        if kind==b'iTXt':
+            compressed = data[0]
+            data = data[2:].split(b'\0',2)[2]
+            if compressed:
+                data = zlib.decompress(data)
+        info = json.loads(data)
+        break
+    else:
+        raise ValueError(f'Missing metadata in {f}')
     assets[f.relative_to(root.parent).with_suffix(".rsi").as_posix()] = {s["name"] for s in info["states"]}
     licenses[info.get("license", "unknown")] += 1
 
 definitions = {}
 for f in protos.rglob("*.yml"):
-    for doc in yaml.load_all(f.read_text(encoding="utf-8-sig"), Loader=yaml.BaseLoader):
+    for doc in yaml.load_all(f.read_text(encoding="utf-8-sig"), Loader=yaml.CBaseLoader):
         for ent in doc or []:
             key = (ent["type"], ent.get("id"))
             if key in definitions:
@@ -61,6 +78,8 @@ for (kind, ident), ent in definitions.items():
         for layer in [c]+c.get("layers",[]):
             if "state" in layer and layer["state"] not in assets[sprite]:
                 errors.append(f"{ident} missing {sprite} {layer['state']}")
+        if c.get("equippedState") and c["equippedState"] not in assets[sprite]:
+            errors.append(f"{ident} missing equipped state")
         if c["type"] == "Sprite":
             for comp in ent.get("components",[]):
                 if comp["type"]=="IconSmooth":

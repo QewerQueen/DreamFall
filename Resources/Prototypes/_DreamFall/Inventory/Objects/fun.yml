@@ -1,0 +1,488 @@
+- type: entity
+  id: DreamFallGearCompleteTarotDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FullTarotDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FullTarotDeck.rsi
+    state: deck_full
+  name: complete tarot deck
+- type: entity
+  id: DreamFallGearCursedDoubleLute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/CursedDoubleLute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/CursedDoubleLute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/CursedDoubleLute.rsi
+    slots:
+    - BACK
+    - BELT
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: cursed double lute
+- type: entity
+  id: DreamFallGearDwarvenMusicBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DwarvenMusicBox.rsi
+    state: mbox1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DwarvenMusicBox.rsi
+    state: mbox1
+  name: dwarven music box
+- type: entity
+  id: DreamFallGearEbonyGamingDie
+  parent: d6Dice
+  components: []
+  name: Ebony Gaming Die
+- type: entity
+  id: DreamFallGearEbonyPuzzleBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EbonyPuzzleBox.rsi
+    state: ebon_box
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EbonyPuzzleBox.rsi
+    state: ebon_box
+  name: ebony puzzle box
+- type: entity
+  id: DreamFallGearElvenHarp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ElvenHarp.rsi
+    state: harp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ElvenHarp.rsi
+    state: harp
+  name: elven harp
+- type: entity
+  id: DreamFallGearFarkleDiceBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FarkleDiceBag.rsi
+    state: dicebag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FarkleDiceBag.rsi
+    state: dicebag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    equippedState: equipped-NECK
+  name: farkle dice bag
+- type: entity
+  id: DreamFallGearFoldingGameBoard
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Tabletop/Boards/FoldingGameBoard.rsi
+    state: folded
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Tabletop/Boards/FoldingGameBoard.rsi
+    state: folded
+  name: folding game board
+- type: entity
+  id: DreamFallGearFullTarotDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FullTarotDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FullTarotDeck.rsi
+    state: deck_full
+  name: full tarot deck
+- type: entity
+  id: DreamFallGearGamingDiceBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GamingDiceBag.rsi
+    state: dicebag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GamingDiceBag.rsi
+    state: dicebag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    equippedState: equipped-NECK
+  name: gaming dice bag
+- type: entity
+  id: DreamFallGearHandcarvedHarp
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/HandcarvedHarp.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/HandcarvedHarp.rsi
+    state: icon
+  name: handcarved harp
+- type: entity
+  id: DreamFallGearHazardDiceBag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HazardDiceBag.rsi
+    state: dicebag
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HazardDiceBag.rsi
+    state: dicebag
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/DrawstringPouch.rsi
+    slots:
+    - BELT
+    equippedState: equipped-NECK
+  name: hazard dice bag
+- type: entity
+  id: DreamFallGearHurdyGurdy
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HurdyGurdy.rsi
+    state: hurdygurdy
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HurdyGurdy.rsi
+    state: hurdygurdy
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/HurdyGurdy.rsi
+    slots:
+    - BACK
+    - BELT
+  name: hurdy gurdy
+- type: entity
+  id: DreamFallGearJadeGuitar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/JadeGuitar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/JadeGuitar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/JadeGuitar.rsi
+    slots:
+    - BACK
+    - BELT
+  name: jade guitar
+- type: entity
+  id: DreamFallGearLeatherBall
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Toys/LeatherBall.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Toys/LeatherBall.rsi
+    state: icon
+  name: leather ball
+- type: entity
+  id: DreamFallGearLute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/Lute.rsi
+    state: lute
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/Lute.rsi
+    state: lute
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/Lute.rsi
+    slots:
+    - BACK
+    - BELT
+  name: lute
+- type: entity
+  id: DreamFallGearMajorArcanaDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TarotDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TarotDeck.rsi
+    state: deck_full
+  name: major arcana deck
+- type: entity
+  id: DreamFallGearPanFlute
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PanFlute.rsi
+    state: flute
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PanFlute.rsi
+    state: flute
+  name: pan flute
+- type: entity
+  id: DreamFallGearPlayingCardDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+  name: playing card deck
+- type: entity
+  id: DreamFallGearPlayingCardFan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Tabletop/Cards/PlayingCardFan.rsi
+    state: back
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Tabletop/Cards/PlayingCardFan.rsi
+    state: back
+  name: playing card fan
+- type: entity
+  id: DreamFallGearPlayingDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+  name: playing deck
+- type: entity
+  id: DreamFallGearPsaltery
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Psaltery.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Psaltery.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/Psaltery.rsi
+    slots:
+    - BACK
+    - BELT
+  name: psaltery
+- type: entity
+  id: DreamFallGearRedStainedGuitar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/RedStainedGuitar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/RedStainedGuitar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/RedStainedGuitar.rsi
+    slots:
+    - BACK
+    - BELT
+  name: red stained guitar
+- type: entity
+  id: DreamFallGearRoyalPuzzleBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/RoyalPuzzleBox.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/RoyalPuzzleBox.rsi
+    state: icon
+  name: royal puzzle box
+- type: entity
+  id: DreamFallGearRusticAccordion
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticAccordion.rsi
+    state: accordion
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticAccordion.rsi
+    state: accordion
+  name: rustic accordion
+- type: entity
+  id: DreamFallGearRusticDrum
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticDrum.rsi
+    state: drum
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticDrum.rsi
+    state: drum
+  name: rustic drum
+- type: entity
+  id: DreamFallGearRusticGuitar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticGuitar.rsi
+    state: guitar
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticGuitar.rsi
+    state: guitar
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/RusticGuitar.rsi
+    slots:
+    - BACK
+    - BELT
+  name: rustic guitar
+- type: entity
+  id: DreamFallGearRusticViola
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RusticViola.rsi
+    state: viola
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RusticViola.rsi
+    state: viola
+  name: rustic viola
+- type: entity
+  id: DreamFallGearShamisen
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/Shamisen.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/Shamisen.rsi
+    state: icon
+  name: shamisen
+- type: entity
+  id: DreamFallGearSilverRoseGuitar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilverRoseGuitar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilverRoseGuitar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilverRoseGuitar.rsi
+    slots:
+    - BACK
+    - BELT
+  name: silver rose guitar
+- type: entity
+  id: DreamFallGearSilveredGuitar
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilveredGuitar.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilveredGuitar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/SilveredGuitar.rsi
+    slots:
+    - BACK
+    - BELT
+  name: silvered guitar
+- type: entity
+  id: DreamFallGearTabletopNardsDie
+  parent: d6Dice
+  components: []
+  name: Tabletop Nards Die
+- type: entity
+  id: DreamFallGearTarotCardFan
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Tabletop/Cards/TarotCardFan.rsi
+    state: back
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Tabletop/Cards/TarotCardFan.rsi
+    state: back
+  name: tarot card fan
+- type: entity
+  id: DreamFallGearTarotDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/TarotDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/TarotDeck.rsi
+    state: deck_full
+  name: tarot deck
+- type: entity
+  id: DreamFallGearTriplePlayingDeck
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PlayingCardDeck.rsi
+    state: deck_full
+  name: triple playing deck
+- type: entity
+  id: DreamFallGearVocalTalisman
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/VocalTalisman.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Fun/Music/Instruments/VocalTalisman.rsi
+    state: icon
+  name: vocal talisman
+- type: entity
+  id: DreamFallGearWoodenPuzzleBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WoodenPuzzleBox.rsi
+    state: wood_box
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WoodenPuzzleBox.rsi
+    state: wood_box
+  name: wooden puzzle box

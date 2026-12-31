@@ -1,0 +1,293 @@
+- type: entity
+  id: DreamFallGearBoarHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: boarhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: boarhead
+  name: boar head
+- type: entity
+  id: DreamFallGearCaveTrollHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: cavetrollhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: cavetrollhead
+  name: cave troll head
+- type: entity
+  id: DreamFallGearDirebearHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: direbearhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: direbearhead
+  name: direbear head
+- type: entity
+  id: DreamFallGearGiantRatHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: roushead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: roushead
+  name: giant rat head
+- type: entity
+  id: DreamFallGearGoatHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: goathead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: goathead
+  name: goat head
+- type: entity
+  id: DreamFallGearHoneySpiderHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: spiderhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: spiderhead
+  name: honey spider head
+- type: entity
+  id: DreamFallGearLamplighterBeacon
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Lamplighter/planted_staff.rsi
+    state: wardlamp1
+  - type: Icon
+    sprite: _DreamFall/Objects/Lamplighter/planted_staff.rsi
+    state: wardlamp1
+  name: lamplighter beacon
+- type: entity
+  id: DreamFallGearLamplighterWick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Lamplighter/planted_staff.rsi
+    state: ironlamp1
+  - type: Icon
+    sprite: _DreamFall/Objects/Lamplighter/planted_staff.rsi
+    state: ironlamp1
+  name: lamplighter wick
+- type: entity
+  id: DreamFallGearLampstaff
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Lamplighter/lampstaff.rsi
+    state: ironlamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Lamplighter/lampstaff.rsi
+    state: ironlamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: lampstaff
+- type: entity
+  id: DreamFallGearLampwardenStaff
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Lamplighter/lampstaff.rsi
+    state: wardlamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Lamplighter/lampstaff.rsi
+    state: wardlamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 18.0
+  name: lampwarden staff
+- type: entity
+  id: DreamFallGearMinotaurHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: minotaurhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: minotaurhead
+  name: minotaur head
+- type: entity
+  id: DreamFallGearMireCrawlerHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: mirespiderhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: mirespiderhead
+  name: mire crawler head
+- type: entity
+  id: DreamFallGearMireLurkerHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: mirelurkerhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: mirelurkerhead
+  name: mire lurker head
+- type: entity
+  id: DreamFallGearMoleHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: molehead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: molehead
+  name: mole head
+- type: entity
+  id: DreamFallGearStructureRepairKit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/StructureRepairKit.rsi
+    state: strucrepairkit
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/StructureRepairKit.rsi
+    state: strucrepairkit
+  name: structure repair kit
+- type: entity
+  id: DreamFallGearTrollHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: trollhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: trollhead
+  name: troll head
+- type: entity
+  id: DreamFallGearUndeadCabbitHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadcabbit
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadcabbit
+  name: undead cabbit head
+- type: entity
+  id: DreamFallGearUndeadGiantRatHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadroushead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadroushead
+  name: undead giant rat head
+- type: entity
+  id: DreamFallGearUndeadSaigaHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadsaigahead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadsaigahead
+  name: undead saiga head
+- type: entity
+  id: DreamFallGearUndeadTrollHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadtrollhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadtrollhead
+  name: undead troll head
+- type: entity
+  id: DreamFallGearUndeadVolfHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadwolfhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: deadwolfhead
+  name: undead volf head
+- type: entity
+  id: DreamFallGearVenardHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: foxhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: foxhead
+  name: venard head
+- type: entity
+  id: DreamFallGearVolfHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: volfhead
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: volfhead
+  name: volf head
+- type: entity
+  id: DreamFallGearWildGoatHead
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: goathead_tough
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BountyHeads.rsi
+    state: goathead_tough
+  name: wild goat head
+- type: entity
+  id: DreamFallGearWrittenSkillbook
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BookOfKnowledge.rsi
+    state: book5_0
+  name: written skillbook

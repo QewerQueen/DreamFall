@@ -1,0 +1,6493 @@
+- type: entity
+  id: DreamFallGearAbbotBurgonetFromAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromAventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromAventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromAventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: abbot burgonet from aventail hounskull
+- type: entity
+  id: DreamFallGearAbbotBurgonetFromRoundfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotBurgonetFromRoundfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: abbot burgonet from roundface bascinet
+- type: entity
+  id: DreamFallGearAbbotHoodedBurgonetFromAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromAventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromAventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromAventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: abbot hooded burgonet from aventail hounskull
+- type: entity
+  id: DreamFallGearAbbotHoodedBurgonetFromRoundfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AbbotHoodedBurgonetFromRoundfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: abbot hooded burgonet from roundface bascinet
+- type: entity
+  id: DreamFallGearAgedSkullcap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AgedSkullcap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AgedSkullcap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AgedSkullcap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: aged skullcap
+- type: entity
+  id: DreamFallGearAllfatherBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: allfather barbute
+- type: entity
+  id: DreamFallGearAllfatherBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBascinet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: allfather bascinet
+- type: entity
+  id: DreamFallGearAllfatherHeavyBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: allfather heavy barbute
+- type: entity
+  id: DreamFallGearAllfatherSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: allfather sallet
+- type: entity
+  id: DreamFallGearAllfatherScarredHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherScarredHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherScarredHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AllfatherScarredHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: allfather scarred helm
+- type: entity
+  id: DreamFallGearAllfatherThornCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/AllfatherThornCrown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/AllfatherThornCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/AllfatherThornCrown.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: allfather thorn crown
+- type: entity
+  id: DreamFallGearAntleredWardenHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/AntleredWardenHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/AntleredWardenHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/AntleredWardenHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: antlered warden helm
+- type: entity
+  id: DreamFallGearApostleBurgonetFromAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: apostle burgonet from aventail hounskull
+- type: entity
+  id: DreamFallGearApostleBurgonetFromRoundfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleBurgonetFromRoundfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: apostle burgonet from roundface bascinet
+- type: entity
+  id: DreamFallGearApostleWingedBurgonet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedBurgonet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedBurgonet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedBurgonet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: apostle winged burgonet
+- type: entity
+  id: DreamFallGearApostleWingedSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ApostleWingedSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: apostle winged sallet
+- type: entity
+  id: DreamFallGearAtgerviOwlHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/AtgerviOwlHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/AtgerviOwlHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/AtgerviOwlHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: atgervi owl helm
+- type: entity
+  id: DreamFallGearAutumnElvenBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/AutumnElvenBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/AutumnElvenBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/AutumnElvenBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: autumn elven barbute
+- type: entity
+  id: DreamFallGearAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/AventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/AventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/AventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: aventail hounskull
+- type: entity
+  id: DreamFallGearAzureRoseCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/AzureRoseCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/AzureRoseCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/AzureRoseCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: azure rose crown
+- type: entity
+  id: DreamFallGearBanneretHelmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretHelmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretHelmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretHelmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: banneret helmet
+- type: entity
+  id: DreamFallGearBanneretSnoutedSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretSnoutedSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretSnoutedSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/BanneretSnoutedSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: banneret snouted sallet
+- type: entity
+  id: DreamFallGearBarberCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap_inhands.rsi
+  name: barber cap
+- type: entity
+  id: DreamFallGearBeastSkullMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/BeastSkullMask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/BeastSkullMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/BeastSkullMask.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: beast skull mask
+- type: entity
+  id: DreamFallGearBishopHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/BishopHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/BishopHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/BishopHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: bishop hood
+- type: entity
+  id: DreamFallGearBishopMitre
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/BishopMitre.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/BishopMitre.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/BishopMitreWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: bishop mitre
+- type: entity
+  id: DreamFallGearBriarCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/BriarCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/BriarCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/BriarCrown.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: briar crown
+- type: entity
+  id: DreamFallGearCalendulaCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/CalendulaCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/CalendulaCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/CalendulaCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: calendula crown
+- type: entity
+  id: DreamFallGearCataphractHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/CataphractHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/CataphractHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/CataphractHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: cataphract helm
+- type: entity
+  id: DreamFallGearCeremonialWingedArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/CeremonialWingedArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/CeremonialWingedArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/CeremonialWingedArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: ceremonial winged armet
+- type: entity
+  id: DreamFallGearCityWatchHelmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/CityWatchHelmet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/CityWatchHelmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/CityWatchHelmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: city watch helmet
+- type: entity
+  id: DreamFallGearClothingHeadAfreetCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadAfreetCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadAfreetCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadAfreetCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head afreet crest
+- type: entity
+  id: DreamFallGearClothingHeadAllfatherArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherArmet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head allfather armet
+- type: entity
+  id: DreamFallGearClothingHeadAllfatherBucketHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherBucketHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherBucketHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherBucketHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head allfather bucket helm
+- type: entity
+  id: DreamFallGearClothingHeadAllfatherHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAllfatherHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head allfather hood
+- type: entity
+  id: DreamFallGearClothingHeadAncientBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientBarbute_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head ancient barbute
+- type: entity
+  id: DreamFallGearClothingHeadAncientSavoyard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientSavoyard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientSavoyard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAncientSavoyard.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head ancient savoyard
+- type: entity
+  id: DreamFallGearClothingHeadAntlerHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/antler_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/antler_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/antler_hood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/antler_hood_inhands.rsi
+  name: clothing head antler hood
+- type: entity
+  id: DreamFallGearClothingHeadArcherCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadArcherCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadArcherCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadArcherCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head archer cap
+- type: entity
+  id: DreamFallGearClothingHeadArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/armet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/armet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/armet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/armet_inhands.rsi
+  name: clothing head armet
+- type: entity
+  id: DreamFallGearClothingHeadArmingCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/arming_cap_inhands.rsi
+  name: clothing head arming cap
+- type: entity
+  id: DreamFallGearClothingHeadArtificerCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head artificer cap
+- type: entity
+  id: DreamFallGearClothingHeadAvantyneBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAvantyneBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAvantyneBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadAvantyneBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head avantyne barbute
+- type: entity
+  id: DreamFallGearClothingHeadBambooHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBambooHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBambooHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBambooHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head bamboo hat
+- type: entity
+  id: DreamFallGearClothingHeadBandana
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/bandana.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/bandana.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/bandana.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/bandana_inhands.rsi
+  name: clothing head bandana
+- type: entity
+  id: DreamFallGearClothingHeadBanditHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/bandit_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/bandit_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/bandit_hood.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/bandit_hood_inhands.rsi
+  name: clothing head bandit hood
+- type: entity
+  id: DreamFallGearClothingHeadBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBascinet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head bascinet
+- type: entity
+  id: DreamFallGearClothingHeadBasicHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/basic_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/basic_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/basic_hood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/basic_hood_inhands.rsi
+  name: clothing head basic hood
+- type: entity
+  id: DreamFallGearClothingHeadBeekeeperHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBeekeeperHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBeekeeperHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBeekeeperHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head beekeeper hood
+- type: entity
+  id: DreamFallGearClothingHeadBlackShroud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/surghood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/surghood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/surghood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head black shroud
+- type: entity
+  id: DreamFallGearClothingHeadBlacksteelBucketHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBlacksteelBucketHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBlacksteelBucketHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBlacksteelBucketHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head blacksteel bucket helm
+- type: entity
+  id: DreamFallGearClothingHeadBlessedBlackHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/black_blessed.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/black_blessed.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/black_blessed.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head blessed black hood
+- type: entity
+  id: DreamFallGearClothingHeadBloodStarCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadBloodStarCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadBloodStarCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadBloodStarCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head blood star crest
+- type: entity
+  id: DreamFallGearClothingHeadBriarCirclet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadBriarCirclet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadBriarCirclet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadBriarCirclet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head briar circlet
+- type: entity
+  id: DreamFallGearClothingHeadBriarMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/briar_mask.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/briar_mask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/briar_mask.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/briar_mask_inhands.rsi
+  name: clothing head briar mask
+- type: entity
+  id: DreamFallGearClothingHeadBrimmedHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBrimmedHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBrimmedHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBrimmedHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head brimmed hat
+- type: entity
+  id: DreamFallGearClothingHeadBroadBrimHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBroadBrimHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBroadBrimHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBroadBrimHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head broad brim hat
+- type: entity
+  id: DreamFallGearClothingHeadBucketHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBucketHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBucketHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadBucketHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: clothing head bucket helm
+- type: entity
+  id: DreamFallGearClothingHeadBuckledHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBuckledHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBuckledHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadBuckledHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head buckled hat
+- type: entity
+  id: DreamFallGearClothingHeadChaperon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/chaperon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/chaperon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/chaperon.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/chaperon_inhands.rsi
+  name: clothing head chaperon
+- type: entity
+  id: DreamFallGearClothingHeadConfessorHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadConfessorHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadConfessorHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadConfessorHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head confessor hood
+- type: entity
+  id: DreamFallGearClothingHeadCookHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/cook_hat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/cook_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/cook_hat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/cook_hat_inhands.rsi
+  name: clothing head cook hat
+- type: entity
+  id: DreamFallGearClothingHeadCrestPlume
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadCrestPlume.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadCrestPlume.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadCrestPlumeWorn.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head crest plume
+- type: entity
+  id: DreamFallGearClothingHeadCrownHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadCrownHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadCrownHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadCrownHat.rsi
+    slots:
+    - BELT
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head crown hat
+- type: entity
+  id: DreamFallGearClothingHeadDeathMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathMask.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head death mask
+- type: entity
+  id: DreamFallGearClothingHeadDeathShroud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathShroud.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathShroud.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDeathShroud.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head death shroud
+- type: entity
+  id: DreamFallGearClothingHeadDesertHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDesertHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDesertHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDesertHood.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head desert hood
+- type: entity
+  id: DreamFallGearClothingHeadDragonBadge
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonBadge.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonBadge.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonBadge.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head dragon badge
+- type: entity
+  id: DreamFallGearClothingHeadDragonCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadDragonCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head dragon crest
+- type: entity
+  id: DreamFallGearClothingHeadDrapedShawl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDrapedShawl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDrapedShawl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDrapedShawl.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head draped shawl
+- type: entity
+  id: DreamFallGearClothingHeadDuelistHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDuelistHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDuelistHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadDuelistHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head duelist hat
+- type: entity
+  id: DreamFallGearClothingHeadDurag
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDurag.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDurag.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadDurag.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head durag
+- type: entity
+  id: DreamFallGearClothingHeadDyedChaperon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadDyedChaperon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadDyedChaperon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadDyedChaperon.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head dyed chaperon
+- type: entity
+  id: DreamFallGearClothingHeadElvenBurka
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadElvenBurka.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadElvenBurka.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadElvenBurka_worn.rsi
+    slots:
+    - BELT
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head elven burka
+- type: entity
+  id: DreamFallGearClothingHeadEtruscanFeather
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanFeather.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanFeather.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanFeather.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head etruscan feather
+- type: entity
+  id: DreamFallGearClothingHeadEtruscanPlumedHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanPlumedHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanPlumedHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadEtruscanPlumedHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head etruscan plumed hat
+- type: entity
+  id: DreamFallGearClothingHeadExecutionerHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadExecutionerHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadExecutionerHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadExecutionerHood.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head executioner hood
+- type: entity
+  id: DreamFallGearClothingHeadFabricBand
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFabricBand.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFabricBand.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFabricBand.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head fabric band
+- type: entity
+  id: DreamFallGearClothingHeadFancyHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadFancyHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadFancyHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadFancyHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head fancy hat
+- type: entity
+  id: DreamFallGearClothingHeadFeatherHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadFeatherHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadFeatherHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadFeatherHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head feather hood
+- type: entity
+  id: DreamFallGearClothingHeadFeatherPlume
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherPlume.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherPlume.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherPlumeWorn.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head feather plume
+- type: entity
+  id: DreamFallGearClothingHeadFeatherSpray
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherSpray.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherSpray.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadFeatherSprayWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head feather spray
+- type: entity
+  id: DreamFallGearClothingHeadFishCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadFishCrest.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadFishCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadFishCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head fish crest
+- type: entity
+  id: DreamFallGearClothingHeadFisherhat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/fisherhat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/fisherhat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/fisherhat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/fisherhat_inhands.rsi
+  name: clothing head fisherhat
+- type: entity
+  id: DreamFallGearClothingHeadFlamboyantHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFlamboyantHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFlamboyantHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFlamboyantHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head flamboyant hat
+- type: entity
+  id: DreamFallGearClothingHeadFoldedHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFoldedHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFoldedHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFoldedHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head folded hat
+- type: entity
+  id: DreamFallGearClothingHeadForgefiendHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/asteriahood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/asteriahood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/asteriahood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head forgefiend hood
+- type: entity
+  id: DreamFallGearClothingHeadFrayedBambooHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFrayedBambooHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFrayedBambooHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFrayedBambooHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head frayed bamboo hat
+- type: entity
+  id: DreamFallGearClothingHeadFurCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFurCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFurCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadFurCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head fur cap
+- type: entity
+  id: DreamFallGearClothingHeadFurCloakHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/fur_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/fur_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/fur_hood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head fur cloak hood
+- type: entity
+  id: DreamFallGearClothingHeadGazelleSkull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGazelleSkull.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGazelleSkull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGazelleSkull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head gazelle skull
+- type: entity
+  id: DreamFallGearClothingHeadGoldenBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: clothing head golden barbute
+- type: entity
+  id: DreamFallGearClothingHeadGoldenBrooch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGoldenBrooch.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGoldenBrooch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGoldenBrooch.rsi
+    slots:
+    - HEAD
+    - MASK
+    - NECK
+    equippedState: equipped-HELMET
+  name: clothing head golden brooch
+- type: entity
+  id: DreamFallGearClothingHeadGoldenCirclet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenCirclet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenCirclet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGoldenCirclet.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head golden circlet
+- type: entity
+  id: DreamFallGearClothingHeadGravetenderHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGravetenderHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGravetenderHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadGravetenderHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head gravetender hat
+- type: entity
+  id: DreamFallGearClothingHeadGreatHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGreatHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGreatHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGreatHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head great hat
+- type: entity
+  id: DreamFallGearClothingHeadGreatPlume
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadGreatPlume.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadGreatPlume.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadGreatPlumeWorn.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head great plume
+- type: entity
+  id: DreamFallGearClothingHeadGrenzelBeret
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelBeret.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelBeret.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelBeret.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head grenzel beret
+- type: entity
+  id: DreamFallGearClothingHeadGrenzelPlume
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelPlume.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelPlume.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadGrenzelPlume.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head grenzel plume
+- type: entity
+  id: DreamFallGearClothingHeadGuardStuddedHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/guard_studded_hood_inhands.rsi
+  name: clothing head guard studded hood
+- type: entity
+  id: DreamFallGearClothingHeadHammerholdCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdCapWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head hammerhold cap
+- type: entity
+  id: DreamFallGearClothingHeadHammerholdKokoshnik
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdKokoshnik.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdKokoshnik.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHammerholdKokoshnikWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head hammerhold kokoshnik
+- type: entity
+  id: DreamFallGearClothingHeadHeavyHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/heavyhood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/heavyhood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/heavyhood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head heavy hood
+- type: entity
+  id: DreamFallGearClothingHeadHelmChaperon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHelmChaperon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHelmChaperon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHelmChaperonWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head helm chaperon
+- type: entity
+  id: DreamFallGearClothingHeadHijab
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head hijab
+- type: entity
+  id: DreamFallGearClothingHeadHornCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHornCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHornCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadHornCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head horn crest
+- type: entity
+  id: DreamFallGearClothingHeadHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/hounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/hounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/hounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/hounskull_inhands.rsi
+  name: clothing head hounskull
+- type: entity
+  id: DreamFallGearClothingHeadHussarFur
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHussarFur.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHussarFur.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadHussarFur.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head hussar fur
+- type: entity
+  id: DreamFallGearClothingHeadIronKettleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronKettleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronKettleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronKettleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head iron kettle helm
+- type: entity
+  id: DreamFallGearClothingHeadIronSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head iron sallet
+- type: entity
+  id: DreamFallGearClothingHeadIronSkullcap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSkullcap.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSkullcap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronSkullcap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head iron skullcap
+- type: entity
+  id: DreamFallGearClothingHeadIronWingedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronWingedHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronWingedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadIronWingedHelm_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head iron winged helm
+- type: entity
+  id: DreamFallGearClothingHeadKeffiyeh
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/shalal.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/shalal.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/shalal.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head keffiyeh
+- type: entity
+  id: DreamFallGearClothingHeadKettleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/kettle_helm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/kettle_helm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/kettle_helm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/kettle_helm_inhands.rsi
+  name: clothing head kettle helm
+- type: entity
+  id: DreamFallGearClothingHeadKnight
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/knight.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/knight.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/knight.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/knight_inhands.rsi
+  name: clothing head knight
+- type: entity
+  id: DreamFallGearClothingHeadKnitcap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/knitcap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/knitcap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/knitcap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/knitcap_inhands.rsi
+  name: clothing head knitcap
+- type: entity
+  id: DreamFallGearClothingHeadLeatherHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/leather_helm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/leather_helm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/leather_helm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/leather_helm_inhands.rsi
+  name: clothing head leather helm
+- type: entity
+  id: DreamFallGearClothingHeadLionCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadLionCrest.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadLionCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadLionCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head lion crest
+- type: entity
+  id: DreamFallGearClothingHeadLongVeil
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLongVeil.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLongVeil.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLongVeil.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head long veil
+- type: entity
+  id: DreamFallGearClothingHeadLoudmouthVeil
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLoudmouthVeil.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLoudmouthVeil.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadLoudmouthVeil.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head loudmouth veil
+- type: entity
+  id: DreamFallGearClothingHeadLoveHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/opera.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/opera.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/opera_worn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head love hood
+- type: entity
+  id: DreamFallGearClothingHeadLoveMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadLoveMask.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadLoveMask.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadLoveMask_worn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head love mask
+- type: entity
+  id: DreamFallGearClothingHeadMageHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/mage_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/mage_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/mage_hood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/mage_hood_inhands.rsi
+  name: clothing head mage hood
+- type: entity
+  id: DreamFallGearClothingHeadMaidBand
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/maid_band.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/maid_band.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/maid_band.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/maid_band_inhands.rsi
+  name: clothing head maid band
+- type: entity
+  id: DreamFallGearClothingHeadMaroonCourtCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMaroonCourtCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMaroonCourtCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMaroonCourtCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head maroon court cap
+- type: entity
+  id: DreamFallGearClothingHeadMinersHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMinersHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMinersHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMinersHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head miners helm
+- type: entity
+  id: DreamFallGearClothingHeadMinstrelHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head minstrel hat
+- type: entity
+  id: DreamFallGearClothingHeadMonkhood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/monkhood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/monkhood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/monkhood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/monkhood_inhands.rsi
+  name: clothing head monkhood
+- type: entity
+  id: DreamFallGearClothingHeadMoonHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMoonHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMoonHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadMoonHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head moon hood
+- type: entity
+  id: DreamFallGearClothingHeadNasalHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/nasal_helm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/nasal_helm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/nasal_helm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/nasal_helm_inhands.rsi
+  name: clothing head nasal helm
+- type: entity
+  id: DreamFallGearClothingHeadNightTearCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadNightTearCrown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadNightTearCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadNightTearCrown.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head night tear crown
+- type: entity
+  id: DreamFallGearClothingHeadNobleChaperon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadNobleChaperon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadNobleChaperon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadNobleChaperon.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head noble chaperon
+- type: entity
+  id: DreamFallGearClothingHeadNobleHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/burgerhood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/burgerhood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/burgerhood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head noble hood
+- type: entity
+  id: DreamFallGearClothingHeadNunCowl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunCowl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunCowl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunCowl.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head nun cowl
+- type: entity
+  id: DreamFallGearClothingHeadNunVeil
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunVeil.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunVeil.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNunVeil.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head nun veil
+- type: entity
+  id: DreamFallGearClothingHeadNurseVeil
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNurseVeil.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNurseVeil.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadNurseVeil.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head nurse veil
+- type: entity
+  id: DreamFallGearClothingHeadOathkeeperOrle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperOrle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperOrle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperOrleWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head oathkeeper orle
+- type: entity
+  id: DreamFallGearClothingHeadOathkeeperShield
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperShield.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperShield.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOathkeeperShieldWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head oathkeeper shield
+- type: entity
+  id: DreamFallGearClothingHeadObsidianCourtHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadObsidianCourtHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadObsidianCourtHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadObsidianCourtHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head obsidian court hat
+- type: entity
+  id: DreamFallGearClothingHeadOctopusCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadOctopusCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadOctopusCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadOctopusCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head octopus cap
+- type: entity
+  id: DreamFallGearClothingHeadOldAntlers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOldAntlers.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOldAntlers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadOldAntlersWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - NECK
+    equippedState: equipped-HELMET
+  name: clothing head old antlers
+- type: entity
+  id: DreamFallGearClothingHeadOldCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadOldCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadOldCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadOldCrown.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head old crown
+- type: entity
+  id: DreamFallGearClothingHeadOldWitch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/witchold.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/witchold.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/witchold.rsi
+    slots:
+    - BELT
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head old witch
+- type: entity
+  id: DreamFallGearClothingHeadOrnateCoronet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateCoronet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateCoronet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateCoronet.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head ornate coronet
+- type: entity
+  id: DreamFallGearClothingHeadOrnateTiara
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateTiara.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateTiara.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadOrnateTiara.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head ornate tiara
+- type: entity
+  id: DreamFallGearClothingHeadPaddedarmingcap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/paddedarmingcap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/paddedarmingcap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/paddedarmingcap.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/paddedarmingcap_inhands.rsi
+  name: clothing head paddedarmingcap
+- type: entity
+  id: DreamFallGearClothingHeadPapakha
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadPapakha.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadPapakha.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadPapakha.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head papakha
+- type: entity
+  id: DreamFallGearClothingHeadQuicksilverHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadQuicksilverHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadQuicksilverHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadQuicksilverHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head quicksilver hood
+- type: entity
+  id: DreamFallGearClothingHeadRainCloakHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/rain_hood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/rain_hood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/rain_hood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head rain cloak hood
+- type: entity
+  id: DreamFallGearClothingHeadRoughFurBand
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRoughFurBand.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRoughFurBand.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRoughFurBand.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head rough fur band
+- type: entity
+  id: DreamFallGearClothingHeadRoyalGoldenArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadRoyalGoldenArmet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadRoyalGoldenArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadRoyalGoldenArmet_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: clothing head royal golden armet
+- type: entity
+  id: DreamFallGearClothingHeadRuffledMaidBand
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRuffledMaidBand.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRuffledMaidBand.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadRuffledMaidBand.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head ruffled maid band
+- type: entity
+  id: DreamFallGearClothingHeadSableCourtHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSableCourtHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSableCourtHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSableCourtHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sable court hat
+- type: entity
+  id: DreamFallGearClothingHeadSackHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSackHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSackHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSackHood.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sack hood
+- type: entity
+  id: DreamFallGearClothingHeadSageHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSageHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSageHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSageHat.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: clothing head sage hat
+- type: entity
+  id: DreamFallGearClothingHeadSaigaSkull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/saiga_skull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/saiga_skull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/saiga_skull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/saiga_skull_inhands.rsi
+  name: clothing head saiga skull
+- type: entity
+  id: DreamFallGearClothingHeadSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/sallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/sallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/sallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/sallet_inhands.rsi
+  name: clothing head sallet
+- type: entity
+  id: DreamFallGearClothingHeadSanguineCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sanguine cap
+- type: entity
+  id: DreamFallGearClothingHeadSanguineHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSanguineHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sanguine hat
+- type: entity
+  id: DreamFallGearClothingHeadSapphireTiara
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSapphireTiara.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSapphireTiara.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSapphireTiara.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head sapphire tiara
+- type: entity
+  id: DreamFallGearClothingHeadScarfedShawl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadScarfedShawl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadScarfedShawl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadScarfedShawl.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head scarfed shawl
+- type: entity
+  id: DreamFallGearClothingHeadScarletCourtHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadScarletCourtHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadScarletCourtHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadScarletCourtHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head scarlet court hat
+- type: entity
+  id: DreamFallGearClothingHeadScarletShroud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/feldhood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/feldhood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/feldhood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head scarlet shroud
+- type: entity
+  id: DreamFallGearClothingHeadSeaHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSeaHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSeaHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSeaHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head sea hood
+- type: entity
+  id: DreamFallGearClothingHeadShadedHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/shadedhat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/shadedhat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/shadedhat.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head shaded hat
+- type: entity
+  id: DreamFallGearClothingHeadShawl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head shawl
+- type: entity
+  id: DreamFallGearClothingHeadSilkScarf
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadSilkScarf.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadSilkScarf.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ClothingHeadSilkScarf.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head silk scarf
+- type: entity
+  id: DreamFallGearClothingHeadSkullCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSkullCrest.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSkullCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSkullCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head skull crest
+- type: entity
+  id: DreamFallGearClothingHeadSkullcap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/skullcap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/skullcap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/skullcap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Helmets/skullcap_inhands.rsi
+  name: clothing head skullcap
+- type: entity
+  id: DreamFallGearClothingHeadSlenderGoldDiadem
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSlenderGoldDiadem.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSlenderGoldDiadem.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/ClothingHeadSlenderGoldDiademWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head slender gold diadem
+- type: entity
+  id: DreamFallGearClothingHeadSmokingCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSmokingCap.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSmokingCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadSmokingCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head smoking cap
+- type: entity
+  id: DreamFallGearClothingHeadStargazerHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/stargazerhood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/stargazerhood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/stargazerhood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head stargazer hood
+- type: entity
+  id: DreamFallGearClothingHeadStrawGasa
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawGasa.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawGasa.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawGasaWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head straw gasa
+- type: entity
+  id: DreamFallGearClothingHeadStrawHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/straw_hat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/straw_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/straw_hat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/straw_hat_inhands.rsi
+  name: clothing head straw hat
+- type: entity
+  id: DreamFallGearClothingHeadStrawRoningasa
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawRoningasa.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawRoningasa.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawRoningasaWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head straw roningasa
+- type: entity
+  id: DreamFallGearClothingHeadStrawTorioigasa
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawTorioigasa.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawTorioigasa.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadStrawTorioigasaWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head straw torioigasa
+- type: entity
+  id: DreamFallGearClothingHeadStripedOrle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadStripedOrle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadStripedOrle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadStripedOrleWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head striped orle
+- type: entity
+  id: DreamFallGearClothingHeadSunCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunCrest.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sun crest
+- type: entity
+  id: DreamFallGearClothingHeadSunEyeCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunEyeCrest.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunEyeCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ClothingHeadSunEyeCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head sun eye crest
+- type: entity
+  id: DreamFallGearClothingHeadSunHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSunHood.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSunHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadSunHood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head sun hood
+- type: entity
+  id: DreamFallGearClothingHeadSwanCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadSwanCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadSwanCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadSwanCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head swan crest
+- type: entity
+  id: DreamFallGearClothingHeadThornRoseCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadThornRoseCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadThornRoseCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadThornRoseCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head thorn rose crown
+- type: entity
+  id: DreamFallGearClothingHeadTiyon
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTiyon.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTiyon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTiyon.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head tiyon
+- type: entity
+  id: DreamFallGearClothingHeadTournamentOrle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTournamentOrle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTournamentOrle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTournamentOrleWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head tournament orle
+- type: entity
+  id: DreamFallGearClothingHeadTowerCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTowerCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTowerCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadTowerCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head tower crest
+- type: entity
+  id: DreamFallGearClothingHeadTrailHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrailHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrailHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrailHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head trail hat
+- type: entity
+  id: DreamFallGearClothingHeadTricorn
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/tricorn.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/tricorn.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/tricorn.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/tricorn_inhands.rsi
+  name: clothing head tricorn
+- type: entity
+  id: DreamFallGearClothingHeadTrimmedDuelistHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head trimmed duelist hat
+- type: entity
+  id: DreamFallGearClothingHeadTurban
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/turban.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/turban.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/turban.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/turban_inhands.rsi
+  name: clothing head turban
+- type: entity
+  id: DreamFallGearClothingHeadVelvetCourtHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadVelvetCourtHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadVelvetCourtHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadVelvetCourtHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head velvet court hat
+- type: entity
+  id: DreamFallGearClothingHeadVolfHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadVolfHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadVolfHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadVolfHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head volf helm
+- type: entity
+  id: DreamFallGearClothingHeadWanderer
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWanderer.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWanderer.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWanderer.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wanderer
+- type: entity
+  id: DreamFallGearClothingHeadWhiteShroud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/whitehood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/whitehood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/whitehood.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head white shroud
+- type: entity
+  id: DreamFallGearClothingHeadWideWizardHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWideWizardHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWideWizardHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWideWizardHatWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wide wizard hat
+- type: entity
+  id: DreamFallGearClothingHeadWindmillCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWindmillCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWindmillCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWindmillCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head windmill crest
+- type: entity
+  id: DreamFallGearClothingHeadWingedCrest
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWingedCrest.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWingedCrest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/Decorations/ClothingHeadWingedCrestWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head winged crest
+- type: entity
+  id: DreamFallGearClothingHeadWitch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    slots:
+    - BELT
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/witch_inhands.rsi
+  name: clothing head witch
+- type: entity
+  id: DreamFallGearClothingHeadWizardHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHat_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat
+- type: entity
+  id: DreamFallGearClothingHeadWizardHatBlack
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBlack.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBlack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBlack_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat black
+- type: entity
+  id: DreamFallGearClothingHeadWizardHatBrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBrown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatBrown_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat brown
+- type: entity
+  id: DreamFallGearClothingHeadWizardHatGreen
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatGreen.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatGreen.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatGreen_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat green
+- type: entity
+  id: DreamFallGearClothingHeadWizardHatRed
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatRed.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatRed.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatRed_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat red
+- type: entity
+  id: DreamFallGearClothingHeadWizardHatYellow
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatYellow.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatYellow.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadWizardHatYellow_worn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head wizard hat yellow
+- type: entity
+  id: DreamFallGearClothingHeadWoodlandShawl
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/shawl.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head woodland shawl
+- type: entity
+  id: DreamFallGearClothingHeadWornBambooHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornBambooHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornBambooHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornBambooHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head worn bamboo hat
+- type: entity
+  id: DreamFallGearClothingHeadWornRiceHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornRiceHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornRiceHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWornRiceHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: clothing head worn rice hat
+- type: entity
+  id: DreamFallGearClothingHeadWovenFlowers
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadWovenFlowers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadWovenFlowers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/ClothingHeadWovenFlowers.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head woven flowers
+- type: entity
+  id: DreamFallGearClothingHeadWovenTengai
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWovenTengai.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWovenTengai.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadWovenTengaiWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: clothing head woven tengai
+- type: entity
+  id: DreamFallGearCommandantHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/CommandantHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/CommandantHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/CommandantHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: commandant helm
+- type: entity
+  id: DreamFallGearCrimsonDuelistHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadTrimmedDuelistHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: crimson duelist hat
+- type: entity
+  id: DreamFallGearCrimsonHijab
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/hijab.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: crimson hijab
+- type: entity
+  id: DreamFallGearCrimsonStuddedHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    state: preview-icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    state: preview-icon
+  - type: Clothing
+    sprite: _DreamFall/RealmColors/ClothingHeadGuardStuddedHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hoods/guard_studded_hood_inhands.rsi
+  name: crimson studded hood
+- type: entity
+  id: DreamFallGearCrimsonWitchHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/witch.rsi
+    slots:
+    - BELT
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Item
+    sprite: _DreamFall/Clothing/Head/Hats/witch_inhands.rsi
+  name: crimson witch hat
+- type: entity
+  id: DreamFallGearDeathGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathGreatHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathGreatHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathGreatHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: death great helm
+- type: entity
+  id: DreamFallGearDeathHoodedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/DeathHoodedHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/DeathHoodedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/DeathHoodedHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: death hooded helm
+- type: entity
+  id: DreamFallGearDeathTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/DeathTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: death temple helm
+- type: entity
+  id: DreamFallGearDecoratedVisoredBurgonet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/DecoratedVisoredBurgonet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/DecoratedVisoredBurgonet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/DecoratedVisoredBurgonet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: decorated visored burgonet
+- type: entity
+  id: DreamFallGearDecrepitSapperCap
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingHeadArtificerCap.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: decrepit sapper cap
+- type: entity
+  id: DreamFallGearDoctorHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/DoctorHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/DoctorHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/DoctorHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+  name: doctor hat
+- type: entity
+  id: DreamFallGearDucalSunCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Crowns/DucalSunCrown.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Crowns/DucalSunCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Crowns/DucalSunCrown.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: ducal sun crown
+- type: entity
+  id: DreamFallGearElvenBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/ElvenBarbute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/ElvenBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/ElvenBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: elven barbute
+- type: entity
+  id: DreamFallGearErrantKnightArmetFromKnightOld
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromKnightOld.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromKnightOld.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromKnightOld.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: errant knight armet from knight old
+- type: entity
+  id: DreamFallGearErrantKnightArmetFromOldIron
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromOldIron.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromOldIron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ErrantKnightArmetFromOldIron.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: errant knight armet from old iron
+- type: entity
+  id: DreamFallGearForgeTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/ForgeTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/ForgeTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/ForgeTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: forge temple helm
+- type: entity
+  id: DreamFallGearGildedKnightHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedKnightHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedKnightHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedKnightHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gilded knight helm
+- type: entity
+  id: DreamFallGearGildedVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GildedVisoredSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gilded visored sallet
+- type: entity
+  id: DreamFallGearGothicBurgonetFromRoundfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromRoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromRoundfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gothic burgonet from roundface bascinet
+- type: entity
+  id: DreamFallGearGothicBurgonetFromSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicBurgonetFromSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gothic burgonet from sallet
+- type: entity
+  id: DreamFallGearGothicSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GothicSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: gothic sallet
+- type: entity
+  id: DreamFallGearGreatBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GreatBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GreatBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GreatBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: great barbute
+- type: entity
+  id: DreamFallGearGrinningSavoyard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/GrinningSavoyard.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/GrinningSavoyard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/GrinningSavoyard.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: grinning savoyard
+- type: entity
+  id: DreamFallGearGronnicOwnelHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicOwnelHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicOwnelHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicOwnelHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: gronnic ownel helm
+- type: entity
+  id: DreamFallGearGronnicRavagerHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicRavagerHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicRavagerHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/GronnicRavagerHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: gronnic ravager helm
+- type: entity
+  id: DreamFallGearGrudgebearerHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: grudgebearer helm
+- type: entity
+  id: DreamFallGearGrudgebearerSmithHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerSmithHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerSmithHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/GrudgebearerSmithHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: grudgebearer smith helm
+- type: entity
+  id: DreamFallGearHeavyBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/HeavyBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: heavy barbute
+- type: entity
+  id: DreamFallGearHoundNosedBascinetFromArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: hound nosed bascinet from armet
+- type: entity
+  id: DreamFallGearHoundNosedBascinetFromHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: hound nosed bascinet from hounskull
+- type: entity
+  id: DreamFallGearHoundNosedBascinetFromVisoredBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromVisoredBarbute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromVisoredBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/HoundNosedBascinetFromVisoredBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: hound nosed bascinet from visored barbute
+- type: entity
+  id: DreamFallGearHussarShishak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/HussarShishak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/HussarShishak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/HussarShishak.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: hussar shishak
+- type: entity
+  id: DreamFallGearInquisitorialHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/InquisitorialHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/InquisitorialHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/InquisitorialHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+  name: inquisitorial hat
+- type: entity
+  id: DreamFallGearIronAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/IronAventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/IronAventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/IronAventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: iron aventail hounskull
+- type: entity
+  id: DreamFallGearIronKnightArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/IronKnightArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/IronKnightArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/IronKnightArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: iron knight armet
+- type: entity
+  id: DreamFallGearIronVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/IronVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/IronVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/IronVisoredSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  name: iron visored sallet
+- type: entity
+  id: DreamFallGearJingasa
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/Jingasa.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/Jingasa.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/Jingasa.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: jingasa
+- type: entity
+  id: DreamFallGearJoustingStechhelmFromAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromAventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromAventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromAventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: jousting stechhelm from aventail hounskull
+- type: entity
+  id: DreamFallGearJoustingStechhelmFromIronAventailHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromIronAventailHounskull.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromIronAventailHounskull.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/JoustingStechhelmFromIronAventailHounskull.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: jousting stechhelm from iron aventail hounskull
+- type: entity
+  id: DreamFallGearJusticeClericGeburaHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeClericGeburaHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeClericGeburaHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeClericGeburaHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: justice cleric gebura helm
+- type: entity
+  id: DreamFallGearJusticeEagleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeEagleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeEagleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticeEagleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: justice eagle helm
+- type: entity
+  id: DreamFallGearJusticePlumedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticePlumedHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticePlumedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/JusticePlumedHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: justice plumed helm
+- type: entity
+  id: DreamFallGearKabuto
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/Kabuto.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/Kabuto.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/Kabuto.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: kabuto
+- type: entity
+  id: DreamFallGearKulahKhud
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/KulahKhud.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/KulahKhud.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/KulahKhudWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: kulah khud
+- type: entity
+  id: DreamFallGearLampwardenHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/LampwardenHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/LampwardenHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/LampwardenHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: lampwarden hat
+- type: entity
+  id: DreamFallGearLampwickerHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/LampwickerHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/LampwickerHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/LampwickerHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: lampwicker hat
+- type: entity
+  id: DreamFallGearLeafShroudHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/LeafShroudHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/LeafShroudHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/LeafShroudHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: leaf shroud hood
+- type: entity
+  id: DreamFallGearLightWoadElvenBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/LightWoadElvenBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/LightWoadElvenBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/LightWoadElvenBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85
+  name: light woad elven barbute
+- type: entity
+  id: DreamFallGearLoveFlowerCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/LoveFlowerCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/LoveFlowerCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/LoveFlowerCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: love flower crown
+- type: entity
+  id: DreamFallGearLoveMonasticHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/LoveMonasticHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/LoveMonasticHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/LoveMonasticHoodWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: love monastic hood
+- type: entity
+  id: DreamFallGearLoveSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: love sallet
+- type: entity
+  id: DreamFallGearLoveTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/LoveTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: love temple helm
+- type: entity
+  id: DreamFallGearManabloomCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/ManabloomCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/ManabloomCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/ManabloomCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: manabloom crown
+- type: entity
+  id: DreamFallGearMatricariaCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Flowers/MatricariaCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Flowers/MatricariaCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Flowers/MatricariaCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: matricaria crown
+- type: entity
+  id: DreamFallGearMoonGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonGreatHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonGreatHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonGreatHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: moon great helm
+- type: entity
+  id: DreamFallGearMoonSnoutedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonSnoutedHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonSnoutedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/MoonSnoutedHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+  name: moon snouted helm
+- type: entity
+  id: DreamFallGearMooseHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/MooseHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/MooseHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/MooseHoodWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: moose hood
+- type: entity
+  id: DreamFallGearMushirTurban
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/MushirTurban.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/MushirTurban.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/MushirTurban.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: mushir turban
+- type: entity
+  id: DreamFallGearNalediChapeau
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/NalediChapeau.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/NalediChapeau.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/NalediChapeau.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: naledi chapeau
+- type: entity
+  id: DreamFallGearNightmareArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/NightmareArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/NightmareArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/NightmareArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: nightmare armet
+- type: entity
+  id: DreamFallGearNorsiiHornedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/NorsiiHornedHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/NorsiiHornedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/NorsiiHornedHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: norsii horned helm
+- type: entity
+  id: DreamFallGearOldRebelHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/OldRebelHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/OldRebelHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/OldRebelHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: old rebel hat
+- type: entity
+  id: DreamFallGearOrdinatorFroggemund
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/OrdinatorFroggemund.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/OrdinatorFroggemund.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/OrdinatorFroggemundWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: ordinator froggemund
+- type: entity
+  id: DreamFallGearOtavanHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/OtavanHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/OtavanHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/OtavanHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: otavan helm
+- type: entity
+  id: DreamFallGearOwlArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/OwlArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/OwlArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/OwlArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: owl armet
+- type: entity
+  id: DreamFallGearPantheonBucketHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonBucketHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonBucketHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonBucketHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: pantheon bucket helm
+- type: entity
+  id: DreamFallGearPantheonTempleSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonTempleSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonTempleSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PantheonTempleSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: pantheon temple sallet
+- type: entity
+  id: DreamFallGearPigfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/PigfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/PigfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/PigfaceBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  name: pigface bascinet
+- type: entity
+  id: DreamFallGearPlagueTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/PlagueTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/PlagueTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/PlagueTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: plague temple helm
+- type: entity
+  id: DreamFallGearRosaCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/RosaCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/RosaCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/RosaCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: rosa crown
+- type: entity
+  id: DreamFallGearRoseVowHelmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/RoseVowHelmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/RoseVowHelmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/RoseVowHelmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: rose vow helmet
+- type: entity
+  id: DreamFallGearRoundfaceBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/RoundfaceBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/RoundfaceBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/RoundfaceBascinetWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  name: roundface bascinet
+- type: entity
+  id: DreamFallGearSalviaCrown
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/SalviaCrown.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/SalviaCrown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/SalviaCrown.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: salvia crown
+- type: entity
+  id: DreamFallGearScourgeMantle
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ScourgeMantle.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ScourgeMantle.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ScourgeMantle.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: scourge mantle
+- type: entity
+  id: DreamFallGearSeaGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SeaGreatHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SeaGreatHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SeaGreatHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sea great helm
+- type: entity
+  id: DreamFallGearSerpentineBascinetFromSeaGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSalletWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: serpentine bascinet from sea great helm
+- type: entity
+  id: DreamFallGearSerpentineBascinetFromVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SerpentineBascinetFromVisoredSalletWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: serpentine bascinet from visored sallet
+- type: entity
+  id: DreamFallGearSolarSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SolarSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SolarSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SolarSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: solar sallet
+- type: entity
+  id: DreamFallGearSolarVisage
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/SolarVisage.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/SolarVisage.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/SolarVisage.rsi
+    slots:
+    - HEAD
+    - POCKET
+  name: solar visage
+- type: entity
+  id: DreamFallGearSoundbreakerHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hats/ClothingHeadMinstrelHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: soundbreaker hat
+- type: entity
+  id: DreamFallGearSpellsingerHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/SpellsingerHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/SpellsingerHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/SpellsingerHatWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: spellsinger hat
+- type: entity
+  id: DreamFallGearSteelBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: steel barbute
+- type: entity
+  id: DreamFallGearSteelSavoyard
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelSavoyard.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelSavoyard.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SteelSavoyard.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: steel savoyard
+- type: entity
+  id: DreamFallGearSteelShishak
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/SteelShishak.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/SteelShishak.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/SteelShishak.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: steel shishak
+- type: entity
+  id: DreamFallGearSugarloafHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SugarloafHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SugarloafHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SugarloafHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sugarloaf helm
+- type: entity
+  id: DreamFallGearSunBascinet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunBascinet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunBascinet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunBascinet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun bascinet
+- type: entity
+  id: DreamFallGearSunClericHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun cleric helm
+- type: entity
+  id: DreamFallGearSunClericLuxHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunClericHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun cleric lux helm
+- type: entity
+  id: DreamFallGearSunCrestedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunCrestedHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunCrestedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunCrestedHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun crested helm
+- type: entity
+  id: DreamFallGearSunHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun helm
+- type: entity
+  id: DreamFallGearSunPlumedHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunPlumedHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunPlumedHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunPlumedHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun plumed helm
+- type: entity
+  id: DreamFallGearSunTempleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/SunTempleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/SunTempleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/SunTempleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: sun temple helm
+- type: entity
+  id: DreamFallGearTellerHat
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/TellerHat.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/TellerHat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/TellerHat.rsi
+    slots:
+    - HEAD
+    - POCKET
+  name: teller hat
+- type: entity
+  id: DreamFallGearThreadedAvantyneBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ThreadedAvantyneBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ThreadedAvantyneBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ThreadedAvantyneBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: threaded avantyne barbute
+- type: entity
+  id: DreamFallGearTrickeryGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/TrickeryGreatHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/TrickeryGreatHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/TrickeryGreatHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: trickery great helm
+- type: entity
+  id: DreamFallGearTyescaBannerHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/TyescaBannerHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/TyescaBannerHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/TyescaBannerHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: tyesca banner hood
+- type: entity
+  id: DreamFallGearValorianBeakHelmFromJusticeEagleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian beak helm from justice eagle helm
+- type: entity
+  id: DreamFallGearValorianBeakHelmFromSugarloafHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianBeakHelmFromSugarloafHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian beak helm from sugarloaf helm
+- type: entity
+  id: DreamFallGearValorianHelmFromKettleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKettleHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKettleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKettleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: valorian helm from kettle helm
+- type: entity
+  id: DreamFallGearValorianHelmFromKnight
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKnight.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKnight.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromKnight.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian helm from knight
+- type: entity
+  id: DreamFallGearValorianHelmFromSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: valorian helm from sallet
+- type: entity
+  id: DreamFallGearValorianHelmFromVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianHelmFromVisoredSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian helm from visored sallet
+- type: entity
+  id: DreamFallGearValorianIronHelmFromIronKettleHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKettleHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKettleHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKettleHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: valorian iron helm from iron kettle helm
+- type: entity
+  id: DreamFallGearValorianIronHelmFromIronKnightArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKnightArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKnightArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronKnightArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian iron helm from iron knight armet
+- type: entity
+  id: DreamFallGearValorianIronHelmFromIronSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronSallet.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: valorian iron helm from iron sallet
+- type: entity
+  id: DreamFallGearValorianIronHelmFromIronVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronVisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronVisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/ValorianIronHelmFromIronVisoredSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: valorian iron helm from iron visored sallet
+- type: entity
+  id: DreamFallGearVisoredAvantyneBarbuteFromArmet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: visored avantyne barbute from armet
+- type: entity
+  id: DreamFallGearVisoredAvantyneBarbuteFromHounskull
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromArmet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: visored avantyne barbute from hounskull
+- type: entity
+  id: DreamFallGearVisoredAvantyneBarbuteFromVisoredBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromVisoredBarbute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromVisoredBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredAvantyneBarbuteFromVisoredBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: visored avantyne barbute from visored barbute
+- type: entity
+  id: DreamFallGearVisoredBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBarbute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: visored barbute
+- type: entity
+  id: DreamFallGearVisoredBurgonet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBurgonet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBurgonet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredBurgonet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: visored burgonet
+- type: entity
+  id: DreamFallGearVisoredSallet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredSallet.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredSallet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/VisoredSallet.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: open-equipped-HELMET
+  name: visored sallet
+- type: entity
+  id: DreamFallGearWardenAntleredHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Office/WardenAntleredHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Office/WardenAntleredHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Office/WardenAntleredHoodWorn.rsi
+    slots:
+    - HEAD
+    - MASK
+    equippedState: equipped-HELMET
+  name: warden antlered hood
+- type: entity
+  id: DreamFallGearWardenBearskullHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/WardenBearskullHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/WardenBearskullHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/WardenBearskullHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: warden bearskull helm
+- type: entity
+  id: DreamFallGearWardenRamskullHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRamskullHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRamskullHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRamskullHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: warden ramskull helm
+- type: entity
+  id: DreamFallGearWardenRouskullHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRouskullHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRouskullHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/WardenRouskullHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: warden rouskull helm
+- type: entity
+  id: DreamFallGearWardenVolfskullHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/WardenVolfskullHelm.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/WardenVolfskullHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/WardenVolfskullHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: warden volfskull helm
+- type: entity
+  id: DreamFallGearWhiteKnightHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/WhiteKnightHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/WhiteKnightHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/WhiteKnightHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: white knight helm
+- type: entity
+  id: DreamFallGearWildsGreatHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Smithing/Forged/WildsGreatHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Smithing/Forged/WildsGreatHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Smithing/Forged/WildsGreatHelm.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: wilds great helm
+- type: entity
+  id: DreamFallGearWingedElvenBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/WingedElvenBarbute.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/WingedElvenBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/WingedElvenBarbute.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  name: winged elven barbute
+- type: entity
+  id: DreamFallGearWoadBlessedBarbuteFromGreatBarbute
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: woad blessed barbute from great barbute
+- type: entity
+  id: DreamFallGearWoadBlessedBarbuteFromWoadElvenHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbute.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbute.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadBlessedBarbuteFromGreatBarbuteWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: woad blessed barbute from woad elven helm
+- type: entity
+  id: DreamFallGearWoadElvenHelm
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadElvenHelm.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadElvenHelm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Helmets/WoadElvenHelmWorn.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: woad elven helm
+- type: entity
+  id: DreamFallGearWyrdTravelHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/WyrdTravelHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/WyrdTravelHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/WyrdTravelHood.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: wyrd travel hood
+- type: entity
+  id: DreamFallGearZunariKabuto
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Regional/ZunariKabuto.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Regional/ZunariKabuto.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Regional/ZunariKabuto.rsi
+    slots:
+    - HEAD
+    - POCKET
+    equippedState: equipped-HELMET
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+  name: zunari kabuto
+- type: entity
+  id: DreamFallGearZybantineDesertHood
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/Head/Hoods/ZybantineDesertHood.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Clothing/Head/Hoods/ZybantineDesertHood.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/Head/Hoods/ZybantineDesertHoodWorn.rsi
+    slots:
+    - HEAD
+    equippedState: equipped-HELMET
+  name: zybantine desert hood

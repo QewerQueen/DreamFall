@@ -1,0 +1,533 @@
+- type: entity
+  id: DreamFallGearAbyssalInkHealing
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: gray
+    color: '#b6e6b6'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: gray
+  name: abyssal ink healing
+- type: entity
+  id: DreamFallGearAbyssalInkInvigorating
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: gray
+    color: '#3a86ff'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: gray
+  name: abyssal ink invigorating
+- type: entity
+  id: DreamFallGearAbyssalInkSpikes
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Temple/InkSpikes.rsi
+    state: icon
+    color: '#580000'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Temple/InkSpikes.rsi
+    state: icon
+  name: abyssal ink spikes
+- type: entity
+  id: DreamFallGearAbyssalInkTrail
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Temple/InkTrail.rsi
+    state: icon
+  name: abyssal ink trail
+- type: entity
+  id: DreamFallGearBearSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: bear
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: bear
+  name: bear spirit block
+- type: entity
+  id: DreamFallGearEverwardingCrankbox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DwarvenMusicBox.rsi
+    state: mbox1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DwarvenMusicBox.rsi
+    state: mbox1
+  name: everwarding crankbox
+- type: entity
+  id: DreamFallGearGolgotha
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CopperFlameLantern.rsi
+    state: clamp
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CopperFlameLantern.rsi
+    state: clamp
+  name: golgotha
+- type: entity
+  id: DreamFallGearHealingGlowInk
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Mobs/Effects/healing_glow.rsi
+    state: heal
+    color: '#006600'
+  - type: Icon
+    sprite: _DreamFall/Mobs/Effects/healing_glow.rsi
+    state: heal
+  name: healing glow ink
+- type: entity
+  id: DreamFallGearHealingSacredPaintbrush
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HealingSacredPaintbrush.rsi
+    state: brush_heal
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HealingSacredPaintbrush.rsi
+    state: brush_heal
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: healing sacred paintbrush
+- type: entity
+  id: DreamFallGearHolyBookAllfather
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: allfather
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: allfather
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: holy book allfather
+- type: entity
+  id: DreamFallGearHolyBookBishop
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: divine
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: divine
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: holy book bishop
+- type: entity
+  id: DreamFallGearHolyBookDivine
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: divine
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: divine
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: holy book divine
+- type: entity
+  id: DreamFallGearHolyBookSalvation
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: salvation
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/holy_books.rsi
+    state: salvation
+  - type: Item
+    sprite: _DreamFall/Objects/Magic/book_inhands.rsi
+  name: holy book salvation
+- type: entity
+  id: DreamFallGearInquisitionBlackMirror
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: mirror
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: mirror
+  name: inquisition black mirror
+- type: entity
+  id: DreamFallGearInquisitionBlastpowderStick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BlastpowderSatchel.rsi
+    state: satchel_bomb
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BlastpowderSatchel.rsi
+    state: satchel_bomb
+  name: inquisition blastpowder stick
+- type: entity
+  id: DreamFallGearInquisitionBottleBomb
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: bbomb
+  - type: Icon
+    sprite: _DreamFall/Objects/Alchemy/gas_canisters.rsi
+    state: bbomb
+  name: inquisition bottle bomb
+- type: entity
+  id: DreamFallGearInquisitionLightSunderboltPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    slots:
+    - BELT
+    - POCKET
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  name: inquisition light sunderbolt pouch
+- type: entity
+  id: DreamFallGearInquisitionListeningDevice
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    state: scomite
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    state: scomite
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/SecretWhisperer.rsi
+    slots:
+    - GLOVES
+  name: inquisition listening device
+- type: entity
+  id: DreamFallGearInquisitionLitany
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+  name: inquisition litany
+- type: entity
+  id: DreamFallGearInquisitionPyrobolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: bolt
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  name: inquisition pyrobolt
+- type: entity
+  id: DreamFallGearInquisitionPyroboltPouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: boltpouch0
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    slots:
+    - BELT
+    - POCKET
+    equippedState: equipped-BELT
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  name: inquisition pyrobolt pouch
+- type: entity
+  id: DreamFallGearInquisitionSeizingGarrote
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/HempRestraintRope.rsi
+    state: rope
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/HempRestraintRope.rsi
+    state: rope
+  name: inquisition seizing garrote
+- type: entity
+  id: DreamFallGearInquisitionSilverArrow
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: silvarrow
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
+    state: silvarrow
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  name: inquisition silver arrow
+- type: entity
+  id: DreamFallGearInquisitionSilverBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: bolt
+    color: '#d7e2ef'
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
+    state: bolt
+  - type: Item
+    sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  name: inquisition silver bolt
+- type: entity
+  id: DreamFallGearInquisitionSilverHeavyBolt
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
+    state: ancientheavybolt
+    color: '#d7e2ef'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
+    state: ancientheavybolt
+  name: inquisition silver heavy bolt
+- type: entity
+  id: DreamFallGearInquisitionSilverSiegestakePouch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientHeavyBoltPouch.rsi
+    state: boltpouch0
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientHeavyBoltPouch.rsi
+    state: boltpouch0
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/AncientHeavyBoltPouch.rsi
+    slots:
+    - BACK
+    - BELT
+    - POCKET
+  name: inquisition silver siegestake pouch
+- type: entity
+  id: DreamFallGearInquisitionSoulBox
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/RunedArtifact.rsi
+    state: runedartifact
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/RunedArtifact.rsi
+    state: runedartifact
+  name: inquisition soul box
+- type: entity
+  id: DreamFallGearInquisitionStrangeMask
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingMaskAllfatherSack.rsi
+    slots:
+    - MASK
+    - POCKET
+    equippedState: equipped-MASK
+  name: inquisition strange mask
+- type: entity
+  id: DreamFallGearInquisitionThornBracelet
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    state: icon
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
+    slots:
+    - GLOVES
+    equippedState: equipped-WRISTS
+  name: inquisition thorn bracelet
+- type: entity
+  id: DreamFallGearKrakenSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: kraken
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: kraken
+  name: kraken spirit block
+- type: entity
+  id: DreamFallGearLeopardSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: leopard
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: leopard
+  name: leopard spirit block
+- type: entity
+  id: DreamFallGearLux
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux
+  name: lux
+- type: entity
+  id: DreamFallGearLuxImpure
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux_impure
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/lux.rsi
+    state: lux_impure
+  name: impure lux
+- type: entity
+  id: DreamFallGearMooseSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: moose
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: moose
+  name: moose spirit block
+- type: entity
+  id: DreamFallGearOtavanReliquaryKey
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: brownkey
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/keys.rsi
+    state: brownkey
+  name: otavan reliquary key
+- type: entity
+  id: DreamFallGearOvergrownSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: overgrown
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: overgrown
+  name: overgrown spirit block
+- type: entity
+  id: DreamFallGearPaintedKnife
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Weapons/Temple/PaintedKnife.rsi
+    state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Weapons/Temple/PaintedKnife.rsi
+    state: icon
+  - type: Clothing
+    sprite: _DreamFall/Objects/Weapons/Melee/knives/hunting_knife_inhands.rsi
+    slots:
+    - BELT
+    equippedState: equipped-BELT
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 12.0
+  name: painted knife
+- type: entity
+  id: DreamFallGearSacredPaintbrush
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SacredPaintbrush.rsi
+    state: brush
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SacredPaintbrush.rsi
+    state: brush
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
+    slots:
+    - SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15.0
+  name: sacred paintbrush
+- type: entity
+  id: DreamFallGearSealedOtavanReliquary
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chestweird1
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chestweird1
+  name: sealed otavan reliquary
+- type: entity
+  id: DreamFallGearWolfSpiritBlock
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: wolf
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: wolf
+  name: wolf spirit block

@@ -4,6 +4,7 @@
   name: wooden staircase
   description: Step onto the stairs to reach the other landing.
   components:
+  - type: Clickable
   - type: Appearance
   - type: Sprite
     sprite: Structures/stairs.rsi

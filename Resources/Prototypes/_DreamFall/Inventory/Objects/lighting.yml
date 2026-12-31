@@ -1,0 +1,363 @@
+- type: entity
+  id: DreamFallGearAncientFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/AncientFlameLantern.rsi
+    state: bronzelamp
+    color: '#2bd0d6'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/AncientFlameLantern.rsi
+    state: bronzelamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/AncientFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: ancient flame lantern
+- type: entity
+  id: DreamFallGearBronzeFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/BronzeFlameLantern.rsi
+    state: bronzelamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/BronzeFlameLantern.rsi
+    state: bronzelamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/BronzeFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: bronze flame lantern
+- type: entity
+  id: DreamFallGearCopperFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/CopperFlameLantern.rsi
+    state: clamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/CopperFlameLantern.rsi
+    state: clamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/CopperFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: copper flame lantern
+- type: entity
+  id: DreamFallGearFiberHandTorch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FiberHandTorch.rsi
+    state: torch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FiberHandTorch.rsi
+    state: torch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/FiberHandTorch.rsi
+    slots:
+    - BACK
+  name: fiber hand torch
+- type: entity
+  id: DreamFallGearFlintAndSteel
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/flint.rsi
+    state: flint
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/flint.rsi
+    state: flint
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/flint_inhands.rsi
+  name: flint and steel
+- type: entity
+  id: DreamFallGearGoldHandCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldHandCandle.rsi
+    state: gcandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldHandCandle.rsi
+    state: gcandle
+  name: gold hand candle
+- type: entity
+  id: DreamFallGearGoldHandCandleLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldHandCandle.rsi
+    state: gcandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldHandCandle.rsi
+    state: gcandle
+  name: gold hand candle lit
+- type: entity
+  id: DreamFallGearGoldSingleCandlestick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldSingleCandlestick.rsi
+    state: singlegcandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldSingleCandlestick.rsi
+    state: singlegcandelabra
+  name: gold single candlestick
+- type: entity
+  id: DreamFallGearGoldSingleCandlestickLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldSingleCandlestick.rsi
+    state: singlegcandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldSingleCandlestick.rsi
+    state: singlegcandelabra
+  name: gold single candlestick lit
+- type: entity
+  id: DreamFallGearGoldTripleCandlestick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldTripleCandlestick.rsi
+    state: gcandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldTripleCandlestick.rsi
+    state: gcandelabra
+  name: gold triple candlestick
+- type: entity
+  id: DreamFallGearGoldTripleCandlestickLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GoldTripleCandlestick.rsi
+    state: gcandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GoldTripleCandlestick.rsi
+    state: gcandelabra
+  name: gold triple candlestick lit
+- type: entity
+  id: DreamFallGearIronFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    state: lamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    state: lamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: iron flame lantern
+- type: entity
+  id: DreamFallGearIronHandTorch
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronHandTorch.rsi
+    state: mtorch
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronHandTorch.rsi
+    state: mtorch
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/IronHandTorch.rsi
+    slots:
+    - BACK
+  name: iron hand torch
+- type: entity
+  id: DreamFallGearLitIronFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    state: lamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    state: lamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/IronFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: lit iron flame lantern
+- type: entity
+  id: DreamFallGearLoveHandCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/LoveHandCandle.rsi
+    state: candle1
+    color: '#f858b5ff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/LoveHandCandle.rsi
+    state: candle1
+  name: love hand candle
+- type: entity
+  id: DreamFallGearSilverHandCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverHandCandle.rsi
+    state: scandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverHandCandle.rsi
+    state: scandle
+  name: silver hand candle
+- type: entity
+  id: DreamFallGearSilverHandCandleLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverHandCandle.rsi
+    state: scandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverHandCandle.rsi
+    state: scandle
+  name: silver hand candle lit
+- type: entity
+  id: DreamFallGearSilverSingleCandlestick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverSingleCandlestick.rsi
+    state: singlescandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverSingleCandlestick.rsi
+    state: singlescandelabra
+  name: silver single candlestick
+- type: entity
+  id: DreamFallGearSilverSingleCandlestickLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverSingleCandlestick.rsi
+    state: singlescandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverSingleCandlestick.rsi
+    state: singlescandelabra
+  name: silver single candlestick lit
+- type: entity
+  id: DreamFallGearSilverTripleCandlestick
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverTripleCandlestick.rsi
+    state: scandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverTripleCandlestick.rsi
+    state: scandelabra
+  name: silver triple candlestick
+- type: entity
+  id: DreamFallGearSilverTripleCandlestickLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SilverTripleCandlestick.rsi
+    state: scandelabra
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SilverTripleCandlestick.rsi
+    state: scandelabra
+  name: silver triple candlestick lit
+- type: entity
+  id: DreamFallGearSkullHandCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SkullHandCandle.rsi
+    state: skullcandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SkullHandCandle.rsi
+    state: skullcandle
+  name: skull hand candle
+- type: entity
+  id: DreamFallGearSkullHandCandleLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SkullHandCandle.rsi
+    state: skullcandle
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SkullHandCandle.rsi
+    state: skullcandle
+  name: skull hand candle lit
+- type: entity
+  id: DreamFallGearSpentWaxCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SpentWaxCandle.rsi
+    state: candle4
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SpentWaxCandle.rsi
+    state: candle4
+  name: spent wax candle
+- type: entity
+  id: DreamFallGearVoidFlameLantern
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/VoidFlameLantern.rsi
+    state: voidlamp
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/VoidFlameLantern.rsi
+    state: voidlamp
+  - type: Clothing
+    sprite: _DreamFall/Objects/DunWorld/VoidFlameLantern.rsi
+    slots:
+    - BACK
+    - BELT
+  name: void flame lantern
+- type: entity
+  id: DreamFallGearWaxHandCandle
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WaxHandCandle.rsi
+    state: candle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WaxHandCandle.rsi
+    state: candle1
+  name: wax hand candle
+- type: entity
+  id: DreamFallGearWaxHandCandleLit
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WaxHandCandle.rsi
+    state: candle1
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WaxHandCandle.rsi
+    state: candle1
+  name: wax hand candle lit

@@ -1,0 +1,47 @@
+- type: entity
+  id: DreamFallGearSmallLog
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/SmallLog.rsi
+    state: logsmall
+    color: '#ffffff'
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/SmallLog.rsi
+    state: logsmall
+  name: small log
+- type: entity
+  id: DreamFallGearTimberLog
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/timber_log.rsi
+    state: log
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/timber_log.rsi
+    state: log
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/timber_log_inhands.rsi
+  name: timber log
+- type: entity
+  id: DreamFallGearWoodcuttersAxe
+  parent: Clothing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Tools/woodcutters_axe.rsi
+    state: woodcutter
+  - type: Icon
+    sprite: _DreamFall/Objects/Tools/woodcutters_axe.rsi
+    state: woodcutter
+  - type: Clothing
+    sprite: _DreamFall/Objects/Tools/woodcutters_axe_inhands.rsi
+    slots:
+    - SUITSTORAGE
+    equippedState: equipped-SUITSTORAGE
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 26.0
+  - type: Item
+    sprite: _DreamFall/Objects/Tools/woodcutters_axe_inhands.rsi
+  name: woodcutters axe
