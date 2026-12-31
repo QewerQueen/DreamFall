@@ -1,0 +1,637 @@
+- type: entity
+  id: DreamFallAncientTreeBranchExtend
+  parent: BaseFloorDecoration
+  name: ancient tree branch extend
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchEnd
+  parent: BaseFloorDecoration
+  name: ancient tree branch end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchOldExtend
+  parent: BaseFloorDecoration
+  name: ancient tree branch old extend
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchOldEnd
+  parent: BaseFloorDecoration
+  name: ancient tree branch old end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchBurntExtend
+  parent: BaseFloorDecoration
+  name: ancient tree branch burnt extend
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchBurntEnd
+  parent: BaseFloorDecoration
+  name: ancient tree branch burnt end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchBurntOldExtend
+  parent: BaseFloorDecoration
+  name: ancient tree branch burnt old extend
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeBranchBurntOldEnd
+  parent: BaseFloorDecoration
+  name: ancient tree branch burnt old end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeRoots
+  parent: BaseTree
+  name: ancient tree roots
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeRootsOld
+  parent: BaseTree
+  name: ancient tree roots old
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeRootsBurnt
+  parent: BaseTree
+  name: ancient tree roots burnt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: branch-end1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallAncientTreeLeaves
+  parent: BaseTree
+  name: ancient tree leaves
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: center-leaf1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: center-leaf1
+- type: entity
+  id: DreamFallAncientTreeCornerLeaves
+  parent: BaseTree
+  name: ancient tree corner leaves
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: corner-leaf1
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: corner-leaf1
+- type: entity
+  id: DreamFallAncientTree1
+  parent: BaseTree
+  name: ancient tree1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: tree1
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: tree1
+- type: entity
+  id: DreamFallAncientTree2
+  parent: BaseTree
+  name: ancient tree2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: tree2
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: tree2
+- type: entity
+  id: DreamFallTimberTree
+  parent: BaseTree
+  name: timber tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: tree1
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: tree1
+- type: entity
+  id: DreamFallAncientTreeBurnt
+  parent: BaseTree
+  name: ancient tree burnt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: burnt
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: burnt
+- type: entity
+  id: DreamFallAncientTreeOld1
+  parent: BaseTree
+  name: ancient tree old1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: tree1_old
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: tree1_old
+- type: entity
+  id: DreamFallAncientTreeOld2
+  parent: BaseTree
+  name: ancient tree old2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: tree2_old
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: tree2_old
+- type: entity
+  id: DreamFallAncientTreeBurntOld
+  parent: BaseTree
+  name: ancient tree burnt old
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: burnt_old
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: burnt_old
+- type: entity
+  id: DreamFallAncientTreeStump1
+  parent: DreamFallGroundCover
+  name: ancient tree stump1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: stumpt1
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: stumpt1
+- type: entity
+  id: DreamFallAncientTreeStump2
+  parent: DreamFallGroundCover
+  name: ancient tree stump2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: stumpt2
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: stumpt2
+- type: entity
+  id: DreamFallAncientTreeStump3
+  parent: DreamFallGroundCover
+  name: ancient tree stump3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: stumpt3
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: stumpt3
+- type: entity
+  id: DreamFallAncientTreeStump4
+  parent: DreamFallGroundCover
+  name: ancient tree stump4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    layers:
+    - state: stumpt4
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: stumpt4
+- type: entity
+  id: DreamFallTreeLeafCanopy
+  parent: BaseFloorDecoration
+  name: tree leaf canopy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: leaf-spring-1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/tree.rsi
+    state: leaf-spring-1
+- type: entity
+  id: DreamFallTreeLeafCanopyCorner
+  parent: BaseFloorDecoration
+  name: tree leaf canopy corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: cornerleaf-spring-1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/tree.rsi
+    state: cornerleaf-spring-1
+- type: entity
+  id: DreamFallDeadTree1
+  parent: BaseTree
+  name: dead tree1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_1
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_1
+- type: entity
+  id: DreamFallDeadTree2
+  parent: BaseTree
+  name: dead tree2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_2
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_2
+- type: entity
+  id: DreamFallDeadTree3
+  parent: BaseTree
+  name: dead tree3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_3
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_3
+- type: entity
+  id: DreamFallDeadTree4
+  parent: BaseTree
+  name: dead tree4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_4
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_4
+- type: entity
+  id: DreamFallDeadTree5
+  parent: BaseTree
+  name: dead tree5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_5
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_5
+- type: entity
+  id: DreamFallDeadTree6
+  parent: BaseTree
+  name: dead tree6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_6
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_6
+- type: entity
+  id: DreamFallDeadTreeStump
+  parent: DreamFallGroundCover
+  name: dead tree stump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    layers:
+    - state: tree_stump
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/deadtrees.rsi
+    state: tree_stump
+- type: entity
+  id: DreamFallWiseTree
+  parent: BaseTree
+  name: wise tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    layers:
+    - state: mystical
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    state: mystical
+- type: entity
+  id: DreamFallSanctifiedTree
+  parent: BaseTree
+  name: sanctified tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    layers:
+    - state: mystical
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    state: mystical
+- type: entity
+  id: DreamFallSanctifiedWiseTree
+  parent: BaseTree
+  name: sanctified wise tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    layers:
+    - state: mystical
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/wise_tree.rsi
+    state: mystical
+- type: entity
+  id: DreamFallLeaflessTreeBranch
+  parent: BaseFloorDecoration
+  name: leafless tree branch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/tree.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: branch-end1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/tree.rsi
+    state: branch-end1
+- type: entity
+  id: DreamFallForestTreeStump
+  parent: DreamFallGroundCover
+  name: forest tree stump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: t1stump
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: t1stump
+- type: entity
+  id: DreamFallBurntTreeStump
+  parent: DreamFallGroundCover
+  name: burnt tree stump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/96x96.rsi
+    layers:
+    - state: st1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/96x96.rsi
+    state: st1
+- type: entity
+  id: DreamFallPineTreeStump
+  parent: DreamFallGroundCover
+  name: pine tree stump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    layers:
+    - state: dead4
+    offset: 0,3.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    state: dead4
+- type: entity
+  id: DreamFallAncientHollowLog
+  parent: BaseTree
+  name: ancient hollow log
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: log1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: log1
+- type: entity
+  id: DreamFallBedraggledForestTree
+  parent: BaseTree
+  name: bedraggled forest tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagetall.rsi
+    layers:
+    - state: t1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagetall.rsi
+    state: t1
+- type: entity
+  id: DreamFallBurntForestTree
+  parent: BaseTree
+  name: burnt forest tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/96x96.rsi
+    layers:
+    - state: t1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/96x96.rsi
+    state: t1
+- type: entity
+  id: DreamFallPineTree
+  parent: BaseTree
+  name: pine tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    layers:
+    - state: pine1
+    offset: 0.5,3.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    state: pine1
+- type: entity
+  id: DreamFallBurntPineTree
+  parent: BaseTree
+  name: burnt pine tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    layers:
+    - state: dead1
+    offset: 0.5,3.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/pines.rsi
+    state: dead1
+- type: entity
+  id: DreamFallJungleTree
+  parent: BaseTree
+  name: jungle tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungletrees.rsi
+    layers:
+    - state: tree1
+    offset: 0,1.375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungletrees.rsi
+    state: tree1
+- type: entity
+  id: DreamFallSmallJungleTree
+  parent: BaseTree
+  name: small jungle tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungletreesmall.rsi
+    layers:
+    - state: tree1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungletreesmall.rsi
+    state: tree1
+- type: entity
+  id: DreamFallCherryBlossomTree
+  parent: BaseTree
+  name: cherry blossom tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/sakura_tree.rsi
+    layers:
+    - state: sakura_tree
+    offset: 1.5,1.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/sakura_tree.rsi
+    state: sakura_tree

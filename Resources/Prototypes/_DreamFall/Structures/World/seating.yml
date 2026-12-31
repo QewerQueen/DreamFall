@@ -1,0 +1,317 @@
+- type: entity
+  id: DreamFallRusticWoodenBench
+  parent: ChairWood
+  name: rustic wooden bench
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    layers:
+    - state: bench
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    state: bench
+- type: entity
+  id: DreamFallSmallWoodenBench
+  parent: ChairWood
+  name: small wooden bench
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    layers:
+    - state: benchsmall
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    state: benchsmall
+- type: entity
+  id: DreamFallChurchBenchLeft
+  parent: ChairWood
+  name: church bench left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    layers:
+    - state: church_benchleft
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    state: church_benchleft
+- type: entity
+  id: DreamFallChurchBenchMiddle
+  parent: ChairWood
+  name: church bench middle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    layers:
+    - state: church_benchmid
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    state: church_benchmid
+- type: entity
+  id: DreamFallChurchBenchRight
+  parent: ChairWood
+  name: church bench right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    layers:
+    - state: church_benchright
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Benches/wooden_benches.rsi
+    state: church_benchright
+- type: entity
+  id: DreamFallHotSpringBench
+  parent: ChairWood
+  name: hot spring bench
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    layers:
+    - state: parkbench_sofamiddle
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    state: parkbench_sofamiddle
+- type: entity
+  id: DreamFallHotSpringBenchLeft
+  parent: ChairWood
+  name: hot spring bench left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    layers:
+    - state: parkbench_sofaend_left
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    state: parkbench_sofaend_left
+- type: entity
+  id: DreamFallHotSpringBenchRight
+  parent: ChairWood
+  name: hot spring bench right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    layers:
+    - state: parkbench_sofaend_right
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    state: parkbench_sofaend_right
+- type: entity
+  id: DreamFallHotSpringBenchCorner
+  parent: ChairWood
+  name: hot spring bench corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    layers:
+    - state: parkbench_corner
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/hotspring.rsi
+    state: parkbench_corner
+- type: entity
+  id: DreamFallFineWoodenChair
+  parent: ChairWood
+  name: fine wooden chair
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: chair1
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: chair1
+- type: entity
+  id: DreamFallRusticWoodenChair
+  parent: ChairWood
+  name: rustic wooden chair
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: chair2
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: chair2
+- type: entity
+  id: DreamFallRusticWoodenChair3
+  parent: ChairWood
+  name: rustic wooden chair3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: chair3
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: chair3
+- type: entity
+  id: DreamFallRusticWoodenChair4
+  parent: ChairWood
+  name: rustic wooden chair4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: chair4
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: chair4
+- type: entity
+  id: DreamFallRusticWoodenChair5
+  parent: ChairWood
+  name: rustic wooden chair5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: chair5
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: chair5
+- type: entity
+  id: DreamFallWoodenThroneChair
+  parent: ChairWood
+  name: wooden throne chair
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    layers:
+    - state: thronechair
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Chairs/wooden_chairs.rsi
+    state: thronechair
+- type: entity
+  id: DreamFallRusticWoodenStool
+  parent: ChairWood
+  name: rustic wooden stool
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    layers:
+    - state: barstool
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: barstool
+- type: entity
+  id: DreamFallRedCouchLeft
+  parent: ChairWood
+  name: red couch left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/RedCouchLeft.rsi
+    layers:
+    - state: redcouch
+  - type: Icon
+    sprite: _DreamFall/RealmColors/RedCouchLeft.rsi
+    state: redcouch
+- type: entity
+  id: DreamFallRedCouchRight
+  parent: ChairWood
+  name: red couch right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/RedCouchRight.rsi
+    layers:
+    - state: redcouch2
+  - type: Icon
+    sprite: _DreamFall/RealmColors/RedCouchRight.rsi
+    state: redcouch2
+- type: entity
+  id: DreamFallGrandCouchLeft
+  parent: ChairWood
+  name: grand couch left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/GrandCouchLeft.rsi
+    layers:
+    - state: ultimacouchleft
+  - type: Icon
+    sprite: _DreamFall/RealmColors/GrandCouchLeft.rsi
+    state: ultimacouchleft
+- type: entity
+  id: DreamFallGrandCouchRight
+  parent: ChairWood
+  name: grand couch right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/GrandCouchRight.rsi
+    layers:
+    - state: ultimacouchright
+  - type: Icon
+    sprite: _DreamFall/RealmColors/GrandCouchRight.rsi
+    state: ultimacouchright
+- type: entity
+  id: DreamFallPatternedCouchLeft
+  parent: ChairWood
+  name: patterned couch left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/PatternedCouchLeft.rsi
+    layers:
+    - state: couchaleft
+  - type: Icon
+    sprite: _DreamFall/RealmColors/PatternedCouchLeft.rsi
+    state: couchaleft
+- type: entity
+  id: DreamFallPatternedCouchRight
+  parent: ChairWood
+  name: patterned couch right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/PatternedCouchRight.rsi
+    layers:
+    - state: coucharight
+  - type: Icon
+    sprite: _DreamFall/RealmColors/PatternedCouchRight.rsi
+    state: coucharight
+- type: entity
+  id: DreamFallBlackCouchLeft
+  parent: ChairWood
+  name: black couch left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/BlackCouchLeft.rsi
+    layers:
+    - state: couchablackaleft
+  - type: Icon
+    sprite: _DreamFall/RealmColors/BlackCouchLeft.rsi
+    state: couchablackaleft
+- type: entity
+  id: DreamFallBlackCouchRight
+  parent: ChairWood
+  name: black couch right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/BlackCouchRight.rsi
+    layers:
+    - state: couchablackaright
+  - type: Icon
+    sprite: _DreamFall/RealmColors/BlackCouchRight.rsi
+    state: couchablackaright
+- type: entity
+  id: DreamFallMagentaCouchLeft
+  parent: ChairWood
+  name: magenta couch left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/MagentaCouchLeft.rsi
+    layers:
+    - state: couchamagentaleft
+  - type: Icon
+    sprite: _DreamFall/RealmColors/MagentaCouchLeft.rsi
+    state: couchamagentaleft
+- type: entity
+  id: DreamFallMagentaCouchRight
+  parent: ChairWood
+  name: magenta couch right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/MagentaCouchRight.rsi
+    layers:
+    - state: couchamagentaright
+  - type: Icon
+    sprite: _DreamFall/RealmColors/MagentaCouchRight.rsi
+    state: couchamagentaright

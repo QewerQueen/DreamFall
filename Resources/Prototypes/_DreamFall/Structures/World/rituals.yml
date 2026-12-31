@@ -1,0 +1,516 @@
+- type: entity
+  id: DreamFallCultSigil
+  parent: BaseFloorDecoration
+  name: cult sigil
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: center
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: center
+- type: entity
+  id: DreamFallCultRitualCenter
+  parent: BaseFloorDecoration
+  name: cult ritual center
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: center
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: center
+  - type: DreamFallWorkshop
+    recipes:
+      FoodEgg: MobBat
+- type: entity
+  id: DreamFallCultSigilN
+  parent: BaseFloorDecoration
+  name: cult sigil n
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: N
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: N
+- type: entity
+  id: DreamFallCultSigilS
+  parent: BaseFloorDecoration
+  name: cult sigil s
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: S
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: S
+- type: entity
+  id: DreamFallCultSigilE
+  parent: BaseFloorDecoration
+  name: cult sigil e
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: E
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: E
+- type: entity
+  id: DreamFallCultSigilW
+  parent: BaseFloorDecoration
+  name: cult sigil w
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: W
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: W
+- type: entity
+  id: DreamFallCultSigilNE
+  parent: BaseFloorDecoration
+  name: cult sigil ne
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: NE
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: NE
+- type: entity
+  id: DreamFallCultSigilNW
+  parent: BaseFloorDecoration
+  name: cult sigil nw
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: NW
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: NW
+- type: entity
+  id: DreamFallCultSigilSE
+  parent: BaseFloorDecoration
+  name: cult sigil se
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: SE
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: SE
+- type: entity
+  id: DreamFallCultSigilSW
+  parent: BaseFloorDecoration
+  name: cult sigil sw
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    layers:
+    - state: SW
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/modular_twilight_axis_code_modules_roguetown_rogueantagonists_zizo_cult_sprites_sigils.rsi
+    state: SW
+- type: entity
+  id: DreamFallOrdinarySummoningMatrix
+  parent: BaseFloorDecoration
+  name: ordinary summoning matrix
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    layers:
+    - state: summonmid
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    state: summonmid
+  - type: DreamFallWorkshop
+    recipes:
+      FoodCheese: MobMouse
+- type: entity
+  id: DreamFallGreaterSummoningMatrix
+  parent: BaseFloorDecoration
+  name: greater summoning matrix
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    layers:
+    - state: summonadv
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    state: summonadv
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: MobFox
+- type: entity
+  id: DreamFallGrandSummoningMatrix
+  parent: BaseFloorDecoration
+  name: grand summoning matrix
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    layers:
+    - state: summonmax
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    state: summonmax
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallGold: MobGoat
+- type: entity
+  id: DreamFallImbuementArray
+  parent: BaseFloorDecoration
+  name: imbuement array
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    layers:
+    - state: imbuement
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    state: imbuement
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: IngotSilver1
+- type: entity
+  id: DreamFallBindingArray
+  parent: BaseFloorDecoration
+  name: binding array
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    layers:
+    - state: empowerment
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_96x96.rsi
+    state: empowerment
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialCloth1: Gauze1
+- type: entity
+  id: DreamFallSunRitualCircle
+  parent: BaseFloorDecoration
+  name: sun ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: astrata_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: astrata_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      Coal1: Torch
+- type: entity
+  id: DreamFallDeathRitualCircle
+  parent: BaseFloorDecoration
+  name: death ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: necra_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: necra_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: MaterialBones1
+- type: entity
+  id: DreamFallPlagueRitualCircle
+  parent: BaseFloorDecoration
+  name: plague ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: pestra_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: pestra_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMushroom: MobMouse
+- type: entity
+  id: DreamFallSeaRitualCircle
+  parent: BaseFloorDecoration
+  name: sea ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: abyssor_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: abyssor_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallStoneChip: Bucket
+- type: entity
+  id: DreamFallSeaStirringRitualCircle
+  parent: BaseFloorDecoration
+  name: sea stirring ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: abyssoralt_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: abyssoralt_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      Bucket: DrinkWaterCup
+- type: entity
+  id: DreamFallForgeRitualCircle
+  parent: BaseFloorDecoration
+  name: forge ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: malum_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: malum_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      SteelOre1: SheetSteel1
+- type: entity
+  id: DreamFallPantheonRitualCircle
+  parent: BaseFloorDecoration
+  name: pantheon ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: undivided_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: undivided_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallGold: Bible
+- type: entity
+  id: DreamFallFreedomRitualCircle
+  parent: BaseFloorDecoration
+  name: freedom ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: matthios_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: matthios_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodBerries: MobCat
+- type: entity
+  id: DreamFallUndeathRitualCircle
+  parent: BaseFloorDecoration
+  name: undeath ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: zizo_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: zizo_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialBones1: MobBat
+- type: entity
+  id: DreamFallViolenceRitualCircle
+  parent: BaseFloorDecoration
+  name: violence ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: graggar_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: graggar_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      SheetSteel1: Spear
+- type: entity
+  id: DreamFallPleasureRitualCircle
+  parent: BaseFloorDecoration
+  name: pleasure ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: baotha_chalky
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: baotha_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodBerries: DrinkAleGlass
+- type: entity
+  id: DreamFallAllfatherSacramentRune
+  parent: BaseFloorDecoration
+  name: allfather sacrament rune
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: psydon_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: psydon_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodBreadPlain: FoodAloe
+- type: entity
+  id: DreamFallMoonRitualCircle
+  parent: BaseFloorDecoration
+  name: moon ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: noc_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: noc_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: Lantern
+- type: entity
+  id: DreamFallTrickeryRitualCircle
+  parent: BaseFloorDecoration
+  name: trickery ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: xylix_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: xylix_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodPoppy: MobFox
+- type: entity
+  id: DreamFallJusticeRitualCircle
+  parent: BaseFloorDecoration
+  name: justice ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: ravox_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: ravox_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: WoodenBuckler
+- type: entity
+  id: DreamFallWildsRitualCircle
+  parent: BaseFloorDecoration
+  name: wilds ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: dendor_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: dendor_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodEgg: MobChicken
+- type: entity
+  id: DreamFallLoveRitualCircle
+  parent: BaseFloorDecoration
+  name: love ritual circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: eora_chalky
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: eora_chalky
+  - type: DreamFallWorkshop
+    recipes:
+      FoodApple: FoodPoppy

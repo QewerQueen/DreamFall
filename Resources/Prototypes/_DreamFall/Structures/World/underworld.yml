@@ -1,0 +1,42 @@
+- type: entity
+  id: DreamFallUnderworldBarrier
+  parent: DreamFallSolidWall
+  name: underworld barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_underworld.rsi
+    layers:
+    - state: spiritpart
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_underworld.rsi
+    state: spiritpart
+- type: entity
+  id: DreamFallUnderworldCarriage
+  parent: DreamFallCart
+  name: underworld carriage
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_enigma_carriage.rsi
+    layers:
+    - state: carriage_normal
+    offset: 3,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_enigma_carriage.rsi
+    state: carriage_normal
+- type: entity
+  id: DreamFallUnderworldCarriageCentered
+  parent: DreamFallCart
+  name: underworld carriage centered
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_enigma_carriage.rsi
+    layers:
+    - state: carriage_normal
+    offset: 1,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_underworld_enigma_carriage.rsi
+    state: carriage_normal

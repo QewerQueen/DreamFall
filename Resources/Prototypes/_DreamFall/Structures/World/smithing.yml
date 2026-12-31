@@ -1,0 +1,111 @@
+- type: entity
+  id: DreamFallStoneGrindingWheel
+  parent: BaseStructure
+  name: stone grinding wheel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_forge.rsi
+    layers:
+    - state: grindwheel
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_forge.rsi
+    state: grindwheel
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallStoneChip: DreamFallStoneBlock
+- type: entity
+  id: DreamFallSmelter
+  parent: DreamFallForge
+  name: smelter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/smelter.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/smelter.rsi
+    state: 'off'
+- type: entity
+  id: DreamFallGreatFurnace
+  parent: DreamFallForge
+  name: great furnace
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/great_furnace.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/great_furnace.rsi
+    state: 'off'
+- type: entity
+  id: DreamFallSmithingForge
+  parent: DreamFallForge
+  name: smithing forge
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/forge.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/forge.rsi
+    state: 'off'
+- type: entity
+  id: DreamFallAnvil
+  parent: BaseStructure
+  name: anvil
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/anvil.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/anvil.rsi
+    state: icon
+  - type: DreamFallWorkshop
+    recipes:
+      SheetSteel1: DreamFallParryingDagger
+- type: entity
+  id: DreamFallSmelterEternal
+  parent: DreamFallForge
+  name: smelter eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/smelter.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/smelter.rsi
+    state: 'off'
+- type: entity
+  id: DreamFallGreatFurnaceEternal
+  parent: DreamFallForge
+  name: great furnace eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/great_furnace.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/great_furnace.rsi
+    state: 'off'
+- type: entity
+  id: DreamFallSmithingForgeEternal
+  parent: DreamFallForge
+  name: smithing forge eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Smithing/forge.rsi
+    layers:
+    - state: 'off'
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Smithing/forge.rsi
+    state: 'off'

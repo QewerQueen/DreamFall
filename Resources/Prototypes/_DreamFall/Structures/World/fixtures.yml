@@ -1,0 +1,73 @@
+- type: entity
+  id: DreamFallVomitorium
+  parent: BaseStructure
+  name: vomitorium
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: submit
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: submit
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: FoodMeat
+- type: entity
+  id: DreamFallHookah
+  parent: BaseStructure
+  name: hookah
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    layers:
+    - state: hookah
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    state: hookah
+  - type: DreamFallDevice
+    device: hookah
+- type: entity
+  id: DreamFallHookahMouthpiece
+  parent: BaseItem
+  name: hookah mouthpiece
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/PortableHookah.rsi
+    layers:
+    - state: mouthpiece
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/PortableHookah.rsi
+    state: mouthpiece
+- type: entity
+  id: DreamFallExhaledSmoke
+  parent: BaseFloorDecoration
+  name: exhaled smoke
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/pollution.rsi
+    layers:
+    - state: smoke
+    offset: 0,0.35
+  - type: Icon
+    sprite: _DreamFall/Effects/pollution.rsi
+    state: smoke
+  - type: TimedDespawn
+    lifetime: 4
+- type: entity
+  id: DreamFallRusticToilet
+  parent: ChairWood
+  name: rustic toilet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    layers:
+    - state: toilet
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: toilet

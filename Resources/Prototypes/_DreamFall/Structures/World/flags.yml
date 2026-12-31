@@ -1,0 +1,61 @@
+- type: entity
+  id: DreamFallRoleFlagpole
+  parent: BaseStructure
+  name: role flagpole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_flagpole.rsi
+    layers:
+    - state: flagpole
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_flagpole.rsi
+    state: flagpole
+  - type: DreamFallDevice
+    device: flag
+- type: entity
+  id: DreamFallTailorMiniFlagpole
+  parent: BaseStructure
+  name: tailor mini flagpole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    layers:
+    - state: flagpole
+    - state: flag
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    state: flagpole
+  - type: DreamFallDevice
+    device: flag
+- type: entity
+  id: DreamFallBathhouseMiniFlagpole
+  parent: BaseStructure
+  name: bathhouse mini flagpole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    layers:
+    - state: flagpole
+    - state: flag
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    state: flagpole
+  - type: DreamFallDevice
+    device: flag
+- type: entity
+  id: DreamFallMerchantMiniFlagpole
+  parent: BaseStructure
+  name: merchant mini flagpole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    layers:
+    - state: flagpole
+    - state: flag
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/FreeformMiniFlagpole.rsi
+    state: flagpole
+  - type: DreamFallDevice
+    device: flag

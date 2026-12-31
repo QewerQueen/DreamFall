@@ -1,0 +1,1942 @@
+- type: tile
+  id: DreamFallFloorDesertDunes
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floordesertdunes
+  sprite: /Textures/_DreamFall/Tiles/dunes.png
+  variants: 16
+  edgeSpritePriority: -13
+  mobAcceleration: 0.8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorDesertGrass
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floordesertgrass
+  sprite: /Textures/_DreamFall/Tiles/desert_grass.png
+  variants: 16
+  edgeSpritePriority: -12
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/desert_grass-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/desert_grass-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/desert_grass-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/desert_grass-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorDesertLightPath
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floordesertlightpath
+  sprite: /Textures/_DreamFall/Tiles/desert_light_path.png
+  variants: 8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorDesertDarkPath
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floordesertdarkpath
+  sprite: /Textures/_DreamFall/Tiles/desert_dark_path.png
+  variants: 8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorSandBrick
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorsandbrick
+  sprite: /Textures/_DreamFall/Tiles/sand_brick.png
+  variants: 4
+  edgeSpritePriority: -12
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorCityBrickLight
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorcitybricklight
+  sprite: /Textures/_DreamFall/Tiles/city_brick_1.png
+  variants: 4
+  edgeSpritePriority: -12
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorCityBrickDark
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorcitybrickdark
+  sprite: /Textures/_DreamFall/Tiles/city_brick_2.png
+  variants: 5
+  edgeSpritePriority: -12
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownSpiralWood
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownspiralwood
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/spiralwood.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownChevronWood
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchevronwood
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/chevronwood.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownVolcanic
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownvolcanic
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/volcanic.png
+  variants: 4
+  edgeSpritePriority: -10
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/lava-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/lava-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/lava-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/lava-west.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownSand
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownsand
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/sand.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCarpet
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncarpet
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/carpet.png
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownLordCarpet
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownlordcarpet
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/lordcarpet.png
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownLordCarpetCenter
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownlordcarpetcenter
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/lordcarpetcenter.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownLordCarpetLeft
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownlordcarpetleft
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/lordcarpetleft.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownLordCarpetRight
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownlordcarpetright
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/lordcarpetright.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownRunedGreenstone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownrunedgreenstone
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/runedgreenstone.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph1
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph1.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph2
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph2.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph3
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph3
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph3.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph4
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph4
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph4.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph5
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph5
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph5.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstoneGlyph6
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstoneglyph6
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/greenstoneglyph6.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownMasonic
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownmasonic
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/masonic.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorWoodShingleRoofSouth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorwoodshingleroofsouth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/wood_shingle_south.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorWoodShingleRoofNorth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorwoodshingleroofnorth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/wood_shingle_north.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorWoodShingleRoofEast
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorwoodshingleroofeast
+  sprite: /Textures/_DreamFall/Tiles/Roofs/wood_shingle_east.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorWoodShingleRoofWest
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorwoodshingleroofwest
+  sprite: /Textures/_DreamFall/Tiles/Roofs/wood_shingle_west.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofSouth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofsouth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_south.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofNorth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofnorth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_north.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofEast
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofeast
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_east.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofWest
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofwest
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_west.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSouth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornersouth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_south.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNorth
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornernorth
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_north.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerEast
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornereast
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_east.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerWest
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornerwest
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_west.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSoutheast
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornersoutheast
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_southeast.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSouthwest
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornersouthwest
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_southwest.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNortheast
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornernortheast
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_northeast.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNorthwest
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorgreenshingleroofcornernorthwest
+  sprite: /Textures/_DreamFall/Tiles/Roofs/green_shingle_corner_northwest.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownTransparentPit
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowntransparentpit
+  sprite: /Textures/_DreamFall/Tiles/transparent_pit.png
+  footstepSounds: null
+  barestepSounds: null
+- type: tile
+  id: DreamFallFloorRoguetownAsh
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownash
+  sprite: /Textures/_DreamFall/Tiles/ash.png
+  variants: 8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBarograte
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbarograte
+  sprite: /Textures/_DreamFall/Tiles/barograte.png
+  footstepSounds:
+    collection: FootstepPlating
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBarograteopen
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbarograteopen
+  sprite: /Textures/_DreamFall/Tiles/barograteopen.png
+  footstepSounds:
+    collection: FootstepPlating
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBathtile
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbathtile
+  sprite: /Textures/_DreamFall/Tiles/bathtile.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBfloorz
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbfloorz
+  sprite: /Textures/_DreamFall/Tiles/bfloorz.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBlackice
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownblackice
+  sprite: /Textures/_DreamFall/Tiles/blackice.png
+  edgeSpritePriority: -13
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBlocks
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownblocks
+  sprite: /Textures/_DreamFall/Tiles/blocks.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBluestone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbluestone
+  sprite: /Textures/_DreamFall/Tiles/bluestone.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBluestone2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbluestone2
+  sprite: /Textures/_DreamFall/Tiles/bluestone2.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBricktile
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbricktile
+  sprite: /Textures/_DreamFall/Tiles/bricktile.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownBrown
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownbrown
+  sprite: /Textures/_DreamFall/Tiles/brown.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCarvedstone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncarvedstone
+  sprite: /Textures/_DreamFall/Tiles/carvedstone.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownChess
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchess
+  sprite: /Textures/_DreamFall/Tiles/chess.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownChurch
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchurch
+  sprite: /Textures/_DreamFall/Tiles/church.png
+  variants: 4
+  edgeSpritePriority: -11
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownChurchBrick
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchurchbrick
+  sprite: /Textures/_DreamFall/Tiles/church_brick.png
+  edgeSpritePriority: -12
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownChurchMarble
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchurchmarble
+  sprite: /Textures/_DreamFall/Tiles/church_marble.png
+  edgeSpritePriority: -12
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownChurchRough
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownchurchrough
+  sprite: /Textures/_DreamFall/Tiles/church_rough.png
+  edgeSpritePriority: -11
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCobblerock
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncobblerock
+  sprite: /Textures/_DreamFall/Tiles/cobblerock.png
+  edgeSpritePriority: -8
+  weather: true
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/cobblerock-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/cobblerock-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/cobblerock-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/cobblerock-west.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallStone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-stone
+  sprite: /Textures/_DreamFall/Tiles/cobblestone1.png
+  edgeSpritePriority: -10
+  weather: true
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/cobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/cobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/cobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/cobble-west.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallPavers
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-pavers
+  sprite: /Textures/_DreamFall/Tiles/cobblestone2.png
+  edgeSpritePriority: -10
+  weather: true
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/cobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/cobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/cobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/cobble-west.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCobblestone3
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncobblestone3
+  sprite: /Textures/_DreamFall/Tiles/cobblestone3.png
+  edgeSpritePriority: -10
+  weather: true
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/cobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/cobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/cobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/cobble-west.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownConcretefloor1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownconcretefloor1
+  sprite: /Textures/_DreamFall/Tiles/concretefloor1.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownConcretefloor2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownconcretefloor2
+  sprite: /Textures/_DreamFall/Tiles/concretefloor2.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCrawlspace1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncrawlspace1
+  sprite: /Textures/_DreamFall/Tiles/crawlspace_1.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCrawlspace2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncrawlspace2
+  sprite: /Textures/_DreamFall/Tiles/crawlspace_2.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCrawlspace3
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncrawlspace3
+  sprite: /Textures/_DreamFall/Tiles/crawlspace_3.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCrawlspace4
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowncrawlspace4
+  sprite: /Textures/_DreamFall/Tiles/crawlspace_4.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownDigstone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowndigstone
+  sprite: /Textures/_DreamFall/Tiles/digstone.png
+  variants: 4
+  edgeSpritePriority: -13
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallSoil
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-soil
+  sprite: /Textures/_DreamFall/Tiles/dirt.png
+  variants: 4
+  edgeSpritePriority: -7
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/dirt-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/dirt-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/dirt-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/dirt-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallGrass
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-grass
+  sprite: /Textures/_DreamFall/Tiles/grass.png
+  variants: 4
+  edgeSpritePriority: -6
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/grass-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/grass-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/grass-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/grass-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGrassCold
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngrasscold
+  sprite: /Textures/_DreamFall/Tiles/grass_cold.png
+  variants: 4
+  edgeSpritePriority: -3
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/grass_cold-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/grass_cold-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/grass_cold-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/grass_cold-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGrassRed
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngrassred
+  sprite: /Textures/_DreamFall/Tiles/grass_red.png
+  variants: 4
+  edgeSpritePriority: -5
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/grass_red-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/grass_red-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/grass_red-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/grass_red-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGrassYel
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngrassyel
+  sprite: /Textures/_DreamFall/Tiles/grass_yel.png
+  variants: 4
+  edgeSpritePriority: -4
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/grass_yel-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/grass_yel-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/grass_yel-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/grass_yel-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenblocks
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenblocks
+  sprite: /Textures/_DreamFall/Tiles/greenblocks.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGreenstone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngreenstone
+  sprite: /Textures/_DreamFall/Tiles/greenstone.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownGrimshart
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowngrimshart
+  sprite: /Textures/_DreamFall/Tiles/grimshart.png
+  edgeSpritePriority: -3
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/grimshart-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/grimshart-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/grimshart-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/grimshart-west.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHarem
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownharem
+  sprite: /Textures/_DreamFall/Tiles/harem.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHarem1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownharem1
+  sprite: /Textures/_DreamFall/Tiles/harem1.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHarem2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownharem2
+  sprite: /Textures/_DreamFall/Tiles/harem2.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHay
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownhay
+  sprite: /Textures/_DreamFall/Tiles/hay.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHellgrass
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownhellgrass
+  sprite: /Textures/_DreamFall/Tiles/hellgrass.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHerringbone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownherringbone
+  sprite: /Textures/_DreamFall/Tiles/herringbone.png
+  edgeSpritePriority: -8
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallParquet
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-parquet
+  sprite: /Textures/_DreamFall/Tiles/herringbonewood.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownHerringbonewood2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownherringbonewood2
+  sprite: /Textures/_DreamFall/Tiles/herringbonewood2.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownHexstone
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownhexstone
+  sprite: /Textures/_DreamFall/Tiles/hexstone.png
+  variants: 4
+  edgeSpritePriority: -12
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownHorzw
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownhorzw
+  sprite: /Textures/_DreamFall/Tiles/horzw.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownLinoleum
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownlinoleum
+  sprite: /Textures/_DreamFall/Tiles/linoleum.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallMoss
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-moss
+  sprite: /Textures/_DreamFall/Tiles/mossystone1.png
+  edgeSpritePriority: -9
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownMossystone2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownmossystone2
+  sprite: /Textures/_DreamFall/Tiles/mossystone2.png
+  edgeSpritePriority: -10
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownMossystone3
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownmossystone3
+  sprite: /Textures/_DreamFall/Tiles/mossystone3.png
+  edgeSpritePriority: -10
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownMud1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownmud1
+  sprite: /Textures/_DreamFall/Tiles/mud1.png
+  variants: 4
+  edgeSpritePriority: -7
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/dirt-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/dirt-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/dirt-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/dirt-west.png
+  footstepSounds:
+    collection: FootstepWater
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownNewstone2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownnewstone2
+  sprite: /Textures/_DreamFall/Tiles/newstone2.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownOldcobblerock
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownoldcobblerock
+  sprite: /Textures/_DreamFall/Tiles/oldcobblerock.png
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownPaving
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownpaving
+  sprite: /Textures/_DreamFall/Tiles/paving.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownPavingT
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownpavingt
+  sprite: /Textures/_DreamFall/Tiles/paving-t.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownPlating1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownplating1
+  sprite: /Textures/_DreamFall/Tiles/plating1.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepPlating
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownPlating2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownplating2
+  sprite: /Textures/_DreamFall/Tiles/plating2.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepPlating
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownRoad
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownroad
+  sprite: /Textures/_DreamFall/Tiles/road.png
+  variants: 4
+  edgeSpritePriority: -8
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/road-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/road-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/road-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/road-west.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownRock
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownrock
+  sprite: /Textures/_DreamFall/Tiles/rock.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallMine
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-mine
+  sprite: /Textures/_DreamFall/Tiles/rocky.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownSnow
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownsnow
+  sprite: /Textures/_DreamFall/Tiles/snow.png
+  edgeSpritePriority: -1
+  weather: true
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snow-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snow-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snow-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snow-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownSnowpatchyGrass
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownsnowpatchygrass
+  sprite: /Textures/_DreamFall/Tiles/snowpatchy_grass.png
+  variants: 4
+  edgeSpritePriority: -2
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowpatchy_grass-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowpatchy_grass-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowpatchy_grass-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowpatchy_grass-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownSnowrough
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownsnowrough
+  sprite: /Textures/_DreamFall/Tiles/snowrough.png
+  variants: 4
+  edgeSpritePriority: -1
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowrough-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowrough-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowrough-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowrough-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownStoneredlarge
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownstoneredlarge
+  sprite: /Textures/_DreamFall/Tiles/stoneredlarge.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownStoneredtiny
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownstoneredtiny
+  sprite: /Textures/_DreamFall/Tiles/stoneredtiny.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownTile
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowntile
+  sprite: /Textures/_DreamFall/Tiles/tile.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownTilerg
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowntilerg
+  sprite: /Textures/_DreamFall/Tiles/tilerg.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorTreeCanopy1
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floortreecanopy1
+  sprite: /Textures/_DreamFall/Tiles/treetop1.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds: null
+  barestepSounds: null
+- type: tile
+  id: DreamFallFloorTreeCanopy2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floortreecanopy2
+  sprite: /Textures/_DreamFall/Tiles/treetop2.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds: null
+  barestepSounds: null
+- type: tile
+  id: DreamFallFloorRoguetownTwig
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetowntwig
+  sprite: /Textures/_DreamFall/Tiles/twig.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownUndervoid
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownundervoid
+  sprite: /Textures/_DreamFall/Tiles/undervoid.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownUndervoid2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownundervoid2
+  sprite: /Textures/_DreamFall/Tiles/undervoid2.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownUndervoid3
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownundervoid3
+  sprite: /Textures/_DreamFall/Tiles/undervoid3.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownVertw
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownvertw
+  sprite: /Textures/_DreamFall/Tiles/vertw.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallBoards
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-boards
+  sprite: /Textures/_DreamFall/Tiles/wooden_floor.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownWoodenFloor2
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownwoodenfloor2
+  sprite: /Textures/_DreamFall/Tiles/wooden_floor2.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownWoodenFloor2t
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownwoodenfloor2t
+  sprite: /Textures/_DreamFall/Tiles/wooden_floor2t.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorRoguetownWoodenFloort
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownwoodenfloort
+  sprite: /Textures/_DreamFall/Tiles/wooden_floort.png
+  footstepSounds:
+    collection: FootstepWood
+  barestepSounds:
+    collection: BarestepWood
+- type: tile
+  id: DreamFallFloorMasonicSingle
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floormasonicsingle
+  sprite: /Textures/_DreamFall/Tiles/masonicsingle.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorMasonicSingleInverted
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floormasonicsingleinverted
+  sprite: /Textures/_DreamFall/Tiles/masonicsingleinvert.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorMasonicSpiral
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floormasonicspiral
+  sprite: /Textures/_DreamFall/Tiles/masonicspiral.png
+  footstepSounds:
+    collection: FootstepFloor
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorBrownPatternCarpet
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorbrownpatterncarpet
+  sprite: /Textures/_DreamFall/Tiles/carpet.png
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+- type: tile
+  id: DreamFallFloorRoguetownRootShroud
+  parent: BaseFloorPlanet
+  name: tiles-dreamfall-floorroguetownrootshroud
+  sprite: /Textures/_DreamFall/Tiles/root_shroud.png
+  variants: 8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownConcretefloor1Slate
+  parent: DreamFallFloorRoguetownConcretefloor1
+  name: tiles-dreamfall-floorroguetownconcretefloor1slate
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/concretefloor1_3b444b.png
+- type: tile
+  id: DreamFallFloorRoguetownChurchRoughRose
+  parent: DreamFallFloorRoguetownChurchRough
+  name: tiles-dreamfall-floorroguetownchurchroughrose
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/church_rough_ffa3a3.png
+- type: tile
+  id: DreamFallFloorRoguetownBrownOrchid
+  parent: DreamFallFloorRoguetownBrown
+  name: tiles-dreamfall-floorroguetownbrownorchid
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/brown_d989d5.png
+- type: tile
+  id: DreamFallFloorRoguetownBrownRose
+  parent: DreamFallFloorRoguetownBrown
+  name: tiles-dreamfall-floorroguetownbrownrose
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/brown_ffa3a3.png
+- type: tile
+  id: DreamFallFloorRoguetownCrawlspace1Slate
+  parent: DreamFallFloorRoguetownCrawlspace1
+  name: tiles-dreamfall-floorroguetowncrawlspace1slate
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/crawlspace_1_3b444b.png
+- type: tile
+  id: DreamFallFloorRoguetownCarpetRose
+  parent: DreamFallFloorRoguetownCarpet
+  name: tiles-dreamfall-floorroguetowncarpetrose
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/carpet_ffa3a3.png
+- type: tile
+  id: DreamFallFloorRoguetownPavingRose
+  parent: DreamFallFloorRoguetownPaving
+  name: tiles-dreamfall-floorroguetownpavingrose
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/paving_ffa3a3.png
+- type: tile
+  id: DreamFallFloorRoguetownLinoleumRose
+  parent: DreamFallFloorRoguetownLinoleum
+  name: tiles-dreamfall-floorroguetownlinoleumrose
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/linoleum_ffa3a3.png
+- type: tile
+  id: DreamFallFloorRoguetownBarograteUmber
+  parent: DreamFallFloorRoguetownBarograte
+  name: tiles-dreamfall-floorroguetownbarograteumber
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/barograte_7f726a.png
+- type: tile
+  id: DreamFallFloorRoguetownRunedGreenstoneEmerald
+  parent: DreamFallFloorRoguetownRunedGreenstone
+  name: tiles-dreamfall-floorroguetownrunedgreenstoneemerald
+  sprite: /Textures/_DreamFall/Tiles/DunWorld/Tinted/runedgreenstone_2e8b57.png
+- type: tile
+  id: DreamFallFloorRoguetownGrassWinter
+  parent: DreamFallGrass
+  name: tiles-dreamfall-floorroguetowngrasswinter
+  sprite: /Textures/_DreamFall/Tiles/snow_field.png
+  variants: 5
+  edgeSpritePriority: -1
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 0.18
+  - 0.12
+  - 0.06
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snow-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snow-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snow-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snow-west.png
+- type: tile
+  id: DreamFallFloorRoguetownDirtWinter
+  parent: DreamFallSoil
+  name: tiles-dreamfall-floorroguetowndirtwinter
+  sprite: /Textures/_DreamFall/Tiles/snow.png
+  variants: 1
+  edgeSpritePriority: -1
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snow-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snow-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snow-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snow-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownRoadWinter
+  parent: DreamFallFloorRoguetownRoad
+  name: tiles-dreamfall-floorroguetownroadwinter
+  sprite: /Textures/_DreamFall/Tiles/snowrough.png
+  variants: 4
+  edgeSpritePriority: -2
+  weather: true
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowrough-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowrough-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowrough-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowrough-west.png
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorRoguetownCobblestone1Winter
+  parent: DreamFallStone
+  name: tiles-dreamfall-floorroguetowncobblestone1winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone1.png
+  variants: 1
+  edgeSpritePriority: -10
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownCobblestone2Winter
+  parent: DreamFallPavers
+  name: tiles-dreamfall-floorroguetowncobblestone2winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone2.png
+  variants: 1
+  edgeSpritePriority: -10
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownCobblestone3Winter
+  parent: DreamFallFloorRoguetownCobblestone3
+  name: tiles-dreamfall-floorroguetowncobblestone3winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone3.png
+  variants: 1
+  edgeSpritePriority: -10
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownMossystone1Winter
+  parent: DreamFallMoss
+  name: tiles-dreamfall-floorroguetownmossystone1winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone1.png
+  variants: 1
+  edgeSpritePriority: -9
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownMossystone2Winter
+  parent: DreamFallFloorRoguetownMossystone2
+  name: tiles-dreamfall-floorroguetownmossystone2winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone2.png
+  variants: 1
+  edgeSpritePriority: -9
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownMossystone3Winter
+  parent: DreamFallFloorRoguetownMossystone3
+  name: tiles-dreamfall-floorroguetownmossystone3winter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblestone3.png
+  variants: 1
+  edgeSpritePriority: -9
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobble-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobble-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobble-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobble-west.png
+- type: tile
+  id: DreamFallFloorRoguetownCobblerockWinter
+  parent: DreamFallFloorRoguetownCobblerock
+  name: tiles-dreamfall-floorroguetowncobblerockwinter
+  sprite: /Textures/_DreamFall/Tiles/snowcobblerock.png
+  variants: 1
+  edgeSpritePriority: -8
+  weather: true
+  placementVariants:
+  - 1.0
+  edgeSprites:
+    South: /Textures/_DreamFall/Tiles/Edges/snowcobblerock-south.png
+    East: /Textures/_DreamFall/Tiles/Edges/snowcobblerock-east.png
+    North: /Textures/_DreamFall/Tiles/Edges/snowcobblerock-north.png
+    West: /Textures/_DreamFall/Tiles/Edges/snowcobblerock-west.png
+- type: tile
+  id: DreamFallFloorWoodShingleRoofSouthWinter
+  parent: DreamFallFloorWoodShingleRoofSouth
+  name: tiles-dreamfall-floorwoodshingleroofsouthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_wood_shingle_south.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorWoodShingleRoofNorthWinter
+  parent: DreamFallFloorWoodShingleRoofNorth
+  name: tiles-dreamfall-floorwoodshingleroofnorthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_wood_shingle_north.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorWoodShingleRoofEastWinter
+  parent: DreamFallFloorWoodShingleRoofEast
+  name: tiles-dreamfall-floorwoodshingleroofeastwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_wood_shingle_east.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorWoodShingleRoofWestWinter
+  parent: DreamFallFloorWoodShingleRoofWest
+  name: tiles-dreamfall-floorwoodshingleroofwestwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_wood_shingle_west.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofSouthWinter
+  parent: DreamFallFloorGreenShingleRoofSouth
+  name: tiles-dreamfall-floorgreenshingleroofsouthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_south.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofNorthWinter
+  parent: DreamFallFloorGreenShingleRoofNorth
+  name: tiles-dreamfall-floorgreenshingleroofnorthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_north.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofEastWinter
+  parent: DreamFallFloorGreenShingleRoofEast
+  name: tiles-dreamfall-floorgreenshingleroofeastwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_east.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofWestWinter
+  parent: DreamFallFloorGreenShingleRoofWest
+  name: tiles-dreamfall-floorgreenshingleroofwestwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_west.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSouthWinter
+  parent: DreamFallFloorGreenShingleRoofCornerSouth
+  name: tiles-dreamfall-floorgreenshingleroofcornersouthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_south.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNorthWinter
+  parent: DreamFallFloorGreenShingleRoofCornerNorth
+  name: tiles-dreamfall-floorgreenshingleroofcornernorthwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_north.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerEastWinter
+  parent: DreamFallFloorGreenShingleRoofCornerEast
+  name: tiles-dreamfall-floorgreenshingleroofcornereastwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_east.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerWestWinter
+  parent: DreamFallFloorGreenShingleRoofCornerWest
+  name: tiles-dreamfall-floorgreenshingleroofcornerwestwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_west.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSoutheastWinter
+  parent: DreamFallFloorGreenShingleRoofCornerSoutheast
+  name: tiles-dreamfall-floorgreenshingleroofcornersoutheastwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_southeast.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerSouthwestWinter
+  parent: DreamFallFloorGreenShingleRoofCornerSouthwest
+  name: tiles-dreamfall-floorgreenshingleroofcornersouthwestwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_southwest.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNortheastWinter
+  parent: DreamFallFloorGreenShingleRoofCornerNortheast
+  name: tiles-dreamfall-floorgreenshingleroofcornernortheastwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_northeast.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard
+- type: tile
+  id: DreamFallFloorGreenShingleRoofCornerNorthwestWinter
+  parent: DreamFallFloorGreenShingleRoofCornerNorthwest
+  name: tiles-dreamfall-floorgreenshingleroofcornernorthwestwinter
+  sprite: /Textures/_DreamFall/Tiles/Roofs/snowy_green_shingle_corner_northwest.png
+  weather: true
+  footstepSounds:
+    collection: FootstepGrass
+  barestepSounds:
+    collection: BarestepHard

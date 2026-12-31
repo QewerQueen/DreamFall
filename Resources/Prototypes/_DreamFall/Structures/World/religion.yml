@@ -1,0 +1,420 @@
+- type: entity
+  id: DreamFallPantheonCrossWood
+  parent: BaseStructure
+  name: pantheon cross wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: pantheon_wood
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: pantheon_wood
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallPantheonCross
+  parent: BaseStructure
+  name: pantheon cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: pantheon_copper
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: pantheon_copper
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallPantheonCrossStone
+  parent: BaseStructure
+  name: pantheon cross stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: pantheon_stone
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: pantheon_stone
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallAllfatherCrucifixWood
+  parent: BaseStructure
+  name: allfather crucifix wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: allfather_wood
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: allfather_wood
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallAllfatherCrucifixStone
+  parent: BaseStructure
+  name: allfather crucifix stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: allfather_stone
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: allfather_stone
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallAllfatherCrucifixSilver
+  parent: BaseStructure
+  name: allfather crucifix silver
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: allfather_silver
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: allfather_silver
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallSunCrossWood
+  parent: BaseStructure
+  name: sun cross wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: sun_wood
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: sun_wood
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallSunCrossStone
+  parent: BaseStructure
+  name: sun cross stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: sun_stone
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: sun_stone
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallSunCrossGolden
+  parent: BaseStructure
+  name: sun cross golden
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: sun_gold
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: sun_gold
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallDeathCross
+  parent: BaseStructure
+  name: death cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: death
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallDeathCrossShrouded
+  parent: BaseStructure
+  name: death cross shrouded
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: death_cloth
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: death_cloth
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallUndeathCross
+  parent: BaseStructure
+  name: undeath cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: undeath_wood
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: undeath_wood
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallUndeathCrossStone
+  parent: BaseStructure
+  name: undeath cross stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: undeath_stone
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: undeath_stone
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallUndeathCrossGolden
+  parent: BaseStructure
+  name: undeath cross golden
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: undeath_gold
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: undeath_gold
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallConquestCross
+  parent: BaseStructure
+  name: conquest cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: conquest
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: conquest
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallConquestCrossDecorated
+  parent: BaseStructure
+  name: conquest cross decorated
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: conquest_decorated
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: conquest_decorated
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallPleasureCross
+  parent: BaseStructure
+  name: pleasure cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: pleasure
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: pleasure
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallPleasureCrossDecorated
+  parent: BaseStructure
+  name: pleasure cross decorated
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: pleasure_decorated
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: pleasure_decorated
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallFreedomCross
+  parent: BaseStructure
+  name: freedom cross
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: freedom
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: freedom
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallFreedomCrossDecorated
+  parent: BaseStructure
+  name: freedom cross decorated
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: freedom_decorated
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Religion/crosses.rsi
+    state: freedom_decorated
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'
+- type: entity
+  id: DreamFallSpiritTotem
+  parent: BaseStructure
+  name: spirit totem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: moose
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Religion/spirit_totem.rsi
+    state: moose
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: PointLight
+    radius: 2.5
+    energy: 0.55
+    color: '#FFCB85'

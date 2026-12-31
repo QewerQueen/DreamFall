@@ -1,0 +1,66 @@
+- type: entity
+  id: DreamFallSmithsScrapper
+  parent: BaseStructure
+  name: smiths scrapper
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallParryingDagger: SheetSteel1
+- type: entity
+  id: DreamFallRagPicker
+  parent: BaseStructure
+  name: rag picker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialCloth1: Gauze1
+- type: entity
+  id: DreamFallShipFulfillmentCrate
+  parent: DreamFallBaseChest
+  name: ship fulfillment crate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+- type: entity
+  id: DreamFallStewardExportMachine
+  parent: BaseStructure
+  name: steward export machine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: ballooner
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: ballooner
+  - type: DreamFallWorkshop
+    recipes:
+      IngotGold1: DreamFallGold
+      IngotSilver1: DreamFallSilver

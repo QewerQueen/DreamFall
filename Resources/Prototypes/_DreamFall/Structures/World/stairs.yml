@@ -1,0 +1,476 @@
+- type: entity
+  id: DreamFallDecorativeWoodenLadder
+  parent: BaseFloorDecoration
+  name: decorative wooden ladder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: ladder11
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: ladder11
+- type: entity
+  id: DreamFallFloorHatch
+  parent: DreamFallStairs
+  name: floor hatch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/hatches.rsi
+    layers:
+    - state: floorhatch1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/hatches.rsi
+    state: floorhatch1
+- type: entity
+  id: DreamFallFloorHatchOpen
+  parent: DreamFallOpening
+  name: floor hatch open
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/hatches.rsi
+    layers:
+    - state: floorhatch1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/hatches.rsi
+    state: floorhatch1
+- type: entity
+  id: DreamFallGateHatchInner
+  parent: DreamFallOpening
+  name: gate hatch inner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/hatches.rsi
+    layers:
+    - state: gatehatch1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/hatches.rsi
+    state: gatehatch1
+- type: entity
+  id: DreamFallGateHatchOuter
+  parent: DreamFallOpening
+  name: gate hatch outer
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/hatches.rsi
+    layers:
+    - state: gatehatch1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/hatches.rsi
+    state: gatehatch1
+- type: entity
+  id: DreamFallWoodenLadder
+  parent: DreamFallStairs
+  name: wooden ladder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/ladders.rsi
+    layers:
+    - state: ladder11
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/ladders.rsi
+    state: ladder11
+- type: entity
+  id: DreamFallEarthenLadder
+  parent: DreamFallStairs
+  name: earthen ladder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/ladders.rsi
+    layers:
+    - state: ladderearth
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/ladders.rsi
+    state: ladderearth
+- type: entity
+  id: DreamFallWallLadder
+  parent: DreamFallStairs
+  name: wall ladder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/ladders.rsi
+    layers:
+    - state: ladderwall
+  - type: Icon
+    sprite: _DreamFall/Structures/ladders.rsi
+    state: ladderwall
+- type: entity
+  id: DreamFallLevelStairsBasic
+  parent: DreamFallStairs
+  name: level stairs basic
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsStone
+  parent: DreamFallStairs
+  name: level stairs stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs
+- type: entity
+  id: DreamFallLevelStairsFancy
+  parent: DreamFallStairs
+  name: level stairs fancy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancy.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancy.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyCorner
+  parent: DreamFallStairs
+  name: level stairs fancy corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCorner.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCorner.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyLeft
+  parent: DreamFallStairs
+  name: level stairs fancy left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeft.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeft.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyRight
+  parent: DreamFallStairs
+  name: level stairs fancy right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRight.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRight.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsDeep
+  parent: DreamFallStairs
+  name: level stairs deep
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: deep_descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: deep_descend
+- type: entity
+  id: DreamFallLevelStairsSolo
+  parent: DreamFallStairs
+  name: level stairs solo
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: solo-descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: solo-descend
+- type: entity
+  id: DreamFallLevelStairsOldStone
+  parent: DreamFallStairs
+  name: level stairs old stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs_old
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs_old
+- type: entity
+  id: DreamFallLevelStairsCurvedWoodClockwise
+  parent: DreamFallStairs
+  name: level stairs curved wood clockwise
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    layers:
+    - state: woodCW
+  - type: Icon
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    state: woodCW
+- type: entity
+  id: DreamFallLevelStairsCurvedWoodClockwiseDown
+  parent: DreamFallStairs
+  name: level stairs curved wood clockwise down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    layers:
+    - state: woodCWdown
+  - type: Icon
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    state: woodCWdown
+- type: entity
+  id: DreamFallLevelStairsCurvedWoodCounterclockwise
+  parent: DreamFallStairs
+  name: level stairs curved wood counterclockwise
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    layers:
+    - state: woodCCW
+  - type: Icon
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    state: woodCCW
+- type: entity
+  id: DreamFallLevelStairsCurvedWoodCounterclockwiseDown
+  parent: DreamFallStairs
+  name: level stairs curved wood counterclockwise down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    layers:
+    - state: woodCCWdown
+  - type: Icon
+    sprite: _DreamFall/Structures/curved_stairs.rsi
+    state: woodCCWdown
+- type: entity
+  id: DreamFallLevelStairsDeepUp
+  parent: DreamFallStairs
+  name: level stairs deep up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: deep_descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: deep_descend
+- type: entity
+  id: DreamFallLevelStairsDeepDown
+  parent: DreamFallStairs
+  name: level stairs deep down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: deep_descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: deep_descend
+- type: entity
+  id: DreamFallLevelStairsFancyUp
+  parent: DreamFallStairs
+  name: level stairs fancy up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyUp.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyUp.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyDown
+  parent: DreamFallStairs
+  name: level stairs fancy down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyDown.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyDown.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyCornerUp
+  parent: DreamFallStairs
+  name: level stairs fancy corner up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCornerUp.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCornerUp.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyCornerDown
+  parent: DreamFallStairs
+  name: level stairs fancy corner down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCornerDown.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyCornerDown.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyLeftUp
+  parent: DreamFallStairs
+  name: level stairs fancy left up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeftUp.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeftUp.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyLeftDown
+  parent: DreamFallStairs
+  name: level stairs fancy left down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeftDown.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyLeftDown.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyRightUp
+  parent: DreamFallStairs
+  name: level stairs fancy right up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRightUp.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRightUp.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsFancyRightDown
+  parent: DreamFallStairs
+  name: level stairs fancy right down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRightDown.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/RealmColors/LevelStairsFancyRightDown.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsSoloUp
+  parent: DreamFallStairs
+  name: level stairs solo up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: solo-descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: solo-descend
+- type: entity
+  id: DreamFallLevelStairsSoloDown
+  parent: DreamFallStairs
+  name: level stairs solo down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: solo-descend
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: solo-descend
+- type: entity
+  id: DreamFallLevelStairsBasicUp
+  parent: DreamFallStairs
+  name: level stairs basic up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsBasicDown
+  parent: DreamFallStairs
+  name: level stairs basic down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stairs
+- type: entity
+  id: DreamFallLevelStairsOldStoneUp
+  parent: DreamFallStairs
+  name: level stairs old stone up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs_old
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs_old
+- type: entity
+  id: DreamFallLevelStairsOldStoneDown
+  parent: DreamFallStairs
+  name: level stairs old stone down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs_old
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs_old
+- type: entity
+  id: DreamFallLevelStairsStoneUp
+  parent: DreamFallStairs
+  name: level stairs stone up
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs
+- type: entity
+  id: DreamFallLevelStairsStoneDown
+  parent: DreamFallStairs
+  name: level stairs stone down
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/stairs.rsi
+    layers:
+    - state: stonestairs
+  - type: Icon
+    sprite: _DreamFall/Structures/stairs.rsi
+    state: stonestairs

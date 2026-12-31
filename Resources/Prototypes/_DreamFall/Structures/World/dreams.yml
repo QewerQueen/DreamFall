@@ -1,0 +1,564 @@
+- type: entity
+  id: DreamFallDreamFloodEye
+  parent: BaseFloorDecoration
+  name: dream flood eye
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: Icon
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    state: eye
+- type: entity
+  id: DreamFallDreamFloodAction
+  name: dream flood action
+  parent: BaseAction
+  components:
+  - type: Action
+    useDelay: 1
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: InstantAction
+    event: !type:DreamFallSurveyEvent
+      mode: flood
+- type: entity
+  id: DreamFallDreamWaterloggedStatus
+  name: dream waterlogged status
+  parent: StatusEffectSpeed
+  components:
+  - type: MovementModStatusEffect
+    walkSpeedModifier: 0.65
+    sprintSpeedModifier: 0.65
+- type: entity
+  id: DreamFallDreamBowAction
+  name: dream bow action
+  parent: ActionForceWall
+  components:
+  - type: InstantAction
+    event: !type:InstantSpawnSpellEvent
+      prototype: DreamFallDreamShardBow
+  - type: Action
+    useDelay: 60
+- type: entity
+  id: DreamFallDreamSanctuaryAction
+  name: dream sanctuary action
+  parent: ActionForceWall
+  components:
+  - type: Action
+    useDelay: 22
+- type: entity
+  id: DreamFallDreamShardBow
+  parent: BaseBow
+  name: dream shard bow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: bow
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: bow
+- type: entity
+  id: DreamFallDreamShardArrow
+  parent: BaseArrow
+  name: dream shard arrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: projectile
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: projectile
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 10
+        Blunt: 0
+- type: entity
+  id: DreamFallDreamCoatBow
+  parent: BaseBow
+  name: dream coat bow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: bow
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: bow
+- type: entity
+  id: DreamFallDreamCoatArrow
+  parent: BaseArrow
+  name: dream coat arrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: projectile
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: projectile
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 10
+        Blunt: 0
+- type: entity
+  id: DreamFallDreamGraspBow
+  parent: BaseBow
+  name: dream grasp bow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: bow
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: bow
+- type: entity
+  id: DreamFallDreamGraspArrow
+  parent: BaseArrow
+  name: dream grasp arrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    layers:
+    - state: projectile
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamGift.rsi
+    state: projectile
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 10
+        Blunt: 3
+- type: entity
+  id: DreamFallPaintedDreamPylon
+  parent: BaseStructure
+  name: painted dream pylon
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DreamPylon.rsi
+    layers:
+    - state: pylon
+  - type: Icon
+    sprite: _DreamFall/Structures/DreamPylon.rsi
+    state: pylon
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallPylonIntelligenceStatus
+  name: pylon intelligence status
+  parent: MobStatusEffectBase
+  components:
+  - type: ExaminableStatusEffect
+    messageId: dreamfall-aura
+- type: entity
+  id: DreamFallPylonFortuneStatus
+  name: pylon fortune status
+  parent: MobStatusEffectBase
+  components:
+  - type: ExaminableStatusEffect
+    messageId: dreamfall-aura
+- type: entity
+  id: DreamFallPylonPerceptionStatus
+  name: pylon perception status
+  parent: MobStatusEffectBase
+  components:
+  - type: ExaminableStatusEffect
+    messageId: dreamfall-aura
+- type: entity
+  id: DreamFallPylonStealthStatus
+  name: pylon stealth status
+  parent: MobStatusEffectBase
+  components:
+  - type: ExaminableStatusEffect
+    messageId: dreamfall-aura
+- type: entity
+  id: DreamFallPylonStrengthStatus
+  name: pylon strength status
+  parent: MobStatusEffectBase
+  components:
+  - type: ExaminableStatusEffect
+    messageId: dreamfall-aura
+- type: entity
+  id: DreamFallPylonSpeedStatus
+  name: pylon speed status
+  parent: StatusEffectSpeed
+  components:
+  - type: MovementModStatusEffect
+    walkSpeedModifier: 1.15
+    sprintSpeedModifier: 1.15
+- type: entity
+  id: DreamFallDreamInvocationBeam
+  parent: BaseFloorDecoration
+  name: dream invocation beam
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Martyr/BlueBeam.rsi
+    layers:
+    - state: b_beam
+  - type: Icon
+    sprite: _DreamFall/Martyr/BlueBeam.rsi
+    state: b_beam
+  - type: TimedDespawn
+    lifetime: 4
+- type: entity
+  id: DreamFallAbyssalParchment
+  name: abyssal parchment
+  parent: Paper
+  components:
+  - type: Paper
+    content: Follow the stone road to the northern well.
+- type: entity
+  id: DreamFallDreamSeedFortune
+  name: dream seed fortune
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#bdb001'
+  - type: DreamFallSeedItem
+    effect: DreamFallPylonFortuneStatus
+- type: entity
+  id: DreamFallDreamSeedPerception
+  name: dream seed perception
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#017514'
+  - type: DreamFallSeedItem
+    effect: DreamFallPylonPerceptionStatus
+- type: entity
+  id: DreamFallDreamSeedStealth
+  name: dream seed stealth
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#001611'
+  - type: DreamFallSeedItem
+    effect: DreamFallPylonStealthStatus
+- type: entity
+  id: DreamFallDreamSeedStrength
+  name: dream seed strength
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#b8681d'
+  - type: DreamFallSeedItem
+    effect: DreamFallPylonStrengthStatus
+- type: entity
+  id: DreamFallDreamSeedSpeed
+  name: dream seed speed
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamSeed.rsi
+    state: seed
+    color: '#1db891'
+  - type: DreamFallSeedItem
+    effect: DreamFallPylonSpeedStatus
+- type: entity
+  id: DreamFallStrangeWard
+  parent: BaseStructure
+  name: strange ward
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_items_hag_hag_ward.rsi
+    layers:
+    - state: ward
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_items_hag_hag_ward.rsi
+    state: ward
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallDreamPool
+  parent: BaseStructure
+  name: dream pool
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_abyssor_pool.rsi
+    layers:
+    - state: whirl
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_abyssor_pool.rsi
+    state: whirl
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallAbyssalFocalRune
+  parent: BaseStructure
+  name: abyssal focal rune
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    layers:
+    - state: abyssor_pool
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_rituals.rsi
+    state: abyssor_pool
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallEffervescentSpike
+  parent: BaseItem
+  name: effervescent spike
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/EffervescentSpike.rsi
+    layers:
+    - state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/EffervescentSpike.rsi
+    state: icon
+- type: entity
+  id: DreamFallGleamingDreamRing
+  parent: BaseItem
+  name: gleaming dream ring
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GleamingDreamRing.rsi
+    layers:
+    - state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GleamingDreamRing.rsi
+    state: icon
+- type: entity
+  id: DreamFallDreamWhiteStag
+  parent: BaseFloorDecoration
+  name: dream white stag
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/DreamWhiteStag.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/DreamWhiteStag.rsi
+    state: icon
+  - type: TimedDespawn
+    lifetime: 4
+- type: entity
+  id: DreamFallDreamVisionEye
+  parent: BaseFloorDecoration
+  name: dream vision eye
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: Icon
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    state: eye
+- type: entity
+  id: DreamFallDreamVisionReturnAction
+  name: dream vision return action
+  parent: BaseAction
+  components:
+  - type: Action
+    useDelay: 1
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: InstantAction
+    event: !type:DreamFallSurveyEvent
+      mode: return
+- type: entity
+  id: DreamFallDreamVisionUpAction
+  name: dream vision up action
+  parent: BaseAction
+  components:
+  - type: Action
+    useDelay: 1
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: InstantAction
+    event: !type:DreamFallSurveyEvent
+      mode: above
+- type: entity
+  id: DreamFallDreamVisionDownAction
+  name: dream vision down action
+  parent: BaseAction
+  components:
+  - type: Action
+    useDelay: 1
+  - type: Sprite
+    sprite: _DreamFall/Effects/DreamVisionEye.rsi
+    layers:
+    - state: eye
+  - type: InstantAction
+    event: !type:DreamFallSurveyEvent
+      mode: below
+- type: entity
+  id: DreamFallGeyserPaintGlob
+  parent: BaseFloorDecoration
+  name: geyser paint glob
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/GeyserPaint.rsi
+    layers:
+    - state: paint
+  - type: Icon
+    sprite: _DreamFall/Effects/GeyserPaint.rsi
+    state: paint
+  - type: TimedDespawn
+    lifetime: 4
+- type: entity
+  id: DreamFallSleepCasket
+  parent: DreamFallBaseChest
+  name: sleep casket
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    layers:
+    - state: vcasket
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    state: vcasket
+- type: entity
+  id: DreamFallDreamTalisman
+  parent: BaseItem
+  name: dream talisman
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Church/Undine.rsi
+    layers:
+    - state: talisman
+  - type: Icon
+    sprite: _DreamFall/Objects/Church/Undine.rsi
+    state: talisman
+  - type: ActionGrant
+    actions:
+    - DreamFallUndineJauntAction
+    - DreamFallUndineBoltAction
+    - DreamFallDreamVisionUpAction
+    - DreamFallDreamVisionDownAction
+    - DreamFallDreamVisionReturnAction
+  - type: ItemActionGrant
+- type: entity
+  id: DreamFallGreaterDreamTalisman
+  parent: BaseItem
+  name: greater dream talisman
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Church/Undine.rsi
+    layers:
+    - state: talisman
+  - type: Icon
+    sprite: _DreamFall/Objects/Church/Undine.rsi
+    state: talisman
+  - type: ActionGrant
+    actions:
+    - DreamFallUndineJauntAction
+    - DreamFallUndineBoltAction
+    - DreamFallDreamVisionUpAction
+    - DreamFallDreamVisionDownAction
+    - DreamFallDreamVisionReturnAction
+    - DreamFallUndineArcAction
+    - DreamFallDreamSanctuaryAction
+    - DreamFallDreamBowAction
+  - type: ItemActionGrant
+- type: entity
+  id: DreamFallUndineSpirit
+  name: undine spirit
+  parent: MobHuman
+  components:
+  - type: Pacified
+  - type: ActionGrant
+    actions:
+    - DreamFallUndineJauntAction
+    - DreamFallDreamFloodAction
+    - DreamFallDreamVisionReturnAction
+- type: entity
+  id: DreamFallUndineJauntAction
+  name: undine jaunt action
+  parent: ActionBlink
+  components:
+  - type: Action
+    useDelay: 12
+- type: entity
+  id: DreamFallUndineBoltAction
+  name: undine bolt action
+  parent: ActionFireball
+  components:
+  - type: WorldTargetAction
+    event: !type:ProjectileSpellEvent
+      prototype: DreamFallUndineBoltProjectile
+- type: entity
+  id: DreamFallUndineBoltProjectile
+  parent: BaseBullet
+  name: undine bolt projectile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    layers:
+    - state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Projectile
+    damage:
+      types:
+        Shock: 14
+- type: entity
+  id: DreamFallUndineArcAction
+  name: undine arc action
+  parent: ActionFireball
+  components:
+  - type: WorldTargetAction
+    event: !type:ProjectileSpellEvent
+      prototype: DreamFallUndineArcProjectile
+- type: entity
+  id: DreamFallUndineArcProjectile
+  parent: BaseBullet
+  name: undine arc projectile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    layers:
+    - state: arcyne_bolt
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: arcyne_bolt
+  - type: Projectile
+    damage:
+      types:
+        Shock: 14

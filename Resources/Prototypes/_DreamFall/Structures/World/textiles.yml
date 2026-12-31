@@ -1,0 +1,236 @@
+- type: entity
+  id: DreamFallRusticCurtain
+  parent: BaseCurtains
+  name: rustic curtain
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    layers:
+    - state: curtain-closed
+      map:
+      - enum.DoorVisualLayers.Base
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: curtain-closed
+  - type: Door
+    openSpriteState: curtain-open
+    closedSpriteState: curtain-closed
+    openingSpriteState: curtain-open
+    closingSpriteState: curtain-closed
+- type: entity
+  id: DreamFallFloorCarpetInn
+  parent: BaseFloorDecoration
+  name: floor carpet inn
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/inn.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/inn.rsi
+    state: full
+- type: entity
+  id: DreamFallFloorCarpetPurple
+  parent: BaseFloorDecoration
+  name: floor carpet purple
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_purple.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_purple.rsi
+    state: full
+- type: entity
+  id: DreamFallFloorCarpetRed
+  parent: BaseFloorDecoration
+  name: floor carpet red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_red.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_red.rsi
+    state: full
+- type: entity
+  id: DreamFallFloorCarpetRoyalBlack
+  parent: BaseFloorDecoration
+  name: floor carpet royal black
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_royalblack.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_royalblack.rsi
+    state: full
+- type: entity
+  id: DreamFallFloorCarpetStellar
+  parent: BaseFloorDecoration
+  name: floor carpet stellar
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_stellar.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/carpet_stellar.rsi
+    state: full
+- type: entity
+  id: DreamFallPatternedWovenRug
+  parent: BaseStructure
+  name: patterned woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: kover
+    offset: 0,-0.03125
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: kover
+- type: entity
+  id: DreamFallRedPatternedWovenRug
+  parent: BaseStructure
+  name: red patterned woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: kover_darkred
+    offset: 0,-0.03125
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: kover_darkred
+- type: entity
+  id: DreamFallPurplePatternedWovenRug
+  parent: BaseStructure
+  name: purple patterned woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: kover_purple
+    offset: 0,-0.03125
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: kover_purple
+- type: entity
+  id: DreamFallBlackPatternedWovenRug
+  parent: BaseStructure
+  name: black patterned woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: kover_black
+    offset: 0,-0.03125
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: kover_black
+- type: entity
+  id: DreamFallGreenSquareWovenRug
+  parent: BaseStructure
+  name: green square woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: greencarpet
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: greencarpet
+- type: entity
+  id: DreamFallBlackSquareWovenRug
+  parent: BaseStructure
+  name: black square woven rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    layers:
+    - state: blackcarpet
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/patterned_rugs.rsi
+    state: blackcarpet
+- type: entity
+  id: DreamFallFoxFurRug
+  parent: BaseStructure
+  name: fox fur rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/animal_rugs.rsi
+    layers:
+    - state: fox
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/animal_rugs.rsi
+    state: fox
+- type: entity
+  id: DreamFallBobcatFurRug
+  parent: BaseStructure
+  name: bobcat fur rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Rugs/animal_rugs.rsi
+    layers:
+    - state: bobcat
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Rugs/animal_rugs.rsi
+    state: bobcat
+- type: entity
+  id: DreamFallFloorPillows
+  parent: BaseStructure
+  name: floor pillows
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    layers:
+    - state: pillow
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: pillow
+- type: entity
+  id: DreamFallBearFurRug
+  parent: BaseStructure
+  name: bear fur rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/bear.rsi
+    layers:
+    - state: bear
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/bear.rsi
+    state: bear
+- type: entity
+  id: DreamFallGiantFurRug
+  parent: BaseStructure
+  name: giant fur rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/96x96.rsi
+    layers:
+    - state: fur
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/96x96.rsi
+    state: fur
+- type: entity
+  id: DreamFallSmallFurRug
+  parent: BaseStructure
+  name: small fur rug
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/96x96.rsi
+    layers:
+    - state: fur_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/96x96.rsi
+    state: fur_alt

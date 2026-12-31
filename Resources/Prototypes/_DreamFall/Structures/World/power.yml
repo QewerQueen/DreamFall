@@ -1,0 +1,32 @@
+- type: entity
+  id: DreamFallWaterwheel
+  parent: BaseStructure
+  name: waterwheel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/WaterwheelPart.rsi
+    layers:
+    - state: '1'
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/WaterwheelPart.rsi
+    state: '1'
+  - type: DreamFallDevice
+    device: wheel
+- type: entity
+  id: DreamFallGearbox
+  parent: BaseStructure
+  name: gearbox
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/GearboxPart.rsi
+    layers:
+    - state: gearbox-horizontal
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/GearboxPart.rsi
+    state: gearbox-horizontal
+  - type: DreamFallDevice
+    device: gear

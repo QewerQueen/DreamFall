@@ -1,0 +1,15 @@
+- type: entity
+  id: DreamFallMudCrabBurrow
+  parent: DreamFallGroundCover
+  name: mud crab burrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/MudCrabBurrow.rsi
+    layers:
+    - state: crabnest
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/MudCrabBurrow.rsi
+    state: crabnest
+  - type: DreamFallPlant
+    produce: MobCrab
+    regrow: 300

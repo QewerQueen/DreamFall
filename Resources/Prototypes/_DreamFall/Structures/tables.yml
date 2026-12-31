@@ -1,0 +1,17 @@
+- type: entity
+  abstract: true
+  id: DreamFallTableBase
+  parent: [BaseStructure, StructureHealthFurnitureStrong]
+  components:
+  - type: PlaceableSurface
+  - type: Climbable
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 55
+        mask: [TableMask]
+        layer: [TableLayer]

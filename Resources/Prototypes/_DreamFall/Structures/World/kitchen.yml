@@ -1,0 +1,32 @@
+- type: entity
+  id: DreamFallBakersTrough
+  parent: BaseStructure
+  name: bakers trough
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Kitchen/bakers_trough.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Kitchen/bakers_trough.rsi
+    state: icon
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallFlour: FoodDough
+- type: entity
+  id: DreamFallMillstone
+  parent: BaseStructure
+  name: millstone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Kitchen/millstone.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Kitchen/millstone.rsi
+    state: icon
+  - type: DreamFallWorkshop
+    recipes:
+      WheatBushel: DreamFallFlour

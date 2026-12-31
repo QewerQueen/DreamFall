@@ -1,0 +1,82 @@
+- type: entity
+  id: DreamFallBasaltBoulder
+  parent: BaseRock
+  name: basalt boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/conjurations.rsi
+    layers:
+    - state: basalt1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/conjurations.rsi
+    state: basalt1
+- type: entity
+  id: DreamFallBasaltRockPile
+  parent: BaseRock
+  name: basalt rock pile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/rocks.rsi
+    layers:
+    - state: lavarocks1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/rocks.rsi
+    state: lavarocks1
+- type: entity
+  id: DreamFallJungleRockCluster
+  parent: BaseRock
+  name: jungle rock cluster
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    layers:
+    - state: rock1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    state: rock1
+- type: entity
+  id: DreamFallLargeJungleRocks
+  parent: BaseRock
+  name: large jungle rocks
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/largejungleflora.rsi
+    layers:
+    - state: rocks1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/largejungleflora.rsi
+    state: rocks1
+- type: entity
+  id: DreamFallFieldBoulder
+  parent: BaseRock
+  name: field boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/field_boulders.rsi
+    layers:
+    - state: rock1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/field_boulders.rsi
+    state: rock1
+- type: entity
+  id: DreamFallHotSpringSmallStones
+  parent: BaseRock
+  name: hot spring small stones
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: stones_1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: stones_1

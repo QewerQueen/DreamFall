@@ -1,0 +1,86 @@
+- files:
+  - spiralwood.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'weird1', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - chevronwood.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'weird2', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - volcanic.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'lavafloor', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - sand.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/sand.dmi, state 'sand', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/sand.dmi
+- files:
+  - carpet.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'carpet', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - lordcarpet.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state '', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - lordcarpetcenter.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'carpet_c', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - lordcarpetleft.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'carpet_l', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - lordcarpetright.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'carpet_r', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi
+- files:
+  - runedgreenstone.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'greenstoneruned', frame
+    0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph1.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph1', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph2.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph2', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph3.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph3', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph4.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph4', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph5.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph5', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - greenstoneglyph6.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/greenstone.dmi, state 'glyph6', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/greenstone.dmi
+- files:
+  - masonic.png
+  license: CC-BY-SA-3.0
+  copyright: Twilight-Axis (icons/turf/roguefloor.dmi, state 'masonic', frame 0)
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/icons/turf/roguefloor.dmi

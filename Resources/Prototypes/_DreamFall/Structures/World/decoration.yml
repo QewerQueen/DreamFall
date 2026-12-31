@@ -1,0 +1,1701 @@
+- type: entity
+  id: DreamFallAstronomersTelescope
+  parent: BaseStructure
+  name: astronomers telescope
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: telescope
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: telescope
+- type: entity
+  id: DreamFallWoodenWorldGlobe
+  parent: BaseStructure
+  name: wooden world globe
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: globe
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: globe
+- type: entity
+  id: DreamFallDesertSandstoneBoulder1
+  parent: BaseRock
+  name: desert sandstone boulder1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    layers:
+    - state: sandrock1
+    offset: 0,0.9375
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    state: sandrock1
+- type: entity
+  id: DreamFallDesertSandstoneBoulder2
+  parent: BaseRock
+  name: desert sandstone boulder2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    layers:
+    - state: sandrock2
+    offset: 0,0.9375
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    state: sandrock2
+- type: entity
+  id: DreamFallDesertSandstoneBoulder3
+  parent: BaseRock
+  name: desert sandstone boulder3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    layers:
+    - state: sandrock3
+    offset: 0,0.9375
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    state: sandrock3
+- type: entity
+  id: DreamFallDesertSandstoneBoulder4
+  parent: BaseRock
+  name: desert sandstone boulder4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    layers:
+    - state: sandrock4
+    offset: 0,0.9375
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/desert_rocks.rsi
+    state: sandrock4
+- type: entity
+  id: DreamFallFloorDust
+  parent: BaseFloorDecoration
+  name: floor dust
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_effects.rsi
+    layers:
+    - state: dirt
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_effects.rsi
+    state: dirt
+- type: entity
+  id: DreamFallHangingCobweb
+  parent: BaseFloorDecoration
+  name: hanging cobweb
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/modular_Mapping_icons_webbing.rsi
+    layers:
+    - state: cobweb1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/modular_Mapping_icons_webbing.rsi
+    state: cobweb1
+- type: entity
+  id: DreamFallHangingCobwebCorner
+  parent: BaseFloorDecoration
+  name: hanging cobweb corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/modular_Mapping_icons_webbing.rsi
+    layers:
+    - state: cobweb2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/modular_Mapping_icons_webbing.rsi
+    state: cobweb2
+- type: entity
+  id: DreamFallScatteredSawdust
+  parent: BaseFloorDecoration
+  name: scattered sawdust
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    layers:
+    - state: woody
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    state: woody
+- type: entity
+  id: DreamFallScatteredStoneChippings
+  parent: BaseFloorDecoration
+  name: scattered stone chippings
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    layers:
+    - state: pebbly
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    state: pebbly
+- type: entity
+  id: DreamFallScatteredGlassShards
+  parent: BaseFloorDecoration
+  name: scattered glass shards
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    layers:
+    - state: tiny
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_items_crafting.rsi
+    state: tiny
+- type: entity
+  id: DreamFallSpilledSaltPile
+  parent: BaseFloorDecoration
+  name: spilled salt pile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_tomatodecal.rsi
+    layers:
+    - state: salt_pile
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_tomatodecal.rsi
+    state: salt_pile
+- type: entity
+  id: DreamFallGlowingGreenGoo
+  parent: BaseFloorDecoration
+  name: glowing green goo
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_effects.rsi
+    layers:
+    - state: greenglow
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_effects.rsi
+    state: greenglow
+  - type: PointLight
+    radius: 3.4
+    energy: 0.85
+    color: '#00ff00'
+- type: entity
+  id: DreamFallBareHumanSkull
+  parent: BaseFloorDecoration
+  name: bare human skull
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/mob_skeletons.rsi
+    layers:
+    - state: skull
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/mob_skeletons.rsi
+    state: skull
+- type: entity
+  id: DreamFallHumanSkeletalRemains
+  parent: BaseFloorDecoration
+  name: human skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    layers:
+    - state: remains
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    state: remains
+- type: entity
+  id: DreamFallSaigaSkeletalRemains
+  parent: BaseFloorDecoration
+  name: saiga skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_saiga.rsi
+    layers:
+    - state: skele
+    offset: 0.25,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_saiga.rsi
+    state: skele
+- type: entity
+  id: DreamFallMoleSkeletalRemains
+  parent: BaseFloorDecoration
+  name: mole skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_mole.rsi
+    layers:
+    - state: mole_bones
+    offset: 0.71875,0.1875
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_mole.rsi
+    state: mole_bones
+- type: entity
+  id: DreamFallWolfSkeletalRemains
+  parent: BaseFloorDecoration
+  name: wolf skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_volf.rsi
+    layers:
+    - state: bones
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_volf.rsi
+    state: bones
+- type: entity
+  id: DreamFallGiantRatSkeletalRemains
+  parent: BaseFloorDecoration
+  name: giant rat skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_bigrat.rsi
+    layers:
+    - state: ratbones
+    offset: 0,-0.25
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_bigrat.rsi
+    state: ratbones
+- type: entity
+  id: DreamFallBearSkeletalRemains
+  parent: BaseFloorDecoration
+  name: bear skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_direbear.rsi
+    layers:
+    - state: bones
+    offset: 0.25,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_direbear.rsi
+    state: bones
+- type: entity
+  id: DreamFallStrangeSkeletalRemains
+  parent: BaseFloorDecoration
+  name: strange skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    layers:
+    - state: remainsxeno
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    state: remainsxeno
+- type: entity
+  id: DreamFallFoxSkeletalRemains
+  parent: BaseFloorDecoration
+  name: fox skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_fox.rsi
+    layers:
+    - state: bones
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_fox.rsi
+    state: bones
+- type: entity
+  id: DreamFallBobcatSkeletalRemains
+  parent: BaseFloorDecoration
+  name: bobcat skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_bobcat.rsi
+    layers:
+    - state: bones
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_bobcat.rsi
+    state: bones
+- type: entity
+  id: DreamFallCrowSkeletalRemains
+  parent: BaseFloorDecoration
+  name: crow skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_crow.rsi
+    layers:
+    - state: crow1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_crow.rsi
+    state: crow1
+- type: entity
+  id: DreamFallFogBeastSkeletalRemains
+  parent: BaseFloorDecoration
+  name: fog beast skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_fogbeast.rsi
+    layers:
+    - state: skele
+    offset: 0.25,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_fogbeast.rsi
+    state: skele
+- type: entity
+  id: DreamFallCabbitSkeletalRemains
+  parent: BaseFloorDecoration
+  name: cabbit skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_cabbit.rsi
+    layers:
+    - state: cabbit_remains
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_cabbit.rsi
+    state: cabbit_remains
+- type: entity
+  id: DreamFallRaccoonSkeletalRemains
+  parent: BaseFloorDecoration
+  name: raccoon skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_raccoon.rsi
+    layers:
+    - state: bones
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/roguetown_mob_monster_raccoon.rsi
+    state: bones
+- type: entity
+  id: DreamFallStrangeLarvaSkeletalRemains
+  parent: BaseFloorDecoration
+  name: strange larva skeletal remains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    layers:
+    - state: remainslarva
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_blood.rsi
+    state: remainslarva
+- type: entity
+  id: DreamFallFloatingLilyPetals
+  parent: BaseFloorDecoration
+  name: floating lily petals
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    layers:
+    - state: lilypetals1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    state: lilypetals1
+- type: entity
+  id: DreamFallFloatingLilyPetalsTwo
+  parent: BaseFloorDecoration
+  name: floating lily petals two
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    layers:
+    - state: lilypetals2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    state: lilypetals2
+- type: entity
+  id: DreamFallFloatingLilyPetalsThree
+  parent: BaseFloorDecoration
+  name: floating lily petals three
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    layers:
+    - state: lilypetals3
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/obj_structures_hotspring.rsi
+    state: lilypetals3
+- type: entity
+  id: DreamFallLingeringSmoke
+  parent: BaseFloorDecoration
+  name: lingering smoke
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/effects_96x96.rsi
+    layers:
+    - state: smoke
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/effects_96x96.rsi
+    state: smoke
+- type: entity
+  id: DreamFallFallingCherryPetals
+  parent: BaseFloorDecoration
+  name: falling cherry petals
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecals/falling_petals.rsi
+    layers:
+    - state: falling
+    offset: 0.5,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecals/falling_petals.rsi
+    state: falling
+- type: entity
+  id: DreamFallGravemarker1
+  parent: BaseStructure
+  name: gravemarker1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: gravemarker1
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: gravemarker1
+- type: entity
+  id: DreamFallGravemarker2
+  parent: BaseStructure
+  name: gravemarker2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: gravemarker2
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: gravemarker2
+- type: entity
+  id: DreamFallGravemarker3
+  parent: BaseStructure
+  name: gravemarker3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: gravemarker3
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: gravemarker3
+- type: entity
+  id: DreamFallPsyGravemarker1
+  parent: BaseStructure
+  name: psy gravemarker1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: psy_gravemarker1
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: psy_gravemarker1
+- type: entity
+  id: DreamFallPsyGravemarker2
+  parent: BaseStructure
+  name: psy gravemarker2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: psy_gravemarker2
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: psy_gravemarker2
+- type: entity
+  id: DreamFallPsyGravemarker3
+  parent: BaseStructure
+  name: psy gravemarker3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    layers:
+    - state: psy_gravemarker3
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravemarkers.rsi
+    state: psy_gravemarker3
+- type: entity
+  id: DreamFallGravestone
+  parent: BaseStructure
+  name: gravestone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    layers:
+    - state: gravestone
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    state: gravestone
+- type: entity
+  id: DreamFallGravestone1
+  parent: BaseStructure
+  name: gravestone1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    layers:
+    - state: gravestone1
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    state: gravestone1
+- type: entity
+  id: DreamFallGravestoneUniversal
+  parent: BaseStructure
+  name: gravestone universal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    layers:
+    - state: gravestone1_uni
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    state: gravestone1_uni
+- type: entity
+  id: DreamFallGravestonePsy
+  parent: BaseStructure
+  name: gravestone psy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    layers:
+    - state: gravestone1_psy
+    offset: -0.3,0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/gravestones.rsi
+    state: gravestone1_psy
+- type: entity
+  id: DreamFallHangingSmallBanners
+  parent: BaseStructure
+  name: hanging small banners
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_wr
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_wr
+- type: entity
+  id: DreamFallHangingSmallBannersGreenBlue
+  parent: BaseStructure
+  name: hanging small banners green blue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_gb
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_gb
+- type: entity
+  id: DreamFallHangingSmallBannersGreenRed
+  parent: BaseStructure
+  name: hanging small banners green red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_gr
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_gr
+- type: entity
+  id: DreamFallHangingSmallBannersBlueWhite
+  parent: BaseStructure
+  name: hanging small banners blue white
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_bw
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_bw
+- type: entity
+  id: DreamFallHangingSmallBannersGreenWhite
+  parent: BaseStructure
+  name: hanging small banners green white
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_gw
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_gw
+- type: entity
+  id: DreamFallHangingSmallBannersBlueRed
+  parent: BaseStructure
+  name: hanging small banners blue red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: hangingbanners_br
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: hangingbanners_br
+- type: entity
+  id: DreamFallHotSpringStoneBorder1
+  parent: BaseFloorDecoration
+  name: hot spring stone border1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_1
+- type: entity
+  id: DreamFallHotSpringStoneBorder2
+  parent: BaseFloorDecoration
+  name: hot spring stone border2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_2
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_2
+- type: entity
+  id: DreamFallHotSpringStoneBorder3
+  parent: BaseFloorDecoration
+  name: hot spring stone border3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_3
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_3
+- type: entity
+  id: DreamFallHotSpringStoneBorder4
+  parent: BaseFloorDecoration
+  name: hot spring stone border4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_4
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_4
+- type: entity
+  id: DreamFallHotSpringStoneBorder5
+  parent: BaseFloorDecoration
+  name: hot spring stone border5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_5
+- type: entity
+  id: DreamFallHotSpringStoneBorder6
+  parent: BaseFloorDecoration
+  name: hot spring stone border6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_6
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_6
+- type: entity
+  id: DreamFallHotSpringStoneBorder7
+  parent: BaseFloorDecoration
+  name: hot spring stone border7
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_7
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_7
+- type: entity
+  id: DreamFallHotSpringStoneBorder8
+  parent: BaseFloorDecoration
+  name: hot spring stone border8
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_8
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_8
+- type: entity
+  id: DreamFallHotSpringStoneBorder9
+  parent: BaseFloorDecoration
+  name: hot spring stone border9
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_9
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_9
+- type: entity
+  id: DreamFallHotSpringStoneBorder10
+  parent: BaseFloorDecoration
+  name: hot spring stone border10
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_10
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_10
+- type: entity
+  id: DreamFallHotSpringStoneBorder11
+  parent: BaseFloorDecoration
+  name: hot spring stone border11
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_11
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_11
+- type: entity
+  id: DreamFallHotSpringStoneBorder12
+  parent: BaseFloorDecoration
+  name: hot spring stone border12
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_12
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_12
+- type: entity
+  id: DreamFallHotSpringStoneBorder13
+  parent: BaseFloorDecoration
+  name: hot spring stone border13
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_13
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_13
+- type: entity
+  id: DreamFallHotSpringStoneBorder14
+  parent: BaseFloorDecoration
+  name: hot spring stone border14
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring_border_14
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring_border_14
+- type: entity
+  id: DreamFallHotSpringRock
+  parent: BaseStructure
+  name: hot spring rock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: bigrock
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: bigrock
+- type: entity
+  id: DreamFallGrassyHotSpringRock
+  parent: BaseStructure
+  name: grassy hot spring rock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: bigrock_grass
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: bigrock_grass
+- type: entity
+  id: DreamFallBronzePipeworkDecoration
+  parent: BaseStructure
+  name: bronze pipework decoration
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: pipe
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: pipe
+- type: entity
+  id: DreamFallBronzePipeworkElbowDecoration
+  parent: BaseStructure
+  name: bronze pipework elbow decoration
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: pipe2
+    offset: 0.59375,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: pipe2
+- type: entity
+  id: DreamFallStrawBirdNest
+  parent: BaseStructure
+  name: straw bird nest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: nest
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: nest
+- type: entity
+  id: DreamFallGiantHangingChain
+  parent: BaseStructure
+  name: giant hanging chain
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/effects_32x96.rsi
+    layers:
+    - state: chain
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/effects_32x96.rsi
+    state: chain
+- type: entity
+  id: DreamFallSeveredHeadStake
+  parent: BaseStructure
+  name: severed head stake
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_natural.rsi
+    layers:
+    - state: headstake
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_natural.rsi
+    state: headstake
+- type: entity
+  id: DreamFallClockworkGolemScrap
+  parent: BaseStructure
+  name: clockwork golem scrap
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_clockwork_objects.rsi
+    layers:
+    - state: clockgolem_dead
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_clockwork_objects.rsi
+    state: clockgolem_dead
+- type: entity
+  id: DreamFallHauntedBonePile
+  parent: BaseStructure
+  name: haunted bone pile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_mob_monster_wraith.rsi
+    layers:
+    - state: hauntpile
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_mob_monster_wraith.rsi
+    state: hauntpile
+- type: entity
+  id: DreamFallStoneEffigy
+  parent: BaseStructure
+  name: stone effigy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: bstatue
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: bstatue
+- type: entity
+  id: DreamFallStoneWatchfulGargoyle
+  parent: BaseStructure
+  name: stone watchful gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: gargoyle
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: gargoyle
+- type: entity
+  id: DreamFallCandlelitStoneGargoyle
+  parent: BaseStructure
+  name: candlelit stone gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: gargoyle_candles
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: gargoyle_candles
+  - type: PointLight
+    radius: 3.4
+    energy: 0.85
+    color: '#ffad66'
+- type: entity
+  id: DreamFallMossCoveredStoneGargoyle
+  parent: BaseStructure
+  name: moss covered stone gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: mgargoyle
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: mgargoyle
+- type: entity
+  id: DreamFallCandlelitMossyStoneGargoyle
+  parent: BaseStructure
+  name: candlelit mossy stone gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: mgargoyle_candles
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: mgargoyle_candles
+  - type: PointLight
+    radius: 3.4
+    energy: 0.85
+    color: '#ffad66'
+- type: entity
+  id: DreamFallStoneAasimarEffigy
+  parent: BaseStructure
+  name: stone aasimar effigy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: aasimar
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: aasimar
+- type: entity
+  id: DreamFallStoneVisoredKnight
+  parent: BaseStructure
+  name: stone visored knight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue_l
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue_l
+- type: entity
+  id: DreamFallStoneVisoredKnightRight
+  parent: BaseStructure
+  name: stone visored knight right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue_r
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue_r
+- type: entity
+  id: DreamFallStoneInteriorKnight
+  parent: BaseStructure
+  name: stone interior knight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: oknightstatue_l
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: oknightstatue_l
+- type: entity
+  id: DreamFallStoneInteriorKnightRight
+  parent: BaseStructure
+  name: stone interior knight right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: oknightstatue_r
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: oknightstatue_r
+- type: entity
+  id: DreamFallStoneFacelessKnight
+  parent: BaseStructure
+  name: stone faceless knight
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue2_l
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue2_l
+- type: entity
+  id: DreamFallStoneFacelessKnightRight
+  parent: BaseStructure
+  name: stone faceless knight right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue2_r
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue2_r
+- type: entity
+  id: DreamFallSunGoddessStoneStatue
+  parent: BaseStructure
+  name: sun goddess stone statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    layers:
+    - state: astrata
+    offset: 0.5,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    state: astrata
+- type: entity
+  id: DreamFallSunGoddessGildedStatue
+  parent: BaseStructure
+  name: sun goddess gilded statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    layers:
+    - state: astrata_bling
+    offset: 0.5,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    state: astrata_bling
+- type: entity
+  id: DreamFallSeaGodSlateStatue
+  parent: BaseStructure
+  name: sea god slate statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    layers:
+    - state: abyssor
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    state: abyssor
+- type: entity
+  id: DreamFallSeaGodDolomiteStatue
+  parent: BaseStructure
+  name: sea god dolomite statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    layers:
+    - state: abyssor_dolomite
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallandwide.rsi
+    state: abyssor_dolomite
+- type: entity
+  id: DreamFallExaggeratedStoneStatue
+  parent: BaseStructure
+  name: exaggerated stone statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: myth
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: myth
+- type: entity
+  id: DreamFallAncientLegionnaireStatue
+  parent: BaseStructure
+  name: ancient legionnaire statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    layers:
+    - state: psy
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    state: psy
+- type: entity
+  id: DreamFallBloodiedLegionnaireStatue
+  parent: BaseStructure
+  name: bloodied legionnaire statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    layers:
+    - state: psy_bloody
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    state: psy_bloody
+- type: entity
+  id: DreamFallElvenHarpistStatue
+  parent: BaseStructure
+  name: elven harpist statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: elfs
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: elfs
+- type: entity
+  id: DreamFallStoneStatuePillar
+  parent: BaseStructure
+  name: stone statue pillar
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: pillar
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: pillar
+- type: entity
+  id: DreamFallStoneMaidenStatue
+  parent: BaseStructure
+  name: stone maiden statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    layers:
+    - state: '1'
+    offset: 0.0625,0.5625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    state: '1'
+- type: entity
+  id: DreamFallStoneMaidenStatueAlt
+  parent: BaseStructure
+  name: stone maiden statue alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    layers:
+    - state: '2'
+    offset: 0.0625,0.5625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    state: '2'
+- type: entity
+  id: DreamFallStoneMaidenStatueTall
+  parent: BaseStructure
+  name: stone maiden statue tall
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    layers:
+    - state: '5'
+    offset: 0.0625,0.5625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    state: '5'
+- type: entity
+  id: DreamFallUndeathElvenStatue
+  parent: BaseStructure
+  name: undeath elven statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    layers:
+    - state: '4'
+    offset: 0.0625,0.5625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_ay.rsi
+    state: '4'
+- type: entity
+  id: DreamFallFieldScarecrow
+  parent: BaseStructure
+  name: field scarecrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: td
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: td
+- type: entity
+  id: DreamFallSwordSaintStatue
+  parent: BaseStructure
+  name: sword saint statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_structure_statues_statue_drow.rsi
+    layers:
+    - state: valmora
+    offset: 0,1.0625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_structure_statues_statue_drow.rsi
+    state: valmora
+- type: entity
+  id: DreamFallWandererTalkStatue
+  parent: BaseStructure
+  name: wanderer talk statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mercstatue
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mercstatue
+- type: entity
+  id: DreamFallClergyTalkStatue
+  parent: BaseStructure
+  name: clergy talk statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mercstatue
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mercstatue
+- type: entity
+  id: DreamFallFellowshipAction
+  name: fellowship action
+  parent: ActionForceWall
+  components:
+  - type: InstantAction
+    event: !type:InstantSpawnSpellEvent
+      prototype: FoodBreadPlain
+  - type: Action
+    useDelay: 180
+- type: entity
+  id: DreamFallGargoyle
+  parent: BaseStructure
+  name: gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: gargoyle
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: gargoyle
+- type: entity
+  id: DreamFallMossyGargoyle
+  parent: BaseStructure
+  name: mossy gargoyle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: mgargoyle
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: mgargoyle
+- type: entity
+  id: DreamFallBlackStatue
+  parent: BaseStructure
+  name: black statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: bstatue
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: bstatue
+- type: entity
+  id: DreamFallMythStatue
+  parent: BaseStructure
+  name: myth statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: myth
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: myth
+- type: entity
+  id: DreamFallScarecrow
+  parent: BaseStructure
+  name: scarecrow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: td
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: td
+- type: entity
+  id: DreamFallKnightStatueLeft
+  parent: BaseStructure
+  name: knight statue left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue_l
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue_l
+- type: entity
+  id: DreamFallKnightStatueRight
+  parent: BaseStructure
+  name: knight statue right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue_r
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue_r
+- type: entity
+  id: DreamFallKnightStatue2Left
+  parent: BaseStructure
+  name: knight statue2left
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue2_l
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue2_l
+- type: entity
+  id: DreamFallKnightStatue2Right
+  parent: BaseStructure
+  name: knight statue2right
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue2_r
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue2_r
+- type: entity
+  id: DreamFallMonaPainting
+  parent: BaseStructure
+  name: mona painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: mona
+    offset: 0,1.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: mona
+- type: entity
+  id: DreamFallTallWallClock
+  parent: BaseStructure
+  name: tall wall clock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: clock
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: clock
+- type: entity
+  id: DreamFallBlackWallClock
+  parent: BaseStructure
+  name: black wall clock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: bclock
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: bclock
+- type: entity
+  id: DreamFallMeatHook
+  parent: BaseStructure
+  name: meat hook
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: meathook
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: meathook
+- type: entity
+  id: DreamFallFlowerStatue
+  parent: BaseStructure
+  name: flower statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: flower
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: flower
+- type: entity
+  id: DreamFallStandingBell
+  parent: BaseStructure
+  name: standing bell
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/bells.rsi
+    layers:
+    - state: standingbell
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/bells.rsi
+    state: standingbell
+- type: entity
+  id: DreamFallDockBell
+  parent: BaseStructure
+  name: dock bell
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: dock_bell
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: dock_bell
+- type: entity
+  id: DreamFallHangingChain1
+  parent: BaseStructure
+  name: hanging chain1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains1
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains1
+- type: entity
+  id: DreamFallHangingChain2
+  parent: BaseStructure
+  name: hanging chain2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains2
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains2
+- type: entity
+  id: DreamFallHangingChain3
+  parent: BaseStructure
+  name: hanging chain3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains3
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains3
+- type: entity
+  id: DreamFallHangingChain4
+  parent: BaseStructure
+  name: hanging chain4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains4
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains4
+- type: entity
+  id: DreamFallHangingChain5
+  parent: BaseStructure
+  name: hanging chain5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains5
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains5
+- type: entity
+  id: DreamFallHangingChain6
+  parent: BaseStructure
+  name: hanging chain6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains6
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains6
+- type: entity
+  id: DreamFallHangingChain7
+  parent: BaseStructure
+  name: hanging chain7
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains7
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains7
+- type: entity
+  id: DreamFallHangingChain8
+  parent: BaseStructure
+  name: hanging chain8
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains8
+    offset: 0,0.5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains8

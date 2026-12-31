@@ -1,0 +1,149 @@
+- type: entity
+  id: DreamFallTreasureSeeker
+  parent: BaseStructure
+  name: treasure seeker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/treasure_seeker.rsi
+    layers:
+    - state: goldeater
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/treasure_seeker.rsi
+    state: goldeater
+  - type: DreamFallWorkshop
+    recipes:
+      DiamondOre1: DreamFallGold
+      SilverOre1: DreamFallSilver
+- type: entity
+  id: DreamFallPeddler
+  parent: BaseStructure
+  name: peddler
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+  - type: DreamFallWorkshop
+    recipes:
+      FoodPumpkin: DreamFallCopper
+      FoodBreadPlain: DreamFallCopper
+      FoodBerries: DreamFallCopper
+- type: entity
+  id: DreamFallPeddlerCart
+  parent: BaseStructure
+  name: peddler cart
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: svendorcart1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: svendorcart1
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: WheatBushel
+- type: entity
+  id: DreamFallBrassface
+  parent: BaseStructure
+  name: brassface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: brassface
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: brassface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: Torch
+- type: entity
+  id: DreamFallNerveMaster
+  parent: BaseStructure
+  name: nerve master
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: steward_machine
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: steward_machine
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: Gauze1
+- type: entity
+  id: DreamFallSilverface
+  parent: BaseStructure
+  name: silverface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: goldface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: goldface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: WoodenBuckler
+- type: entity
+  id: DreamFallSmithySilverface
+  parent: BaseStructure
+  name: smithy silverface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: goldface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: goldface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: Pickaxe
+- type: entity
+  id: DreamFallTailorSilverface
+  parent: BaseStructure
+  name: tailor silverface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: goldface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: goldface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: ClothingShoesLeather
+- type: entity
+  id: DreamFallApothecarySilverface
+  parent: BaseStructure
+  name: apothecary silverface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: goldface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: goldface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallSilver: Brutepack

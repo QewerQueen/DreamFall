@@ -10,6 +10,7 @@ namespace Content.Server._DreamFall.Combat;
 
 public sealed partial class DreamFallCombatSystem : EntitySystem
 {
+    [Dependency] private Content.Shared.StatusEffectNew.StatusEffectsSystem _status = default!;
     [Dependency] private MovementSpeedModifierSystem _speed = default!;
     [Dependency] private SharedStaminaSystem _stamina = default!;
 
@@ -29,6 +30,10 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
             return;
 
         var multiplier = 1f + (fighter.Strength - 10) * 0.03f + fighter.Skill * 0.04f - fighter.ArmPenalty;
+        if (_status.HasStatusEffect(args.User, "DreamFallPylonStrengthStatus"))
+            multiplier += 0.03f;
+        if (fighter.Aim != StrikeZone.Torso && _status.HasStatusEffect(args.User, "DreamFallPylonPerceptionStatus"))
+            multiplier += 0.04f;
         args.Damage *= Math.Clamp(multiplier, 0.5f, 1.6f);
     }
 

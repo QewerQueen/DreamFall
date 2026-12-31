@@ -1,0 +1,388 @@
+- type: entity
+  id: DreamFallBanditHoard
+  parent: DreamFallBaseChest
+  name: bandit hoard
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    layers:
+    - state: knightstatue_l
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: knightstatue_l
+- type: entity
+  id: DreamFallWoodenCasket
+  parent: DreamFallBaseChest
+  name: wooden casket
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: casket
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: casket
+  - type: EntityStorageVisuals
+    stateBaseClosed: casket
+    stateBaseOpen: casketopen
+- type: entity
+  id: DreamFallGildedCasket
+  parent: DreamFallBaseChest
+  name: gilded casket
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: rcasket
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: rcasket
+  - type: EntityStorageVisuals
+    stateBaseClosed: rcasket
+    stateBaseOpen: rcasketopen
+- type: entity
+  id: DreamFallWoodenStorageCloset
+  parent: DreamFallBaseChest
+  name: wooden storage closet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: closet
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: closet
+  - type: EntityStorageVisuals
+    stateBaseClosed: closet
+    stateBaseOpen: closetopen
+- type: entity
+  id: DreamFallDarkWoodenStorageCloset
+  parent: DreamFallBaseChest
+  name: dark wooden storage closet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: closetdark
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: closetdark
+  - type: EntityStorageVisuals
+    stateBaseClosed: closetdark
+    stateBaseOpen: closetdarkopen
+- type: entity
+  id: DreamFallInnWoodenCloset
+  parent: DreamFallBaseChest
+  name: inn wooden closet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: closet3
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: closet3
+  - type: EntityStorageVisuals
+    stateBaseClosed: closet3
+    stateBaseOpen: closet3open
+- type: entity
+  id: DreamFallOrnateWoodenCloset
+  parent: DreamFallBaseChest
+  name: ornate wooden closet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: closetlord
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: closetlord
+  - type: EntityStorageVisuals
+    stateBaseClosed: closetlord
+    stateBaseOpen: closetlordopen
+- type: entity
+  id: DreamFallSpiderSilkCocoon
+  parent: DreamFallBaseChest
+  name: spider silk cocoon
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/webbing.rsi
+    layers:
+    - state: cocoon_person
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/webbing.rsi
+    state: cocoon_person
+- type: entity
+  id: DreamFallGraveRobberyStatus
+  name: grave robbery status
+  parent: StatusEffectSpeed
+  components:
+  - type: MovementModStatusEffect
+    walkSpeedModifier: 0.9
+    sprintSpeedModifier: 0.9
+- type: entity
+  id: DreamFallDirtGrave
+  parent: DreamFallBaseChest
+  name: dirt grave
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    layers:
+    - state: gravecovered
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    state: gravecovered
+- type: entity
+  id: DreamFallOpenDirtGrave
+  parent: DreamFallBaseChest
+  name: open dirt grave
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    layers:
+    - state: gravecovered
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    state: gravecovered
+- type: entity
+  id: DreamFallDirtHole
+  parent: DreamFallBaseChest
+  name: dirt hole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    layers:
+    - state: gravecovered
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/dirt_holes.rsi
+    state: gravecovered
+- type: entity
+  id: DreamFallWoodenDrawerCabinet
+  parent: DreamFallBaseChest
+  name: wooden drawer cabinet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: drawer1
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: drawer1
+  - type: EntityStorageVisuals
+    stateBaseClosed: drawer1
+    stateBaseOpen: drawer1open
+- type: entity
+  id: DreamFallWeatheredDrawerCabinet
+  parent: DreamFallBaseChest
+  name: weathered drawer cabinet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: drawer2
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: drawer2
+  - type: EntityStorageVisuals
+    stateBaseClosed: drawer2
+    stateBaseOpen: drawer2open
+- type: entity
+  id: DreamFallWoodenDrawerChest
+  parent: DreamFallBaseChest
+  name: wooden drawer chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: drawer5
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: drawer5
+  - type: EntityStorageVisuals
+    stateBaseClosed: drawer5
+    stateBaseOpen: drawer5open
+- type: entity
+  id: DreamFallWoodenHandcart
+  parent: DreamFallCart
+  name: wooden handcart
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: cart-empty
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: cart-empty
+- type: entity
+  id: DreamFallCarvedWoodenBookcase
+  parent: DreamFallTableBase
+  name: carved wooden bookcase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/carved_bookcase.rsi
+    layers:
+    - state: bookcase
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/carved_bookcase.rsi
+    state: bookcase
+- type: entity
+  id: DreamFallLairBookcase
+  parent: DreamFallTableBase
+  name: lair bookcase
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/carved_bookcase.rsi
+    layers:
+    - state: bookcase
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/carved_bookcase.rsi
+    state: bookcase
+- type: entity
+  id: DreamFallWoodenStorageRack
+  parent: DreamFallTableBase
+  name: wooden storage rack
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: rack
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: rack
+- type: entity
+  id: DreamFallWoodenStorageShelf
+  parent: DreamFallTableBase
+  name: wooden storage shelf
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: shelf
+    offset: 0,0.1875
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: shelf
+- type: entity
+  id: DreamFallLargeWoodenStorageShelf
+  parent: DreamFallTableBase
+  name: large wooden storage shelf
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: shelf_big
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: shelf_big
+- type: entity
+  id: DreamFallTallWoodenStorageShelf
+  parent: DreamFallTableBase
+  name: tall wooden storage shelf
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: shelf_biggest
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: shelf_biggest
+- type: entity
+  id: DreamFallOpenTallWoodenShelf
+  parent: DreamFallTableBase
+  name: open tall wooden shelf
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: shelf_biggest
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: shelf_biggest
+- type: entity
+  id: DreamFallWallSwordRack
+  parent: DreamFallTableBase
+  name: wall sword rack
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/sword_rack.rsi
+    layers:
+    - state: fireaxe
+    offset: 0.5,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/sword_rack.rsi
+    state: fireaxe
+- type: entity
+  id: DreamFallWallSwordRackFilled
+  parent: DreamFallTableBase
+  name: wall sword rack filled
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/sword_rack.rsi
+    layers:
+    - state: fireaxe
+    offset: 0.5,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/sword_rack.rsi
+    state: fireaxe

@@ -3,7 +3,9 @@ using Content.IntegrationTests.Fixtures.Attributes;
 using Content.IntegrationTests.Tests.Interaction;
 using Content.Server._DreamFall.Combat;
 using Content.Server._DreamFall.Crafting;
+using Content.Server._DreamFall.World;
 using Content.Shared.Verbs;
+using Content.Shared.Doors.Systems;
 using Content.Shared.CombatMode;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
@@ -21,11 +23,97 @@ public sealed class DreamFallParryTest : InteractionTest
     [SidedDependency(Side.Server)] private DamageableSystem _damage = default!;
     [SidedDependency(Side.Server)] private SharedVerbSystem _verbs = default!;
 
+    [TestCase("DreamFallKeyArmory", true)]
+    [TestCase("DreamFallKeyChurch", false)]
+    [TestCase("DreamFallSkeletonKey", true)]
+    public async Task DoorOnlyAcceptsMatchingKey(string key, bool allowed)
+    {
+        await AddAtmosphere();
+        var door = ToServer(await SpawnTarget("DreamFallMedievalDoorBarsArmory"));
+        await Server.WaitAssertion(() =>
+            Assert.That(SEntMan.System<SharedDoorSystem>().CanOpen(door, user: SPlayer), Is.False));
+        await PlaceInHands(key);
+        await Server.WaitAssertion(() =>
+            Assert.That(SEntMan.System<SharedDoorSystem>().CanOpen(door, user: SPlayer), Is.EqualTo(allowed)));
+    }
+
+    [Test]
+    public async Task DeliverToSecondMailbox()
+    {
+        await AddAtmosphere();
+        var from = ToServer(await SpawnTarget("DreamFallHermesMail"));
+        Robust.Shared.Map.EntityCoordinates coordinates = default;
+        await Server.WaitAssertion(() =>
+            coordinates = Server.Transform(from).Coordinates.Offset(new System.Numerics.Vector2(0, 1)));
+        await SetTile(Plating, SEntMan.GetNetCoordinates(coordinates), MapData.Grid);
+        var dest = await SpawnAtPosition("DreamFallCoveMailTube", coordinates);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(from).GridUid, Is.Not.Null);
+            Assert.That(Server.Transform(dest).GridUid, Is.EqualTo(Server.Transform(from).GridUid));
+        });
+        // PlaceInHands resolves the Paper stack to SheetPaper1 before checking entity prototypes.
+        var note = await SpawnAtPosition("Paper", SEntMan.GetCoordinates(PlayerCoords));
+        await Pickup(SEntMan.GetNetEntity(note));
+        await Interact(awaitDoAfters: true);
+        await Server.WaitAssertion(() =>
+            Assert.That(Server.Transform(note).Coordinates, Is.EqualTo(Server.Transform(dest).Coordinates)));
+    }
+
+    [Test]
+    public async Task PylonConsumesOneCharge()
+    {
+        await AddAtmosphere();
+        var pylon = ToServer(await SpawnTarget("DreamFallPaintedDreamPylon"));
+        await Interact(awaitDoAfters: true);
+        Assert.That(SEntMan.GetComponent<DreamFallShrineComponent>(pylon).Charges, Is.EqualTo(7));
+    }
+
+    [Test]
+    public async Task DepositAndWithdrawCoin()
+    {
+        await AddAtmosphere();
+        var box = ToServer(await SpawnTarget("DreamFallJawbank"));
+        await InteractUsing("DreamFallCopper");
+        var vault = SEntMan.GetComponent<DreamFallVaultComponent>(box);
+        Assert.That(vault.Coins.Count, Is.EqualTo(1));
+        await Interact(awaitDoAfters: true);
+        Assert.That(vault.Coins.Count, Is.Zero);
+        await FindEntity(("DreamFallCopper", 1));
+    }
+
+    [TestCase("DreamFallPeddler", "FoodPumpkin", "DreamFallCopper")]
+    [TestCase("DreamFallCopperface", "DreamFallCopper", "FoodCheese")]
+    [TestCase("DreamFallSunRitualCircle", "Coal1", "Torch")]
+    [TestCase("DreamFallMillstone", "WheatBushel", "DreamFallFlour")]
+    [TestCase("DreamFallBakersTrough", "DreamFallFlour", "FoodDough")]
+    [TestCase("DreamFallLoom", "CottonBol", "MaterialCloth1")]
+    public async Task ProcessMaterial(string bench, string input, string output)
+    {
+        await AddAtmosphere();
+        var station = ToServer(await SpawnTarget(bench));
+        await InteractUsing(input);
+        var work = SEntMan.GetComponent<DreamFallWorkshopComponent>(station);
+        Assert.That(work.Product, Is.Not.Null);
+        await Pair.RunSeconds(5f);
+        Assert.That(work.Product, Is.Null);
+        await FindEntity((output, 1));
+    }
+
+    [Test]
+    public async Task PickPumpkin()
+    {
+        await AddAtmosphere();
+        await SpawnTarget("DreamFallWildPumpkinPatch");
+        await Interact(awaitDoAfters: true);
+        await FindEntity(("FoodPumpkin", 1));
+    }
+
     [Test]
     public async Task BakeBread()
     {
         await AddAtmosphere();
-        var hearth = ToServer(await SpawnTarget("DreamFallHearth"));
+        var hearth = ToServer(await SpawnTarget("DreamFallWallLogFireplace"));
         await InteractUsing("FoodDough");
         var fire = SEntMan.GetComponent<DreamFallHearthComponent>(hearth);
         Assert.That(fire.Fuel, Is.EqualTo(2));

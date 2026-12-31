@@ -1,0 +1,104 @@
+- type: entity
+  id: DreamFallMeister
+  parent: BaseStructure
+  name: meister
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: meister
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: meister
+  - type: DreamFallWorkshop
+    recipes:
+      GoldOre1: DreamFallGold
+      SilverOre1: DreamFallSilver
+- type: entity
+  id: DreamFallStockpile
+  parent: BaseStructure
+  name: stockpile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: stockpile
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: stockpile
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialWoodPlank1: DreamFallCopper
+      SteelOre1: DreamFallSilver
+- type: entity
+  id: DreamFallRefugeStockpile
+  parent: BaseStructure
+  name: refuge stockpile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: submit
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: submit
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: DreamFallCopper
+      FoodPumpkin: DreamFallCopper
+- type: entity
+  id: DreamFallGoldface
+  parent: BaseStructure
+  name: goldface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    layers:
+    - state: goldface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/machines.rsi
+    state: goldface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallGold: Claymore
+- type: entity
+  id: DreamFallCopperface
+  parent: BaseStructure
+  name: copperface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/copperface.rsi
+    layers:
+    - state: copperface
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/copperface.rsi
+    state: copperface
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: FoodCheese
+- type: entity
+  id: DreamFallRefugeTrader
+  parent: BaseStructure
+  name: refuge trader
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Economy/copperface.rsi
+    layers:
+    - state: vheslie
+    offset: 0,0.15625
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Economy/copperface.rsi
+    state: vheslie
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: FoodBreadPlain
+      DreamFallSilver: Shovel

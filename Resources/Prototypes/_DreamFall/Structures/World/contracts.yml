@@ -1,0 +1,99 @@
+- type: entity
+  id: DreamFallExcidium
+  parent: BaseStructure
+  name: excidium
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_topadd_statue1.rsi
+    layers:
+    - state: baldguy
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_topadd_statue1.rsi
+    state: baldguy
+  - type: DreamFallWorkshop
+    recipes:
+      Spear: DreamFallSilver
+- type: entity
+  id: DreamFallMercenaryStatue
+  parent: BaseStructure
+  name: mercenary statue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mercstatue
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mercstatue
+  - type: DreamFallWorkshop
+    recipes:
+      WoodenBuckler: DreamFallSilver
+- type: entity
+  id: DreamFallHeadeater
+  parent: BaseStructure
+  name: headeater
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: headeater
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: headeater
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialBones1: DreamFallCopper
+- type: entity
+  id: DreamFallContractLedger
+  parent: NoticeBoard
+  name: contract ledger
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/code_modules_roguetown_roguemachine_questing_questing.rsi
+    layers:
+    - state: contractledger
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/code_modules_roguetown_roguemachine_questing_questing.rsi
+    state: contractledger
+- type: entity
+  id: DreamFallCommissioner
+  parent: BaseStructure
+  name: commissioner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallParryingDagger: DreamFallSilver
+- type: entity
+  id: DreamFallTailoringCommissioner
+  parent: BaseStructure
+  name: tailoring commissioner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: streetvendor1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: streetvendor1
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialCloth1: DreamFallCopper

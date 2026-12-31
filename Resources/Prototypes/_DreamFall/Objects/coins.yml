@@ -1,0 +1,30 @@
+- type: entity
+  id: DreamFallCopper
+  parent: BaseItem
+  name: copper coin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_copper.rsi
+    state: heads
+  - type: Item
+    size: Tiny
+- type: entity
+  id: DreamFallSilver
+  parent: BaseItem
+  name: silver coin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_silver.rsi
+    state: heads
+  - type: Item
+    size: Tiny
+- type: entity
+  id: DreamFallGold
+  parent: BaseItem
+  name: gold coin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Economy/coins_gold.rsi
+    state: heads
+  - type: Item
+    size: Tiny

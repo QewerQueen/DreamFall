@@ -1,0 +1,186 @@
+- type: entity
+  id: DreamFallArrowTrapPlate
+  parent: DreamFallPressurePlate
+  name: arrow trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: arrow_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: arrow_trap_plate
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 20
+    cooldown: 0.0
+- type: entity
+  id: DreamFallSawTrapPlate
+  parent: DreamFallPressurePlate
+  name: saw trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: saw_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: saw_trap_plate
+  - type: DreamFallHazard
+    kind: Slash
+    amount: 25
+    cooldown: 0.0
+- type: entity
+  id: DreamFallShockTrapPlate
+  parent: DreamFallPressurePlate
+  name: shock trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: shock_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: shock_trap_plate
+  - type: DreamFallHazard
+    kind: Shock
+    amount: 20
+    cooldown: 0.0
+- type: entity
+  id: DreamFallRockfallTrapPlate
+  parent: DreamFallPressurePlate
+  name: rockfall trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: rockfall_trap_plate
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: rockfall_trap_plate
+  - type: DreamFallHazard
+    kind: Blunt
+    amount: 30
+    cooldown: 0.0
+- type: entity
+  id: DreamFallBombTrapPlate
+  parent: DreamFallPressurePlate
+  name: bomb trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: bomb_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: bomb_trap_plate
+  - type: DreamFallHazard
+    kind: Heat
+    amount: 35
+    cooldown: 0.0
+- type: entity
+  id: DreamFallSpikePit
+  parent: DreamFallPressurePlate
+  name: spike pit
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/spike_pit.rsi
+    layers:
+    - state: spike_pit
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/spike_pit.rsi
+    state: spike_pit
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 20
+    cooldown: 0.0
+- type: entity
+  id: DreamFallCurseTrapPlate
+  parent: DreamFallPressurePlate
+  name: curse trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: base_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: base_trap_plate
+  - type: DreamFallHazard
+    kind: Caustic
+    amount: 10
+    cooldown: 0.0
+- type: entity
+  id: DreamFallAcidTrapPlate
+  parent: DreamFallPressurePlate
+  name: acid trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: arrow_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: arrow_trap_plate
+  - type: DreamFallHazard
+    kind: Caustic
+    amount: 20
+    cooldown: 0.0
+- type: entity
+  id: DreamFallRollingStoneTrapPlate
+  parent: DreamFallPressurePlate
+  name: rolling stone trap plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/traps.rsi
+    layers:
+    - state: arrow_trap_plate
+  - type: Icon
+    sprite: _DreamFall/Structures/traps.rsi
+    state: arrow_trap_plate
+  - type: DreamFallHazard
+    kind: Blunt
+    amount: 30
+    cooldown: 0.0
+- type: entity
+  id: DreamFallAcidTrapProjectile
+  parent: BaseBullet
+  name: acid trap projectile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Traps/projectiles.rsi
+    layers:
+    - state: green_laser
+  - type: Icon
+    sprite: _DreamFall/Objects/Traps/projectiles.rsi
+    state: green_laser
+  - type: Projectile
+    damage:
+      types:
+        Caustic: 14
+- type: entity
+  id: DreamFallRollingStoneTrapProjectile
+  parent: BaseBullet
+  name: rolling stone trap projectile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    layers:
+    - state: boulder
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: boulder
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 14
+- type: entity
+  id: DreamFallAcidBurnStatus
+  name: acid burn status
+  parent: StatusEffectSpeed
+  components:
+  - type: MovementModStatusEffect
+    walkSpeedModifier: 0.75
+    sprintSpeedModifier: 0.75

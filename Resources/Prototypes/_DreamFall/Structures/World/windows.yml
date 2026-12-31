@@ -1,0 +1,253 @@
+- type: entity
+  id: DreamFallWallStoneWindow
+  parent: DreamFallWindow
+  name: wall stone window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/stone_wall_window.rsi
+    layers:
+    - state: stonehole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/stone_wall_window.rsi
+    state: stonehole
+- type: entity
+  id: DreamFallWallHeavyStoneWindow
+  parent: DreamFallWindow
+  name: wall heavy stone window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/stone_wall_window.rsi
+    layers:
+    - state: stonehole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/stone_wall_window.rsi
+    state: stonehole
+- type: entity
+  id: DreamFallWallMossyStoneWindow
+  parent: DreamFallWindow
+  name: wall mossy stone window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/mossy_stone_window.rsi
+    layers:
+    - state: stonehole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/mossy_stone_window.rsi
+    state: stonehole
+- type: entity
+  id: DreamFallWallMossyStoneWindowUnbreakable
+  parent: DreamFallWindow
+  name: wall mossy stone window unbreakable
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/mossy_stone_window.rsi
+    layers:
+    - state: stonehole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/mossy_stone_window.rsi
+    state: stonehole
+- type: entity
+  id: DreamFallWallBlueMossyStoneWindow
+  parent: DreamFallWindow
+  name: wall blue mossy stone window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/blue_mossy_window.rsi
+    layers:
+    - state: stonehole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/blue_mossy_window.rsi
+    state: stonehole
+- type: entity
+  id: DreamFallWallWoodWindow
+  parent: DreamFallWindow
+  name: wall wood window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/roguewood_window.rsi
+    layers:
+    - state: woodhole
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/roguewood_window.rsi
+    state: woodhole
+- type: entity
+  id: DreamFallWallDarkWoodWindow
+  parent: DreamFallWindow
+  name: wall dark wood window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: subwindow
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: subwindow
+- type: entity
+  id: DreamFallDecorativeWindowSolid
+  parent: DreamFallWindow
+  name: decorative window solid
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: window-solid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: window-solid
+- type: entity
+  id: DreamFallDecorativeWindowStainedSilver
+  parent: DreamFallWindow
+  name: decorative window stained silver
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: stained-silver
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: stained-silver
+- type: entity
+  id: DreamFallDecorativeWindowStainedSilverAlt
+  parent: DreamFallWindow
+  name: decorative window stained silver alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: stained-silver1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: stained-silver1
+- type: entity
+  id: DreamFallDecorativeWindowStainedYellow
+  parent: DreamFallWindow
+  name: decorative window stained yellow
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: stained-yellow
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: stained-yellow
+- type: entity
+  id: DreamFallDecorativeWindowStainedUndeath
+  parent: DreamFallWindow
+  name: decorative window stained undeath
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: stained-zizo
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: stained-zizo
+- type: entity
+  id: DreamFallHingedWoodenWindow
+  parent: DreamFallWindow
+  name: hinged wooden window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: woodwindow
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: woodwindow
+- type: entity
+  id: DreamFallHingedReinforcedWindow
+  parent: DreamFallWindow
+  name: hinged reinforced window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: reinforcedwindow
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: reinforcedwindow
+- type: entity
+  id: DreamFallHingedBrickWindow
+  parent: DreamFallWindow
+  name: hinged brick window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: brickwindow
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: brickwindow
+- type: entity
+  id: DreamFallSlidingMoonlightWindow
+  parent: DreamFallWindow
+  name: sliding moonlight window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: sliding-moonlight-closed
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: sliding-moonlight-closed
+- type: entity
+  id: DreamFallSlidingElectricWindow
+  parent: DreamFallWindow
+  name: sliding electric window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: sliding-electric-closed
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: sliding-electric-closed
+- type: entity
+  id: DreamFallLatticedWoodWindow1
+  parent: DreamFallWindow
+  name: latticed wood window1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: shrafa1-solid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: shrafa1-solid
+- type: entity
+  id: DreamFallLatticedWoodWindow2
+  parent: DreamFallWindow
+  name: latticed wood window2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: shrafa2-solid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: shrafa2-solid
+- type: entity
+  id: DreamFallLatticedWoodWindow3
+  parent: DreamFallWindow
+  name: latticed wood window3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    layers:
+    - state: shrafa3-solid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Windows/roguewindow.rsi
+    state: shrafa3-solid

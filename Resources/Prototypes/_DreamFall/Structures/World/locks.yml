@@ -1,0 +1,2268 @@
+- type: entity
+  id: DreamFallMedievalDoorBarsArmory
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars armory
+  components:
+  - type: DreamFallLock
+    code: armory
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsChurch
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars church
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsDrow
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars drow
+  components:
+  - type: DreamFallLock
+    code: drow
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsDungeon
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars dungeon
+  components:
+  - type: DreamFallLock
+    code: dungeon
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsFarm
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars farm
+  components:
+  - type: DreamFallLock
+    code: farm
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsGarrison
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars garrison
+  components:
+  - type: DreamFallLock
+    code: garrison
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsGraveyard
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars graveyard
+  components:
+  - type: DreamFallLock
+    code: graveyard
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsGraveyardUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars graveyard unlocked
+  components:
+  - type: DreamFallLock
+    code: graveyard
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsInhumenUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars inhumen unlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsInquisition
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars inquisition
+  components:
+  - type: DreamFallLock
+    code: inquisition
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeeper
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keeper
+  components:
+  - type: DreamFallLock
+    code: keeper
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeeper2
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keeper2
+  components:
+  - type: DreamFallLock
+    code: keeper2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeeper2Unlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keeper2unlocked
+  components:
+  - type: DreamFallLock
+    code: keeper2
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeyless
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeylessRusted
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keyless rusted
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeylessRustedUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keyless rusted unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKeylessUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsKnight
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars knight
+  components:
+  - type: DreamFallLock
+    code: knight
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsLux4Unlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars lux4unlocked
+  components:
+  - type: DreamFallLock
+    code: lux4
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsMage
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars mage
+  components:
+  - type: DreamFallLock
+    code: mage
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsManor
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars manor
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsManorUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars manor unlocked
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsNightman
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars nightman
+  components:
+  - type: DreamFallLock
+    code: nightman
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsShop
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars shop
+  components:
+  - type: DreamFallLock
+    code: shop
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsTavern
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars tavern
+  components:
+  - type: DreamFallLock
+    code: tavern
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsTownerWitchUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars towner witch unlocked
+  components:
+  - type: DreamFallLock
+    code: towner_witch
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsUniversity
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars university
+  components:
+  - type: DreamFallLock
+    code: university
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsVault
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars vault
+  components:
+  - type: DreamFallLock
+    code: vault
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsVeteran
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars veteran
+  components:
+  - type: DreamFallLock
+    code: veteran
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsWarden
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars warden
+  components:
+  - type: DreamFallLock
+    code: warden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsZhurchUnlocked
+  parent: DreamFallMedievalDoorBars
+  name: medieval door bars zhurch unlocked
+  components:
+  - type: DreamFallLock
+    code: zhurch
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorBarsHag
+  parent: DreamFallMedievalDoorBarsKeyless
+  name: medieval door bars hag
+  components:
+  - type: DreamFallLock
+    code: hag
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorDeadboltKeyless
+  parent: DreamFallMedievalDoorDeadbolt
+  name: medieval door deadbolt keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorDeadboltNightman
+  parent: DreamFallMedievalDoorDeadbolt
+  name: medieval door deadbolt nightman
+  components:
+  - type: DreamFallLock
+    code: nightman
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorDeadboltNightmanUnlocked
+  parent: DreamFallMedievalDoorDeadbolt
+  name: medieval door deadbolt nightman unlocked
+  components:
+  - type: DreamFallLock
+    code: nightman
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleApothecary
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle apothecary
+  components:
+  - type: DreamFallLock
+    code: apothecary
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleArtificer
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle artificer
+  components:
+  - type: DreamFallLock
+    code: artificer
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleCaptainBedroom
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle captain bedroom
+  components:
+  - type: DreamFallLock
+    code: captain_bedroom
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp1
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up1
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp10
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up10
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_10
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp2
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up2
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp3
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up3
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_3
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp4
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up4
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_4
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp5
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up5
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_5
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp6
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up6
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_6
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp7
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up7
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_7
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp8
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up8
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_8
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleChurchBedroomUp9
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle church bedroom up9
+  components:
+  - type: DreamFallLock
+    code: church_bedroom_up_9
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleCrafterguild
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle crafterguild
+  components:
+  - type: DreamFallLock
+    code: crafterguild
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleDungeonRedPanel
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle dungeon red panel
+  components:
+  - type: DreamFallLock
+    code: dungeon
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFancyi
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle fancyi
+  components:
+  - type: DreamFallLock
+    code: fancyi
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFancyii
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle fancyii
+  components:
+  - type: DreamFallLock
+    code: fancyii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFancyiii
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle fancyiii
+  components:
+  - type: DreamFallLock
+    code: fancyiii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFancyiv
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle fancyiv
+  components:
+  - type: DreamFallLock
+    code: fancyiv
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFancyv
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle fancyv
+  components:
+  - type: DreamFallLock
+    code: fancyv
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleFarm
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle farm
+  components:
+  - type: DreamFallLock
+    code: farm
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleGarrison
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle garrison
+  components:
+  - type: DreamFallLock
+    code: garrison
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleGraveyard
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle graveyard
+  components:
+  - type: DreamFallLock
+    code: graveyard
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleKeyless
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleKeylessUnlocked
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleKnightVioletPanel
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle knight violet panel
+  components:
+  - type: DreamFallLock
+    code: knight
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleManor
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle manor
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleMansionvampireUnlocked
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle mansionvampire unlocked
+  components:
+  - type: DreamFallLock
+    code: mansionvampire
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleMansionvampireVioletPanel
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle mansionvampire violet panel
+  components:
+  - type: DreamFallLock
+    code: mansionvampire
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomhunt
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomhunt
+  components:
+  - type: DreamFallLock
+    code: roomhunt
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomi
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomi
+  components:
+  - type: DreamFallLock
+    code: roomi
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomii
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomii
+  components:
+  - type: DreamFallLock
+    code: roomii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomiii
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomiii
+  components:
+  - type: DreamFallLock
+    code: roomiii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomiv
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomiv
+  components:
+  - type: DreamFallLock
+    code: roomiv
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomv
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomv
+  components:
+  - type: DreamFallLock
+    code: roomv
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleRoomvi
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle roomvi
+  components:
+  - type: DreamFallLock
+    code: roomvi
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSeneschalVioletPanel
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle seneschal violet panel
+  components:
+  - type: DreamFallLock
+    code: seneschal
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSergeantRedPanel
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle sergeant red panel
+  components:
+  - type: DreamFallLock
+    code: sergeant
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomFive
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room five
+  components:
+  - type: DreamFallLock
+    code: servant_room_five
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomFour
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room four
+  components:
+  - type: DreamFallLock
+    code: servant_room_four
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomOne
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room one
+  components:
+  - type: DreamFallLock
+    code: servant_room_one
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomSix
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room six
+  components:
+  - type: DreamFallLock
+    code: servant_room_six
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomThree
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room three
+  components:
+  - type: DreamFallLock
+    code: servant_room_three
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleServantRoomTwo
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle servant room two
+  components:
+  - type: DreamFallLock
+    code: servant_room_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSquireRoomFour
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle squire room four
+  components:
+  - type: DreamFallLock
+    code: squire_room_four
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSquireRoomOne
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle squire room one
+  components:
+  - type: DreamFallLock
+    code: squire_room_one
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSquireRoomThree
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle squire room three
+  components:
+  - type: DreamFallLock
+    code: squire_room_three
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleSquireRoomTwo
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle squire room two
+  components:
+  - type: DreamFallLock
+    code: squire_room_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleStall1Unlocked
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle stall1unlocked
+  components:
+  - type: DreamFallLock
+    code: stall1
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleStall3Unlocked
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle stall3unlocked
+  components:
+  - type: DreamFallLock
+    code: stall3
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleStall4Unlocked
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle stall4unlocked
+  components:
+  - type: DreamFallLock
+    code: stall4
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTailor
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle tailor
+  components:
+  - type: DreamFallLock
+    code: tailor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerBlacksmith
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner blacksmith
+  components:
+  - type: DreamFallLock
+    code: towner_blacksmith
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerCheesemaker
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner cheesemaker
+  components:
+  - type: DreamFallLock
+    code: towner_cheesemaker
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerFisher
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner fisher
+  components:
+  - type: DreamFallLock
+    code: towner_fisher
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerHunter
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner hunter
+  components:
+  - type: DreamFallLock
+    code: towner_hunter
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerMiner
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner miner
+  components:
+  - type: DreamFallLock
+    code: towner_miner
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerPotter
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner potter
+  components:
+  - type: DreamFallLock
+    code: towner_potter
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerSeamstress
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner seamstress
+  components:
+  - type: DreamFallLock
+    code: towner_seamstress
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerWitch
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner witch
+  components:
+  - type: DreamFallLock
+    code: towner_witch
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleTownerWoodworker
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle towner woodworker
+  components:
+  - type: DreamFallLock
+    code: towner_woodworker
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleVesseldeck
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle vesseldeck
+  components:
+  - type: DreamFallLock
+    code: vesseldeck
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleVeteran
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle veteran
+  components:
+  - type: DreamFallLock
+    code: veteran
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleWalls
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle walls
+  components:
+  - type: DreamFallLock
+    code: walls
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodHandleWarden
+  parent: DreamFallMedievalDoorWoodHandle
+  name: medieval door wood handle warden
+  components:
+  - type: DreamFallLock
+    code: warden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonAdminEventDoorDifficulty9999
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon admin event door difficulty9999
+  components:
+  - type: DreamFallLock
+    code: admin_event_door
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonApothecary
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon apothecary
+  components:
+  - type: DreamFallLock
+    code: apothecary
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonChurchUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon church unlocked
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonCrafterguild
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon crafterguild
+  components:
+  - type: DreamFallLock
+    code: crafterguild
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonDungeon
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon dungeon
+  components:
+  - type: DreamFallLock
+    code: dungeon
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonGarrison
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon garrison
+  components:
+  - type: DreamFallLock
+    code: garrison
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInhumen1RoomIUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inhumen1room iunlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen1
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInhumen2RoomIIUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inhumen2room iiunlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen2
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInhumen3RoomIIIUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inhumen3room iiiunlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen3
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInhumen4RoomIVUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inhumen4room ivunlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen4
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInquisition
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inquisition
+  components:
+  - type: DreamFallLock
+    code: inquisition
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonInquisitionReinforced9000
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon inquisition reinforced9000
+  components:
+  - type: DreamFallLock
+    code: inquisition
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonKeyless
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonKeylessUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonLux1
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon lux1
+  components:
+  - type: DreamFallLock
+    code: lux1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonLux2
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon lux2
+  components:
+  - type: DreamFallLock
+    code: lux2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonLux3
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon lux3
+  components:
+  - type: DreamFallLock
+    code: lux3
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonLux4
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon lux4
+  components:
+  - type: DreamFallLock
+    code: lux4
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonManor
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon manor
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonMansionvampire
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon mansionvampire
+  components:
+  - type: DreamFallLock
+    code: mansionvampire
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonMerc
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon merc
+  components:
+  - type: DreamFallLock
+    code: merc
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonMerchant
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon merchant
+  components:
+  - type: DreamFallLock
+    code: merchant
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonNightmaiden
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon nightmaiden
+  components:
+  - type: DreamFallLock
+    code: nightmaiden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonNightmaidenUnlocked
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon nightmaiden unlocked
+  components:
+  - type: DreamFallLock
+    code: nightmaiden
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonNightman
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon nightman
+  components:
+  - type: DreamFallLock
+    code: nightman
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonPsyBogDungLootkeyReinforced9999
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon psy bog dung lootkey reinforced9999
+  components:
+  - type: DreamFallLock
+    code: psy_bog_dung_lootkey
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonPsyBogDungLootkeyTwoReinforced9999
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon psy bog dung lootkey two reinforced9999
+  components:
+  - type: DreamFallLock
+    code: psy_bog_dung_lootkey_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonRoyal
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon royal
+  components:
+  - type: DreamFallLock
+    code: royal
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonShop
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon shop
+  components:
+  - type: DreamFallLock
+    code: shop
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonSteward
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon steward
+  components:
+  - type: DreamFallLock
+    code: steward
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonTownerEoran
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon towner eoran
+  components:
+  - type: DreamFallLock
+    code: towner_eoran
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonTownerHunter
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon towner hunter
+  components:
+  - type: DreamFallLock
+    code: towner_hunter
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonTownieSmithExtra
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon townie smith extra
+  components:
+  - type: DreamFallLock
+    code: townie_smith_extra
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonUniversitySecure
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon university secure
+  components:
+  - type: DreamFallLock
+    code: university_secure
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonVault
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon vault
+  components:
+  - type: DreamFallLock
+    code: vault
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonWalls
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon walls
+  components:
+  - type: DreamFallLock
+    code: walls
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorIronDungeonWarden
+  parent: DreamFallMedievalDoorIronDungeon
+  name: medieval door iron dungeon warden
+  components:
+  - type: DreamFallLock
+    code: warden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodArchive
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood archive
+  components:
+  - type: DreamFallLock
+    code: archive
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodCafeKey
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood cafe key
+  components:
+  - type: DreamFallLock
+    code: Cafe Key
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodChurchUnlocked
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood church unlocked
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodCraftermaster
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood craftermaster
+  components:
+  - type: DreamFallLock
+    code: craftermaster
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodCraftermasterDifficulty2
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood craftermaster difficulty2
+  components:
+  - type: DreamFallLock
+    code: craftermaster
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodFarm
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood farm
+  components:
+  - type: DreamFallLock
+    code: farm
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodFarmUnlocked
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood farm unlocked
+  components:
+  - type: DreamFallLock
+    code: farm
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodGreedTreasure1
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood greed treasure1
+  components:
+  - type: DreamFallLock
+    code: greed_treasure1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodGuestKnightFour
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood guest knight four
+  components:
+  - type: DreamFallLock
+    code: guest_knight_four
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodGuestKnightOne
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood guest knight one
+  components:
+  - type: DreamFallLock
+    code: guest_knight_one
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodGuestKnightThree
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood guest knight three
+  components:
+  - type: DreamFallLock
+    code: guest_knight_three
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodGuestKnightTwo
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood guest knight two
+  components:
+  - type: DreamFallLock
+    code: guest_knight_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodHand
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood hand
+  components:
+  - type: DreamFallLock
+    code: hand
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodHeir
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood heir
+  components:
+  - type: DreamFallLock
+    code: heir
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodHeir1
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood heir1
+  components:
+  - type: DreamFallLock
+    code: heir1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodHeir2
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood heir2
+  components:
+  - type: DreamFallLock
+    code: heir2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodKeyless
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodKeylessUnlocked
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMage
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood mage
+  components:
+  - type: DreamFallLock
+    code: mage
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManor
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorCouncillorOne
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor councillor one
+  components:
+  - type: DreamFallLock
+    code: manor_councillor_one
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorCouncillorThree
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor councillor three
+  components:
+  - type: DreamFallLock
+    code: manor_councillor_three
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorCouncillorTwo
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor councillor two
+  components:
+  - type: DreamFallLock
+    code: manor_councillor_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorKnightFour
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor knight four
+  components:
+  - type: DreamFallLock
+    code: manor_knight_four
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorKnightOne
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor knight one
+  components:
+  - type: DreamFallLock
+    code: manor_knight_one
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorKnightThree
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor knight three
+  components:
+  - type: DreamFallLock
+    code: manor_knight_three
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodManorKnightTwo
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood manor knight two
+  components:
+  - type: DreamFallLock
+    code: manor_knight_two
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMerc
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc
+  components:
+  - type: DreamFallLock
+    code: merc
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkI
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk i
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_i
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkIi
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk ii
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_ii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkIii
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk iii
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_iii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkIv
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk iv
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_iv
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkV
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk v
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_v
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkVi
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk vi
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_vi
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkVii
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk vii
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_vii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMercBunkViii
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merc bunk viii
+  components:
+  - type: DreamFallLock
+    code: merc_bunk_viii
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodMerchant
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood merchant
+  components:
+  - type: DreamFallLock
+    code: merchant
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodPriest
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood priest
+  components:
+  - type: DreamFallLock
+    code: priest
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodRoyal
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood royal
+  components:
+  - type: DreamFallLock
+    code: royal
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodRoyalUnlocked
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood royal unlocked
+  components:
+  - type: DreamFallLock
+    code: royal
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodSheriff
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood sheriff
+  components:
+  - type: DreamFallLock
+    code: sheriff
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodShop
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood shop
+  components:
+  - type: DreamFallLock
+    code: shop
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodTownieSmithExtra
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood townie smith extra
+  components:
+  - type: DreamFallLock
+    code: townie_smith_extra
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodUniversity
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood university
+  components:
+  - type: DreamFallLock
+    code: university
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorFancyWoodUniversitySecure
+  parent: DreamFallMedievalDoorFancyWood
+  name: medieval door fancy wood university secure
+  components:
+  - type: DreamFallLock
+    code: university_secure
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedKeyless
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedKeylessUnlocked
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedNightmaiden
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red nightmaiden
+  components:
+  - type: DreamFallLock
+    code: nightmaiden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedNightmaidenUnlocked
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red nightmaiden unlocked
+  components:
+  - type: DreamFallLock
+    code: nightmaiden
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedTavern
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red tavern
+  components:
+  - type: DreamFallLock
+    code: tavern
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedVelder
+  parent: DreamFallMedievalDoorWoodRed
+  name: medieval door wood red velder
+  components:
+  - type: DreamFallLock
+    code: velder
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletApothecary
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet apothecary
+  components:
+  - type: DreamFallLock
+    code: apothecary
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletInnkeep
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet innkeep
+  components:
+  - type: DreamFallLock
+    code: innkeep
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletKeeper
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet keeper
+  components:
+  - type: DreamFallLock
+    code: keeper
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletKeyless
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletKeylessUnlocked
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletPhysician
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet physician
+  components:
+  - type: DreamFallLock
+    code: physician
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletSteward
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet steward
+  components:
+  - type: DreamFallLock
+    code: steward
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletTavern
+  parent: DreamFallMedievalDoorWoodViolet
+  name: medieval door wood violet tavern
+  components:
+  - type: DreamFallLock
+    code: tavern
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodRedHag
+  parent: DreamFallMedievalDoorWoodRedKeyless
+  name: medieval door wood red hag
+  components:
+  - type: DreamFallLock
+    code: hag
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodVioletHag
+  parent: DreamFallMedievalDoorWoodVioletKeyless
+  name: medieval door wood violet hag
+  components:
+  - type: DreamFallLock
+    code: hag
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingFarm
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing farm
+  components:
+  - type: DreamFallLock
+    code: farm
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingManor
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing manor
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingMerc
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing merc
+  components:
+  - type: DreamFallLock
+    code: merc
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStableMaster1
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stable master1
+  components:
+  - type: DreamFallLock
+    code: stable_master_1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStableMaster2
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stable master2
+  components:
+  - type: DreamFallLock
+    code: stable_master_2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStableMaster3
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stable master3
+  components:
+  - type: DreamFallLock
+    code: stable_master_3
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStableMaster4
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stable master4
+  components:
+  - type: DreamFallLock
+    code: stable_master_4
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStableMaster5
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stable master5
+  components:
+  - type: DreamFallLock
+    code: stable_master_5
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStablemaster
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stablemaster
+  components:
+  - type: DreamFallLock
+    code: stablemaster
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingStablemasterUnlocked
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing stablemaster unlocked
+  components:
+  - type: DreamFallLock
+    code: stablemaster
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwingWarden
+  parent: DreamFallMedievalDoorSelfClosingSwing
+  name: medieval door self closing swing warden
+  components:
+  - type: DreamFallLock
+    code: warden
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneAbsolvers
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone absolvers
+  components:
+  - type: DreamFallLock
+    code: Absolvers
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneAbsolversUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone absolvers unlocked
+  components:
+  - type: DreamFallLock
+    code: Absolvers
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneChurch
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone church
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneChurchUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone church unlocked
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneGraveyard
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone graveyard
+  components:
+  - type: DreamFallLock
+    code: graveyard
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneInhumenUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone inhumen unlocked
+  components:
+  - type: DreamFallLock
+    code: inhumen
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneInquisition
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone inquisition
+  components:
+  - type: DreamFallLock
+    code: inquisition
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneKeyless
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneKeylessUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone keyless unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneMinotaur
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone minotaur
+  components:
+  - type: DreamFallLock
+    code: minotaur
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneMinotaurUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone minotaur unlocked
+  components:
+  - type: DreamFallLock
+    code: minotaur
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneOEB1
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone oeb1
+  components:
+  - type: DreamFallLock
+    code: OEB1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneOEB2
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone oeb2
+  components:
+  - type: DreamFallLock
+    code: OEB2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneOEB3
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone oeb3
+  components:
+  - type: DreamFallLock
+    code: OEB3
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStonePriest
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone priest
+  components:
+  - type: DreamFallLock
+    code: priest
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStonePuritan
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone puritan
+  components:
+  - type: DreamFallLock
+    code: puritan
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZhurchUnlocked
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zhurch unlocked
+  components:
+  - type: DreamFallLock
+    code: zhurch
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom10RoomX
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom10room x
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_10
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom11RoomXI
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom11room xi
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_11
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom12RoomXII
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom12room xii
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_12
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom1RoomI
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom1room i
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_1
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom2RoomII
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom2room ii
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_2
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom3RoomIII
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom3room iii
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_3
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom4RoomIV
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom4room iv
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_4
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom5RoomV
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom5room v
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_5
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom6RoomVI
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom6room vi
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_6
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom7RoomVII
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom7room vii
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_7
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom8RoomVIII
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom8room viii
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_8
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneZurchBedroom9RoomIX
+  parent: DreamFallMedievalDoorStone
+  name: medieval door stone zurch bedroom9room ix
+  components:
+  - type: DreamFallLock
+    code: zurch_bedroom_9
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorStoneMartyr
+  parent: DreamFallMedievalDoorStonePriest
+  name: medieval door stone martyr
+  components:
+  - type: DreamFallLock
+    code: martyr_chamber
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowApothecaryTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window apothecary transparent
+  components:
+  - type: DreamFallLock
+    code: apothecary
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowApothecaryTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window apothecary transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: apothecary
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowChurchTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window church transparent
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowChurchTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window church transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: church
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowKeyless
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window keyless
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowKeylessTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window keyless transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: ''
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowManorTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window manor transparent
+  components:
+  - type: DreamFallLock
+    code: manor
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowNightmaidenTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window nightmaiden transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: nightmaiden
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowTavernTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window tavern transparent
+  components:
+  - type: DreamFallLock
+    code: tavern
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowTavernTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window tavern transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: tavern
+    locked: false
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowUniversitySecureTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window university secure transparent
+  components:
+  - type: DreamFallLock
+    code: university_secure
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowUniversityTransparent
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window university transparent
+  components:
+  - type: DreamFallLock
+    code: university
+    locked: true
+    master: true
+- type: entity
+  id: DreamFallMedievalDoorWoodWindowVelderTransparentUnlocked
+  parent: DreamFallMedievalDoorWoodWindow
+  name: medieval door wood window velder transparent unlocked
+  components:
+  - type: DreamFallLock
+    code: velder
+    locked: false
+    master: true

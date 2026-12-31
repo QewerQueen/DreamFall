@@ -1,0 +1,86 @@
+- type: entity
+  id: DreamFallStripedMarketCanopy
+  parent: BaseFloorDecoration
+  name: striped market canopy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: canopy
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopy
+- type: entity
+  id: DreamFallStripedMarketCanopyGreen
+  parent: BaseFloorDecoration
+  name: striped market canopy green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    drawdepth: Overdoors
+    layers:
+    - state: canopyg
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopyg
+- type: entity
+  id: DreamFallStripedMarketBooth
+  parent: DreamFallTableBase
+  name: striped market booth
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: canopyr-booth
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopyr-booth
+- type: entity
+  id: DreamFallStripedMarketBoothAlt
+  parent: DreamFallTableBase
+  name: striped market booth alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: canopyr-booth-2
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopyr-booth-2
+- type: entity
+  id: DreamFallStripedMarketBoothGreen
+  parent: DreamFallTableBase
+  name: striped market booth green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: canopyg-booth
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopyg-booth
+- type: entity
+  id: DreamFallStripedMarketBoothGreenAlt
+  parent: DreamFallTableBase
+  name: striped market booth green alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    layers:
+    - state: canopyg-booth-2
+    offset: 0,0.234375
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/obj_decor.rsi
+    state: canopyg-booth-2

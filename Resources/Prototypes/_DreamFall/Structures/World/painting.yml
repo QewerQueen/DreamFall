@@ -1,0 +1,14 @@
+- type: entity
+  id: DreamFallEasel
+  parent: BaseStructureDynamic
+  name: easel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_items_paint_supplies_paint_items.rsi
+    layers:
+    - state: easel
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_items_paint_supplies_paint_items.rsi
+    state: easel

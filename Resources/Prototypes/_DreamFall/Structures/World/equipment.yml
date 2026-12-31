@@ -1,0 +1,100 @@
+- type: entity
+  id: DreamFallLivestockButcheringHook
+  parent: BaseStructure
+  name: livestock butchering hook
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: meathook
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: meathook
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: FoodMeatCutlet
+- type: entity
+  id: DreamFallComposter
+  parent: BaseStructure
+  name: composter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/composter.rsi
+    layers:
+    - state: composter
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/composter.rsi
+    state: composter
+  - type: DreamFallWorkshop
+    recipes:
+      FoodPotato: DreamFallDirtClod
+      FoodApple: DreamFallDirtClod
+- type: entity
+  id: DreamFallComposterHalfFull
+  parent: BaseStructure
+  name: composter half full
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/composter.rsi
+    layers:
+    - state: composter
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/composter.rsi
+    state: composter
+  - type: DreamFallWorkshop
+    recipes:
+      FoodPotato: DreamFallDirtClod
+      FoodApple: DreamFallDirtClod
+- type: entity
+  id: DreamFallComposterFull
+  parent: BaseStructure
+  name: composter full
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/composter.rsi
+    layers:
+    - state: composter
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/composter.rsi
+    state: composter
+  - type: DreamFallWorkshop
+    recipes:
+      Bucket: DreamFallDirtClod
+- type: entity
+  id: DreamFallPlough
+  parent: BaseStructure
+  name: plough
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_plough.rsi
+    layers:
+    - state: plough
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_plough.rsi
+    state: plough
+  - type: DreamFallDevice
+    device: plough
+- type: entity
+  id: DreamFallApiary
+  parent: BaseStructure
+  name: apiary
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_apiary.rsi
+    layers:
+    - state: beebox-empty
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_structures_apiary.rsi
+    state: beebox-empty
+  - type: DreamFallWorkshop
+    recipes:
+      FoodPoppy: FoodBakedBunHoney

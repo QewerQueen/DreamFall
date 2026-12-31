@@ -1,0 +1,17 @@
+- type: entity
+  id: DreamFallPottersWheel
+  parent: BaseStructure
+  name: potters wheel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    layers:
+    - state: potwheel
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    state: potwheel
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallStoneChip: FoodBowlBigTrash

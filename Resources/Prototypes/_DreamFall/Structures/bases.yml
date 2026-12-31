@@ -1,0 +1,32 @@
+- type: entity
+  abstract: true
+  id: DreamFallBaseChest
+  parent: BaseStructure
+  components:
+  - type: EntityStorage
+  - type: ContainerAir
+    airVolume: 200
+    air:
+      volume: 200
+  - type: ContainerContainer
+    containers:
+      entity_storage: !type:Container
+  - type: Appearance
+  - type: ResistLocker
+
+- type: entity
+  abstract: true
+  id: DreamFallGroundCover
+  parent: BaseFloorDecoration
+  components:
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: Injurable
+    damageContainer: StructuralBiological
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 10
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [Destruction]

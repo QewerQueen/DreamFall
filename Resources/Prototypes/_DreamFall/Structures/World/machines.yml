@@ -1,0 +1,50 @@
+- type: entity
+  id: DreamFallCastifico
+  parent: BaseStructure
+  name: castifico
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: evilchair
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: evilchair
+  - type: DreamFallRelay
+    channel: guild
+- type: entity
+  id: DreamFallPurityPillar
+  parent: BaseStructure
+  name: purity pillar
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: purity
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: purity
+  - type: DreamFallWorkshop
+    recipes:
+      FoodAloe: Gauze1
+- type: entity
+  id: DreamFallXylixFortune
+  parent: BaseStructure
+  name: xylix fortune
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: lottery
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: lottery
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallCopper: DreamFallDreamSeedFortune

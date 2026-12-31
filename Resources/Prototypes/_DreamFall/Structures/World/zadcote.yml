@@ -1,0 +1,64 @@
+- type: entity
+  id: DreamFallHandZadcote
+  parent: BaseStructure
+  name: hand zadcote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    layers:
+    - state: zadcote
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: DreamFallRelay
+    channel: courier
+- type: entity
+  id: DreamFallBathhouseZadcote
+  parent: BaseStructure
+  name: bathhouse zadcote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    layers:
+    - state: zadcote
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: DreamFallRelay
+    channel: courier
+- type: entity
+  id: DreamFallTradingZadcote
+  parent: BaseStructure
+  name: trading zadcote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    layers:
+    - state: zadcote
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: DreamFallRelay
+    channel: courier
+- type: entity
+  id: DreamFallStewardryZadcote
+  parent: BaseStructure
+  name: stewardry zadcote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    layers:
+    - state: zadcote
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_zadcote.rsi
+    state: zadcote
+  - type: DreamFallRelay
+    channel: courier

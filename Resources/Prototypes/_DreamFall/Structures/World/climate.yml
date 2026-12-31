@@ -1,0 +1,52 @@
+- type: entity
+  id: DreamFallDesertPalmTree1
+  parent: BaseTree
+  name: desert palm tree1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    layers:
+    - state: palm1
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    state: palm1
+- type: entity
+  id: DreamFallDesertPalmStump1
+  parent: DreamFallGroundCover
+  name: desert palm stump1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    layers:
+    - state: palmstump1
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    state: palmstump1
+- type: entity
+  id: DreamFallDesertPalmTree2
+  parent: BaseTree
+  name: desert palm tree2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    layers:
+    - state: palm2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    state: palm2
+- type: entity
+  id: DreamFallDesertPalmStump2
+  parent: DreamFallGroundCover
+  name: desert palm stump2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    layers:
+    - state: palmstump2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Structures/Trees/desert_palms.rsi
+    state: palmstump2

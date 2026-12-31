@@ -1,0 +1,56 @@
+- type: entity
+  id: DreamFallWoodenExecutionGallows
+  parent: ChairWood
+  name: wooden execution gallows
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_gallows.rsi
+    layers:
+    - state: gallows
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_gallows.rsi
+    state: gallows
+- type: entity
+  id: DreamFallGuillotine
+  parent: ChairWood
+  name: guillotine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_guillotine.rsi
+    layers:
+    - state: guillotine_raised
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_guillotine.rsi
+    state: guillotine_raised
+- type: entity
+  id: DreamFallWoodenRestraintPillory
+  parent: ChairWood
+  name: wooden restraint pillory
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_pillory.rsi
+    layers:
+    - state: pillory_single
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_pillory.rsi
+    state: pillory_single
+- type: entity
+  id: DreamFallReinforcedRestraintPillory
+  parent: ChairWood
+  name: reinforced restraint pillory
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_pillory.rsi
+    layers:
+    - state: pillory_reinforced
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/modular_icons_obj_pillory.rsi
+    state: pillory_reinforced

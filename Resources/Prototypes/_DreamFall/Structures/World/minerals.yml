@@ -1,0 +1,648 @@
+- type: entity
+  id: DreamFallRockSoft
+  parent: BaseStructure
+  name: rock soft
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallStoneChip:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallRock
+  parent: BaseStructure
+  name: rock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig2
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig2
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallStoneChip:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallRockHard
+  parent: BaseStructure
+  name: rock hard
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallStoneChip:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallRockDense
+  parent: BaseStructure
+  name: rock dense
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig2
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig2
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallStoneChip:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallIronOreBoulder
+  parent: BaseStructure
+  name: iron ore boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SteelOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallCopperOreBoulder
+  parent: BaseStructure
+  name: copper ore boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallCopperOreChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallTinOreBoulder
+  parent: BaseStructure
+  name: tin ore boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig2
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig2
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallTinOreChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallCoalBoulder
+  parent: BaseStructure
+  name: coal boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Coal1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallSaltBoulder
+  parent: BaseStructure
+  name: salt boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig2
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig2
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SaltOre:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallGoldOreBoulder
+  parent: BaseStructure
+  name: gold ore boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          GoldOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallSilverOreBoulder
+  parent: BaseStructure
+  name: silver ore boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig2
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig2
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SilverOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallGemBoulder
+  parent: BaseStructure
+  name: gem boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DiamondOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallCinnabarBoulder
+  parent: BaseStructure
+  name: cinnabar boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 175
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallCinnabarChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallElementalMoteBoulder
+  parent: BaseStructure
+  name: elemental mote boulder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    layers:
+    - state: stonebig1
+  - type: Icon
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stonebig1
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallElementalMote:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallIronOre
+  parent: DreamFallSolidWall
+  name: wall iron ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SteelOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallCopperOre
+  parent: DreamFallSolidWall
+  name: wall copper ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallCopperOreChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallTinOre
+  parent: DreamFallSolidWall
+  name: wall tin ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallTinOreChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallCoalOre
+  parent: DreamFallSolidWall
+  name: wall coal ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Coal1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallSaltOre
+  parent: DreamFallSolidWall
+  name: wall salt ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SaltOre:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallGoldOre
+  parent: DreamFallSolidWall
+  name: wall gold ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          GoldOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallSilverOre
+  parent: DreamFallSolidWall
+  name: wall silver ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SilverOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallGemOre
+  parent: DreamFallSolidWall
+  name: wall gem ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DiamondOre1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallCinnabarOre
+  parent: DreamFallSolidWall
+  name: wall cinnabar ore
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallCinnabarChunk:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+- type: entity
+  id: DreamFallWallElementalMote
+  parent: DreamFallSolidWall
+  name: wall elemental mote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    layers:
+    - state: full
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: RockMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          DreamFallElementalMote:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts:
+        - Destruction

@@ -1,0 +1,48 @@
+- type: entity
+  id: DreamFallNavigator
+  parent: BaseStructure
+  name: navigator
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: ballooner
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: ballooner
+  - type: DreamFallDevice
+    device: navigator
+- type: entity
+  id: DreamFallBatteredNavigator
+  parent: BaseStructure
+  name: battered navigator
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: ballooner
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: ballooner
+  - type: DreamFallDevice
+    device: navigator
+- type: entity
+  id: DreamFallPrivateNavigator
+  parent: BaseStructure
+  name: private navigator
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: ballooner
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: ballooner
+  - type: DreamFallDevice
+    device: navigator

@@ -1,0 +1,727 @@
+- type: entity
+  id: DreamFallRusticBed
+  parent: Bed
+  name: rustic bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: bed
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: bed
+- type: entity
+  id: DreamFallInnBed
+  parent: Bed
+  name: inn bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: inn_bed
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: inn_bed
+- type: entity
+  id: DreamFallHayBed
+  parent: Bed
+  name: hay bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: haybed
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: haybed
+- type: entity
+  id: DreamFallWoolBed
+  parent: Bed
+  name: wool bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: woolbed
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: woolbed
+- type: entity
+  id: DreamFallBedroll
+  parent: Bed
+  name: bedroll
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: bedroll
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: bedroll
+- type: entity
+  id: DreamFallPoorBed
+  parent: Bed
+  name: poor bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: shitbed
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: shitbed
+- type: entity
+  id: DreamFallSanctuaryFlowerBed
+  parent: Bed
+  name: sanctuary flower bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    layers:
+    - state: eora
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Beds/beds.rsi
+    state: eora
+- type: entity
+  id: DreamFallDoubleInnBed
+  parent: Bed
+  name: double inn bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/beds.rsi
+    layers:
+    - state: double
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/beds.rsi
+    state: double
+- type: entity
+  id: DreamFallDoubleWoolBed
+  parent: Bed
+  name: double wool bed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/beds.rsi
+    layers:
+    - state: double_wool
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/beds.rsi
+    state: double_wool
+- type: entity
+  id: DreamFallRusticOperatingTable
+  parent: DreamFallTableBase
+  name: rustic operating table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/surgery.rsi
+    layers:
+    - state: optable
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/surgery.rsi
+    state: optable
+- type: entity
+  id: DreamFallWorkingWallClock
+  parent: BaseStructure
+  name: working wall clock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: wallclock
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: wallclock
+  - type: DreamFallClock
+- type: entity
+  id: DreamFallAncientWorkingWallClock
+  parent: BaseStructure
+  name: ancient working wall clock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: wallclockvampire
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: wallclockvampire
+  - type: DreamFallClock
+- type: entity
+  id: DreamFallWorkingGrandfatherClock
+  parent: BaseStructure
+  name: working grandfather clock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    layers:
+    - state: clock
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: clock
+  - type: DreamFallClock
+- type: entity
+  id: DreamFallRusticTableWood
+  parent: DreamFallTableBase
+  name: rustic table wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood
+- type: entity
+  id: DreamFallRusticTableWoodAlt
+  parent: DreamFallTableBase
+  name: rustic table wood alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood_alt
+- type: entity
+  id: DreamFallRusticTableWood1
+  parent: DreamFallTableBase
+  name: rustic table wood1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood1
+- type: entity
+  id: DreamFallRusticTableWood2
+  parent: DreamFallTableBase
+  name: rustic table wood2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood2
+- type: entity
+  id: DreamFallRusticTableWood3
+  parent: DreamFallTableBase
+  name: rustic table wood3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood3
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood3
+- type: entity
+  id: DreamFallRusticTableLong
+  parent: DreamFallTableBase
+  name: rustic table long
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: longtable
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: longtable
+- type: entity
+  id: DreamFallRusticTableLongMiddle
+  parent: DreamFallTableBase
+  name: rustic table long middle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: longtable_mid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: longtable_mid
+- type: entity
+  id: DreamFallRusticTableLarge
+  parent: DreamFallTableBase
+  name: rustic table large
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable
+- type: entity
+  id: DreamFallRusticTableLargeMiddle
+  parent: DreamFallTableBase
+  name: rustic table large middle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable_mid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable_mid
+- type: entity
+  id: DreamFallRusticTableLargeAlt
+  parent: DreamFallTableBase
+  name: rustic table large alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable_alt
+- type: entity
+  id: DreamFallRusticTableLargeMiddleAlt
+  parent: DreamFallTableBase
+  name: rustic table large middle alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable_mid_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable_mid_alt
+- type: entity
+  id: DreamFallRusticTableLargeAlt2
+  parent: DreamFallTableBase
+  name: rustic table large alt2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable_alt2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable_alt2
+- type: entity
+  id: DreamFallRusticTableLargeMiddleAlt2
+  parent: DreamFallTableBase
+  name: rustic table large middle alt2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: largetable_mid_alt2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: largetable_mid_alt2
+- type: entity
+  id: DreamFallRusticTableMap1
+  parent: DreamFallTableBase
+  name: rustic table map1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map1
+- type: entity
+  id: DreamFallRusticTableMap2
+  parent: DreamFallTableBase
+  name: rustic table map2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map2
+- type: entity
+  id: DreamFallRusticTableMap3
+  parent: DreamFallTableBase
+  name: rustic table map3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map3
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map3
+- type: entity
+  id: DreamFallRusticTableMap4
+  parent: DreamFallTableBase
+  name: rustic table map4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map4
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map4
+- type: entity
+  id: DreamFallRusticTableMap5
+  parent: DreamFallTableBase
+  name: rustic table map5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map5
+- type: entity
+  id: DreamFallRusticTableMap6
+  parent: DreamFallTableBase
+  name: rustic table map6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: map6
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: map6
+- type: entity
+  id: DreamFallRusticTableFine
+  parent: DreamFallTableBase
+  name: rustic table fine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablefine
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablefine
+- type: entity
+  id: DreamFallRusticTableFine2
+  parent: DreamFallTableBase
+  name: rustic table fine2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablefine2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablefine2
+- type: entity
+  id: DreamFallRusticChurchTableEnd
+  parent: DreamFallTableBase
+  name: rustic church table end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable_end
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable_end
+- type: entity
+  id: DreamFallRusticChurchTableEndAlt
+  parent: DreamFallTableBase
+  name: rustic church table end alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable_end_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable_end_alt
+- type: entity
+  id: DreamFallRusticChurchTable
+  parent: DreamFallTableBase
+  name: rustic church table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable
+- type: entity
+  id: DreamFallRusticChurchTableAlt
+  parent: DreamFallTableBase
+  name: rustic church table alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable_alt
+- type: entity
+  id: DreamFallRusticChurchTableMiddle
+  parent: DreamFallTableBase
+  name: rustic church table middle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable_mid
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable_mid
+- type: entity
+  id: DreamFallRusticChurchTableMiddleAlt
+  parent: DreamFallTableBase
+  name: rustic church table middle alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: churchtable_mid_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: churchtable_mid_alt
+- type: entity
+  id: DreamFallRusticVTable
+  parent: DreamFallTableBase
+  name: rustic vtable
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: vtable
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: vtable
+- type: entity
+  id: DreamFallRusticVTable2
+  parent: DreamFallTableBase
+  name: rustic vtable2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: vtable2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: vtable2
+- type: entity
+  id: DreamFallRusticStoneTableSmall
+  parent: DreamFallTableBase
+  name: rustic stone table small
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: stonetable_small
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: stonetable_small
+- type: entity
+  id: DreamFallRusticArtTable
+  parent: DreamFallTableBase
+  name: rustic art table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: art_table
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: art_table
+- type: entity
+  id: DreamFallRusticCoolingTable
+  parent: DreamFallTableBase
+  name: rustic cooling table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    layers:
+    - state: tablewood_alt
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/tables.rsi
+    state: tablewood_alt
+- type: entity
+  id: DreamFallSilkDrapedTable
+  parent: DreamFallTableBase
+  name: silk draped table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table.rsi
+    layers:
+    - state: fancy_table
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table.rsi
+    state: fancy_table
+- type: entity
+  id: DreamFallSilkDrapedTableBlack
+  parent: DreamFallTableBase
+  name: silk draped table black
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_black.rsi
+    layers:
+    - state: fancy_table_black
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_black.rsi
+    state: fancy_table_black
+- type: entity
+  id: DreamFallSilkDrapedTableBlue
+  parent: DreamFallTableBase
+  name: silk draped table blue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_blue.rsi
+    layers:
+    - state: fancy_table_blue
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_blue.rsi
+    state: fancy_table_blue
+- type: entity
+  id: DreamFallSilkDrapedTableGreen
+  parent: DreamFallTableBase
+  name: silk draped table green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_green.rsi
+    layers:
+    - state: fancy_table_green
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_green.rsi
+    state: fancy_table_green
+- type: entity
+  id: DreamFallSilkDrapedTableOrange
+  parent: DreamFallTableBase
+  name: silk draped table orange
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_orange.rsi
+    layers:
+    - state: fancy_table_orange
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_orange.rsi
+    state: fancy_table_orange
+- type: entity
+  id: DreamFallSilkDrapedTablePurple
+  parent: DreamFallTableBase
+  name: silk draped table purple
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_purple.rsi
+    layers:
+    - state: fancy_table_purple
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_purple.rsi
+    state: fancy_table_purple
+- type: entity
+  id: DreamFallSilkDrapedTableRed
+  parent: DreamFallTableBase
+  name: silk draped table red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_red.rsi
+    layers:
+    - state: fancy_table_red
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_red.rsi
+    state: fancy_table_red
+- type: entity
+  id: DreamFallSilkDrapedTableRoyalblack
+  parent: DreamFallTableBase
+  name: silk draped table royalblack
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_royalblack.rsi
+    layers:
+    - state: fancy_table_royalblack
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_royalblack.rsi
+    state: fancy_table_royalblack
+- type: entity
+  id: DreamFallSilkDrapedTableRoyalblue
+  parent: DreamFallTableBase
+  name: silk draped table royalblue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_royalblue.rsi
+    layers:
+    - state: fancy_table_royalblue
+    offset: 0,0.03125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Furniture/Tables/fancy_table_royalblue.rsi
+    state: fancy_table_royalblue
+- type: entity
+  id: DreamFallRusticFoldingTable
+  parent: DreamFallTableBase
+  name: rustic folding table
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/gadgets.rsi
+    layers:
+    - state: foldingtableDeployed
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/gadgets.rsi
+    state: foldingtableDeployed

@@ -1,0 +1,58 @@
+- type: entity
+  abstract: true
+  id: DreamFallWaterSource
+  parent: StorageTank
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Water
+        Quantity: 960
+  - type: ExaminableSolution
+    solution: tank
+
+- type: entity
+  abstract: true
+  id: DreamFallContactSurface
+  parent: BaseFloorDecoration
+  components:
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      sensor:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.48,-0.48,0.48,0.48"
+        layer: [WallLayer]
+        mask: [ItemMask]
+        hard: false
+
+- type: entity
+  abstract: true
+  id: DreamFallPressurePlate
+  parent: DreamFallContactSurface
+  components:
+  - type: StepTrigger
+    requiredTriggeredSpeed: 0
+    intersectRatio: 0.4
+    stepOn: true
+
+- type: entity
+  abstract: true
+  parent: [BaseStructureWall, StructureHealthWallWeak]
+  id: DreamFallSolidWall
+  components:
+  - type: Occluder
+  - type: Airtight
+  - type: Damageable
+    damageModifierSet: RockMod
+
+- type: entity
+  abstract: true
+  parent: [BaseStructure, StructureHealthBarrier]
+  id: DreamFallWindow
+  components:
+  - type: Airtight
+  - type: Damageable
+    damageModifierSet: GlassMod
+  - type: Repairable

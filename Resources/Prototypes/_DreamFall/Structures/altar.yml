@@ -1,0 +1,11 @@
+- type: entity
+  id: DreamFallPylonBed
+  parent: BaseFloorDecoration
+  name: leyline seed bed
+  description: Plant a dream seed to raise a pylon. Each pylon carries eight blessings.
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/soil.rsi
+    state: soil-tilled
+  - type: DreamFallSeed
+    shrine: DreamFallPaintedDreamPylon

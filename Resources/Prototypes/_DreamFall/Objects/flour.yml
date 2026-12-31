@@ -1,0 +1,9 @@
+- type: entity
+  parent: BaseItem
+  id: DreamFallFlour
+  name: freshly milled flour
+  description: Knead it in the baker's trough to make dough.
+  components:
+  - type: Sprite
+    sprite: Objects/Consumable/Food/ingredients.rsi
+    state: flour-small

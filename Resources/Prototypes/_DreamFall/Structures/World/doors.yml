@@ -1,0 +1,1011 @@
+- type: entity
+  id: DreamFallMedievalDoorWood
+  parent: WoodDoor
+  name: medieval door wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wood
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wood
+  - type: Door
+    closedSpriteState: wood
+    openingSpriteState: woodopening
+    closingSpriteState: woodclosing
+    openSpriteState: woodopen
+- type: entity
+  id: DreamFallMedievalDoorWoodHandle
+  parent: WoodDoor
+  name: medieval door wood handle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallMedievalDoorWoodGreen
+  parent: WoodDoor
+  name: medieval door wood green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wcg
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wcg
+  - type: Door
+    closedSpriteState: wcg
+    openingSpriteState: wcgopening
+    closingSpriteState: wcgclosing
+    openSpriteState: wcgopen
+- type: entity
+  id: DreamFallMedievalDoorWoodViolet
+  parent: WoodDoor
+  name: medieval door wood violet
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wcv
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wcv
+  - type: Door
+    closedSpriteState: wcv
+    openingSpriteState: wcvopening
+    closingSpriteState: wcvclosing
+    openSpriteState: wcvopen
+- type: entity
+  id: DreamFallMedievalDoorWoodRed
+  parent: WoodDoor
+  name: medieval door wood red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wcr
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wcr
+  - type: Door
+    closedSpriteState: wcr
+    openingSpriteState: wcropening
+    closingSpriteState: wcrclosing
+    openSpriteState: wcropen
+- type: entity
+  id: DreamFallMedievalDoorDungeon
+  parent: WoodDoor
+  name: medieval door dungeon
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: donjon
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: donjon
+  - type: Door
+    closedSpriteState: donjon
+    openingSpriteState: donjonopening
+    closingSpriteState: donjonclosing
+    openSpriteState: dunjonopen
+- type: entity
+  id: DreamFallMedievalDoorWoodWindow
+  parent: WoodDoor
+  name: medieval door wood window
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodwindow
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodwindow
+  - type: Door
+    closedSpriteState: woodwindow
+    openingSpriteState: woodwindowopening
+    closingSpriteState: woodwindowclosing
+    openSpriteState: woodwindowopen
+- type: entity
+  id: DreamFallMedievalDoorFancyWood
+  parent: WoodDoor
+  name: medieval door fancy wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: fancy_wood
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: fancy_wood
+  - type: Door
+    closedSpriteState: fancy_wood
+    openingSpriteState: fancy_woodopening
+    closingSpriteState: fancy_woodclosing
+    openSpriteState: fancy_woodopen
+- type: entity
+  id: DreamFallMedievalDoorStone
+  parent: WoodDoor
+  name: medieval door stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: stone
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: stone
+  - type: Door
+    closedSpriteState: stone
+    openingSpriteState: stoneopening
+    closingSpriteState: stoneclosing
+    openSpriteState: stoneopen
+- type: entity
+  id: DreamFallMedievalDoorBars
+  parent: WoodDoor
+  name: medieval door bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: bars
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: bars
+  - type: Door
+    closedSpriteState: bars
+    openingSpriteState: barsopening
+    closingSpriteState: barsclosing
+    openSpriteState: barsopen
+- type: entity
+  id: DreamFallMedievalDoorSwing
+  parent: WoodDoor
+  name: medieval door swing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: swing
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: swing
+  - type: Door
+    closedSpriteState: swing
+    openingSpriteState: swingopening
+    closingSpriteState: swingclosing
+    openSpriteState: swingopen
+- type: entity
+  id: DreamFallMedievalDoorServing
+  parent: WoodDoor
+  name: medieval door serving
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: serving
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: serving
+  - type: Door
+    closedSpriteState: serving
+    openingSpriteState: servingopening
+    closingSpriteState: servingclosing
+    openSpriteState: servingopen
+- type: entity
+  id: DreamFallMedievalDoorArcyne
+  parent: WoodDoor
+  name: medieval door arcyne
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: arcyne
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: arcyne
+  - type: Door
+    closedSpriteState: arcyne
+    openingSpriteState: arcyneopening
+    closingSpriteState: arcyneclosing
+    openSpriteState: arcyneopen
+- type: entity
+  id: DreamFallHouseKey
+  name: house key
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: DreamFallKey
+    code: house
+- type: entity
+  id: DreamFallHouseEntrance
+  parent: WoodDoor
+  name: house entrance
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceUnlocked
+  parent: WoodDoor
+  name: house entrance unlocked
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceBlacksmith
+  parent: WoodDoor
+  name: house entrance blacksmith
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceCheesemaker
+  parent: WoodDoor
+  name: house entrance cheesemaker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceFisher
+  parent: WoodDoor
+  name: house entrance fisher
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceHunter
+  parent: WoodDoor
+  name: house entrance hunter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceMiner
+  parent: WoodDoor
+  name: house entrance miner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntrancePotter
+  parent: WoodDoor
+  name: house entrance potter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceSeamstress
+  parent: WoodDoor
+  name: house entrance seamstress
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceWitch
+  parent: WoodDoor
+  name: house entrance witch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceWoodworker
+  parent: WoodDoor
+  name: house entrance woodworker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallSewerRoomKey
+  name: sewer room key
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: DreamFallKey
+    code: sewer
+- type: entity
+  id: DreamFallBathhouseRoomKey
+  name: bathhouse room key
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: DreamFallKey
+    code: bathhouse
+- type: entity
+  id: DreamFallHouseEntranceNoble
+  parent: WoodDoor
+  name: house entrance noble
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceWretch
+  parent: WoodDoor
+  name: house entrance wretch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallHouseEntranceVagabond
+  parent: WoodDoor
+  name: house entrance vagabond
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wcg
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wcg
+  - type: Door
+    closedSpriteState: wcg
+    openingSpriteState: wcgopening
+    closingSpriteState: wcgclosing
+    openSpriteState: wcgopen
+- type: entity
+  id: DreamFallHouseEntranceBathAttendant
+  parent: WoodDoor
+  name: house entrance bath attendant
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodwindow
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodwindow
+  - type: Door
+    closedSpriteState: woodwindow
+    openingSpriteState: woodwindowopening
+    closingSpriteState: woodwindowclosing
+    openSpriteState: woodwindowopen
+- type: entity
+  id: DreamFallHouseEntranceCourtesan
+  parent: WoodDoor
+  name: house entrance courtesan
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: woodhandle
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: woodhandle
+  - type: Door
+    closedSpriteState: woodhandle
+    openingSpriteState: woodhandleopening
+    closingSpriteState: woodhandleclosing
+    openSpriteState: woodhandleopen
+- type: entity
+  id: DreamFallFloorLever
+  parent: BaseFloorDecoration
+  name: floor lever
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: leverfloor0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: leverfloor0
+  - type: DreamFallLever
+- type: entity
+  id: DreamFallWallLever
+  parent: BaseFloorDecoration
+  name: wall lever
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: leverwall0
+    offset: 0,0
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: leverwall0
+  - type: DreamFallLever
+- type: entity
+  id: DreamFallBookcaseLever
+  parent: BaseFloorDecoration
+  name: bookcase lever
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: booklever0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: booklever0
+  - type: DreamFallLever
+- type: entity
+  id: DreamFallGateWinch
+  parent: BaseFloorDecoration
+  name: gate winch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: winch
+    noRot: false
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: winch
+  - type: DreamFallLever
+- type: entity
+  id: DreamFallMechanismPressurePlate
+  parent: DreamFallPressurePlate
+  name: mechanism pressure plate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/pressure_plate.rsi
+    layers:
+    - state: pressureplate
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/pressure_plate.rsi
+    state: pressureplate
+  - type: DreamFallLever
+- type: entity
+  id: DreamFallSignalIronBars
+  parent: WoodDoor
+  name: signal iron bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: passage0
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: passage0
+  - type: Door
+    closedSpriteState: passage0
+    openingSpriteState: passage1
+    closingSpriteState: passage0
+    openSpriteState: passage1
+- type: entity
+  id: DreamFallSignalSteelBars
+  parent: WoodDoor
+  name: signal steel bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: passage0
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: passage0
+  - type: Door
+    closedSpriteState: passage0
+    openingSpriteState: passage1
+    closingSpriteState: passage0
+    openSpriteState: passage1
+- type: entity
+  id: DreamFallSignalShutter
+  parent: WoodDoor
+  name: signal shutter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/shutters.rsi
+    layers:
+    - state: shutter0
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/shutters.rsi
+    state: shutter0
+  - type: Door
+    closedSpriteState: shutter0
+    openingSpriteState: shutter1
+    closingSpriteState: shutter0
+    openSpriteState: shutter1
+- type: entity
+  id: DreamFallSignalShutterOpen
+  parent: WoodDoor
+  name: signal shutter open
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/shutters.rsi
+    layers:
+    - state: shutter0
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/shutters.rsi
+    state: shutter0
+  - type: Door
+    closedSpriteState: shutter0
+    openingSpriteState: shutter1
+    closingSpriteState: shutter0
+    openSpriteState: shutter1
+- type: entity
+  id: DreamFallSecretBookcaseShutter
+  parent: WoodDoor
+  name: secret bookcase shutter
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    layers:
+    - state: decoybookcase0
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/mechanisms.rsi
+    state: decoybookcase0
+  - type: Door
+    closedSpriteState: decoybookcase0
+    openingSpriteState: decoybookcase1
+    closingSpriteState: decoybookcase0
+    openSpriteState: decoybookcase1
+- type: entity
+  id: DreamFallSteelGate
+  parent: WoodDoor
+  name: steel gate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/gates.rsi
+    layers:
+    - state: gate1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/gates.rsi
+    state: gate1
+  - type: Door
+    closedSpriteState: gate1
+    openingSpriteState: gate1
+    closingSpriteState: gate0
+    openSpriteState: gate0
+- type: entity
+  id: DreamFallSteelGateOpen
+  parent: WoodDoor
+  name: steel gate open
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/gates.rsi
+    layers:
+    - state: gate1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/gates.rsi
+    state: gate1
+  - type: Door
+    closedSpriteState: gate1
+    openingSpriteState: gate1
+    closingSpriteState: gate0
+    openSpriteState: gate0
+- type: entity
+  id: DreamFallPortcullis
+  parent: WoodDoor
+  name: portcullis
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/gates.rsi
+    layers:
+    - state: bar1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/gates.rsi
+    state: bar1
+  - type: Door
+    closedSpriteState: bar1
+    openingSpriteState: bar1
+    closingSpriteState: bar0
+    openSpriteState: bar0
+- type: entity
+  id: DreamFallPortcullisOpen
+  parent: WoodDoor
+  name: portcullis open
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/gates.rsi
+    layers:
+    - state: bar1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/gates.rsi
+    state: bar1
+  - type: Door
+    closedSpriteState: bar1
+    openingSpriteState: bar1
+    closingSpriteState: bar0
+    openSpriteState: bar0
+- type: entity
+  id: DreamFallPsyVaultGate
+  parent: WoodDoor
+  name: psy vault gate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/gates.rsi
+    layers:
+    - state: gate1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/gates.rsi
+    state: gate1
+  - type: Door
+    closedSpriteState: gate1
+    openingSpriteState: gate1
+    closingSpriteState: gate0
+    openSpriteState: gate0
+- type: entity
+  id: DreamFallMedievalDoorDeadbolt
+  parent: WoodDoor
+  name: medieval door deadbolt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: wood
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: wood
+  - type: Door
+    closedSpriteState: wood
+    openingSpriteState: woodopening
+    closingSpriteState: woodclosing
+    openSpriteState: woodopen
+- type: entity
+  id: DreamFallMedievalDoorIronDungeon
+  parent: WoodDoor
+  name: medieval door iron dungeon
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: donjon
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: donjon
+  - type: Door
+    closedSpriteState: donjon
+    openingSpriteState: donjonopening
+    closingSpriteState: donjonclosing
+    openSpriteState: dunjonopen
+- type: entity
+  id: DreamFallMedievalDoorSelfClosingSwing
+  parent: WoodDoor
+  name: medieval door self closing swing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: swing
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: swing
+  - type: Door
+    closedSpriteState: swing
+    openingSpriteState: swingopening
+    closingSpriteState: swingclosing
+    openSpriteState: swingopen
+- type: entity
+  id: DreamFallBrokenMedievalStoneDoor
+  parent: BaseFloorDecoration
+  name: broken medieval stone door
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    layers:
+    - state: stonebr
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Doors/doors.rsi
+    state: stonebr
+- type: entity
+  id: DreamFallCanvasTentDoor
+  parent: WoodDoor
+  name: canvas tent door
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/roguewall.rsi
+    layers:
+    - state: tent_door1
+      map:
+      - enum.DoorVisualLayers.Base
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/roguewall.rsi
+    state: tent_door1
+  - type: Door
+    closedSpriteState: tent_door1
+    openSpriteState: tent_door0
+    openingSpriteState: tent_door0
+    closingSpriteState: tent_door1
+- type: entity
+  id: DreamFallTravelTile
+  parent: DreamFallStairs
+  name: travel tile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/travel.rsi
+    layers:
+    - state: travel
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/travel.rsi
+    state: travel
+- type: entity
+  id: DreamFallHiddenTravelTile
+  parent: DreamFallStairs
+  name: hidden travel tile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/travel.rsi
+    layers:
+    - state: travel
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/travel.rsi
+    state: travel
+- type: entity
+  id: DreamFallLichLairPassage
+  parent: DreamFallStairs
+  name: lich lair passage
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/travel.rsi
+    layers:
+    - state: travel
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/travel.rsi
+    state: travel
+- type: entity
+  id: DreamFallDungeonGatePortal
+  parent: DreamFallStairs
+  name: dungeon gate portal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/dungeon_portal.rsi
+    layers:
+    - state: portal
+    offset: 1,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/dungeon_portal.rsi
+    state: portal
+- type: entity
+  id: DreamFallSuspiciousPassage
+  parent: DreamFallStairs
+  name: suspicious passage
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/travel.rsi
+    layers:
+    - state: travel
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/travel.rsi
+    state: travel
+- type: entity
+  id: DreamFallFarTravelTile
+  parent: DreamFallStairs
+  name: far travel tile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/travel.rsi
+    layers:
+    - state: fartravel
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/travel.rsi
+    state: fartravel

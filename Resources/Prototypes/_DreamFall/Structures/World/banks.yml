@@ -1,0 +1,84 @@
+- type: entity
+  id: DreamFallJawbank
+  parent: BaseStructure
+  name: jawbank
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: jawbank
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault
+- type: entity
+  id: DreamFallTavernJawbank
+  parent: BaseStructure
+  name: tavern jawbank
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: jawbank
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault
+- type: entity
+  id: DreamFallChurchJawbank
+  parent: BaseStructure
+  name: church jawbank
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: jawbank
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault
+- type: entity
+  id: DreamFallBathhouseJawbank
+  parent: BaseStructure
+  name: bathhouse jawbank
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: jawbank
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault
+- type: entity
+  id: DreamFallMerchantJawbank
+  parent: BaseStructure
+  name: merchant jawbank
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: jawbank
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault
+- type: entity
+  id: DreamFallThroat
+  name: throat
+  parent: BaseStructure
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: jawbank
+  - type: DreamFallVault

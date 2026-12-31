@@ -1,0 +1,48 @@
+- type: entity
+  parent: BaseItem
+  id: DreamFallCinnabarChunk
+  name: cinnabar chunk
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/cinnabar.rsi
+    state: orecinnabar
+- type: entity
+  parent: BaseItem
+  id: DreamFallElementalMote
+  name: elemental mote
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/elemental_mote.rsi
+    state: mote
+- type: entity
+  parent: BaseItem
+  id: DreamFallTinOreChunk
+  name: tin ore chunk
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: oretin1
+- type: entity
+  parent: BaseItem
+  id: DreamFallCopperOreChunk
+  name: copper ore chunk
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/ores.rsi
+    state: orecop1
+- type: entity
+  parent: BaseItem
+  id: DreamFallStoneChip
+  name: stone chip
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/natural_stone.rsi
+    state: stone1
+- type: entity
+  parent: BaseItem
+  id: DreamFallStoneBlock
+  name: stone block
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Mining/masonry.rsi
+    state: stoneblock

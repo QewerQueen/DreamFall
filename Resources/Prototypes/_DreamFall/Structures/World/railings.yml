@@ -1,0 +1,153 @@
+- type: entity
+  id: DreamFallWoodenPalisade
+  parent: Railing
+  name: wooden palisade
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: fence
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: fence
+- type: entity
+  id: DreamFallIronBarrierBars
+  parent: Railing
+  name: iron barrier bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+- type: entity
+  id: DreamFallIronShopBars
+  parent: Railing
+  name: iron shop bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: barsshop
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: barsshop
+- type: entity
+  id: DreamFallBentIronBarrierBars
+  parent: Railing
+  name: bent iron barrier bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: barsbent
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: barsbent
+- type: entity
+  id: DreamFallCemeteryIronBars
+  parent: Railing
+  name: cemetery iron bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: cemetery
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: cemetery
+- type: entity
+  id: DreamFallReinforcedIronBars
+  parent: Railing
+  name: reinforced iron bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+- type: entity
+  id: DreamFallSteelBarrierBars
+  parent: Railing
+  name: steel barrier bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: bars
+- type: entity
+  id: DreamFallIronFloorGrille
+  parent: Railing
+  name: iron floor grille
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/structure.rsi
+    state: floorgrille
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/structure.rsi
+    state: floorgrille
+- type: entity
+  id: DreamFallRustyIronHangingBars
+  parent: Railing
+  name: rusty iron hanging bars
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/structure.rsi
+    state: bars_passage
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/structure.rsi
+    state: bars_passage
+- type: entity
+  id: DreamFallWoodenEdgeRailing
+  parent: Railing
+  name: wooden edge railing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: woodrailing
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: woodrailing
+- type: entity
+  id: DreamFallStoneEdgeRailing
+  parent: Railing
+  name: stone edge railing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: border
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: border
+- type: entity
+  id: DreamFallStoneCornerRailing
+  parent: Railing
+  name: stone corner railing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Railings/stone_corner.rsi
+    state: border
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Railings/stone_corner.rsi
+    state: border
+- type: entity
+  id: DreamFallStoneHedgeRailing
+  parent: Railing
+  name: stone hedge railing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: stonehedge
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Railings/rogue_railings.rsi
+    state: stonehedge

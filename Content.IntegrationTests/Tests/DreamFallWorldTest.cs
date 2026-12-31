@@ -5,6 +5,10 @@ using Content.Server._DreamFall.Levels;
 using Content.Server.GameTicking;
 using Content.Server.Station.Systems;
 using Content.Shared.Maps;
+using Content.Shared.Storage.EntitySystems;
+using Content.Shared.Atmos;
+using Content.Shared.Light.Components;
+using Content.Server.Atmos.EntitySystems;
 using Content.Shared.Preferences;
 using Content.Shared.Station.Systems;
 using Content.Shared.Weapons.Melee;
@@ -15,6 +19,24 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class DreamFallWorldTest : GameTest
 {
+    [TestCase("DreamFallWoodenStorageChest")]
+    [TestCase("DreamFallWoodenStorageCloset")]
+    public async Task StoreAndReleaseItem(string prototype)
+    {
+        var map = await CreateTestMap();
+        var box = await SpawnAtPosition(prototype, map.GridCoords);
+        var key = await SpawnAtPosition("DreamFallKeyArmory", map.GridCoords);
+        await Server.WaitAssertion(() =>
+        {
+            var storage = SEntMan.System<SharedEntityStorageSystem>();
+            storage.CloseStorage(box);
+            Assert.That(storage.Insert(key, box), Is.True);
+            Assert.That(Server.Transform(key).ParentUid, Is.EqualTo(box));
+            storage.OpenStorage(box);
+            Assert.That(Server.Transform(key).ParentUid, Is.Not.EqualTo(box));
+        });
+    }
+
     [Test]
     public async Task LoadAshfordAndSpawnResidents()
     {
@@ -26,6 +48,15 @@ public sealed class DreamFallWorldTest : GameTest
             var floors = SEntMan.GetComponent<DreamFallFloorComponent>(grid);
             Assert.That(floors.Above, Is.Not.Null);
             Assert.That(floors.Below, Is.Not.Null);
+            var atmos = SEntMan.System<AtmosphereSystem>();
+            foreach (var (level, x, y) in new[] { (grid, -1, -1), (grid, -9, 8), (floors.Above.Value, -9, 6), (floors.Below.Value, 8, -7) })
+            {
+                Assert.That(SEntMan.HasComponent<ImplicitRoofComponent>(level), Is.False);
+                var air = atmos.GetTileMixture(level, Server.Transform(level).MapUid, new Robust.Shared.Maths.Vector2i(x, y));
+                Assert.That(air, Is.Not.Null);
+                Assert.That(air.Pressure, Is.InRange(95f, 110f));
+                Assert.That(air.GetMoles(Gas.Oxygen), Is.GreaterThan(19f));
+            }
             var station = SEntMan.System<ServerStationSystem>().GetOwningStation(grid);
             Assert.That(station, Is.Not.Null);
             var spawner = SEntMan.System<StationSpawningSystem>();
@@ -48,7 +79,7 @@ public sealed class DreamFallWorldTest : GameTest
     public async Task SmeltAndForge()
     {
         var map = await CreateTestMap();
-        var furnace = await SpawnAtPosition("DreamFallForge", map.GridCoords);
+        var furnace = await SpawnAtPosition("DreamFallSmithingForge", map.GridCoords);
         var coal = await SpawnAtPosition("Coal1", map.GridCoords);
         var spare = await SpawnAtPosition("Coal1", map.GridCoords);
         var ore = await SpawnAtPosition("SteelOre1", map.GridCoords);

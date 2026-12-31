@@ -1,0 +1,160 @@
+- type: entity
+  id: DreamFallVoidstoneObelisk
+  parent: BaseStructure
+  name: voidstone obelisk
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/mob_summonable_32x32.rsi
+    layers:
+    - state: dormantobelisk
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/mob_summonable_32x32.rsi
+    state: dormantobelisk
+  - type: DreamFallShrine
+    effect: DreamFallPylonPerceptionStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallManaFountain
+  parent: BaseStructure
+  name: mana fountain
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_64x64.rsi
+    layers:
+    - state: manafountain
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_64x64.rsi
+    state: manafountain
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallScorchedLeyline
+  parent: BaseStructure
+  name: scorched leyline
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    layers:
+    - state: leylineunstable
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    state: leylineunstable
+  - type: DreamFallShrine
+    effect: DreamFallPylonStrengthStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallEarthenLeyline
+  parent: BaseStructure
+  name: earthen leyline
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    layers:
+    - state: leylineunstable
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    state: leylineunstable
+  - type: DreamFallShrine
+    effect: DreamFallPylonStrengthStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallSylvanLeyline
+  parent: BaseStructure
+  name: sylvan leyline
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    layers:
+    - state: leylineunstable
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    state: leylineunstable
+  - type: DreamFallShrine
+    effect: DreamFallPylonFortuneStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallTamedLeyline
+  parent: BaseStructure
+  name: tamed leyline
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    layers:
+    - state: leylinestable
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    state: leylinestable
+  - type: DreamFallShrine
+    effect: DreamFallPylonIntelligenceStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallUnstableLeyline
+  parent: BaseStructure
+  name: unstable leyline
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    layers:
+    - state: leylineunstable
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/effects_32x64.rsi
+    state: leylineunstable
+  - type: DreamFallShrine
+    effect: DreamFallPylonStealthStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'
+- type: entity
+  id: DreamFallManaflower
+  parent: BaseStructure
+  name: manaflower
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    layers:
+    - state: manabloom2
+    offset: 0,0.25
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    state: manabloom2
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'

@@ -1,0 +1,194 @@
+- type: entity
+  id: DreamFallCorpseFungus
+  parent: DreamFallGroundCover
+  name: corpse fungus
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    layers:
+    - state: scarymushanimated
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    state: scarymushanimated
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallMarrowCap
+  parent: DreamFallGroundCover
+  name: marrow cap
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    layers:
+    - state: scarymush1
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    state: scarymush1
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallCankerStool
+  parent: DreamFallGroundCover
+  name: canker stool
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    layers:
+    - state: scarymush2animated
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    state: scarymush2animated
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallGrievingAngelMushroom
+  parent: DreamFallGroundCover
+  name: grieving angel mushroom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    layers:
+    - state: angelmush
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagemushroom48x64.rsi
+    state: angelmush
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallMetallicMushroom
+  parent: DreamFallGroundCover
+  name: metallic mushroom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagemushroom60x64.rsi
+    layers:
+    - state: metal
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagemushroom60x64.rsi
+    state: metal
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallRandomCorpseFungusSpawner
+  name: random corpse fungus spawner
+  parent: MarkerBase
+  components:
+  - type: RandomSpawner
+    prototypes:
+    - DreamFallCorpseFungus
+- type: entity
+  id: DreamFallUnderdarkMushroomCluster
+  parent: DreamFallGroundCover
+  name: underdark mushroom cluster
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    layers:
+    - state: mushroomcluster
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    state: mushroomcluster
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallOldMushroomCluster
+  parent: DreamFallGroundCover
+  name: old mushroom cluster
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: mushroomcluster_old
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: mushroomcluster_old
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallTinyMushroomCluster
+  parent: DreamFallGroundCover
+  name: tiny mushroom cluster
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    layers:
+    - state: tinymushrooms
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    state: tinymushrooms
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallLuminousMushroom
+  parent: DreamFallGroundCover
+  name: luminous mushroom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: glowshroom1
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: glowshroom1
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallMushroomTreeStump
+  parent: DreamFallGroundCover
+  name: mushroom tree stump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliagetall.rsi
+    layers:
+    - state: mush1stump
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliagetall.rsi
+    state: mush1stump
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0
+- type: entity
+  id: DreamFallMushroomTree
+  parent: DreamFallGroundCover
+  name: mushroom tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush1
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180.0

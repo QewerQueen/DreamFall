@@ -1,0 +1,553 @@
+- type: entity
+  id: DreamFallYellowFlowerBush
+  parent: DreamFallGroundCover
+  name: yellow flower bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: ywflowers_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: ywflowers_1
+- type: entity
+  id: DreamFallPurpleFlowerBush
+  parent: DreamFallGroundCover
+  name: purple flower bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: ppflowers_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: ppflowers_1
+- type: entity
+  id: DreamFallBrownFlowerBush
+  parent: DreamFallGroundCover
+  name: brown flower bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: brflowers_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: brflowers_1
+- type: entity
+  id: DreamFallSunnyBush
+  parent: DreamFallGroundCover
+  name: sunny bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: sunnybush_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: sunnybush_1
+- type: entity
+  id: DreamFallPaleBush
+  parent: DreamFallGroundCover
+  name: pale bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: palebush_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: palebush_1
+- type: entity
+  id: DreamFallGrassyBush
+  parent: DreamFallGroundCover
+  name: grassy bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: grassybush_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: grassybush_1
+- type: entity
+  id: DreamFallJungleBushBroad
+  parent: DreamFallGroundCover
+  name: jungle bush broad
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    layers:
+    - state: bushb1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    state: bushb1
+- type: entity
+  id: DreamFallJungleBushDense
+  parent: DreamFallGroundCover
+  name: jungle bush dense
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    layers:
+    - state: bushc1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    state: bushc1
+- type: entity
+  id: DreamFallLargeJungleBush
+  parent: DreamFallGroundCover
+  name: large jungle bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/largejungleflora.rsi
+    layers:
+    - state: bush1
+    offset: 0,0.125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/largejungleflora.rsi
+    state: bush1
+- type: entity
+  id: DreamFallPyroclasticFlowers
+  parent: DreamFallGroundCover
+  name: pyroclastic flowers
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: pyroflower1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: pyroflower1
+- type: entity
+  id: DreamFallThornBush
+  parent: DreamFallGroundCover
+  name: thorn bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: thornbush
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: thornbush
+- type: entity
+  id: DreamFallDesertBush
+  parent: DreamFallGroundCover
+  name: desert bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertbush
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertbush
+- type: entity
+  id: DreamFallDesertBrushShrub1
+  parent: DreamFallGroundCover
+  name: desert brush shrub1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: bushshrub1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: bushshrub1
+- type: entity
+  id: DreamFallDesertBrushShrub2
+  parent: DreamFallGroundCover
+  name: desert brush shrub2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: bushshrub2
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: bushshrub2
+- type: entity
+  id: DreamFallSaigaHornShrub1
+  parent: DreamFallGroundCover
+  name: saiga horn shrub1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: saigahorn1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: saigahorn1
+- type: entity
+  id: DreamFallSaigaHornShrub2
+  parent: DreamFallGroundCover
+  name: saiga horn shrub2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: saigahorn2
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: saigahorn2
+- type: entity
+  id: DreamFallSaigaHornShrub3
+  parent: DreamFallGroundCover
+  name: saiga horn shrub3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: saigahorn3
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: saigahorn3
+- type: entity
+  id: DreamFallDesertGrassClump1
+  parent: DreamFallGroundCover
+  name: desert grass clump1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertgrass1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertgrass1
+- type: entity
+  id: DreamFallDesertGrassClump2
+  parent: DreamFallGroundCover
+  name: desert grass clump2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertgrass2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertgrass2
+- type: entity
+  id: DreamFallDesertGrassClump3
+  parent: DreamFallGroundCover
+  name: desert grass clump3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertgrass3
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertgrass3
+- type: entity
+  id: DreamFallDesertGrassClump4
+  parent: DreamFallGroundCover
+  name: desert grass clump4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertgrass4
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertgrass4
+- type: entity
+  id: DreamFallDesertGrassClump5
+  parent: DreamFallGroundCover
+  name: desert grass clump5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    layers:
+    - state: desertgrass5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/desert_shrubs.rsi
+    state: desertgrass5
+- type: entity
+  id: DreamFallGrassTuft1
+  parent: DreamFallGroundCover
+  name: grass tuft1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass1
+- type: entity
+  id: DreamFallGrassTuft2
+  parent: DreamFallGroundCover
+  name: grass tuft2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass2
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass2
+- type: entity
+  id: DreamFallGrassTuft3
+  parent: DreamFallGroundCover
+  name: grass tuft3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass3
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass3
+- type: entity
+  id: DreamFallGrassTuft4
+  parent: DreamFallGroundCover
+  name: grass tuft4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass4
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass4
+- type: entity
+  id: DreamFallGrassTuft5
+  parent: DreamFallGroundCover
+  name: grass tuft5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass5
+- type: entity
+  id: DreamFallGrassTuft6
+  parent: DreamFallGroundCover
+  name: grass tuft6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass6
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass6
+- type: entity
+  id: DreamFallGrassTuft7
+  parent: DreamFallGroundCover
+  name: grass tuft7
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass7
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass7
+- type: entity
+  id: DreamFallGrassTuft8
+  parent: DreamFallGroundCover
+  name: grass tuft8
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass8
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass8
+- type: entity
+  id: DreamFallWildGrassPatch
+  parent: DreamFallGroundCover
+  name: wild grass patch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    layers:
+    - state: grass1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/grass.rsi
+    state: grass1
+- type: entity
+  id: DreamFallLavenderGrass
+  parent: DreamFallGroundCover
+  name: lavender grass
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: lavendergrass_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: lavendergrass_1
+- type: entity
+  id: DreamFallSparseGrassPatch
+  parent: DreamFallGroundCover
+  name: sparse grass patch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: sparsegrass_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: sparsegrass_1
+- type: entity
+  id: DreamFallDenseGrassPatch
+  parent: DreamFallGroundCover
+  name: dense grass patch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    layers:
+    - state: fullgrass_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/ausflora.rsi
+    state: fullgrass_1
+- type: entity
+  id: DreamFallJungleGrass
+  parent: DreamFallGroundCover
+  name: jungle grass
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    layers:
+    - state: grassa1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    state: grassa1
+- type: entity
+  id: DreamFallJungleGrassBroad
+  parent: DreamFallGroundCover
+  name: jungle grass broad
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    layers:
+    - state: grassb1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/jungleflora.rsi
+    state: grassb1
+- type: entity
+  id: DreamFallWaterReeds
+  parent: DreamFallGroundCover
+  name: water reeds
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/water_plants.rsi
+    layers:
+    - state: reeds
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/water_plants.rsi
+    state: reeds
+- type: entity
+  id: DreamFallSwampGrassClump
+  parent: DreamFallGroundCover
+  name: swamp grass clump
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/water_plants.rsi
+    layers:
+    - state: swampgrass
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/water_plants.rsi
+    state: swampgrass
+- type: entity
+  id: DreamFallWetlandReedBush1
+  parent: DreamFallGroundCover
+  name: wetland reed bush1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    layers:
+    - state: reedbush_1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    state: reedbush_1
+- type: entity
+  id: DreamFallWetlandReedBush2
+  parent: DreamFallGroundCover
+  name: wetland reed bush2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    layers:
+    - state: reedbush_2
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    state: reedbush_2
+- type: entity
+  id: DreamFallWetlandReedBush3
+  parent: DreamFallGroundCover
+  name: wetland reed bush3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    layers:
+    - state: reedbush_3
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    state: reedbush_3
+- type: entity
+  id: DreamFallWetlandReedBush4
+  parent: DreamFallGroundCover
+  name: wetland reed bush4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    layers:
+    - state: reedbush_4
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/reedbush.rsi
+    state: reedbush_4

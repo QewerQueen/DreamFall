@@ -1,0 +1,962 @@
+- type: entity
+  id: DreamFallFloorWaxCandles
+  parent: BaseFloorDecoration
+  name: floor wax candles
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    layers:
+    - state: floorcandle0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    state: floorcandle0
+  - type: PointLight
+    radius: 8.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallFloorWaxCandlesAlt
+  parent: BaseFloorDecoration
+  name: floor wax candles alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    layers:
+    - state: floorcandlee0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    state: floorcandlee0
+  - type: PointLight
+    radius: 8.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallHangingCandleChandelier
+  parent: BaseFloorDecoration
+  name: hanging candle chandelier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallwide.rsi
+    layers:
+    - state: chand0
+    offset: -0.03125,0.203125
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallwide.rsi
+    state: chand0
+  - type: PointLight
+    radius: 10.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallWoodenLanternPost
+  parent: BaseFloorDecoration
+  name: wooden lantern post
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: streetlantern0
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallstructure.rsi
+    state: streetlantern0
+  - type: PointLight
+    radius: 5.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallStoneGardenLantern
+  parent: BaseFloorDecoration
+  name: stone garden lantern
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/obj_structures_hotspring.rsi
+    layers:
+    - state: stonelantern
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/obj_structures_hotspring.rsi
+    state: stonelantern
+  - type: PointLight
+    radius: 5.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallStandingStoneGardenLantern
+  parent: BaseFloorDecoration
+  name: standing stone garden lantern
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/obj_structures_hotspring.rsi
+    layers:
+    - state: stonelantern_standing
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/obj_structures_hotspring.rsi
+    state: stonelantern_standing
+  - type: PointLight
+    radius: 5.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallWallLogFireplace
+  parent: DreamFallHearth
+  name: wall log fireplace
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_lighting.rsi
+    layers:
+    - state: wallfire0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_lighting.rsi
+    state: wallfire0
+- type: entity
+  id: DreamFallBronzeMeltingFurnace
+  parent: BaseFloorDecoration
+  name: bronze melting furnace
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: brosmelter0
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: brosmelter0
+  - type: PointLight
+    radius: 8.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallIronBloomery
+  parent: BaseFloorDecoration
+  name: iron bloomery
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: hironsmelter0
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: hironsmelter0
+  - type: PointLight
+    radius: 8.0
+    energy: 1.5
+    color: '#ffad66'
+- type: entity
+  id: DreamFallVioletWaxWallCandles
+  parent: BaseFloorDecoration
+  name: violet wax wall candles
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/modular_twilight_axis_icons_roguetown_misc_lighting.rsi
+    layers:
+    - state: wallcandlep0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/modular_twilight_axis_icons_roguetown_misc_lighting.rsi
+    state: wallcandlep0
+  - type: PointLight
+    radius: 4.0
+    energy: 1.5
+    color: '#b060ff'
+- type: entity
+  id: DreamFallAncientCrimsonLightbar
+  parent: BaseFloorDecoration
+  name: ancient crimson lightbar
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/obj_lighting.rsi
+    layers:
+    - state: celestial_light
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/obj_lighting.rsi
+    state: celestial_light
+  - type: PointLight
+    radius: 4.0
+    energy: 2.0
+    color: '#87050e'
+- type: entity
+  id: DreamFallBrokenAncientLight
+  name: broken ancient light
+  parent: BaseStructure
+  components:
+  - type: Sprite
+    sprite: Structures/Wallmounts/Lighting/light-small.rsi
+    state: broken
+- type: entity
+  id: DreamFallWanderingBlueWisp
+  parent: BaseFloorDecoration
+  name: wandering blue wisp
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    layers:
+    - state: wisp
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_items_lighting.rsi
+    state: wisp
+  - type: PointLight
+    radius: 5.0
+    energy: 1.5
+    color: '#3fbafd'
+- type: entity
+  id: DreamFallWheeledWoodenSmoker
+  parent: BaseFloorDecoration
+  name: wheeled wooden smoker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_smoker.rsi
+    layers:
+    - state: w_smoker
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_smoker.rsi
+    state: w_smoker
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallBronzeSmithingAnvil
+  parent: BaseStructure
+  name: bronze smithing anvil
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: broanvil
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: broanvil
+  - type: DreamFallWorkshop
+    recipes:
+      SheetSteel1: DreamFallParryingDagger
+- type: entity
+  id: DreamFallStoneWorkshopForge
+  parent: BaseFloorDecoration
+  name: stone workshop forge
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: forge0
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: forge0
+  - type: PointLight
+    radius: 8.0
+    energy: 2.0
+    color: '#ffad66'
+- type: entity
+  id: DreamFallStoneSmeltingFurnace
+  parent: BaseFloorDecoration
+  name: stone smelting furnace
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: smelter0
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: smelter0
+  - type: PointLight
+    radius: 8.0
+    energy: 2.0
+    color: '#ffad66'
+- type: entity
+  id: DreamFallLargeStoneSmeltingFurnace
+  parent: BaseFloorDecoration
+  name: large stone smelting furnace
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    layers:
+    - state: smelter0
+    offset: 0.03125,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_forge.rsi
+    state: smelter0
+  - type: PointLight
+    radius: 8.0
+    energy: 2.0
+    color: '#ffad66'
+- type: entity
+  id: DreamFallAncientNightStreetlamp
+  parent: BaseFloorDecoration
+  name: ancient night streetlamp
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallstructure.rsi
+    layers:
+    - state: slamp0
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_tallstructure.rsi
+    state: slamp0
+  - type: PointLight
+    radius: 10.0
+    energy: 1.0
+    color: '#fcd294'
+- type: entity
+  id: DreamFallAncientNightStreetlampLow
+  parent: BaseFloorDecoration
+  name: ancient night streetlamp low
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_64x64.rsi
+    layers:
+    - state: midlamp2
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapLights/roguetown_misc_64x64.rsi
+    state: midlamp2
+  - type: PointLight
+    radius: 10.0
+    energy: 1.0
+    color: '#fcd294'
+- type: entity
+  id: DreamFallRusticStoneFire
+  parent: DreamFallHearth
+  name: rustic stone fire
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: stonefire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stonefire0
+- type: entity
+  id: DreamFallRusticStumpFire
+  parent: BaseFloorDecoration
+  name: rustic stump fire
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: stumpfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stumpfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticChurchFire
+  parent: BaseFloorDecoration
+  name: rustic church fire
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: churchfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: churchfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticDenseFire
+  parent: BaseFloorDecoration
+  name: rustic dense fire
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: densefire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: densefire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticBadFire
+  parent: BaseFloorDecoration
+  name: rustic bad fire
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: badfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: badfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticWallTorch
+  parent: BaseFloorDecoration
+  name: rustic wall torch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: torchwall0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: torchwall0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticHearth
+  parent: DreamFallHearth
+  name: rustic hearth
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: hearth0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hearth0
+- type: entity
+  id: DreamFallRusticOven
+  parent: DreamFallHearth
+  name: rustic oven
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: oven_under
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: oven_under
+- type: entity
+  id: DreamFallRusticSmoker
+  parent: DreamFallHearth
+  name: rustic smoker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Kitchen/smoker.rsi
+    layers:
+    - state: smoker
+  - type: Icon
+    sprite: _DreamFall/Structures/Kitchen/smoker.rsi
+    state: smoker
+- type: entity
+  id: DreamFallRusticHoboStove
+  parent: BaseFloorDecoration
+  name: rustic hobo stove
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: hobostove0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hobostove0
+  - type: PointLight
+    radius: 4.0
+    energy: 2.0
+    color: '#4ac77e'
+- type: entity
+  id: DreamFallRusticStandingLight
+  parent: BaseFloorDecoration
+  name: rustic standing light
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standing0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standing0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticStandingLightBlue
+  parent: BaseFloorDecoration
+  name: rustic standing light blue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingb0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingb0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#6090FF'
+- type: entity
+  id: DreamFallRusticStandingLightGreen
+  parent: BaseFloorDecoration
+  name: rustic standing light green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingg0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingg0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#70FF70'
+- type: entity
+  id: DreamFallRusticStandingLightRed
+  parent: BaseFloorDecoration
+  name: rustic standing light red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingr0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingr0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF5050'
+- type: entity
+  id: DreamFallRusticStandingLightPurple
+  parent: BaseFloorDecoration
+  name: rustic standing light purple
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingp0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingp0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#B060FF'
+- type: entity
+  id: DreamFallRusticWallCandle
+  parent: BaseFloorDecoration
+  name: rustic wall candle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandle0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandle0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticWallCandleBlue
+  parent: BaseFloorDecoration
+  name: rustic wall candle blue
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandleb0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandleb0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#6090FF'
+- type: entity
+  id: DreamFallRusticWallCandleGreen
+  parent: BaseFloorDecoration
+  name: rustic wall candle green
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandleg0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandleg0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#70FF70'
+- type: entity
+  id: DreamFallRusticWallCandleRed
+  parent: BaseFloorDecoration
+  name: rustic wall candle red
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandler0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandler0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#FF5050'
+- type: entity
+  id: DreamFallRusticWallCandlePurple
+  parent: BaseFloorDecoration
+  name: rustic wall candle purple
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandlep0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandlep0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#B060FF'
+- type: entity
+  id: DreamFallRusticStoneFireEternal
+  parent: DreamFallHearth
+  name: rustic stone fire eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: stonefire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stonefire0
+- type: entity
+  id: DreamFallRusticStumpFireEternal
+  parent: BaseFloorDecoration
+  name: rustic stump fire eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: stumpfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: stumpfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticChurchFireEternal
+  parent: BaseFloorDecoration
+  name: rustic church fire eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: churchfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: churchfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticDenseFireEternal
+  parent: BaseFloorDecoration
+  name: rustic dense fire eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: densefire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: densefire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticBadFireEternal
+  parent: BaseFloorDecoration
+  name: rustic bad fire eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: badfire0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: badfire0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticWallTorchEternal
+  parent: BaseFloorDecoration
+  name: rustic wall torch eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: torchwall0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: torchwall0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticHearthEternal
+  parent: DreamFallHearth
+  name: rustic hearth eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: hearth0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hearth0
+- type: entity
+  id: DreamFallRusticOvenEternal
+  parent: DreamFallHearth
+  name: rustic oven eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: oven_under
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: oven_under
+- type: entity
+  id: DreamFallRusticSmokerEternal
+  parent: DreamFallHearth
+  name: rustic smoker eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Kitchen/smoker.rsi
+    layers:
+    - state: smoker
+  - type: Icon
+    sprite: _DreamFall/Structures/Kitchen/smoker.rsi
+    state: smoker
+- type: entity
+  id: DreamFallRusticHoboStoveEternal
+  parent: BaseFloorDecoration
+  name: rustic hobo stove eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: hobostove0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: hobostove0
+  - type: PointLight
+    radius: 4.0
+    energy: 2.0
+    color: '#4ac77e'
+- type: entity
+  id: DreamFallRusticStandingLightEternal
+  parent: BaseFloorDecoration
+  name: rustic standing light eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standing0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standing0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticStandingLightBlueEternal
+  parent: BaseFloorDecoration
+  name: rustic standing light blue eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingb0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingb0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#6090FF'
+- type: entity
+  id: DreamFallRusticStandingLightGreenEternal
+  parent: BaseFloorDecoration
+  name: rustic standing light green eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingg0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingg0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#70FF70'
+- type: entity
+  id: DreamFallRusticStandingLightRedEternal
+  parent: BaseFloorDecoration
+  name: rustic standing light red eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingr0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingr0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#FF5050'
+- type: entity
+  id: DreamFallRusticStandingLightPurpleEternal
+  parent: BaseFloorDecoration
+  name: rustic standing light purple eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: standingp0
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: standingp0
+  - type: PointLight
+    radius: 12.0
+    energy: 3.0
+    color: '#B060FF'
+- type: entity
+  id: DreamFallRusticWallCandleEternal
+  parent: BaseFloorDecoration
+  name: rustic wall candle eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandle0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandle0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#FF8A30'
+- type: entity
+  id: DreamFallRusticWallCandleBlueEternal
+  parent: BaseFloorDecoration
+  name: rustic wall candle blue eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandleb0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandleb0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#6090FF'
+- type: entity
+  id: DreamFallRusticWallCandleGreenEternal
+  parent: BaseFloorDecoration
+  name: rustic wall candle green eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandleg0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandleg0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#70FF70'
+- type: entity
+  id: DreamFallRusticWallCandleRedEternal
+  parent: BaseFloorDecoration
+  name: rustic wall candle red eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandler0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandler0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#FF5050'
+- type: entity
+  id: DreamFallRusticWallCandlePurpleEternal
+  parent: BaseFloorDecoration
+  name: rustic wall candle purple eternal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    layers:
+    - state: wallcandlep0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/lighting.rsi
+    state: wallcandlep0
+  - type: PointLight
+    radius: 12.0
+    energy: 1.5
+    color: '#B060FF'

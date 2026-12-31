@@ -1,0 +1,20 @@
+- type: entity
+  id: DreamFallWonder
+  parent: BaseStructure
+  name: wonder
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_maniac_creations.rsi
+    layers:
+    - state: creation1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_maniac_creations.rsi
+    state: creation1
+  - type: DreamFallShrine
+    effect: DreamFallPylonSpeedStatus
+  - type: PointLight
+    radius: 3.2
+    energy: 0.7
+    color: '#96D6DF'

@@ -1,0 +1,688 @@
+- type: entity
+  id: DreamFallFeySpores
+  parent: BaseItem
+  name: fey spores
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    layers:
+    - state: icon
+  - type: Icon
+    sprite: _DreamFall/Objects/Farming/seeds.rsi
+    state: icon
+- type: entity
+  id: DreamFallFeyMushroomSprout
+  parent: DreamFallGroundCover
+  name: fey mushroom sprout
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/fey_sprout.rsi
+    layers:
+    - state: fyritius0
+    offset: 0,0.25
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/fey_sprout.rsi
+    state: fyritius0
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallFeyMushroomCircle
+  parent: DreamFallGroundCover
+  name: fey mushroom circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    layers:
+    - state: tinymushrooms
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    state: tinymushrooms
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallWitheredMushroomCircle
+  parent: DreamFallGroundCover
+  name: withered mushroom circle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    layers:
+    - state: mushroomcluster
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/fey_circle.rsi
+    state: mushroomcluster
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallKneestinger
+  parent: DreamFallPressurePlate
+  name: kneestinger
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    layers:
+    - state: kneestinger1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    state: kneestinger1
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 8
+    cooldown: 1
+- type: entity
+  id: DreamFallThornVine
+  parent: DreamFallPressurePlate
+  name: thorn vine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    layers:
+    - state: thornvine1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    state: thornvine1
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 8
+    cooldown: 1
+- type: entity
+  id: DreamFallConjuredKneestinger
+  parent: DreamFallPressurePlate
+  name: conjured kneestinger
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    layers:
+    - state: kneestinger1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    state: kneestinger1
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 8
+    cooldown: 1
+- type: entity
+  id: DreamFallConjuredThornVine
+  parent: DreamFallPressurePlate
+  name: conjured thorn vine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    layers:
+    - state: thornvine1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    state: thornvine1
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 8
+    cooldown: 1
+- type: entity
+  id: DreamFallWoodEmergenceTelegraph
+  parent: BaseFloorDecoration
+  name: wood emergence telegraph
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    layers:
+    - state: mist
+  - type: Icon
+    sprite: _DreamFall/Objects/Magic/projectiles.rsi
+    state: mist
+  - type: TimedDespawn
+    lifetime: 4
+- type: entity
+  id: DreamFallBlessedVine
+  parent: DreamFallGroundCover
+  name: blessed vine
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    layers:
+    - state: thornvine1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/hazards.rsi
+    state: thornvine1
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 100
+- type: entity
+  id: DreamFallManeaterGrass
+  parent: DreamFallPressurePlate
+  name: maneater grass
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: hidden
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 12
+    cooldown: 1
+- type: entity
+  id: DreamFallManeater
+  parent: DreamFallPressurePlate
+  name: maneater
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: hidden
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 12
+    cooldown: 1
+- type: entity
+  id: DreamFallManeaterJuvenile
+  parent: DreamFallPressurePlate
+  name: maneater juvenile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: hidden
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 12
+    cooldown: 1
+- type: entity
+  id: DreamFallManeaterYoung
+  parent: DreamFallPressurePlate
+  name: maneater young
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: hidden
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 12
+    cooldown: 1
+- type: entity
+  id: DreamFallManeaterGrowing
+  parent: DreamFallPressurePlate
+  name: maneater growing
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: hidden
+  - type: DreamFallHazard
+    kind: Piercing
+    amount: 12
+    cooldown: 1
+- type: entity
+  id: DreamFallManeaterSeed
+  parent: BaseItem
+  name: maneater seed
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    layers:
+    - state: seed
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Flora/maneater.rsi
+    state: seed
+- type: entity
+  id: DreamFallStickySpiderWeb
+  parent: DreamFallContactSurface
+  name: sticky spider web
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    layers:
+    - state: stickyweb1
+  - type: Icon
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    state: stickyweb1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallSingleStickySpiderWeb
+  parent: DreamFallContactSurface
+  name: single sticky spider web
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    layers:
+    - state: stickyweb3
+  - type: Icon
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    state: stickyweb3
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallWovenSpiderWeb
+  parent: DreamFallContactSurface
+  name: woven spider web
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    layers:
+    - state: stickyweb1
+  - type: Icon
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    state: stickyweb1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallMireSpiderWeb
+  parent: DreamFallContactSurface
+  name: mire spider web
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    layers:
+    - state: stickyweb1
+  - type: Icon
+    sprite: _DreamFall/Structures/spider_webs.rsi
+    state: stickyweb1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallTallBush1
+  parent: DreamFallGroundCover
+  name: tall bush1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: tallbush1
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: tallbush1
+- type: entity
+  id: DreamFallTallBush2
+  parent: DreamFallGroundCover
+  name: tall bush2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: tallbush2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: tallbush2
+- type: entity
+  id: DreamFallTallTreeStump1
+  parent: DreamFallGroundCover
+  name: tall tree stump1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: t1stump
+    offset: 0.2,1.25
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: t1stump
+- type: entity
+  id: DreamFallTallTreeStump2
+  parent: DreamFallGroundCover
+  name: tall tree stump2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: t2stump
+    offset: 0,1.25
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: t2stump
+- type: entity
+  id: DreamFallTallTreeStump3
+  parent: DreamFallGroundCover
+  name: tall tree stump3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: t3stump
+    offset: 0,1.25
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: t3stump
+- type: entity
+  id: DreamFallTallTreeStump4
+  parent: DreamFallGroundCover
+  name: tall tree stump4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: t4stump
+    offset: 0,1.25
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: t4stump
+- type: entity
+  id: DreamFallBedraggledTree2
+  parent: BaseTree
+  name: bedraggled tree2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t2
+- type: entity
+  id: DreamFallBedraggledTree3
+  parent: BaseTree
+  name: bedraggled tree3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t3
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t3
+- type: entity
+  id: DreamFallBedraggledTree4
+  parent: BaseTree
+  name: bedraggled tree4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t4
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t4
+- type: entity
+  id: DreamFallBedraggledTree5
+  parent: BaseTree
+  name: bedraggled tree5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t5
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t5
+- type: entity
+  id: DreamFallBedraggledTree6
+  parent: BaseTree
+  name: bedraggled tree6
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t6
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t6
+- type: entity
+  id: DreamFallBedraggledTree7
+  parent: BaseTree
+  name: bedraggled tree7
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t7
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t7
+- type: entity
+  id: DreamFallBedraggledTree8
+  parent: BaseTree
+  name: bedraggled tree8
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t8
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t8
+- type: entity
+  id: DreamFallBedraggledTree9
+  parent: BaseTree
+  name: bedraggled tree9
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t9
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t9
+- type: entity
+  id: DreamFallBedraggledTree10
+  parent: BaseTree
+  name: bedraggled tree10
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t10
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t10
+- type: entity
+  id: DreamFallBedraggledTree11
+  parent: BaseTree
+  name: bedraggled tree11
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t11
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t11
+- type: entity
+  id: DreamFallBedraggledTree12
+  parent: BaseTree
+  name: bedraggled tree12
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t12
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t12
+- type: entity
+  id: DreamFallBedraggledTree13
+  parent: BaseTree
+  name: bedraggled tree13
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t13
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t13
+- type: entity
+  id: DreamFallBedraggledTree14
+  parent: BaseTree
+  name: bedraggled tree14
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t14
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t14
+- type: entity
+  id: DreamFallBedraggledTree15
+  parent: BaseTree
+  name: bedraggled tree15
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    layers:
+    - state: t15
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_trees.rsi
+    state: t15
+- type: entity
+  id: DreamFallForestLog1
+  parent: BaseRock
+  name: forest log1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: log1
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: log1
+- type: entity
+  id: DreamFallForestLog2
+  parent: BaseRock
+  name: forest log2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: log2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: log2
+- type: entity
+  id: DreamFallTallMushroom1
+  parent: DreamFallGroundCover
+  name: tall mushroom1
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush1
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush1
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallTallMushroom2
+  parent: DreamFallGroundCover
+  name: tall mushroom2
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush2
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush2
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallTallMushroom3
+  parent: DreamFallGroundCover
+  name: tall mushroom3
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush3
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush3
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallTallMushroom4
+  parent: DreamFallGroundCover
+  name: tall mushroom4
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush4
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush4
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallTallMushroom5
+  parent: DreamFallGroundCover
+  name: tall mushroom5
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    layers:
+    - state: mush5
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_mushrooms.rsi
+    state: mush5
+  - type: DreamFallPlant
+    produce: FoodMushroom
+    regrow: 180
+- type: entity
+  id: DreamFallSacredTree
+  parent: BaseTree
+  name: sacred tree
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/sacred_tree.rsi
+    layers:
+    - state: mystical
+    offset: 0,1
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/sacred_tree.rsi
+    state: mystical

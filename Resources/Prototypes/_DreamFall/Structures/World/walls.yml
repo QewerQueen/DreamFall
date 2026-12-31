@@ -1,0 +1,1586 @@
+- type: entity
+  id: DreamFallWallDesertSandBrick
+  parent: WallBrick
+  name: wall desert sand brick
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/desert_sandbrick.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/desert_sandbrick.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: desert_sandbrick
+- type: entity
+  id: DreamFallWallDesertSandstone
+  parent: WallBrick
+  name: wall desert sandstone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/desert_sandstone.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/desert_sandstone.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: desert_sandstone
+- type: entity
+  id: DreamFallWallRoofSlope
+  parent: DreamFallSolidWall
+  name: wall roof slope
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: roofTurf_M
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: roofTurf_M
+- type: entity
+  id: DreamFallWallTentFabric
+  parent: DreamFallSolidWall
+  name: wall tent fabric
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: tent
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: tent
+- type: entity
+  id: DreamFallWallRoofInnerCorner
+  parent: DreamFallSolidWall
+  name: wall roof inner corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: roofTurf_IC
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: roofTurf_IC
+- type: entity
+  id: DreamFallWallRoofOuterCorner
+  parent: DreamFallSolidWall
+  name: wall roof outer corner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: roofTurf_OC
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: roofTurf_OC
+- type: entity
+  id: DreamFallWallMossyStone
+  parent: WallBrick
+  name: wall mossy stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/mossy_stone.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/mossy_stone.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: mossy_stone
+- type: entity
+  id: DreamFallWallHeavyStone
+  parent: WallBrick
+  name: wall heavy stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/stone_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/stone_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: stone
+- type: entity
+  id: DreamFallWallMossyStoneUnbreakable
+  parent: WallBrick
+  name: wall mossy stone unbreakable
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/mossy_stone.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/mossy_stone.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: mossy_stone
+- type: entity
+  id: DreamFallWallNecropolisBarrier
+  parent: WallBrick
+  name: wall necropolis barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/boss_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/boss_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: ornate_stone
+- type: entity
+  id: DreamFallWallDecoratedStone
+  parent: DreamFallSolidWall
+  name: wall decorated stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decostone-b
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decostone-b
+- type: entity
+  id: DreamFallWallDecoratedStoneLong
+  parent: DreamFallSolidWall
+  name: wall decorated stone long
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decostone-l
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decostone-l
+- type: entity
+  id: DreamFallWallDecoratedStoneCenter
+  parent: DreamFallSolidWall
+  name: wall decorated stone center
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decostone-c
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decostone-c
+- type: entity
+  id: DreamFallWallDecoratedStoneEnd
+  parent: DreamFallSolidWall
+  name: wall decorated stone end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decostone-e
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decostone-e
+- type: entity
+  id: DreamFallWallDecoratedStoneCandelabra
+  parent: DreamFallSolidWall
+  name: wall decorated stone candelabra
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decostone-cand
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decostone-cand
+- type: entity
+  id: DreamFallWallDecoratedStoneRough
+  parent: DreamFallSolidWall
+  name: wall decorated stone rough
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: fluffstone
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: fluffstone
+- type: entity
+  id: DreamFallWallDecoratedMossyStone
+  parent: DreamFallSolidWall
+  name: wall decorated mossy stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-b-green
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-b-green
+- type: entity
+  id: DreamFallWallDecoratedMossyStoneLong
+  parent: DreamFallSolidWall
+  name: wall decorated mossy stone long
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-l-green
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-l-green
+- type: entity
+  id: DreamFallWallDecoratedMossyStoneEnd
+  parent: DreamFallSolidWall
+  name: wall decorated mossy stone end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-e-green
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-e-green
+- type: entity
+  id: DreamFallWallDecoratedMossyStoneCandelabra
+  parent: DreamFallSolidWall
+  name: wall decorated mossy stone candelabra
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-cand-green
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-cand-green
+- type: entity
+  id: DreamFallWallDecoratedRedMossyStone
+  parent: DreamFallSolidWall
+  name: wall decorated red mossy stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-b-red
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-b-red
+- type: entity
+  id: DreamFallWallDecoratedRedMossyStoneLong
+  parent: DreamFallSolidWall
+  name: wall decorated red mossy stone long
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    layers:
+    - state: decostone-l-red
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/decorated_mossy.rsi
+    state: decostone-l-red
+- type: entity
+  id: DreamFallWallMapBoundary
+  parent: DreamFallSolidWall
+  name: wall map boundary
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: blocker
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: blocker
+- type: entity
+  id: DreamFallWallBlueMossy
+  parent: WallBrick
+  name: wall blue mossy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/blue_mossy.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/blue_mossy.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: blue_mossy
+- type: entity
+  id: DreamFallWallOrnateStone
+  parent: WallBrick
+  name: wall ornate stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/boss_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/boss_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: ornate_stone
+- type: entity
+  id: DreamFallWallRoughBrick
+  parent: WallBrick
+  name: wall rough brick
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/brick_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/brick_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: rough_brick
+- type: entity
+  id: DreamFallWallCraftedStone
+  parent: WallBrick
+  name: wall crafted stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/craftstone.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/craftstone.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: crafted_stone
+- type: entity
+  id: DreamFallWallCastleStone
+  parent: WallBrick
+  name: wall castle stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/cwall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/cwall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: castle_stone
+- type: entity
+  id: DreamFallWallHardRock
+  parent: WallBrick
+  name: wall hard rock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/hardrock.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/hardrock.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: hard_rock
+- type: entity
+  id: DreamFallWallBedrock
+  parent: WallBrick
+  name: wall bedrock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/hardrock.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/hardrock.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: hard_rock
+- type: entity
+  id: DreamFallWallRedMossy
+  parent: WallBrick
+  name: wall red mossy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/red_mossy.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/red_mossy.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: red_mossy
+- type: entity
+  id: DreamFallWallNaturalRock
+  parent: WallBrick
+  name: wall natural rock
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/rock_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: natural_rock
+- type: entity
+  id: DreamFallWallPipework
+  parent: WallBrick
+  name: wall pipework
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/roguepipe.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/roguepipe.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: pipework
+- type: entity
+  id: DreamFallWallRoughWood
+  parent: WallWood
+  name: wall rough wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/roguewood.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/roguewood.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: rough_wood
+- type: entity
+  id: DreamFallWallStone
+  parent: WallBrick
+  name: wall stone
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/stone_wall.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/stone_wall.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: stone
+- type: entity
+  id: DreamFallWallStoneBrick
+  parent: WallBrick
+  name: wall stone brick
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/stonebrick.rsi
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/stonebrick.rsi
+    state: full
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask:
+      - walls
+      - doors
+      - windows
+      base: stone_brick
+- type: entity
+  id: DreamFallWallDarkWood
+  parent: DreamFallSolidWall
+  name: wall dark wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: corner
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: corner
+- type: entity
+  id: DreamFallWallDecoratedWood
+  parent: DreamFallSolidWall
+  name: wall decorated wood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decowood
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decowood
+- type: entity
+  id: DreamFallWallDarkWoodHorizontal
+  parent: DreamFallSolidWall
+  name: wall dark wood horizontal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: horizwooddark
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: horizwooddark
+- type: entity
+  id: DreamFallWallDarkWoodVertical
+  parent: DreamFallSolidWall
+  name: wall dark wood vertical
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: vertwooddark
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: vertwooddark
+- type: entity
+  id: DreamFallWallDarkWoodEnd
+  parent: DreamFallSolidWall
+  name: wall dark wood end
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: endwooddark
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: endwooddark
+- type: entity
+  id: DreamFallWallDarkWoodSlitted
+  parent: DreamFallSolidWall
+  name: wall dark wood slitted
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: slittedwooddark
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: slittedwooddark
+- type: entity
+  id: DreamFallWallDecoratedWoodVertical
+  parent: DreamFallSolidWall
+  name: wall decorated wood vertical
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    layers:
+    - state: decowood-vert
+  - type: Icon
+    sprite: _DreamFall/Structures/Walls/dun_world.rsi
+    state: decowood-vert
+- type: entity
+  id: DreamFallMedicalHandDiagram
+  parent: BaseFloorDecoration
+  name: medical hand diagram
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter
+- type: entity
+  id: DreamFallMedicalBodyDiagram
+  parent: BaseFloorDecoration
+  name: medical body diagram
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter2
+- type: entity
+  id: DreamFallMedicalBodyDiagramAlt
+  parent: BaseFloorDecoration
+  name: medical body diagram alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter3
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter3
+- type: entity
+  id: DreamFallMedicalHeartDiagram
+  parent: BaseFloorDecoration
+  name: medical heart diagram
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter4
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter4
+- type: entity
+  id: DreamFallMedicalHeartDiagramAlt
+  parent: BaseFloorDecoration
+  name: medical heart diagram alt
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter5
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter5
+- type: entity
+  id: DreamFallMedicalHeadDiagram
+  parent: BaseFloorDecoration
+  name: medical head diagram
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: medposter6
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: medposter6
+- type: entity
+  id: DreamFallRusticWallMirror
+  parent: BaseFloorDecoration
+  name: rustic wall mirror
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: mirror
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: mirror
+- type: entity
+  id: DreamFallOrnateWallMirror
+  parent: BaseFloorDecoration
+  name: ornate wall mirror
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: fancymirror
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapFixtures/structure.rsi
+    state: fancymirror
+- type: entity
+  id: DreamFallHeraldicWallShield
+  parent: BaseFloorDecoration
+  name: heraldic wall shield
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: wallshield
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: wallshield
+- type: entity
+  id: DreamFallHeraldicWallFlag
+  parent: BaseFloorDecoration
+  name: heraldic wall flag
+  components:
+  - type: Sprite
+    sprite: _DreamFall/RealmColors/HeraldicWallFlag.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: wallflag
+  - type: Icon
+    sprite: _DreamFall/RealmColors/HeraldicWallFlag.rsi
+    state: wallflag
+- type: entity
+  id: DreamFallArtificerWallFlag
+  parent: BaseFloorDecoration
+  name: artificer wall flag
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: artificer
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: artificer
+- type: entity
+  id: DreamFallRedPsyWallBanner
+  parent: BaseFloorDecoration
+  name: red psy wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: Psybanner-RED
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: Psybanner-RED
+- type: entity
+  id: DreamFallPurplePsyWallBanner
+  parent: BaseFloorDecoration
+  name: purple psy wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: Psybanner-PURPLE
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: Psybanner-PURPLE
+- type: entity
+  id: DreamFallRedAstrataWallBanner
+  parent: BaseFloorDecoration
+  name: red astrata wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: astratabanner_red
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: astratabanner_red
+- type: entity
+  id: DreamFallPurpleAstrataWallBanner
+  parent: BaseFloorDecoration
+  name: purple astrata wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: astratabanner_purple
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: astratabanner_purple
+- type: entity
+  id: DreamFallRedUndividedWallBanner
+  parent: BaseFloorDecoration
+  name: red undivided wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: unibanner_red
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: unibanner_red
+- type: entity
+  id: DreamFallPurpleUndividedWallBanner
+  parent: BaseFloorDecoration
+  name: purple undivided wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: unibanner_purple
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: unibanner_purple
+- type: entity
+  id: DreamFallRedZizoWallBanner
+  parent: BaseFloorDecoration
+  name: red zizo wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: zizobanner_red
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: zizobanner_red
+- type: entity
+  id: DreamFallPurpleZizoWallBanner
+  parent: BaseFloorDecoration
+  name: purple zizo wall banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: zizobanner_purple
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: zizobanner_purple
+- type: entity
+  id: DreamFallMercenarySparrowFlag
+  parent: BaseFloorDecoration
+  name: mercenary sparrow flag
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: sparrow
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: sparrow
+- type: entity
+  id: DreamFallBlackMaidenDrape
+  parent: BaseFloorDecoration
+  name: black maiden drape
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: black_drape
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: black_drape
+- type: entity
+  id: DreamFallArcaneUniversityBlueBanner
+  parent: BaseFloorDecoration
+  name: arcane university blue banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: mageguild
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: mageguild
+- type: entity
+  id: DreamFallArcaneUniversityBlackBanner
+  parent: BaseFloorDecoration
+  name: arcane university black banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: mageguild2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: mageguild2
+- type: entity
+  id: DreamFallMoonKnowledgeBanner
+  parent: BaseFloorDecoration
+  name: moon knowledge banner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: moon
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: moon
+- type: entity
+  id: DreamFallCarvedMaidenSigil
+  parent: BaseFloorDecoration
+  name: carved maiden sigil
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: maidensigil
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: maidensigil
+- type: entity
+  id: DreamFallMurmuringWallSentinel
+  parent: BaseFloorDecoration
+  name: murmuring wall sentinel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: alarm
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: alarm
+- type: entity
+  id: DreamFallBathWallRope
+  parent: BaseFloorDecoration
+  name: bath wall rope
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: wallrope
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: wallrope
+- type: entity
+  id: DreamFallWallHangingChains
+  parent: DreamFallSolidWall
+  name: wall hanging chains
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    layers:
+    - state: chains1
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hanging_chains.rsi
+    state: chains1
+- type: entity
+  id: DreamFallGreenWallIvy
+  parent: BaseFloorDecoration
+  name: green wall ivy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: vinez
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: vinez
+- type: entity
+  id: DreamFallBlueWallIvy
+  parent: BaseFloorDecoration
+  name: blue wall ivy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: vinez_blue
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: vinez_blue
+- type: entity
+  id: DreamFallRedWallIvy
+  parent: BaseFloorDecoration
+  name: red wall ivy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: vinez_red
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: vinez_red
+- type: entity
+  id: DreamFallGreenWallCreeper
+  parent: BaseFloorDecoration
+  name: green wall creeper
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: vinez
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: vinez
+- type: entity
+  id: DreamFallLargeBogPainting
+  parent: BaseFloorDecoration
+  name: large bog painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_64x64.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: sherwoods
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_64x64.rsi
+    state: sherwoods
+- type: entity
+  id: DreamFallLargeMoonlitLakePainting
+  parent: BaseFloorDecoration
+  name: large moonlit lake painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_64x64.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: lake
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_64x64.rsi
+    state: lake
+- type: entity
+  id: DreamFallUnfinishedWomanPainting
+  parent: BaseFloorDecoration
+  name: unfinished woman painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: mona
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/wall_decor.rsi
+    state: mona
+- type: entity
+  id: DreamFallCandelabraSkullPainting
+  parent: BaseFloorDecoration
+  name: candelabra skull painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: painting_1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: painting_1
+- type: entity
+  id: DreamFallFoggyForestPainting
+  parent: BaseFloorDecoration
+  name: foggy forest painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: painting_2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: painting_2
+- type: entity
+  id: DreamFallGoldenCrownPainting
+  parent: BaseFloorDecoration
+  name: golden crown painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: painting_3
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: painting_3
+- type: entity
+  id: DreamFallUnknownPortraitPainting
+  parent: BaseFloorDecoration
+  name: unknown portrait painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: painting_deployed
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    state: painting_deployed
+- type: entity
+  id: DreamFallRoyalWidowPainting
+  parent: BaseFloorDecoration
+  name: royal widow painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: queenpainting_deployed
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    state: queenpainting_deployed
+- type: entity
+  id: DreamFallSkullStillLifePainting
+  parent: BaseFloorDecoration
+  name: skull still life painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: skullpainting_deployed
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    state: skullpainting_deployed
+- type: entity
+  id: DreamFallHolyPriestessPainting
+  parent: BaseFloorDecoration
+  name: holy priestess painting
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: seraphinapainting_deployed
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_items_misc.rsi
+    state: seraphinapainting_deployed
+- type: entity
+  id: DreamFallChurchSlateWallTrim
+  parent: BaseFloorDecoration
+  name: church slate wall trim
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: churchslate
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: churchslate
+- type: entity
+  id: DreamFallArchedStoneWallRelief
+  parent: BaseFloorDecoration
+  name: arched stone wall relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec1
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec1
+- type: entity
+  id: DreamFallRecessedStoneWallRelief
+  parent: BaseFloorDecoration
+  name: recessed stone wall relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec2
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec2
+- type: entity
+  id: DreamFallChevronStoneWallRelief
+  parent: BaseFloorDecoration
+  name: chevron stone wall relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec3
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec3
+- type: entity
+  id: DreamFallStoneWallBracketRelief
+  parent: BaseFloorDecoration
+  name: stone wall bracket relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec4
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec4
+- type: entity
+  id: DreamFallBroadStoneWallRelief
+  parent: BaseFloorDecoration
+  name: broad stone wall relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec5
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec5
+- type: entity
+  id: DreamFallCircularStoneWallRelief
+  parent: BaseFloorDecoration
+  name: circular stone wall relief
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: walldec6
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: walldec6
+- type: entity
+  id: DreamFallLeftMerchantWallSign
+  parent: BaseFloorDecoration
+  name: left merchant wall sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: shopsign_merchant_left
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: shopsign_merchant_left
+- type: entity
+  id: DreamFallRightMerchantWallSign
+  parent: BaseFloorDecoration
+  name: right merchant wall sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: shopsign_merchant_right
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: shopsign_merchant_right
+- type: entity
+  id: DreamFallLeftApothecaryWallSign
+  parent: BaseFloorDecoration
+  name: left apothecary wall sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: shopsign_apothecary_left
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: shopsign_apothecary_left
+- type: entity
+  id: DreamFallRightApothecaryWallSign
+  parent: BaseFloorDecoration
+  name: right apothecary wall sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: shopsign_apothecary_right
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/map_wall_decor.rsi
+    state: shopsign_apothecary_right
+- type: entity
+  id: DreamFallSkullTavernSign
+  parent: BaseFloorDecoration
+  name: skull tavern sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: bar
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: bar
+- type: entity
+  id: DreamFallStewardOfficeSign
+  parent: BaseFloorDecoration
+  name: steward office sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: steward
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: steward
+- type: entity
+  id: DreamFallBlacksmithWorkshopSign
+  parent: BaseFloorDecoration
+  name: blacksmith workshop sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: bsmith
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: bsmith
+- type: entity
+  id: DreamFallGobletTavernSign
+  parent: BaseFloorDecoration
+  name: goblet tavern sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: goblet
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: goblet
+- type: entity
+  id: DreamFallPurpleFlowerSign
+  parent: BaseFloorDecoration
+  name: purple flower sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: flower
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/statues.rsi
+    state: flower
+- type: entity
+  id: DreamFallBarberSurgeonPole
+  parent: BaseFloorDecoration
+  name: barber surgeon pole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: barbersign
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: barbersign
+- type: entity
+  id: DreamFallBarberSurgeonPoleReverse
+  parent: BaseFloorDecoration
+  name: barber surgeon pole reverse
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: barbersignflip
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_tallstructure.rsi
+    state: barbersignflip
+- type: entity
+  id: DreamFallBathGentsSign
+  parent: BaseFloorDecoration
+  name: bath gents sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: gents
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: gents
+- type: entity
+  id: DreamFallRoadsideDirectionSign
+  parent: BaseFloorDecoration
+  name: roadside direction sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: shitsign
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: shitsign
+- type: entity
+  id: DreamFallCarvedWoodenSign
+  parent: BaseFloorDecoration
+  name: carved wooden sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: signwrote
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: signwrote
+- type: entity
+  id: DreamFallBlankCarvingSign
+  parent: BaseFloorDecoration
+  name: blank carving sign
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: sign
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: sign
+- type: entity
+  id: DreamFallMountedDeerTrophy
+  parent: BaseFloorDecoration
+  name: mounted deer trophy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: deer_trophy
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: deer_trophy
+- type: entity
+  id: DreamFallMountedSaigaTrophy
+  parent: BaseFloorDecoration
+  name: mounted saiga trophy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: saiga_trophy
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_decoration.rsi
+    state: saiga_trophy

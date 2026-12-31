@@ -1,0 +1,408 @@
+- type: entity
+  id: DreamFallMappedLava
+  parent: DreamFallPressurePlate
+  name: mapped lava
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: lava
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: lava
+  - type: DreamFallHazard
+    kind: Heat
+    amount: 100
+    cooldown: 0.0
+- type: entity
+  id: DreamFallMappedAcid
+  parent: DreamFallPressurePlate
+  name: mapped acid
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: acid
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: acid
+  - type: DreamFallHazard
+    kind: Caustic
+    amount: 20
+    cooldown: 0.0
+- type: entity
+  id: DreamFallHotSpringWaterSurface
+  parent: DreamFallContactSurface
+  name: hot spring water surface
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    layers:
+    - state: hotspring
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/hotspring.rsi
+    state: hotspring
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallLakeIce
+  parent: DreamFallContactSurface
+  name: lake ice
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    layers:
+    - state: ice
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    state: ice
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallPondIce
+  parent: DreamFallContactSurface
+  name: pond ice
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    layers:
+    - state: ice
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    state: ice
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallBogIce
+  parent: DreamFallContactSurface
+  name: bog ice
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    layers:
+    - state: bogice
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    state: bogice
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallThinBogIce
+  parent: DreamFallContactSurface
+  name: thin bog ice
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    layers:
+    - state: brownice
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/ice.rsi
+    state: brownice
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallDeepOceanWater
+  parent: DreamFallContactSurface
+  name: deep ocean water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: ocean_water_deep_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: ocean_water_deep_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallDeepSwampWater
+  parent: DreamFallContactSurface
+  name: deep swamp water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: swamp_water_deep_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: swamp_water_deep_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallAbyssalOceanWater
+  parent: DreamFallContactSurface
+  name: abyssal ocean water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: ocean_water_deep_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: ocean_water_deep_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.4
+    sprintSpeedModifier: 0.4
+- type: entity
+  id: DreamFallPondWater
+  parent: DreamFallContactSurface
+  name: pond water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: pond
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: pond
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallBathWater
+  parent: DreamFallContactSurface
+  name: bath water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: bath
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: bath
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallSewageWater
+  parent: DreamFallContactSurface
+  name: sewage water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: sewage
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: sewage
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallBloodyWater
+  parent: DreamFallContactSurface
+  name: bloody water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: bloody
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: bloody
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallMurkRiverWater
+  parent: DreamFallContactSurface
+  name: murk river water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: murk_river
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: murk_river
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallUndercurrentWater
+  parent: DreamFallContactSurface
+  name: undercurrent water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    layers:
+    - state: undercurrent
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/dun_world.rsi
+    state: undercurrent
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallWell
+  parent: DreamFallWaterSource
+  name: well
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/well.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/well.rsi
+    state: icon
+- type: entity
+  id: DreamFallWaterBarrel
+  parent: DreamFallWaterSource
+  name: water barrel
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/water_barrel.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/water_barrel.rsi
+    state: icon
+- type: entity
+  id: DreamFallWaterBarrelEmpty
+  parent: StorageTank
+  name: water barrel empty
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/water_barrel.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/water_barrel.rsi
+    state: icon
+- type: entity
+  id: DreamFallStoneWaterFountain
+  parent: DreamFallWaterSource
+  name: stone water fountain
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/64x64.rsi
+    layers:
+    - state: fountain
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/64x64.rsi
+    state: fountain
+- type: entity
+  id: DreamFallRancidWell
+  parent: DreamFallDirtyWater
+  name: rancid well
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: well
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: well
+- type: entity
+  id: DreamFallWoodenWashbin
+  parent: StorageTank
+  name: wooden washbin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: washbin1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: washbin1
+- type: entity
+  id: DreamFallWaterFilledWashbin
+  parent: DreamFallWaterSource
+  name: water filled washbin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: washbin1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: washbin1
+- type: entity
+  id: DreamFallDirtyWaterWashbin
+  parent: DreamFallDirtyWater
+  name: dirty water washbin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: washbin1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: washbin1
+- type: entity
+  id: DreamFallSwampWater
+  parent: DreamFallContactSurface
+  name: swamp water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: swamp_water_shallow_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: swamp_water_shallow_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallFreshWater
+  parent: DreamFallContactSurface
+  name: fresh water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: fresh_water_shallow_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: fresh_water_shallow_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallRiverWater
+  parent: DreamFallContactSurface
+  name: river water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: river_water_3
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: river_water_3
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7
+- type: entity
+  id: DreamFallOceanWater
+  parent: DreamFallContactSurface
+  name: ocean water
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    layers:
+    - state: ocean_water_shallow_1
+  - type: Icon
+    sprite: _DreamFall/Structures/Water/map_water.rsi
+    state: ocean_water_shallow_1
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.7
+    sprintSpeedModifier: 0.7

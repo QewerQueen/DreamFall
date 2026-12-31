@@ -1,0 +1,12 @@
+- type: entity
+  id: DreamFallFarmSoil
+  parent: HydroponicsSoil
+  name: farm soil
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/soil.rsi
+    state: soil
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Farming/soil.rsi
+    state: soil

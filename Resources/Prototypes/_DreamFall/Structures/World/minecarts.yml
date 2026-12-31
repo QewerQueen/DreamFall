@@ -1,0 +1,14 @@
+- type: entity
+  id: DreamFallMineCart
+  parent: DreamFallCart
+  name: mine cart
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_track.rsi
+    layers:
+    - state: minecart
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_track.rsi
+    state: minecart

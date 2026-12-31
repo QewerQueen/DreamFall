@@ -1,0 +1,14 @@
+- type: entity
+  id: DreamFallStrawPracticeDummy
+  parent: TargetHuman
+  name: straw practice dummy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: p_dummy
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: p_dummy

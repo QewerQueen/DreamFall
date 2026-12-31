@@ -1,0 +1,56 @@
+- type: entity
+  id: DreamFallTownNoticeBoard
+  parent: NoticeBoard
+  name: town notice board
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard64.rsi
+    layers:
+    - state: noticeboard0
+    offset: 0.5,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard64.rsi
+    state: noticeboard0
+- type: entity
+  id: DreamFallWallNoticeBoard
+  parent: NoticeBoard
+  name: wall notice board
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard32.rsi
+    layers:
+    - state: noticeboard0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard32.rsi
+    state: noticeboard0
+- type: entity
+  id: DreamFallRosewall
+  parent: NoticeBoard
+  name: rosewall
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard32.rsi
+    layers:
+    - state: noticeboardbh0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_structure_noticeboard32.rsi
+    state: noticeboardbh0
+- type: entity
+  id: DreamFallWantedPosterBoard
+  parent: NoticeBoard
+  name: wanted poster board
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_decoration.rsi
+    layers:
+    - state: wanted1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_decoration.rsi
+    state: wanted1

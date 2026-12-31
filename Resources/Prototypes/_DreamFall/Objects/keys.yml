@@ -1,0 +1,1848 @@
+- type: entity
+  parent: BaseItem
+  id: DreamFallSkeletonKey
+  name: skeleton key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: bosskey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: '*'
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyAbsolvers
+  name: Absolvers key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: Absolvers
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyCafeKey
+  name: Cafe Key key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: Cafe Key
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyOeb1
+  name: OEB1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: OEB1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyOeb2
+  name: OEB2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: OEB2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyOeb3
+  name: OEB3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: OEB3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyAdminEventDoor
+  name: admin event door key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: admin_event_door
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyApothecary
+  name: apothecary key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: apothecary
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyArchive
+  name: archive key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: archive
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyArmory
+  name: armory key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: armory
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyArtificer
+  name: artificer key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: artificer
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyCaptainBedroom
+  name: captain bedroom key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: captain_bedroom
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurch
+  name: church key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp1
+  name: church bedroom up 1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp10
+  name: church bedroom up 10 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_10
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp2
+  name: church bedroom up 2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp3
+  name: church bedroom up 3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp4
+  name: church bedroom up 4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp5
+  name: church bedroom up 5 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_5
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp6
+  name: church bedroom up 6 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_6
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp7
+  name: church bedroom up 7 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_7
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp8
+  name: church bedroom up 8 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_8
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyChurchBedroomUp9
+  name: church bedroom up 9 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: church_bedroom_up_9
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyCrafterguild
+  name: crafterguild key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: crafterguild
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyCraftermaster
+  name: craftermaster key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: craftermaster
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyDrow
+  name: drow key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: drow
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyDungeon
+  name: dungeon key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: dungeon
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFancyi
+  name: fancyi key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: fancyi
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFancyii
+  name: fancyii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: fancyii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFancyiii
+  name: fancyiii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: fancyiii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFancyiv
+  name: fancyiv key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: fancyiv
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFancyv
+  name: fancyv key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: fancyv
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyFarm
+  name: farm key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: farm
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGarrison
+  name: garrison key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: garrison
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGraveyard
+  name: graveyard key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: graveyard
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGreedTreasure1
+  name: greed treasure1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: greed_treasure1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGuestKnightFour
+  name: guest knight four key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: guest_knight_four
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGuestKnightOne
+  name: guest knight one key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: guest_knight_one
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGuestKnightThree
+  name: guest knight three key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: guest_knight_three
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyGuestKnightTwo
+  name: guest knight two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: guest_knight_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyHag
+  name: hag key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: hag
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyHand
+  name: hand key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: hand
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyHeir
+  name: heir key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: heir
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyHeir1
+  name: heir1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: heir1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyHeir2
+  name: heir2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: heir2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInhumen
+  name: inhumen key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inhumen
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInhumen1
+  name: inhumen1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inhumen1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInhumen2
+  name: inhumen2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inhumen2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInhumen3
+  name: inhumen3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inhumen3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInhumen4
+  name: inhumen4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inhumen4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInnkeep
+  name: innkeep key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: innkeep
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyInquisition
+  name: inquisition key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: inquisition
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyKeeper
+  name: keeper key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: keeper
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyKeeper2
+  name: keeper2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: keeper2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyKnight
+  name: knight key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: knight
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyLux1
+  name: lux1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: lux1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyLux2
+  name: lux2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: lux2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyLux3
+  name: lux3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: lux3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyLux4
+  name: lux4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: lux4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMage
+  name: mage key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: mage
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManor
+  name: manor key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorCouncillorOne
+  name: manor councillor one key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_councillor_one
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorCouncillorThree
+  name: manor councillor three key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_councillor_three
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorCouncillorTwo
+  name: manor councillor two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_councillor_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorKnightFour
+  name: manor knight four key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_knight_four
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorKnightOne
+  name: manor knight one key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_knight_one
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorKnightThree
+  name: manor knight three key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_knight_three
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyManorKnightTwo
+  name: manor knight two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: manor_knight_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMansionvampire
+  name: mansionvampire key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: mansionvampire
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMartyrChamber
+  name: martyr chamber key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: martyr_chamber
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMerc
+  name: merc key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkI
+  name: merc bunk i key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_i
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkIi
+  name: merc bunk ii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_ii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkIii
+  name: merc bunk iii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_iii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkIv
+  name: merc bunk iv key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_iv
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkV
+  name: merc bunk v key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_v
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkVi
+  name: merc bunk vi key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_vi
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkVii
+  name: merc bunk vii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_vii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMercBunkViii
+  name: merc bunk viii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merc_bunk_viii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMerchant
+  name: merchant key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: merchant
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyMinotaur
+  name: minotaur key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: minotaur
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyNightmaiden
+  name: nightmaiden key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: nightmaiden
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyNightman
+  name: nightman key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: nightman
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyPhysician
+  name: physician key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: physician
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyPriest
+  name: priest key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: priest
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyPsyBogDungLootkey
+  name: psy bog dung lootkey key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: psy_bog_dung_lootkey
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyPsyBogDungLootkeyTwo
+  name: psy bog dung lootkey two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: psy_bog_dung_lootkey_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyPuritan
+  name: puritan key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: puritan
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomhunt
+  name: roomhunt key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomhunt
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomi
+  name: roomi key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomi
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomii
+  name: roomii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomiii
+  name: roomiii key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomiii
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomiv
+  name: roomiv key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomiv
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomv
+  name: roomv key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomv
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoomvi
+  name: roomvi key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: roomvi
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyRoyal
+  name: royal key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: royal
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySeneschal
+  name: seneschal key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: seneschal
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySergeant
+  name: sergeant key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: sergeant
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomFive
+  name: servant room five key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_five
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomFour
+  name: servant room four key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_four
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomOne
+  name: servant room one key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_one
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomSix
+  name: servant room six key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_six
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomThree
+  name: servant room three key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_three
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyServantRoomTwo
+  name: servant room two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: servant_room_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySheriff
+  name: sheriff key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: sheriff
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyShop
+  name: shop key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: shop
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySquireRoomFour
+  name: squire room four key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: squire_room_four
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySquireRoomOne
+  name: squire room one key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: squire_room_one
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySquireRoomThree
+  name: squire room three key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: squire_room_three
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySquireRoomTwo
+  name: squire room two key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: squire_room_two
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStableMaster1
+  name: stable master 1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stable_master_1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStableMaster2
+  name: stable master 2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stable_master_2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStableMaster3
+  name: stable master 3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stable_master_3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStableMaster4
+  name: stable master 4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stable_master_4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStableMaster5
+  name: stable master 5 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stable_master_5
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStablemaster
+  name: stablemaster key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stablemaster
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStall1
+  name: stall1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stall1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStall3
+  name: stall3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stall3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyStall4
+  name: stall4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: stall4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeySteward
+  name: steward key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: steward
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTailor
+  name: tailor key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: tailor
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTavern
+  name: tavern key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: tavern
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerBlacksmith
+  name: towner blacksmith key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_blacksmith
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerCheesemaker
+  name: towner cheesemaker key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_cheesemaker
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerEoran
+  name: towner eoran key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_eoran
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerFisher
+  name: towner fisher key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_fisher
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerHunter
+  name: towner hunter key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_hunter
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerMiner
+  name: towner miner key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_miner
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerPotter
+  name: towner potter key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_potter
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerSeamstress
+  name: towner seamstress key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_seamstress
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerWitch
+  name: towner witch key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_witch
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownerWoodworker
+  name: towner woodworker key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: towner_woodworker
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyTownieSmithExtra
+  name: townie smith extra key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: townie_smith_extra
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyUniversity
+  name: university key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: university
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyUniversitySecure
+  name: university secure key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: university_secure
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyVault
+  name: vault key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: vault
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyVelder
+  name: velder key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: velder
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyVesseldeck
+  name: vesseldeck key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: vesseldeck
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyVeteran
+  name: veteran key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: veteran
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyWalls
+  name: walls key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: walls
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyWarden
+  name: warden key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: warden
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZhurch
+  name: zhurch key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zhurch
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom1
+  name: zurch bedroom 1 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_1
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom10
+  name: zurch bedroom 10 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_10
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom11
+  name: zurch bedroom 11 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_11
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom12
+  name: zurch bedroom 12 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_12
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom2
+  name: zurch bedroom 2 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_2
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom3
+  name: zurch bedroom 3 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_3
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom4
+  name: zurch bedroom 4 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_4
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom5
+  name: zurch bedroom 5 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_5
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom6
+  name: zurch bedroom 6 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_6
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom7
+  name: zurch bedroom 7 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_7
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom8
+  name: zurch bedroom 8 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_8
+- type: entity
+  parent: BaseItem
+  id: DreamFallKeyZurchBedroom9
+  name: zurch bedroom 9 key
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/keys.rsi
+    state: brownkey
+  - type: Item
+    size: Tiny
+  - type: DreamFallKey
+    code: zurch_bedroom_9

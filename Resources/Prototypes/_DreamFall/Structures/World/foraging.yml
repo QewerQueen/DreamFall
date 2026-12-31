@@ -1,0 +1,528 @@
+- type: entity
+  id: DreamFallSwampweedPatch
+  parent: DreamFallGroundCover
+  name: swampweed patch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: swampweed1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: swampweed1
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 480.0
+- type: entity
+  id: DreamFallWildPumpkinPatch
+  parent: DreamFallGroundCover
+  name: wild pumpkin patch
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: pumpkin1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: pumpkin1
+  - type: DreamFallPlant
+    produce: FoodPumpkin
+    regrow: 0.0
+- type: entity
+  id: DreamFallForageBush
+  parent: DreamFallGroundCover
+  name: forage bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: bush2
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: bush2
+  - type: DreamFallPlant
+    produce: FoodBerries
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageHedge
+  parent: DreamFallGroundCover
+  name: forage hedge
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: bushwall1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: bushwall1
+  - type: DreamFallPlant
+    produce: FoodBerries
+    regrow: 180.0
+- type: entity
+  id: DreamFallTallForageHedge
+  parent: DreamFallGroundCover
+  name: tall forage hedge
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    layers:
+    - state: tallbush1
+    offset: 0,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/forest_debris.rsi
+    state: tallbush1
+  - type: DreamFallPlant
+    produce: FoodBerries
+    regrow: 180.0
+- type: entity
+  id: DreamFallWestleachBush
+  parent: DreamFallGroundCover
+  name: westleach bush
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    layers:
+    - state: bush1
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/foliage.rsi
+    state: bush1
+  - type: DreamFallPlant
+    produce: FoodBerries
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageAtropa
+  parent: DreamFallGroundCover
+  name: forage atropa
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: atropa
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: atropa
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageMatricaria
+  parent: DreamFallGroundCover
+  name: forage matricaria
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: matricaria
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: matricaria
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageTaraxacum
+  parent: DreamFallGroundCover
+  name: forage taraxacum
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: taraxacum
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: taraxacum
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageEuphrasia
+  parent: DreamFallGroundCover
+  name: forage euphrasia
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: euphrasia
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: euphrasia
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageCalendula
+  parent: DreamFallGroundCover
+  name: forage calendula
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: calendula
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: calendula
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageMentha
+  parent: DreamFallGroundCover
+  name: forage mentha
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: mentha
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: mentha
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageUrtica
+  parent: DreamFallGroundCover
+  name: forage urtica
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: urtica
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: urtica
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageSalvia
+  parent: DreamFallGroundCover
+  name: forage salvia
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: salvia
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: salvia
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageHypericum
+  parent: DreamFallGroundCover
+  name: forage hypericum
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: hypericum
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: hypericum
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageBenedictus
+  parent: DreamFallGroundCover
+  name: forage benedictus
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: benedictus
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: benedictus
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageValeriana
+  parent: DreamFallGroundCover
+  name: forage valeriana
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: valeriana
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: valeriana
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageArtemisia
+  parent: DreamFallGroundCover
+  name: forage artemisia
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: artemisia
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: artemisia
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallForageManabloom
+  parent: DreamFallGroundCover
+  name: forage manabloom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    layers:
+    - state: manabloom2
+    offset: 0,0.25
+  - type: Icon
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    state: manabloom2
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallRandomForageHerbSpawner
+  name: random forage herb spawner
+  parent: MarkerBase
+  components:
+  - type: RandomSpawner
+    prototypes:
+    - DreamFallForageMentha
+    - DreamFallForageAtropa
+    - DreamFallWildPumpkinPatch
+- type: entity
+  id: DreamFallSymphitum
+  parent: BaseItem
+  name: symphitum
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    layers:
+    - state: symphitum
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    state: symphitum
+- type: entity
+  id: DreamFallForageSymphitum
+  parent: DreamFallGroundCover
+  name: forage symphitum
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: symphitum
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: symphitum
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallParis
+  parent: BaseItem
+  name: paris
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    layers:
+    - state: paris
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    state: paris
+- type: entity
+  id: DreamFallForageParis
+  parent: DreamFallGroundCover
+  name: forage paris
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: paris
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: paris
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallRosa
+  parent: BaseItem
+  name: rosa
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    layers:
+    - state: rosa
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/alchemy.rsi
+    state: rosa
+- type: entity
+  id: DreamFallForageRosa
+  parent: DreamFallGroundCover
+  name: forage rosa
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    layers:
+    - state: rosa
+    offset: 0,0
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/herbfoliage.rsi
+    state: rosa
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 180.0
+- type: entity
+  id: DreamFallWildManabloom
+  parent: DreamFallGroundCover
+  name: wild manabloom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    layers:
+    - state: manabloom2
+    offset: 0,0.25
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    state: manabloom2
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 0
+- type: entity
+  id: DreamFallWildPoppy
+  parent: DreamFallGroundCover
+  name: wild poppy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    layers:
+    - state: poppy2
+    offset: 0,0.25
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Farming/crops.rsi
+    state: poppy2
+  - type: DreamFallPlant
+    produce: FoodPoppy
+    regrow: 0
+- type: entity
+  id: DreamFallWildFloraWormwood
+  parent: DreamFallGroundCover
+  name: wild flora wormwood
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: worm_wood
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: worm_wood
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 120
+- type: entity
+  id: DreamFallWildFloraMarigold
+  parent: DreamFallGroundCover
+  name: wild flora marigold
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: marigold
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: marigold
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 120
+- type: entity
+  id: DreamFallWildFloraNettles
+  parent: DreamFallGroundCover
+  name: wild flora nettles
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: nettles
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: nettles
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 120
+- type: entity
+  id: DreamFallWildFloraThistle
+  parent: DreamFallGroundCover
+  name: wild flora thistle
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: thistle
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: thistle
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 120
+- type: entity
+  id: DreamFallWildFloraPoppy
+  parent: DreamFallGroundCover
+  name: wild flora poppy
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: poppy
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: poppy
+  - type: DreamFallPlant
+    produce: FoodPoppy
+    regrow: 120
+- type: entity
+  id: DreamFallWildFloraZizoBane
+  parent: DreamFallGroundCover
+  name: wild flora zizo bane
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    layers:
+    - state: zizo_bane
+  - type: Icon
+    sprite: _DreamFall/Objects/Decoration/rogueflora.rsi
+    state: zizo_bane
+  - type: DreamFallPlant
+    produce: FoodAloe
+    regrow: 120

@@ -190,7 +190,7 @@ namespace Content.Server.GameTicking
         public override void PlayerJoinGame(ICommonSession session, bool silent = false)
         {
             if (!silent)
-                _chatManager.DispatchServerMessage(session, Loc.GetString("game-ticker-player-join-game-message"));
+                _chatManager.DispatchServerMessage(session, Loc.GetString((CurrentPreset ?? Preset)?.ID == "DreamFall" ? "dreamfall-welcome" : "game-ticker-player-join-game-message"));
 
             _playerGameStatuses[session.UserId] = PlayerGameStatus.JoinedGame;
             _db.AddRoundPlayers(RoundId, session.UserId);

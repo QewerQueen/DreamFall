@@ -1,0 +1,51 @@
+- type: entity
+  id: DreamFallDryingRack
+  parent: BaseStructure
+  name: drying rack
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Tailoring/drying_rack.rsi
+    layers:
+    - state: icon
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Tailoring/drying_rack.rsi
+    state: icon
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: FoodMeatSalami
+- type: entity
+  id: DreamFallDyeStation
+  parent: BaseStructure
+  name: dye station
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    layers:
+    - state: dyestation
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    state: dyestation
+  - type: DreamFallWorkshop
+    recipes:
+      MaterialCloth1: ClothingUniformJumpsuitColorBrown
+- type: entity
+  id: DreamFallLoom
+  parent: BaseStructure
+  name: loom
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    layers:
+    - state: loom
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_structure.rsi
+    state: loom
+  - type: DreamFallWorkshop
+    recipes:
+      CottonBol: MaterialCloth1
+      MaterialCotton1: MaterialCloth1

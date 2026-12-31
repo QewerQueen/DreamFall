@@ -1,0 +1,56 @@
+- type: entity
+  id: DreamFallDisplayStand
+  parent: DreamFallTableBase
+  name: display stand
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    layers:
+    - state: coat_hanger
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    state: coat_hanger
+- type: entity
+  id: DreamFallMaleMannequin
+  parent: DreamFallTableBase
+  name: male mannequin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    layers:
+    - state: man
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    state: man
+- type: entity
+  id: DreamFallFemaleMannequin
+  parent: DreamFallTableBase
+  name: female mannequin
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    layers:
+    - state: woman
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    state: woman
+- type: entity
+  id: DreamFallDecorativeDisplayStand
+  parent: DreamFallTableBase
+  name: decorative display stand
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    layers:
+    - state: coat_hanger
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_mannequin.rsi
+    state: coat_hanger

@@ -1,0 +1,91 @@
+- type: entity
+  id: DreamFallDisturbedEarth
+  parent: BaseFloorDecoration
+  name: disturbed earth
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    state: hidden
+- type: entity
+  id: DreamFallHuntingTrail
+  parent: BaseFloorDecoration
+  name: hunting trail
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    layers:
+    - state: hidden
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    state: hidden
+- type: entity
+  id: DreamFallHuntingFootprints
+  parent: BaseFloorDecoration
+  name: hunting footprints
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    layers:
+    - state: small
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    state: small
+- type: entity
+  id: DreamFallHuntingQuarrySilhouette
+  parent: BaseFloorDecoration
+  name: hunting quarry silhouette
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    layers:
+    - state: hidden
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/obj_flora_animaltracks.rsi
+    state: hidden
+- type: entity
+  id: DreamFallDirtClod
+  parent: BaseItem
+  name: dirt clod
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    layers:
+    - state: clod1
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    state: clod1
+- type: entity
+  id: DreamFallSnowball
+  parent: BaseItem
+  name: snowball
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    layers:
+    - state: snowball
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    state: snowball
+- type: entity
+  id: DreamFallDirtPile
+  parent: DreamFallGroundCover
+  name: dirt pile
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    layers:
+    - state: clodpile
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Flora/natural.rsi
+    state: clodpile
+  - type: DreamFallPlant
+    produce: DreamFallDirtClod
+    regrow: 100

@@ -1,0 +1,52 @@
+- files:
+  - concretefloor1_3b444b.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/concretefloor1.png tinted with #3B444B, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - church_rough_ffa3a3.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/church_rough.png tinted with #FFA3A3, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - brown_d989d5.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/brown.png tinted with #D989D5, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - brown_ffa3a3.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/brown.png tinted with #FFA3A3, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - crawlspace_1_3b444b.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/crawlspace_1.png tinted with #3B444B, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - carpet_ffa3a3.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/DunWorld/carpet.png tinted with #FFA3A3, as coloured on the Twilight-Axis map
+    dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - paving_ffa3a3.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/paving.png tinted with #FFA3A3, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - linoleum_ffa3a3.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/linoleum.png tinted with #FFA3A3, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - barograte_7f726a.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/barograte.png tinted with #7F726A, as coloured on the Twilight-Axis map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm
+- files:
+  - runedgreenstone_2e8b57.png
+  license: CC-BY-SA-3.0
+  copyright: 'Derived from _Amberfall/Tiles/DunWorld/runedgreenstone.png tinted with #2E8B57, as coloured on the Twilight-Axis
+    map dun_world'
+  source: https://github.com/Twilight-Fortress-SS13/Twilight-Axis/blob/main/_maps/map_files/dun_world/dun_world.dmm

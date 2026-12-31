@@ -1,0 +1,24 @@
+- type: entity
+  id: DreamFallArchitectPlanner
+  parent: BaseItem
+  name: architect planner
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    layers:
+    - state: paper
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper
+- type: entity
+  id: DreamFallArchitectBlueprintMarker
+  parent: BaseStructureDynamic
+  name: architect blueprint marker
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    layers:
+    - state: paper
+  - type: Icon
+    sprite: _DreamFall/Objects/DunWorld/ParchmentSheet.rsi
+    state: paper

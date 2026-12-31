@@ -1,0 +1,104 @@
+- type: entity
+  id: DreamFallHarborWarningBell
+  parent: ChurchBell
+  name: harbor warning bell
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    layers:
+    - state: bell
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_structure.rsi
+    state: bell
+- type: entity
+  id: DreamFallBronzeServiceBell
+  parent: ChurchBell
+  name: bronze service bell
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/Decoration/bells.rsi
+    layers:
+    - state: standingbell
+    offset: 0,0.5
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/Decoration/bells.rsi
+    state: standingbell
+- type: entity
+  id: DreamFallGreatChurchBell
+  parent: ChurchBell
+  name: great church bell
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    layers:
+    - state: churchbell
+    offset: 1,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapDecor/roguetown_misc_96x96.rsi
+    state: churchbell
+- type: entity
+  id: DreamFallChurchCastifico
+  parent: BaseStructure
+  name: church castifico
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: evilchair
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: evilchair
+  - type: DreamFallRelay
+    channel: guild
+- type: entity
+  id: DreamFallLibertas
+  parent: BaseStructure
+  name: libertas
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: evilchair
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: evilchair
+  - type: DreamFallRelay
+    channel: guild
+- type: entity
+  id: DreamFallCraftedLibertas
+  parent: BaseStructure
+  name: crafted libertas
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: evilchair
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: evilchair
+  - type: DreamFallRelay
+    channel: guild
+- type: entity
+  id: DreamFallExcidiumChair
+  parent: ChairWood
+  name: excidium chair
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: evilchair
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: evilchair

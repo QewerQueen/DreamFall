@@ -1,0 +1,260 @@
+- type: entity
+  id: DreamFallWoodenStorageChest
+  parent: DreamFallBaseChest
+  name: wooden storage chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: woodchest
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: woodchest
+  - type: EntityStorageVisuals
+    stateBaseClosed: woodchest
+    stateBaseOpen: woodchestopen
+- type: entity
+  id: DreamFallWeatheredWoodenChest
+  parent: DreamFallBaseChest
+  name: weathered wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: woodchestalt
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: woodchestalt
+  - type: EntityStorageVisuals
+    stateBaseClosed: woodchestalt
+    stateBaseOpen: woodchestaltopen
+- type: entity
+  id: DreamFallWickerStorageChest
+  parent: DreamFallBaseChest
+  name: wicker storage chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: wicker
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: wicker
+  - type: EntityStorageVisuals
+    stateBaseClosed: wicker
+    stateBaseOpen: wickeropen
+- type: entity
+  id: DreamFallPlainWoodenChest
+  parent: DreamFallBaseChest
+  name: plain wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: chest_neu
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: chest_neu
+  - type: EntityStorageVisuals
+    stateBaseClosed: chest_neu
+    stateBaseOpen: chest_neuopen
+- type: entity
+  id: DreamFallIronBoundChest
+  parent: DreamFallBaseChest
+  name: iron bound chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: chestiron_neu
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: chestiron_neu
+  - type: EntityStorageVisuals
+    stateBaseClosed: chestiron_neu
+    stateBaseOpen: chestiron_neuopen
+- type: entity
+  id: DreamFallOrnateWoodenChest
+  parent: DreamFallBaseChest
+  name: ornate wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: chestfancy_neu
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: chestfancy_neu
+  - type: EntityStorageVisuals
+    stateBaseClosed: chestfancy_neu
+    stateBaseOpen: chestfancy_neuopen
+- type: entity
+  id: DreamFallHingedWoodenChest
+  parent: DreamFallBaseChest
+  name: hinged wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: chest3s
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chest3s
+  - type: EntityStorageVisuals
+    stateBaseClosed: chest3s
+    stateBaseOpen: chest3sopen
+- type: entity
+  id: DreamFallGildedWoodenChest
+  parent: DreamFallBaseChest
+  name: gilded wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: chest3
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chest3
+  - type: EntityStorageVisuals
+    stateBaseClosed: chest3
+    stateBaseOpen: chest3open
+- type: entity
+  id: DreamFallOtavanWoodenChest
+  parent: DreamFallBaseChest
+  name: otavan wooden chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: chestweird2
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chestweird2
+  - type: EntityStorageVisuals
+    stateBaseClosed: chestweird2
+    stateBaseOpen: chestweird2open
+- type: entity
+  id: DreamFallOtavanReliquary
+  parent: DreamFallBaseChest
+  name: otavan reliquary
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    layers:
+    - state: chestweird1
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/StorageFixtures/structure.rsi
+    state: chestweird1
+  - type: EntityStorageVisuals
+    stateBaseClosed: chestweird1
+    stateBaseOpen: chestweird1open
+- type: entity
+  id: DreamFallApothecaryHerbSeedCrate
+  parent: DreamFallBaseChest
+  name: apothecary herb seed crate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: woodchestalt
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: woodchestalt
+  - type: EntityStorageVisuals
+    stateBaseClosed: woodchestalt
+    stateBaseOpen: woodchestaltopen
+- type: entity
+  id: DreamFallApothecaryPotionIngredientCrate
+  parent: DreamFallBaseChest
+  name: apothecary potion ingredient crate
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: woodchestalt
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: woodchestalt
+  - type: EntityStorageVisuals
+    stateBaseClosed: woodchestalt
+    stateBaseOpen: woodchestaltopen
+- type: entity
+  id: DreamFallBaitWickerChest
+  parent: DreamFallBaseChest
+  name: bait wicker chest
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    layers:
+    - state: wicker
+      map:
+      - enum.StorageVisualLayers.Base
+    - visible: false
+      map:
+      - enum.StorageVisualLayers.Door
+  - type: Icon
+    sprite: _DreamFall/Structures/MapProps/rogue_structures.rsi
+    state: wicker
+  - type: EntityStorageVisuals
+    stateBaseClosed: wicker
+    stateBaseOpen: wickeropen

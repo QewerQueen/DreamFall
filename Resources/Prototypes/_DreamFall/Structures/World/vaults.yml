@@ -1,0 +1,50 @@
+- type: entity
+  id: DreamFallFeedingHole
+  parent: BaseStructure
+  name: feeding hole
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: feedinghole
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: feedinghole
+  - type: DreamFallWorkshop
+    recipes:
+      FoodMeat: DreamFallCopper
+- type: entity
+  id: DreamFallKybraxorDevourer
+  parent: BaseStructure
+  name: kybraxor devourer
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_96x96.rsi
+    layers:
+    - state: kybraxor1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_96x96.rsi
+    state: kybraxor1
+  - type: DreamFallWorkshop
+    recipes:
+      GoldOre1: DreamFallGold
+- type: entity
+  id: DreamFallKybraxorVaultkeeper
+  parent: BaseStructure
+  name: kybraxor vaultkeeper
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_96x96.rsi
+    layers:
+    - state: kybraxor1
+    offset: 1,1
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_96x96.rsi
+    state: kybraxor1
+  - type: DreamFallWorkshop
+    recipes:
+      DreamFallGold: IngotGold1

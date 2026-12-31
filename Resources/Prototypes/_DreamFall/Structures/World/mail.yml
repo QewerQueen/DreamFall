@@ -1,0 +1,64 @@
+- type: entity
+  id: DreamFallHermesMail
+  parent: BaseStructure
+  name: hermes mail
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mail
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mail
+  - type: DreamFallRelay
+    channel: mail
+- type: entity
+  id: DreamFallCoveMailTube
+  parent: BaseStructure
+  name: cove mail tube
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mail
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mail
+  - type: DreamFallRelay
+    channel: mail
+- type: entity
+  id: DreamFallBathhouseMailTerminal
+  parent: BaseStructure
+  name: bathhouse mail terminal
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mail
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mail
+  - type: DreamFallRelay
+    channel: mail
+- type: entity
+  id: DreamFallMasterOfMails
+  parent: BaseStructure
+  name: master of mails
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: mailspecial
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: mailspecial
+  - type: DreamFallRelay
+    channel: mail

@@ -1,0 +1,107 @@
+- type: entity
+  id: DreamFallOneWayMagicBarrier
+  parent: DreamFallSolidWall
+  name: one way magic barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    layers:
+    - state: barrier
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    state: barrier
+- type: entity
+  id: DreamFallForgottenKingBarrier
+  parent: DreamFallSolidWall
+  name: forgotten king barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    layers:
+    - state: barrier
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    state: barrier
+- type: entity
+  id: DreamFallBaronessBarrier
+  parent: DreamFallSolidWall
+  name: baroness barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    layers:
+    - state: barrier
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    state: barrier
+- type: entity
+  id: DreamFallArchlichBarrier
+  parent: DreamFallSolidWall
+  name: archlich barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    layers:
+    - state: barrier
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    state: barrier
+- type: entity
+  id: DreamFallDriderBarrier
+  parent: DreamFallSolidWall
+  name: drider barrier
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    layers:
+    - state: barrier
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Effects/magic_barrier.rsi
+    state: barrier
+- type: entity
+  id: DreamFallWoodenClimbableBarricade
+  parent: DreamFallSolidWall
+  name: wooden climbable barricade
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    layers:
+    - state: woodenbarricade
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    state: woodenbarricade
+- type: entity
+  id: DreamFallCrudeWoodenBarricade
+  parent: DreamFallSolidWall
+  name: crude wooden barricade
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    layers:
+    - state: woodenbarricade-old
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    state: woodenbarricade-old
+- type: entity
+  id: DreamFallSnowCoveredWoodenBarricade
+  parent: DreamFallSolidWall
+  name: snow covered wooden barricade
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    layers:
+    - state: woodenbarricade-snow-old
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/MapOpenings/structures.rsi
+    state: woodenbarricade-snow-old

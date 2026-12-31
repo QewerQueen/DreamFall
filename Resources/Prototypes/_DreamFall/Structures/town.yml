@@ -1,0 +1,30 @@
+- type: entity
+  abstract: true
+  parent: BaseStructureDynamic
+  id: DreamFallCart
+  components:
+  - type: EntityStorage
+  - type: ContainerContainer
+    containers:
+      entity_storage: !type:Container
+  - type: ContainerAir
+    airVolume: 200
+    air:
+      volume: 200
+  - type: Appearance
+  - type: ResistLocker
+
+- type: entity
+  abstract: true
+  parent: StorageTank
+  id: DreamFallDirtyWater
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Water
+        Quantity: 860
+      - ReagentId: Toxin
+        Quantity: 10
+  - type: ExaminableSolution
+    solution: tank

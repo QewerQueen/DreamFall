@@ -1,0 +1,14 @@
+- type: entity
+  id: DreamFallWaxMusicDevice
+  parent: BaseKeyedInstrument
+  name: wax music device
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    layers:
+    - state: music0
+    offset: 0,0
+    noRot: true
+  - type: Icon
+    sprite: _DreamFall/Structures/DunWorldStubs/roguetown_misc_machines.rsi
+    state: music0
