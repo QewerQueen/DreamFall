@@ -13,6 +13,7 @@ public sealed class HandButton : SlotControl
         Name = "hand_" + handName;
         SlotName = handName;
         SetBackground(handLocation);
+        UseCompactLayout();
     }
 
     private void SetBackground(HandLocation handLoc)

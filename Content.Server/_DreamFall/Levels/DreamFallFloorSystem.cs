@@ -135,7 +135,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
 
     private void OnAttempt(Entity<DreamFallOpeningComponent> ent, ref StepTriggerAttemptEvent args)
     {
-        args.Continue = !Transform(args.Tripper).Anchored && !HasComp<GhostComponent>(args.Tripper);
+        args.Continue = !InFlight(args.Tripper) && !Transform(args.Tripper).Anchored && !HasComp<GhostComponent>(args.Tripper);
     }
 
     private void OnStep(Entity<DreamFallOpeningComponent> ent, ref StepTriggeredOnEvent args)
@@ -206,7 +206,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
 
     private void Fall(EntityUid hole, EntityUid subject)
     {
-        if (TerminatingOrDeleted(hole) || TerminatingOrDeleted(subject) ||
+        if (TerminatingOrDeleted(hole) || TerminatingOrDeleted(subject) || InFlight(subject) ||
             HasComp<GhostComponent>(subject) || !HasComp<DreamFallOpeningComponent>(hole) ||
             Transform(subject).Anchored || Transform(subject).GridUid != Transform(hole).GridUid ||
             TryComp<BuckleComponent>(subject, out var buckle) && buckle.Buckled ||

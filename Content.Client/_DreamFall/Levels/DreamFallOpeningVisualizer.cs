@@ -37,6 +37,8 @@ public sealed partial class DreamFallOpeningVisualizer : VisualizerSystem<DreamF
         foreach (var window in _windows.Values)
             window.Dispose();
         _windows.Clear();
+        _blur?.Dispose();
+        _blur = null;
         _targets.Clear();
         base.Shutdown();
     }
@@ -78,34 +80,56 @@ public sealed partial class DreamFallOpeningVisualizer : VisualizerSystem<DreamF
         }
     }
 
+    private IRenderTarget? _blur;
+    private readonly List<MapId> _levels = new();
+
     private void RenderGround(IClydeViewport viewport, IEye main)
     {
         var origin = main.Position;
         RenderBelow(origin.MapId);
-        if (!TryComp<DreamFallPlaneComponent>(_maps.GetMapOrInvalid(origin.MapId), out var plane) ||
-            !HasComp<MapGridComponent>(plane.Grid) ||
-            !TryComp<TransformComponent>(plane.LowerGrid, out var lower) ||
-            lower.MapID == MapId.Nullspace || lower.MapID == origin.MapId)
+        _levels.Clear();
+        var map = origin.MapId;
+        while (_levels.Count < 8 &&
+               TryComp<DreamFallPlaneComponent>(_maps.GetMapOrInvalid(map), out var plane) &&
+               TryComp<TransformComponent>(plane.LowerGrid, out var lower) &&
+               lower.MapID != MapId.Nullspace && lower.MapID != origin.MapId &&
+               !_levels.Contains(lower.MapID))
+        {
+            map = lower.MapID;
+            _levels.Add(map);
+        }
+
+        if (_levels.Count == 0)
         {
             viewport.Render();
             return;
         }
 
-        // The server already scopes the lower grid to viewers near an opening.
-        // A second tile scan races chunk delivery and can hide the first frame below.
+        if (_blur?.Size != viewport.Size)
+        {
+            _blur?.Dispose();
+            _blur = _clyde.CreateRenderTarget(viewport.Size,
+                new RenderTargetFormatParameters(RenderTargetColorFormat.Rgba8Srgb), name: "DreamFallBelow");
+        }
+
         var clear = viewport.ClearColor;
         try
         {
-            _lowerEye.Position = new MapCoordinates(origin.Position, lower.MapID);
             _lowerEye.Rotation = main.Rotation;
             _lowerEye.Scale = main.Scale;
             _lowerEye.Offset = main.Offset;
             _lowerEye.DrawLight = main.DrawLight;
-            viewport.Eye = _lowerEye;
             viewport.ClearColor = Color.Black;
-            viewport.Render();
+            // Composite bottom-up. Each additional open floor adds one softening pass.
+            for (var i = _levels.Count - 1; i >= 0; --i)
+            {
+                _lowerEye.Position = new MapCoordinates(origin.Position, _levels[i]);
+                viewport.Eye = _lowerEye;
+                viewport.Render();
+                _clyde.BlurRenderTarget(viewport, viewport.RenderTarget, _blur, _lowerEye, 3f);
+                viewport.ClearColor = null;
+            }
             viewport.Eye = main;
-            viewport.ClearColor = null;
             viewport.Render();
         }
         finally

@@ -51,7 +51,7 @@ public abstract partial class BaseBubble : Control
         }
         else
         {
-            VerticalOffsetAchieved = MathHelper.Lerp(VerticalOffsetAchieved, VerticalOffset, 10 * args.DeltaSeconds);
+            VerticalOffsetAchieved = MathHelper.Lerp(VerticalOffsetAchieved, VerticalOffset, MathF.Min(1f, 10 * args.DeltaSeconds));
         }
 
         if (!EntityManager.TryGetComponent<TransformComponent>(SenderEntity, out var xform) || xform.MapID != EyeManager.CurrentEye.Position.MapId)
@@ -68,7 +68,9 @@ public abstract partial class BaseBubble : Control
         var offset = (-EyeManager.CurrentEye.Rotation).ToWorldVec() * -(EntityVerticalOffset + baseOffset);
         var worldPos = TransformSystem.GetWorldPosition(xform) + offset;
 
-        var lowerCenter = EyeManager.WorldToScreen(worldPos) / UIScale;
+        // LayoutContainer expects viewport-local coordinates, including in split-screen layouts.
+        var parentOrigin = Parent?.GlobalPixelPosition ?? Vector2i.Zero;
+        var lowerCenter = (EyeManager.WorldToScreen(worldPos) - (Vector2)parentOrigin) / UIScale;
         var screenPos = lowerCenter - new Vector2(ContentSize.X / 2, ContentSize.Y + VerticalOffsetAchieved);
         // Round to nearest 0.5
         screenPos = (screenPos * 2).Rounded() / 2;

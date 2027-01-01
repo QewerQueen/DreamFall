@@ -281,7 +281,7 @@ namespace Content.Client.UserInterface.Controls
             var cell = _buttonTexturePath switch
             {
                 "Slots/hand_l" => 202,
-                "Slots/hand_r" => 204,
+                "Slots/hand_r" => 203,
                 _ => SlotName switch
                 {
                     "head" => 28, "mask" => 21, "jumpsuit" => 23, "legs" => 25,
@@ -297,9 +297,16 @@ namespace Content.Client.UserInterface.Controls
                     .GetResource<TextureResource>("/Textures/_DreamFall/Vanderlin/roguehud.png").Texture;
                 if (cell is >= 21 and <= 35)
                 {
-                    ButtonRect.Modulate = Entity.HasValue ? Color.White : new Color(3.1f, 2.9f, 2.5f);
+                    ButtonRect.Modulate = Entity.HasValue ? Color.White : new Color(1.88f, 1.84f, 1.72f);
                     if (Entity.HasValue)
                         cell = 19;
+                }
+                if (cell is 202 or 203)
+                {
+                    HighlightRect.Texture = new AtlasTexture(atlas,
+                        UIBox2.FromDimensions(new Vector2(32, 0), new Vector2(32)));
+                    HighlightRect.Modulate = new Color(1.8f, 1.6f, 1.25f);
+                    ButtonRect.Modulate = new Color(1.6f, 1.55f, 1.4f);
                 }
                 var origin = new Vector2(cell % 20, cell / 20) * 32;
                 texture = new AtlasTexture(atlas, UIBox2.FromDimensions(origin, new Vector2(32)));

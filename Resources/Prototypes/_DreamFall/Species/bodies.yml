@@ -271,7 +271,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -553,7 +553,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -833,7 +833,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -1113,7 +1113,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -1393,7 +1393,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -1675,7 +1675,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -1957,7 +1957,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -2239,7 +2239,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -2519,7 +2519,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -2801,7 +2801,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -3083,7 +3083,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -3365,7 +3365,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -3645,7 +3645,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -3927,7 +3927,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -4209,7 +4209,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -4489,7 +4489,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -4771,7 +4771,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -5055,7 +5055,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -5337,7 +5337,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -5619,7 +5619,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
@@ -5901,7 +5901,7 @@
   components:
   - type: JumpAbility
     action: DreamFallLeap
-    jumpDistance: 1.6
+    jumpDistance: 2.3
     jumpThrowSpeed: 5
   - type: Butcherable
     spawned:

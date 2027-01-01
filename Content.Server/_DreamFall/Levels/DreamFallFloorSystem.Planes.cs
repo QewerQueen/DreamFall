@@ -13,8 +13,8 @@ namespace Content.Server._DreamFall.Levels;
 
 public sealed partial class DreamFallFloorSystem
 {
-    private readonly Dictionary<ICommonSession, EntityUid> _observers = new();
-    private readonly HashSet<ICommonSession> _watching = new();
+    private readonly Dictionary<(ICommonSession Session, EntityUid Grid), EntityUid> _observers = new();
+    private readonly HashSet<(ICommonSession Session, EntityUid Grid)> _watching = new();
     private sealed class Traverse(EntityUid start, EntityUid target, Vector2i cell, System.Numerics.Vector2 direction, float sign)
     {
         public readonly EntityUid Start = start;
@@ -69,6 +69,10 @@ public sealed partial class DreamFallFloorSystem
                 xform.ParentUid != map && xform.ParentUid != plane.Grid ||
                 uid == plane.Grid || !TryComp<MapGridComponent>(plane.Grid, out var source) ||
                 TryComp<BuckleComponent>(uid, out var buckle) && buckle.Buckled)
+                continue;
+
+            // Gravity resumes at the actual end of flight, including early impacts.
+            if (InFlight(uid))
                 continue;
 
             var position = _transform.WithEntityId(xform.Coordinates, plane.Grid);
@@ -147,7 +151,13 @@ public sealed partial class DreamFallFloorSystem
         }
     }
 
-    // One moving PVS origin per viewer, independent of the number of exposed cells.
+    private bool InFlight(EntityUid uid) =>
+        TryComp<Content.Shared.Throwing.ThrownItemComponent>(uid, out var thrown) && !thrown.Landed;
+
+    // Ashford grids share cell coordinates. Only columns still open through every
+    // intervening floor can expose another level to the viewer.
+    private readonly List<Vector2i> _openColumns = new();
+
     private void RefreshObservers()
     {
         _watching.Clear();
@@ -155,47 +165,59 @@ public sealed partial class DreamFallFloorSystem
         while (actors.MoveNext(out _, out var actor, out var xform))
         {
             if (!TryComp<DreamFallPlaneComponent>(xform.MapUid, out var plane) ||
-                plane.LowerGrid is not { } lower || !TryComp<MapGridComponent>(lower, out var target) ||
-                !TryComp<MapGridComponent>(plane.Grid, out var source))
+                plane.LowerGrid == null || !TryComp<MapGridComponent>(plane.Grid, out var source))
                 continue;
 
             var point = _transform.WithEntityId(xform.Coordinates, plane.Grid);
             var center = _maps.CoordinatesToTile(plane.Grid, source, point);
-            var exposed = false;
-            for (var y = -14; y <= 14 && !exposed; y++)
+            _openColumns.Clear();
+            for (var y = -14; y <= 14; y++)
             for (var x = -18; x <= 18; x++)
             {
                 var cell = center + new Vector2i(x, y);
-                if ((!_maps.TryGetTileRef(plane.Grid, source, cell, out var tile) || tile.Tile.IsEmpty) &&
-                    _maps.TryGetTileRef(lower, target, cell, out var other) && !other.Tile.IsEmpty)
-                {
-                    exposed = true;
-                    break;
-                }
+                if (!_maps.TryGetTileRef(plane.Grid, source, cell, out var tile) || tile.Tile.IsEmpty)
+                    _openColumns.Add(cell);
             }
-            if (!exposed)
-                continue;
 
-            var session = actor.PlayerSession;
-            _watching.Add(session);
-            var coords = new EntityCoordinates(lower, point.Position);
-            if (!_observers.TryGetValue(session, out var camera) || TerminatingOrDeleted(camera))
+            var next = plane.LowerGrid;
+            for (var depth = 0; depth < 8 && _openColumns.Count != 0 &&
+                 next is { } lower && TryComp<MapGridComponent>(lower, out var target); depth++)
             {
-                camera = SpawnAtPosition(null, coords);
-                _observers[session] = camera;
-                _subscriptions.AddViewSubscriber(camera, session);
+                var before = _openColumns.Count;
+                for (var i = before - 1; i >= 0; --i)
+                {
+                    if (!_maps.TryGetTileRef(lower, target, _openColumns[i], out var tile) || tile.Tile.IsEmpty)
+                        continue;
+                    _openColumns[i] = _openColumns[^1];
+                    _openColumns.RemoveAt(_openColumns.Count - 1);
+                }
+                next = CompOrNull<DreamFallFloorComponent>(lower)?.Below;
+                if (before == _openColumns.Count && next == null)
+                    break;
+
+                var session = actor.PlayerSession;
+                var key = (session, lower);
+                _watching.Add(key);
+                var coords = new EntityCoordinates(lower, point.Position);
+                if (!_observers.TryGetValue(key, out var camera) || TerminatingOrDeleted(camera))
+                {
+                    camera = SpawnAtPosition(null, coords);
+                    _observers[key] = camera;
+                    _subscriptions.AddViewSubscriber(camera, session);
+                }
+                else if (Transform(camera).Coordinates != coords)
+                    _transform.SetCoordinates(camera, coords);
             }
-            else if (Transform(camera).Coordinates != coords)
-                _transform.SetCoordinates(camera, coords);
         }
-        foreach (var (session, camera) in _observers)
+
+        foreach (var (key, camera) in _observers)
         {
-            if (_watching.Contains(session))
+            if (_watching.Contains(key))
                 continue;
-            _observers.Remove(session);
+            _observers.Remove(key);
             if (TerminatingOrDeleted(camera))
                 continue;
-            _subscriptions.RemoveViewSubscriber(camera, session);
+            _subscriptions.RemoveViewSubscriber(camera, key.Session);
             QueueDel(camera);
         }
     }

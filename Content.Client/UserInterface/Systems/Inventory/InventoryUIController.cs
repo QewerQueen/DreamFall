@@ -402,9 +402,9 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
             grid.AddChild(new PanelContainer
             {
                 SetSize = new Vector2(40),
-                PanelOverride = new Robust.Client.Graphics.StyleBoxFlat(Color.FromHex("#080909"))
+                PanelOverride = new Robust.Client.Graphics.StyleBoxFlat(Color.FromHex("#080B09"))
                 {
-                    BorderColor = Color.FromHex("#313735"),
+                    BorderColor = Color.FromHex("#3C4439"),
                     BorderThickness = new Thickness(1),
                 },
             });

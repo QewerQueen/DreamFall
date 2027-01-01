@@ -113,6 +113,39 @@ public sealed class DreamFallWorldTest : GameTest
     }
 
     [Test]
+    public async Task LeapAcrossMineShaft()
+    {
+        EntityUid ground = default, person = default;
+        await Server.WaitAssertion(() =>
+        {
+            var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
+            ground = SEntMan.System<ServerGameTicker>().LoadGameMap(map, out _,
+                DeserializationOptions.Default with { InitializeMaps = true }).Single();
+            person = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, 3.5f, -4.5f));
+        });
+        await RunTicksSync(6);
+        await Server.WaitAssertion(() =>
+        {
+            SEntMan.System<SharedTransformSystem>().SetLocalRotation(person, Angle.FromDegrees(90));
+            var actions = SEntMan.System<Content.Shared.Actions.SharedActionsSystem>();
+            var jump = actions.GetActions(person).Single(a =>
+                SEntMan.GetComponent<MetaDataComponent>(a.Owner).EntityPrototype?.ID == "DreamFallLeap");
+            actions.PerformAction(person, jump);
+            Assert.That(SEntMan.HasComponent<Content.Shared.Throwing.ThrownItemComponent>(person), Is.True);
+        });
+        await RunTicksSync(36);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(person).GridUid, Is.EqualTo(ground));
+            Assert.That(Server.Transform(person).LocalPosition.X, Is.GreaterThanOrEqualTo(5f));
+            Assert.That(SEntMan.HasComponent<Content.Shared.Stunnable.KnockedDownComponent>(person), Is.False);
+            var floors = SEntMan.GetComponent<DreamFallFloorComponent>(ground);
+            foreach (var grid in new[] { floors.Above!.Value, floors.Below!.Value, ground })
+                SDeleteNow(Server.Transform(grid).MapUid!.Value);
+        });
+    }
+
+    [Test]
     public async Task AshfordWalkAndFall()
     {
         EntityUid ground = default, upper = default, person = default, ghost = default;

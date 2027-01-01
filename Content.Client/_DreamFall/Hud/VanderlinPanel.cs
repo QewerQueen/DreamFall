@@ -2,9 +2,7 @@ using System.Numerics;
 using Content.Client._DreamFall.Combat;
 using Content.Client.Resources;
 using Content.Client.UserInterface.Systems.Actions;
-using Content.Client.UserInterface.Systems.Character;
 using Content.Client.UserInterface.Systems.Crafting;
-using Content.Client.UserInterface.Systems.Inventory;
 using Content.Shared._DreamFall.Levels;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
@@ -88,12 +86,8 @@ public sealed partial class VanderlinPanel : Control
         AddIcon(icons, 279, "df-act-swap", () => Do("swap"));
         AddIcon(icons, 294, "df-hud-actions", () => UserInterfaceManager.GetUIController<ActionUIController>().ToggleWindow());
         AddIcon(icons, 241, "df-act-drop", () => Do("drop"));
-        _living.AddChild(_hint);
         _look = AddLink(_living, "df-level-look", () => _console.ExecuteCommand("dflevel look"));
-        AddLink(_living, "df-hud-gear", () => UserInterfaceManager.GetUIController<InventoryUIController>().ToggleStrippingMenu());
         _living.AddChild(_gear);
-        AddLink(_living, "df-hud-character", () => UserInterfaceManager.GetUIController<CharacterUIController>().ToggleWindow());
-        AddLink(_living, "df-short-slots", () => UserInterfaceManager.GetUIController<InventoryUIController>().ToggleInventoryBar());
         _ghost.Margin = new Thickness(0, 110, 0, 0);
         AddLink(_ghost, "df-level-up", () => _console.ExecuteCommand("dflevel up"));
         AddLink(_ghost, "df-level-down", () => _console.ExecuteCommand("dflevel down"));
@@ -116,7 +110,6 @@ public sealed partial class VanderlinPanel : Control
         return button;
     }
 
-    private readonly Label _hint = new() { Visible = false, ClipText = true, FontColorOverride = Color.FromHex("#F3CF90"), HorizontalAlignment = HAlignment.Center };
     private string? _intent;
 
     private void Trigger(string prototype)
@@ -141,8 +134,15 @@ public sealed partial class VanderlinPanel : Control
     private void Target(string? mode)
     {
         _intent = _intent == mode ? null : mode;
-        _hint.Visible = _intent != null;
-        _hint.Text = _intent == null ? "" : Loc.GetString("df-act-" + _intent);
+        foreach (var (cell, button) in _buttons)
+        {
+            var selected = cell switch
+            {
+                245 => "throw", 267 => "grab", 276 => "shove", 278 => "punch",
+                274 => "kick", 394 => "give", _ => "",
+            };
+            button.ModulateSelfOverride = selected == _intent ? new Color(2f, 1.6f, 1f) : Color.White;
+        }
     }
 
     internal string? TakeIntent()

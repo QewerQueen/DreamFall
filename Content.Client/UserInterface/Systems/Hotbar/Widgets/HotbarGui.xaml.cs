@@ -11,6 +11,7 @@ public sealed partial class HotbarGui : UIWidget
     internal void UseSideEquipment()
     {
         MainHotbar.Visible = SecondHotbar.Visible = false;
+        StatusPanelLeft.Visible = StatusPanelRight.Visible = false;
     }
 
     public HotbarGui()
@@ -42,7 +43,7 @@ public sealed partial class HotbarGui : UIWidget
 
     public void UpdateStatusVisibility(bool left, bool right)
     {
-        StatusPanelLeft.Visible = left;
-        StatusPanelRight.Visible = right;
+        StatusPanelLeft.Visible = false;
+        StatusPanelRight.Visible = false;
     }
 }

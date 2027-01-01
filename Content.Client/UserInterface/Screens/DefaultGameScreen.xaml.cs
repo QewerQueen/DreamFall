@@ -11,6 +11,7 @@ public sealed partial class DefaultGameScreen : InGameScreen
     public DefaultGameScreen()
     {
         RobustXamlLoader.Load(this);
+        Hotbar.UseSideEquipment();
 
         AutoscaleMaxResolution = new Vector2i(1080, 770);
 
