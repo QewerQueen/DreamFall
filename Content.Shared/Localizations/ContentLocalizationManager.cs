@@ -10,7 +10,7 @@ namespace Content.Shared.Localizations
         [Dependency] private ILocalizationManager _loc = default!;
 
         // If you want to change your codebase's language, do it here.
-        private const string Culture = "en-US";
+        private const string Culture = "ru-RU";
 
         /// <summary>
         /// Custom format strings used for parsing and displaying minutes:seconds timespans.
@@ -27,18 +27,28 @@ namespace Content.Shared.Localizations
         {
             var culture = new CultureInfo(Culture);
 
+            var english = new CultureInfo("en-US");
+            _loc.LoadCulture(english);
             _loc.LoadCulture(culture);
-            _loc.AddFunction(culture, "PRESSURE", FormatPressure);
-            _loc.AddFunction(culture, "POWERWATTS", FormatPowerWatts);
-            _loc.AddFunction(culture, "POWERJOULES", FormatPowerJoules);
+            // Localize messages, but keep decimal points in YAML, console and network data.
+            var dataCulture = CultureInfo.CurrentCulture;
+            _loc.DefaultCulture = culture;
+            CultureInfo.CurrentCulture = dataCulture;
+            _loc.SetFallbackCulture(english);
+            foreach (var language in new[] { english, culture })
+            {
+                _loc.AddFunction(language, "PRESSURE", FormatPressure);
+                _loc.AddFunction(language, "POWERWATTS", FormatPowerWatts);
+                _loc.AddFunction(language, "POWERJOULES", FormatPowerJoules);
             // NOTE: ENERGYWATTHOURS() still takes a value in joules, but formats as watt-hours.
-            _loc.AddFunction(culture, "ENERGYWATTHOURS", FormatEnergyWattHours);
-            _loc.AddFunction(culture, "UNITS", FormatUnits);
-            _loc.AddFunction(culture, "TOSTRING", args => FormatToString(culture, args));
-            _loc.AddFunction(culture, "LOC", FormatLoc);
-            _loc.AddFunction(culture, "NATURALFIXED", FormatNaturalFixed);
-            _loc.AddFunction(culture, "NATURALPERCENT", FormatNaturalPercent);
-            _loc.AddFunction(culture, "PLAYTIME", FormatPlaytime);
+                _loc.AddFunction(language, "ENERGYWATTHOURS", FormatEnergyWattHours);
+                _loc.AddFunction(language, "UNITS", FormatUnits);
+                _loc.AddFunction(language, "TOSTRING", args => FormatToString(language, args));
+                _loc.AddFunction(language, "LOC", FormatLoc);
+                _loc.AddFunction(language, "NATURALFIXED", FormatNaturalFixed);
+                _loc.AddFunction(language, "NATURALPERCENT", FormatNaturalPercent);
+                _loc.AddFunction(language, "PLAYTIME", FormatPlaytime);
+            }
 
 
             /*

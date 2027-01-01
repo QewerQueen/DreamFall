@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Combat;
 using Content.Shared.Administration;
 using Content.Shared.Body.Components;
 using Robust.Shared.Console;
@@ -30,6 +31,7 @@ public sealed partial class DreamFallCombatCommand : IConsoleCommand
                 return;
             }
             fighter.Aim = zone;
+            _entities.System<SharedAppearanceSystem>().SetData(uid, DreamFallCombatVisual.Aim, zone);
         }
         shell.WriteLine(Loc.GetString("dreamfall-combat-report",
             ("zone", DreamFallVerbSystem.ZoneName(fighter.Aim)), ("skill", fighter.Skill),

@@ -10,6 +10,7 @@ public sealed partial class InventoryGui : UIWidget
     public InventoryGui()
     {
         RobustXamlLoader.Load(this);
+        AddChild(new Content.Client._DreamFall.Combat.AimDoll());
 
         var inventoryUIController = UserInterfaceManager.GetUIController<InventoryUIController>();
         inventoryUIController.RegisterInventoryBarContainer(InventoryHotbar);

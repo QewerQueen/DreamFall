@@ -2,6 +2,7 @@
 import collections
 import csv
 import json
+import re
 from pathlib import Path
 import struct
 import zlib
@@ -47,6 +48,20 @@ for f in protos.rglob("*.yml"):
                 errors.append(f"duplicate {key}")
             definitions[key] = ent
 
+def locale_keys(language):
+    folder = Path("Resources/Locale") / language / "_DreamFall"
+    return {key for f in folder.rglob("*.ftl")
+            for key in re.findall(r"^([-\w]+)\s*=", f.read_text(encoding="utf-8-sig"), re.M)}
+
+required = locale_keys("en-US")
+for (kind, ident), ent in definitions.items():
+    if kind == "tile" and ent.get("name"):
+        required.add(ent["name"])
+    if kind == "entity" and ent.get("abstract") != "true" and not ident.startswith(("AppearanceDreamFall", "OrganDreamFall")):
+        required.add("ent-" + ident)
+for key in sorted(required - locale_keys("ru-RU")):
+    errors.append(f"missing Russian translation {key}")
+
 def inherited(t, key):
     while key not in t and "parent" in t:
         t = definitions.get(("tile", t["parent"]), {})
@@ -68,7 +83,35 @@ for (kind, ident), ent in definitions.items():
         for edge in (inherited(ent,"edgeSprites") or {}).values():
             if not Path("Resources"+edge).exists():
                 errors.append(f"{ident} missing edge {edge}")
+    if kind == "species":
+        for ref in ("prototype", "dollPrototype"):
+            if ("entity", ent[ref]) not in definitions:
+                errors.append(f"{ident} missing {ref}")
+        doll = definitions.get(("entity", ent["dollPrototype"]), {})
+        initial = next((c for c in doll.get("components", []) if c["type"] == "InitialBody"), {})
+        for part in "Head Torso ArmLeft ArmRight HandLeft HandRight LegLeft LegRight FootLeft FootRight Eyes".split():
+            organ = initial.get("organs", {}).get(part)
+            if ident == "DreamFallSkeleton" and part == "Eyes" and organ == "OrganHumanEyes":
+                continue
+            if organ != "Organ"+ident+part or ("entity", organ) not in definitions:
+                errors.append(f"{ident} invalid {part}: {organ}")
+    if kind == "marking":
+        for layer in ent["sprites"]:
+            if layer["state"] not in assets.get(layer["sprite"], set()):
+                errors.append(f"{ident} missing marking layer {layer}")
+    if kind == "markingsGroup":
+        for layer, limits in ent.get("limits", {}).items():
+            for code in limits.get("default", []):
+                marking = definitions.get(("marking", code), {})
+                if ident not in marking.get("groupWhitelist", []) or marking.get("bodyPart") != layer.split(".")[-1]:
+                    errors.append(f"{ident} invalid marking {code} on {layer}")
     for c in ent.get("components",[]):
+        if c["type"] == "VisualOrgan" and ident.startswith("OrganDreamFall"):
+            sprite = c["data"]["sprite"]
+            for sex in ("Male", "Female"):
+                state = c.get("sexStateOverrides", {}).get(sex)
+                if state not in assets.get(sprite, set()):
+                    errors.append(f"{ident} missing {sex} {sprite} {state}")
         sprite = c.get("sprite","")
         if not sprite.startswith("_DreamFall/"):
             continue

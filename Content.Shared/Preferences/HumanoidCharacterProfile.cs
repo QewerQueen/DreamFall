@@ -720,16 +720,10 @@ namespace Content.Shared.Preferences
                 _ => PreferenceUnavailableMode.StayInLobby // Invalid enum values.
             };
 
-            var spawnPriority = SpawnPriority switch
-            {
-                SpawnPriorityPreference.None => SpawnPriorityPreference.None,
-                SpawnPriorityPreference.Arrivals => SpawnPriorityPreference.Arrivals,
-                SpawnPriorityPreference.Cryosleep => SpawnPriorityPreference.Cryosleep,
-                _ => SpawnPriorityPreference.None // Invalid enum values.
-            };
-
+            var department = prototypeManager.Index<DepartmentPrototype>("DreamFall");
             var priorities = new Dictionary<ProtoId<JobPrototype>, JobPriority>(JobPriorities
-                .Where(p => prototypeManager.TryIndex<JobPrototype>(p.Key, out var job) && job.SetPreference && p.Value switch
+                .Where(p => department.Roles.Contains(p.Key) &&
+                            prototypeManager.TryIndex<JobPrototype>(p.Key, out var job) && job.SetPreference && p.Value switch
                 {
                     JobPriority.Never => false, // Drop never since that's assumed default.
                     JobPriority.Low => true,
@@ -749,13 +743,9 @@ namespace Content.Shared.Preferences
                 hasHighPrio = true;
             }
 
-            var antags = AntagPreferences
-                .Where(id => prototypeManager.TryIndex(id, out var antag) && antag.SetPreference)
-                .ToList();
-
-            var traits = TraitPreferences
-                         .Where(prototypeManager.HasIndex)
-                         .ToList();
+            // Migrate legacy station profiles without overriding an explicit choice to wait.
+            if (priorities.Count == 0 && JobPriorities.Count > 0 && prefsUnavailableMode == PreferenceUnavailableMode.SpawnAsOverflow)
+                priorities[GameTicker.FallbackOverflowJob] = JobPriority.High;
 
             Name = name;
             FlavorText = flavortext;
@@ -764,7 +754,7 @@ namespace Content.Shared.Preferences
             Voice = voice;
             Gender = gender;
             Appearance = appearance;
-            SpawnPriority = spawnPriority;
+            SpawnPriority = SpawnPriorityPreference.None;
 
             _jobPriorities.Clear();
 
@@ -776,32 +766,11 @@ namespace Content.Shared.Preferences
             PreferenceUnavailable = prefsUnavailableMode;
 
             _antagPreferences.Clear();
-            _antagPreferences.UnionWith(antags);
-
+            var allowedTraits = GetValidTraits(_traitPreferences.Where(t =>
+                t.Id.StartsWith("DreamFall", StringComparison.Ordinal)), prototypeManager);
             _traitPreferences.Clear();
-            _traitPreferences.UnionWith(GetValidTraits(traits, prototypeManager));
-
-            // Checks prototypes exist for all loadouts and dump / set to default if not.
-            var toRemove = new ValueList<string>();
-
-            foreach (var (roleName, loadouts) in _loadouts)
-            {
-                if (!prototypeManager.HasIndex<RoleLoadoutPrototype>(roleName))
-                {
-                    toRemove.Add(roleName);
-                    continue;
-                }
-
-                // This happens after we verify the prototype exists
-                // These values are set equal in the database and we need to make sure they're equal here too!
-                loadouts.Role = roleName;
-                loadouts.EnsureValid(this, session, collection);
-            }
-
-            foreach (var value in toRemove)
-            {
-                _loadouts.Remove(value);
-            }
+            _traitPreferences.UnionWith(allowedTraits);
+            _loadouts.Clear();
         }
 
         /// <summary>

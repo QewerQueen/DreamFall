@@ -1,12 +1,5 @@
+using Content.Shared._DreamFall.Combat;
 namespace Content.Server._DreamFall.Combat;
-
-public enum StrikeZone : byte
-{
-    Torso,
-    Head,
-    Arms,
-    Legs,
-}
 
 [RegisterComponent]
 public sealed partial class DreamFallFighterComponent : Component

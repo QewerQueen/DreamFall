@@ -54,6 +54,30 @@ public sealed partial class ServerGameTicker
         var playerCount = $"{_playerManager.PlayerCount}";
         var readyCount = _playerGameStatuses.Values.Count(x => x == PlayerGameStatus.ReadyToPlay);
 
+        if (preset.ID == "DreamFall")
+        {
+            if (RunLevel != GameRunLevel.PreRoundLobby)
+                return Loc.GetString("dreamfall-lobby-playing");
+
+            var roles = new Dictionary<string, int>();
+            foreach (var (user, status) in _playerGameStatuses)
+            {
+                if (status != PlayerGameStatus.ReadyToPlay ||
+                    !_prefsManager.TryGetCachedPreferences(user, out var prefs))
+                    continue;
+                var role = prefs.SelectedCharacter.JobPriorities
+                    .FirstOrDefault(pair => pair.Value == Content.Shared.Preferences.JobPriority.High).Key.Id;
+                role ??= "DreamFallSettler";
+                roles[role] = roles.GetValueOrDefault(role) + 1;
+            }
+            return Loc.GetString("dreamfall-lobby-ready", ("ready", readyCount), ("total", playerCount))
+                + "\n\n" + Loc.GetString("dreamfall-lobby-jobs",
+                    ("settlers", roles.GetValueOrDefault("DreamFallSettler")),
+                    ("guards", roles.GetValueOrDefault("DreamFallWarden")),
+                    ("healers", roles.GetValueOrDefault("DreamFallHealer")),
+                    ("smiths", roles.GetValueOrDefault("DreamFallSmith")));
+        }
+
         var stationNames = new StringBuilder();
         var query =
             EntityQueryEnumerator<StationJobsComponent, StationSpawningComponent, MetaDataComponent>();

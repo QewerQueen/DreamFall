@@ -106,7 +106,7 @@ public sealed partial class ClientClothingSystem : ClothingSystem
         if (layers == null && !ent.Comp.ClothingVisuals.TryGetValue(args.Slot, out layers))
         {
             // No generic data either. Attempt to generate defaults from the item's RSI & item-prefixes
-            if (!TryGetDefaultVisuals(ent, args.Slot, inventory.SpeciesId, out layers))
+            if (!TryGetDefaultVisuals(ent, args.Equipee, args.Slot, inventory.SpeciesId, out layers))
                 return;
         }
 
@@ -182,7 +182,7 @@ public sealed partial class ClientClothingSystem : ClothingSystem
     /// <remarks>
     /// Useful for lazily adding clothing sprites without modifying yaml. And for backwards compatibility.
     /// </remarks>
-    private bool TryGetDefaultVisuals(Entity<ClothingComponent> ent, string slot, string? speciesId,
+    private bool TryGetDefaultVisuals(Entity<ClothingComponent> ent, EntityUid wearer, string slot, string? speciesId,
         [NotNullWhen(true)] out List<PrototypeLayerData>? layers)
     {
         layers = null;
@@ -208,6 +208,18 @@ public sealed partial class ClientClothingSystem : ClothingSystem
         if (ent.Comp.EquippedState != null)
             state = $"{ent.Comp.EquippedState}";
 
+        System.Numerics.Vector2 fit = default;
+        if (rsi.Path.ToString().Contains("_DreamFall/", StringComparison.Ordinal)
+            && TryComp<HumanoidProfileComponent>(wearer, out var profile))
+        {
+            var (suffix, offset) = DreamFallFit.Get(profile.Species.Id, profile.Sex == Sex.Female, slot);
+            fit = offset;
+            if (suffix.Length > 0 && rsi.TryGetState(state + suffix, out _))
+                state += suffix;
+            else if (profile.Sex == Sex.Female && rsi.TryGetState(state + "_f", out _))
+                state += "_f";
+        }
+
         // species specific
         if (speciesId != null && rsi.TryGetState($"{state}-{speciesId}", out _))
             state = $"{state}-{speciesId}";
@@ -218,6 +230,7 @@ public sealed partial class ClientClothingSystem : ClothingSystem
             new() {
                 RsiPath = rsi.Path.ToString(),
                 State = state,
+                Offset = fit,
                 Scale = ent.Comp.Scale
             }
         };

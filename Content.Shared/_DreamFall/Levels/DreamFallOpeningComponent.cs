@@ -12,4 +12,5 @@ public enum DreamFallView : byte
     Floor,
     Variant,
     Depth,
+    Viewpoint,
 }

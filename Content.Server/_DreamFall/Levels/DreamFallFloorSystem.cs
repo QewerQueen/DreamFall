@@ -1,4 +1,6 @@
 using Content.Server._DreamFall.Combat;
+using Robust.Shared.Player;
+using Robust.Server.GameObjects;
 using Content.Shared._DreamFall.Levels;
 using Content.Shared.Buckle.Components;
 using Content.Shared.Damage;
@@ -30,10 +32,69 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
 
     private readonly Queue<(EntityUid Hole, EntityUid Subject)> _falls = new();
     private float _refresh;
+    [Dependency] private SharedViewSubscriberSystem _subscriptions = default!;
+
+    private sealed class Viewpoint(EntityUid camera)
+    {
+        public readonly EntityUid Camera = camera;
+        public readonly HashSet<ICommonSession> Viewers = new();
+    }
+
+    private readonly Dictionary<EntityUid, Viewpoint> _views = new();
+
+    private void ReleaseView(EntityUid opening)
+    {
+        if (!_views.Remove(opening, out var old) || TerminatingOrDeleted(old.Camera))
+            return;
+        foreach (var player in old.Viewers)
+            _subscriptions.RemoveViewSubscriber(old.Camera, player);
+        QueueDel(old.Camera);
+    }
+
+    private void RefreshView(EntityUid opening, EntityCoordinates landing)
+    {
+        var transform = Transform(opening);
+        var viewers = new HashSet<ICommonSession>();
+        var players = EntityQueryEnumerator<ActorComponent, TransformComponent>();
+        while (players.MoveNext(out _, out var actor, out var player))
+        {
+            if (player.GridUid == transform.GridUid &&
+                (_transform.GetWorldPosition(player) - _transform.GetWorldPosition(transform)).LengthSquared() <= 49)
+                viewers.Add(actor.PlayerSession);
+        }
+
+        if (viewers.Count == 0)
+        {
+            ReleaseView(opening);
+            _appearance.SetData(opening, DreamFallView.Viewpoint, NetEntity.Invalid);
+            return;
+        }
+        if (!_views.TryGetValue(opening, out var view) || TerminatingOrDeleted(view.Camera)
+            || Transform(view.Camera).Coordinates != landing)
+        {
+            ReleaseView(opening);
+            view = new Viewpoint(SpawnAtPosition(null, landing));
+            _views[opening] = view;
+            _appearance.SetData(opening, DreamFallView.Viewpoint, GetNetEntity(view.Camera));
+        }
+        foreach (var old in view.Viewers)
+        {
+            if (!viewers.Contains(old))
+                _subscriptions.RemoveViewSubscriber(view.Camera, old);
+        }
+        foreach (var player in viewers)
+        {
+            if (!view.Viewers.Contains(player))
+                _subscriptions.AddViewSubscriber(view.Camera, player);
+        }
+        view.Viewers.Clear();
+        view.Viewers.UnionWith(viewers);
+    }
 
     public override void Initialize()
     {
         base.Initialize();
+        SubscribeLocalEvent<DreamFallOpeningComponent, ComponentShutdown>((uid, _, _) => ReleaseView(uid));
         SubscribeLocalEvent<DreamFallOpeningComponent, StepTriggerAttemptEvent>(OnAttempt);
         SubscribeLocalEvent<DreamFallOpeningComponent, StepTriggeredOnEvent>(OnStep);
         SubscribeLocalEvent<DreamFallFloorComponent, ComponentShutdown>(OnRemove);
@@ -93,7 +154,11 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
         var query = EntityQueryEnumerator<DreamFallOpeningComponent>();
         while (query.MoveNext(out var uid, out _))
         {
-            var valid = ResolveLanding(uid, out _, out var tile, out var depth, checkObstacles: false);
+            var valid = ResolveLanding(uid, out var landing, out var tile, out var depth, checkObstacles: false);
+            if (valid)
+                RefreshView(uid, landing);
+            else
+                ReleaseView(uid);
             _appearance.SetData(uid, DreamFallView.Floor, valid ? tile.TypeId : (ushort)0);
             _appearance.SetData(uid, DreamFallView.Variant, valid ? tile.Variant : (byte)0);
             _appearance.SetData(uid, DreamFallView.Depth, valid ? depth : 0);

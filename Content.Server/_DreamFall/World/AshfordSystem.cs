@@ -254,6 +254,10 @@ public sealed partial class AshfordSystem : EntitySystem
         Fill(loft, -4, 3, -2, 5, "DreamFallBoards");
         Fill(loft, -3, 2, -2, 2, "DreamFallBoards");
         Fill(mine, 2, -1, 3, -1, "DreamFallMine");
+        // The balcony overlooks the road. The square also opens onto the mineshaft.
+        Place(loft, "DreamFallOpening", -2, 4);
+        Place(loft, "DreamFallOpening", -2, 5);
+        Place(village, "DreamFallOpening", 4, -5);
         Stairs(village, loft, -3, 2);
         Stairs(village, mine, 2, -1);
         foreach (var grid in new[] { village, loft, mine })

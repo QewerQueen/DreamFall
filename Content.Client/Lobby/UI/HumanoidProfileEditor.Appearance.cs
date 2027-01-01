@@ -210,10 +210,17 @@ public sealed partial class HumanoidProfileEditor
 
     private void SetSpecies(string newSpecies)
     {
-        Profile = Profile?.WithSpecies(newSpecies);
-        OnSkinColorOnValueChanged(); // Species may have special color prefs, make sure to update it.
-        _markingsModel.OrganData = _markingManager.GetMarkingData(newSpecies);
-        _markingsModel.ValidateMarkings();
+        if (Profile == null || Profile.Species.Id == newSpecies)
+            return;
+        // Validate against the new organs before notifying the color pickers.
+        var defaults = HumanoidCharacterAppearance.DefaultWithSpecies(newSpecies, Profile.Sex);
+        var appearance = HumanoidCharacterAppearance.EnsureValid(
+            Profile.Appearance.WithSkinColor(defaults.SkinColor), newSpecies, Profile.Sex);
+        Profile = Profile.WithSpecies(newSpecies).WithCharacterAppearance(appearance);
+        UpdateMarkings();
+        UpdateSkinColor();
+        UpdateEyePickers();
+        SetDirty();
         // In case there's job restrictions for the species
         RefreshJobs();
         // In case there's species restrictions for loadouts
@@ -253,7 +260,11 @@ public sealed partial class HumanoidProfileEditor
 
         UpdateGenderControls();
         UpdateVoiceControls();
-        _markingsModel.SetOrganSexes(newSex);
+        if (Profile != null)
+            Profile = Profile.WithCharacterAppearance(
+                HumanoidCharacterAppearance.EnsureValid(Profile.Appearance, Profile.Species, newSex));
+        UpdateMarkings();
+        SetDirty();
         ReloadPreview();
     }
 

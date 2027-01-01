@@ -104,7 +104,7 @@ namespace Content.Client.Lobby.UI
             _sprite = _entManager.System<SpriteSystem>();
 
             _maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);
-            _allowFlavorText = _cfgManager.GetCVar(CCVars.FlavorText);
+            _allowFlavorText = true;
 
             Markings.SetModel(_markingsModel);
 
@@ -151,7 +151,7 @@ namespace Content.Client.Lobby.UI
 
             #region Appearance
 
-            TabContainer.SetTabTitle(0, Loc.GetString("humanoid-profile-editor-appearance-tab"));
+            TabContainer.SetTabTitle(0, Loc.GetString("dreamfall-visuals"));
 
             #region Sex
 
@@ -206,7 +206,6 @@ namespace Content.Client.Lobby.UI
             {
                 SpeciesButton.SelectId(args.Id);
                 SetSpecies(_species[args.Id].ID);
-                OnSkinColorOnValueChanged();
             };
 
             #region Skin
@@ -277,13 +276,14 @@ namespace Content.Client.Lobby.UI
 
             _jobCategories = new Dictionary<string, BoxContainer>();
 
-            RefreshAntags();
             RefreshJobs();
 
             #endregion Jobs
 
             TabContainer.SetTabTitle(2, Loc.GetString("humanoid-profile-editor-antags-tab"));
 
+            // Keep the control indexes stable for the appearance model and profile preview.
+            TabContainer.SetTabVisible(2, false);
             RefreshTraits();
 
             #region Markings
@@ -387,7 +387,6 @@ namespace Content.Client.Lobby.UI
             UpdateSaveButton();
             UpdateMarkings();
 
-            RefreshAntags();
             RefreshJobs();
             RefreshLoadouts();
             RefreshSpecies();

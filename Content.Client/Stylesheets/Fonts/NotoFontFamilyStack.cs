@@ -67,6 +67,8 @@ public sealed class NotoFontFamilyStack(IResourceCache resCache, string variant 
         var kindStr = kind.AsFileName();
         var fontList = new List<string>()
         {
+            kind == FontKind.Bold ? "/Fonts/_DreamFall/pterra.ttf" : "/Fonts/_DreamFall/newrocker.ttf",
+            "/Fonts/_DreamFall/Cyrillic/Lora-Regular.ttf",
             string.Format(_fontPrimary, kindStr, simpleKindStr, boldOrRegularStr),
             string.Format(_fontSymbols, kindStr, simpleKindStr, boldOrRegularStr),
         };

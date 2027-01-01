@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Combat;
 using Content.Shared.Body.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Popups;
@@ -37,6 +38,7 @@ public sealed partial class DreamFallVerbSystem : EntitySystem
                     if (!_hands.IsHolding(args.User, blade))
                         return;
                     EnsureComp<DreamFallFighterComponent>(args.User).Aim = zone;
+                    EntityManager.System<SharedAppearanceSystem>().SetData(args.User, DreamFallCombatVisual.Aim, zone);
                     _popup.PopupEntity(Loc.GetString("dreamfall-aim-selected", ("zone", label)), args.User, args.User);
                 }
             });

@@ -1,4 +1,6 @@
 using System.Numerics;
+using Robust.Client.Graphics;
+using Robust.Client.ResourceManagement;
 using Content.Client.Cooldown;
 using Content.Client.UserInterface.Systems.Inventory.Controls;
 using Robust.Client.GameObjects;
@@ -267,6 +269,25 @@ namespace Content.Client.UserInterface.Controls
             var texture = Entity.HasValue && fullTexture != null
                 ? fullTexture.Texture
                 : Theme.ResolveTextureOrNull(_buttonTexturePath)?.Texture;
+            var cell = _buttonTexturePath switch
+            {
+                "Slots/hand_l" => 202,
+                "Slots/hand_r" => 204,
+                _ => SlotName switch
+                {
+                    "head" => 28, "mask" => 21, "jumpsuit" => 23, "legs" => 25,
+                    "neck" => 26, "gloves" => 29, "shoes" => 30, "belt" => 32,
+                    "back" => 33, "outerClothing" => 34, "pocket1" or "pocket2" => 27,
+                    _ => -1
+                }
+            };
+            if (cell >= 0)
+            {
+                var atlas = IoCManager.Resolve<IResourceCache>()
+                    .GetResource<TextureResource>("/Textures/_DreamFall/Interface/hud.png").Texture;
+                var origin = new Vector2(cell % 23, cell / 23) * 32;
+                texture = new AtlasTexture(atlas, UIBox2.FromDimensions(origin, new Vector2(32)));
+            }
             ButtonRect.Texture = texture;
         }
 

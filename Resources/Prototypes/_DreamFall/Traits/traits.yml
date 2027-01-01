@@ -1,0 +1,11 @@
+- type: trait
+  id: DreamFallProvisions
+  name: dreamfall-trait-provisions
+  description: dreamfall-trait-provisions-desc
+  traitGear: FoodBreadPlain
+
+- type: trait
+  id: DreamFallSavings
+  name: dreamfall-trait-savings
+  description: dreamfall-trait-savings-desc
+  traitGear: DreamFallCopper

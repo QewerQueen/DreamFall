@@ -175,6 +175,13 @@ public sealed partial class VisualOrganMarkingsVisualizer : VisualizerSystem<Vis
             visible: baseLayer.Visible
         );
 
+        if (TryComp<HumanoidProfileComponent>(target.Owner, out var profile)
+            && profile.Species.Id.StartsWith("DreamFall", StringComparison.Ordinal))
+        {
+            var pixels = DreamFallMarkingHeight(profile.Species.Id, profile.Sex == Sex.Female, markingProto);
+            SpriteSystem.LayerSetOffset(target.AsNullable(), spriteLayer, new System.Numerics.Vector2(0, pixels / 32f));
+        }
+
         UpdateLayerColor(target.AsNullable(), markingConfig, markingLayer, spriteLayer);
 
         // Apply displacements
@@ -323,5 +330,37 @@ public sealed partial class VisualOrganMarkingsVisualizer : VisualizerSystem<Vis
 
         SpriteSystem.LayerMapRemove(target.AsNullable(), layerId);
         SpriteSystem.RemoveLayer(target.AsNullable(), index);
+    }
+
+    // Markings use the organ origin, independently of the equipment slot.
+    private static int DreamFallMarkingHeight(string race, bool female, MarkingPrototype marking)
+    {
+        var part = marking.BodyPart;
+        if (part == HumanoidVisualLayers.Tail)
+        {
+            if (race == "DreamFallVerminvolk")
+                return -4;
+            return female ? (race == "DreamFallAuRa" ? 0 : -1) : 1;
+        }
+
+        if (marking.ID.StartsWith("DreamFallWings", StringComparison.Ordinal))
+            return race == "DreamFallVerminvolk" ? (female ? -5 : -4) : (female ? -1 : 1);
+
+        if (part is not (HumanoidVisualLayers.Hair or HumanoidVisualLayers.FacialHair
+            or HumanoidVisualLayers.HeadSide or HumanoidVisualLayers.HeadTop
+            or HumanoidVisualLayers.Snout or HumanoidVisualLayers.SnoutCover))
+            return 0;
+
+        var upper = part is HumanoidVisualLayers.Hair or HumanoidVisualLayers.SnoutCover;
+        return race switch
+        {
+            "DreamFallGnome" => -5,
+            "DreamFallMountainDwarf" or "DreamFallKobold" => female ? -5 : -4,
+            "DreamFallVerminvolk" or "DreamFallGoblin" => !female && upper ? -4 : -5,
+            "DreamFallHalfOrc" => 1,
+            "DreamFallDarkElf" or "DreamFallSunElf" => female ? -1 : 0,
+            "DreamFallFluvian" when !female && !upper => 0,
+            _ => female ? -1 : 1,
+        };
     }
 }

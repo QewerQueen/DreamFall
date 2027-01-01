@@ -76,6 +76,10 @@ races.update(Human={},MountainDwarf={})
 ru = 'Аасимар|Ау Ра|Аксиан|Тёмный эльф|Дракиан|Флювиан|Гном|Гоблин|Полуэльф|Полукровка|Полуорк|Кобольд|Люпиан|Металлический конструкт|Мёрклинг|Ревенант|Скелет|Солнечный эльф|Табакси|Тифлинг|Венардин|Крысолюд|Зверолюд|Лесной эльф|Зардман|Человек|Горный дворф'.split('|')
 translations = dict(zip(sorted(set(races)-{'Human','MountainDwarf'})+['Human','MountainDwarf'],ru,strict=True))
 body = []
+organ_visuals = {x['id']:item for x,g in records('Species') for item in x.get('components',[]) if item['type']=='VisualOrgan'}
+groups_by_race = {x['id'].removesuffix('Markings'):x.get('limits',{}) for x,g in records('Species') if x['type']=='markingsGroup'}
+markings = {x['id']:x for x,g in records('Markings') if x['type']=='marking'}
+details = {}
 loc = {'ru-RU': [], 'en-US': []}
 for race, data in sorted(races.items()):
     name = 'DreamFall'+race
@@ -89,21 +93,122 @@ for race, data in sorted(races.items()):
                      defaultSkinTone=data.get('defaultSkinTone','#FFFFFF')))
     sprite = source.name+'/Mobs/'+race+'/parts.rsi'
     available = states(sprite)
-    organs = {part:'OrganHuman'+part for part in 'Eyes Brain Tongue Appendix Ears Lungs Heart Stomach Liver Kidneys'.split()}
-    for slot,state in zip('Torso Head ArmLeft ArmRight HandLeft HandRight LegLeft LegRight FootLeft FootRight'.split(),
-                          'torso_m head_m l_arm r_arm l_hand r_hand l_leg r_leg l_foot r_foot'.split()):
-        if state not in available or (slot in ('Head','Torso') and state[:-1]+'f' not in available):
-            print('base organ',race,slot)
-            continue
+    organs = {part:'OrganHuman'+part for part in 'Brain Tongue Appendix Ears Lungs Heart Stomach Liver Kidneys'.split()}
+    parts = 'Torso Head ArmLeft ArmRight HandLeft HandRight LegLeft LegRight FootLeft FootRight'.split()
+    base_states = 'torso_m head_m l_arm r_arm l_hand r_hand l_leg r_leg l_foot r_foot'.split()
+    for slot,state in zip(parts,base_states):
+        visual = organ_visuals.get('Organ'+race+slot,{})
+        male = visual.get('sexStateOverrides',{}).get('Male',state)
+        female = visual.get('sexStateOverrides',{}).get('Female',state.removesuffix('_m')+'_f')
+        if female not in available and (race=='Skeleton' or (race=='Human' and slot.startswith('Foot'))):
+            female = male
+        assert male in available and female in available,(race,slot,male,female,available)
         organ = 'Organ'+name+slot
         organs[slot] = organ
-        body.append(entity(organ,'OrganHuman'+slot,[comp('Sprite',sprite=target(sprite)),
-            comp('VisualOrgan',data=dict(sprite=target(sprite)))],categories=['HideSpawnMenu']))
+        layers = [comp('Sprite',sprite=target(sprite),state=male),
+                  comp('VisualOrgan',data=dict(sprite=target(sprite),state=male),
+                       sexStateOverrides={'Male':male,'Female':female})]
+        if slot in ('Head','Torso'):
+            layers.append(comp('VisualOrganMarkings',markingData=dict(group=name)))
+        body.append(entity(organ,'OrganHuman'+slot,layers,categories=['HideSpawnMenu']))
+    eyes = source.name+'/Mobs/'+race+'/eyes.rsi'
+    if race!='Skeleton':
+        assert {'eyes','eyes_f'} <= set(states(eyes)),race
+        organs['Eyes']='Organ'+name+'Eyes'
+        body.append(entity(organs['Eyes'],'OrganHumanEyes',[
+            comp('VisualOrgan',data=dict(sprite=target(eyes),state='eyes'),
+                 sexStateOverrides={'Male':'eyes','Female':'eyes_f'})],categories=['HideSpawnMenu']))
+    else:
+        organs['Eyes']='OrganHumanEyes'
+    limits = {}
+    for layer,rule in groups_by_race.get(race,{}).items():
+        defaults = rule.get('default',[])
+        if not defaults:
+            continue
+        part = layer.split('.')[-1]
+        if part=='Wings':
+            part='Overlay'
+        identities = []
+        for code in defaults:
+            key = 'DreamFall'+code
+            if key not in details:
+                sprites=[]
+                for s in markings[code]['sprites']:
+                    assert s['state'] in states(s['sprite']), (code,s)
+                    sprites.append(dict(sprite=target(s['sprite']),state=s['state']))
+                details[key] = dict(type='marking',id=key,bodyPart=part,groupWhitelist=[],sprites=sprites)
+            details[key]['groupWhitelist'].append(name)
+            identities.append(key)
+        limits['enum.HumanoidVisualLayers.'+part] = dict(limit=len(identities),required=True,onlyGroupWhitelisted=True,default=identities)
+    body.append(dict(type='markingsGroup',id=name,parent='Human',limits=limits))
     body.append(entity(app,'AppearanceHuman',[comp('InitialBody',organs=organs),comp('HumanoidProfile',species=name)],categories=['HideSpawnMenu']))
     body.append(entity(mob,[app,'BaseSpeciesMobOrganic'],[comp('Butcherable',spawned=[dict(id='FoodMeatHuman',amount=5)])],name=words(race)))
-save(out/'Species/bodies.yml',body)
+# Body-specific alternatives, including the editable hair and facial hair groups.
+labels = {}
+for folder in ('markings','species'):
+    path = root/'Locale/ru-RU'/source.name/folder
+    for file in path.rglob('*.ftl'):
+        labels.update(re.findall(r'^marking-([\w-]+)\s*=\s*([^\r\n]+)',file.read_text(encoding='utf-8-sig'),re.M))
+category_names = {'Hair':'Прическа', 'FacialHair':'Борода', 'HeadSide':'Уши', 'HeadTop':'Рога', 'Snout':'Морда',
+                  'SnoutCover':'Деталь морды', 'Tail':'Хвост', 'Overlay':'Крылья', 'Head':'Черты лица', 'Chest':'Узор'}
+groups = {x['id']:x for x in body if x['type']=='markingsGroup'}
+for group in groups.values():
+    for layer in ('Hair','FacialHair','HeadTop','HeadSide','Snout','SnoutCover','Tail','Overlay','Head','Chest'):
+        group['limits'].setdefault('enum.HumanoidVisualLayers.'+layer,
+            dict(limit=1,required=False,onlyGroupWhitelisted=True))
+for code,mark in sorted(markings.items()):
+    if mark.get('drawingCanvas')=='true' or not mark.get('sprites'):
+        continue
+    layer = mark.get('bodyPart')
+    part = {'Face':'Head','Wings':'Overlay'}.get(layer,layer)
+    if part not in category_names:
+        continue
+    key = 'DreamFall'+code
+    allowed = mark.get('groupWhitelist',[])
+    if not allowed and part in ('Hair','FacialHair','Head','Chest'):
+        allowed = list(races)
+    permitted = []
+    for group in allowed:
+        race = group.removesuffix('Markings')
+        limits = groups_by_race.get(race,{}).get('enum.HumanoidVisualLayers.'+layer,{})
+        if race in races and limits.get('limit')!='0':
+            permitted.append('DreamFall'+race)
+    if not permitted:
+        continue
+    sprites = []
+    for layerData in mark['sprites']:
+        sprite = layerData.get('sprite','')
+        state = layerData.get('state')
+        if not sprite.startswith(source.name+'/') or state not in states(sprite):
+            break
+        sprites.append(dict(sprite=target(sprite),state=state))
+    else:
+        detail = details.setdefault(key,dict(type='marking',id=key,bodyPart=part,groupWhitelist=[],sprites=sprites))
+        detail['groupWhitelist'] = sorted(set(detail['groupWhitelist']+permitted))
+        if mark.get('sexRestriction') in ('Male','Female'):
+            detail['sexRestriction']=mark['sexRestriction']
+numbers=collections.Counter()
+for key,detail in sorted(details.items()):
+    code=key.removeprefix('DreamFall')
+    part=detail['bodyPart']
+    numbers[part]+=1
+    for lang,lines in loc.items():
+        title=words(code)
+        if lang=='ru-RU':
+            title=labels.get(code,'')
+            if not re.search('[а-яА-ЯёЁ]',title) or '{' in title:
+                title=f'{category_names[part]} {numbers[part]}'
+        lines.append('marking-'+key+' = '+title)
+        for index,layer in enumerate(detail['sprites'],1):
+            lines.append('marking-'+key+'-'+layer['state']+' = '+title+' '+str(index))
+print('Appearance options:',numbers)
+save(out/'Species/bodies.yml',body+list(details.values()))
 for lang,lines in loc.items():
     (Path('Resources/Locale')/lang/'_DreamFall/species.ftl').write_text('\n'.join(lines)+'\n',encoding='utf8')
+
+if '--species-only' in sys.argv:
+    print(len(races),'species',len(details),'distinct markings')
+    sys.exit(0)
 
 items = {x['id']:(x,kind,group) for kind in ('Clothing','Objects') for x,group in records('Entities/'+kind) if x.get('type')=='entity'}
 # Some inventory prototypes inherit from a role, alchemy recipe or a piece of furniture.

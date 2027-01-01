@@ -165,7 +165,7 @@ namespace Content.Client.LateJoin
                 };
 
                 var firstCategory = true;
-                var departments = _prototypeManager.EnumeratePrototypes<DepartmentPrototype>().ToArray();
+                var departments = _prototypeManager.EnumeratePrototypes<DepartmentPrototype>().Where(d => d.ID == "DreamFall").ToArray();
                 Array.Sort(departments, DepartmentUIComparer.Instance);
 
                 _jobButtons[id] = new Dictionary<string, List<JobButton>>();

@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Combat;
 using System.Linq;
 using Content.IntegrationTests.Fixtures.Attributes;
 using Content.IntegrationTests.Tests.Interaction;
@@ -17,6 +18,40 @@ namespace Content.IntegrationTests.Tests.Weapons;
 public sealed class DreamFallParryTest : InteractionTest
 {
     protected override string PlayerPrototype => "MobHuman";
+
+    [Test]
+    public async Task LookThroughOpening()
+    {
+        await AddAtmosphere();
+        Robust.Shared.GameObjects.EntityUid lowMap = default;
+        Robust.Shared.GameObjects.EntityUid lowGrid = default;
+        var hole = await SpawnAtPosition("DreamFallOpening",
+            MapData.GridCoords.Offset(new System.Numerics.Vector2(1.5f, 0.5f)));
+        await Server.WaitAssertion(() =>
+        {
+            lowMap = MapSystem.CreateMap(out var id);
+            var grid = MapSystem.CreateGridEntity(id);
+            lowGrid = grid.Owner;
+            MapSystem.SetTile(grid, new Robust.Shared.Map.EntityCoordinates(lowGrid, 1.5f, 0.5f),
+                new Robust.Shared.Map.Tile(TileMan[Plating].TileId));
+            var floors = SEntMan.System<Content.Server._DreamFall.Levels.DreamFallFloorSystem>();
+            Assert.That(floors.Link(MapData.Grid.Owner, lowGrid), Is.True);
+            Assert.That(floors.ResolveLanding(hole, out _, out _, out _), Is.True);
+        });
+        await RunTicks(35);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(ServerSession!.ViewSubscriptions.Any(id => Server.Transform(id).GridUid == lowGrid), Is.True);
+            Assert.That(Server.Transform(SPlayer).GridUid, Is.EqualTo(MapData.Grid.Owner));
+            SDeleteNow(hole);
+        });
+        await RunTicks(2);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(ServerSession!.ViewSubscriptions.Any(id => Server.Transform(id).GridUid == lowGrid), Is.False);
+            SDeleteNow(lowMap);
+        });
+    }
 
     [SidedDependency(Side.Server)] private SharedCombatModeSystem _combat = default!;
     [SidedDependency(Side.Server)] private SharedMeleeWeaponSystem _melee = default!;

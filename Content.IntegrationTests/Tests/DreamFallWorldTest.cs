@@ -3,6 +3,8 @@ using Robust.Shared.Prototypes;
 using Content.Server._DreamFall.World;
 using Content.Shared.Interaction;
 using Content.Shared.Humanoid.Prototypes;
+using Content.Shared.Humanoid;
+using Content.Shared.Humanoid.Markings;
 using Content.IntegrationTests.Fixtures;
 using Content.Server._DreamFall.Crafting;
 using Content.Server._DreamFall.Levels;
@@ -23,6 +25,55 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class DreamFallWorldTest : GameTest
 {
+    [Test]
+    public async Task ValidateDreamFallProfiles()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var legacy = new HumanoidCharacterProfile()
+                .WithJobPriority("Passenger", JobPriority.High)
+                .WithAntagPreference("Traitor", true);
+            legacy.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
+            Assert.That(legacy.AntagPreferences, Is.Empty);
+            Assert.That(legacy.JobPriorities.Keys.Select(job => job.Id), Is.EquivalentTo(new[] { "DreamFallSettler" }));
+
+            var merchant = legacy.WithTraitPreference("DreamFallSavings", Server.ProtoMan);
+            merchant.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
+            Assert.That(merchant.TraitPreferences.Any(t => t.Id == "DreamFallSavings"), Is.True);
+            var goblin = HumanoidCharacterAppearance.DefaultWithSpecies("DreamFallGoblin", Sex.Female);
+            var elf = HumanoidCharacterAppearance.EnsureValid(goblin, "DreamFallWoodElf", Sex.Female);
+            var model = merchant.WithSpecies("DreamFallWoodElf").WithCharacterAppearance(elf)
+                .WithJobPriority("DreamFallSmith", JobPriority.High);
+            model.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
+            var parts = model.Appearance.Markings.Values.SelectMany(v => v.Values)
+                .SelectMany(v => v).Select(v => v.MarkingId.Id).ToArray();
+            Assert.That(parts, Does.Contain("DreamFallEarsElf"));
+            Assert.That(parts, Does.Not.Contain("DreamFallEarsGoblin"));
+
+            var races = Server.ProtoMan.EnumeratePrototypes<SpeciesPrototype>()
+                .Where(r => r.ID.StartsWith("DreamFall", System.StringComparison.Ordinal)).ToArray();
+            Assert.That(races.Length, Is.EqualTo(27));
+            foreach (var sex in new[] { Sex.Male, Sex.Female })
+            {
+                var total = 0;
+                foreach (var race in races)
+                {
+                    var appearance = HumanoidCharacterAppearance.DefaultWithSpecies(race.ID, sex);
+                    var checkedAppearance = HumanoidCharacterAppearance.EnsureValid(appearance, race.ID, sex);
+                    var actual = checkedAppearance.Markings.Values.SelectMany(layers => layers.Values)
+                        .SelectMany(group => group).Select(marking => marking.MarkingId.Id)
+                        .Where(id => id.StartsWith("DreamFall", System.StringComparison.Ordinal)).ToArray();
+                    var expected = Server.ProtoMan.Index<MarkingsGroupPrototype>(race.ID).Limits.Values
+                        .SelectMany(limit => limit.Default).Select(marking => marking.Id)
+                        .Where(id => id.StartsWith("DreamFall", System.StringComparison.Ordinal)).ToArray();
+                    Assert.That(actual, Is.EquivalentTo(expected), $"{race.ID} {sex}");
+                    total += actual.Length;
+                }
+                Assert.That(total, Is.EqualTo(37));
+            }
+        });
+    }
+
     [Test]
     public async Task SpawnInventory()
     {

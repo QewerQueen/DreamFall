@@ -22,7 +22,7 @@ public sealed partial class HumanoidProfileEditor
 
             _flavorText = new FlavorText.FlavorText();
             TabContainer.AddChild(_flavorText);
-            TabContainer.SetTabTitle(TabContainer.ChildCount - 1, Loc.GetString("humanoid-profile-editor-flavortext-tab"));
+            TabContainer.SetTabTitle(TabContainer.ChildCount - 1, Loc.GetString("dreamfall-story"));
             _flavorTextEdit = _flavorText.CFlavorTextInput;
 
             _flavorText.OnFlavorTextChanged += OnFlavorTextChange;

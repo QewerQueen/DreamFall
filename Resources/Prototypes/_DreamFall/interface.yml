@@ -1,0 +1,10 @@
+- type: localizedDataset
+  id: DreamFallTips
+  values:
+    prefix: dreamfall-tip-
+    count: 3
+
+- type: guideEntry
+  id: DreamFallGuide
+  name: dreamfall-guide
+  text: "/ServerInfo/Guidebook/DreamFall/Ashford.xml"
