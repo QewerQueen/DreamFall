@@ -105,7 +105,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -389,7 +389,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: inquisition thorn bracelet
 - type: entity
@@ -503,7 +503,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:

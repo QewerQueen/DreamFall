@@ -24,6 +24,8 @@ public sealed class TabContainerSheetlet<T> : Sheetlet<T> where T: PalettedStyle
 
         return
         [
+            E<TabContainer>().Class("DreamFallSheet")
+                .Prop(TabContainer.StylePropertyPanelStyleBox, new StyleBoxFlat(Color.FromHex("#261F17"))),
             E<TabContainer>()
                 .Prop(TabContainer.StylePropertyPanelStyleBox, tabContainerPanel)
                 .Prop(TabContainer.StylePropertyTabStyleBox, tabContainerBoxActive)

@@ -32,6 +32,34 @@ namespace Content.Client.Lobby.UI
         public event Action<int>? SelectCharacter;
         public event Action<int>? DeleteCharacter;
 
+        private static void ApplySheetColors(Control control)
+        {
+            if (control is LineEdit field)
+                field.StyleBoxOverride = new StyleBoxFlat(Color.FromHex("#18130F"))
+                {
+                    BorderColor = Color.FromHex("#886D4F"),
+                    BorderThickness = new Thickness(1),
+                };
+
+            if (control is ContainerButton button && control is not CheckBox)
+            {
+                var style = new StyleBoxFlat(Color.FromHex("#382C20"))
+                {
+                    BorderThickness = new Thickness(1),
+                    BorderColor = Color.FromHex("#866944"),
+                };
+                button.StyleBoxOverride = style;
+                if (button is Button textButton)
+                    textButton.Label.FontColorOverride = Color.FromHex("#F2DFBD");
+                button.OnMouseEntered += _ => style.BorderColor = Color.FromHex("#E2C78E");
+                button.OnMouseExited += _ => style.BorderColor = Color.FromHex("#866944");
+                button.OnToggled += args => style.BackgroundColor =
+                    Color.FromHex(args.Pressed ? "#725333" : "#382C20");
+            }
+            foreach (var child in control.Children)
+                ApplySheetColors(child);
+        }
+
         public CharacterSetupGui(HumanoidProfileEditor profileEditor)
         {
             RobustXamlLoader.Load(this);
@@ -56,7 +84,11 @@ namespace Content.Client.Lobby.UI
                 args.Event.Handle();
             };
 
+            SheetPaper.Texture = _resourceCache.GetTexture("/Textures/_DreamFall/Vanderlin/sheet.png");
+            ChooseCharacter.OnToggled += args => CharacterList.Visible = args.Pressed;
             CharEditor.AddChild(profileEditor);
+            SheetPaper.Modulate = Color.FromHex("#574E41");
+            ApplySheetColors(this);
             RulesButton.OnPressed += _ => new RulesAndInfoWindow().Open();
 
             StatsButton.OnPressed += _ => new PlaytimeStatsWindow().OpenCentered();

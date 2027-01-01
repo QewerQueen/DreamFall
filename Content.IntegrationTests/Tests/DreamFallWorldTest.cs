@@ -115,7 +115,7 @@ public sealed class DreamFallWorldTest : GameTest
     [Test]
     public async Task AshfordWalkAndFall()
     {
-        EntityUid ground = default, upper = default, person = default;
+        EntityUid ground = default, upper = default, person = default, ghost = default;
         await Server.WaitAssertion(() =>
         {
             var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
@@ -124,11 +124,46 @@ public sealed class DreamFallWorldTest : GameTest
             upper = SEntMan.GetComponent<DreamFallFloorComponent>(ground).Above!.Value;
             foreach (var landing in SEntMan.EntityQuery<DreamFallLandingComponent>())
                 Assert.That(SEntMan.HasComponent<Content.Shared.Teleportation.Components.PortalComponent>(landing.Owner), Is.False);
-            person = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, -2.5f, 2.5f));
+            ghost = SSpawnAtPosition("MobObserver", new Robust.Shared.Map.EntityCoordinates(upper, -6.5f, 9.5f));
+            person = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, -2.8f, 2.5f));
+        });
+        await RunTicksSync(8);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(person).GridUid, Is.EqualTo(ground));
+            Assert.That(SEntMan.System<Content.Shared.Inventory.InventorySystem>().TryGetSlots(person, out var slots), Is.True);
+            Assert.That(slots!.Select(slot => slot.Name), Is.EquivalentTo(new[]
+            {
+                "mask", "head", "mouth", "back", "cloak", "backLeft", "neck", "outerClothing",
+                "wrists", "ring", "jumpsuit", "gloves", "pocket1", "belt", "pocket2", "legs", "shoes",
+            }));
+            var actions = SEntMan.System<Content.Shared.Actions.SharedActionsSystem>().GetActions(person)
+                .Select(action => SEntMan.GetComponent<MetaDataComponent>(action.Owner).EntityPrototype?.ID).ToArray();
+            Assert.That(actions, Does.Contain("ActionToggleEyes"));
+            Assert.That(actions, Does.Contain("DreamFallLeap"));
+            var ability = SEntMan.System<Content.Shared.Actions.SharedActionsSystem>();
+            var eyes = ability.GetActions(person).Single(action =>
+                SEntMan.GetComponent<MetaDataComponent>(action.Owner).EntityPrototype?.ID == "ActionToggleEyes");
+            var vision = SEntMan.GetComponent<Content.Shared.Eye.Blinding.Components.BlindableComponent>(person);
+            Assert.That(vision.IsBlind, Is.False);
+            ability.PerformAction(person, eyes);
+            Assert.That(vision.IsBlind, Is.True);
+            ability.PerformAction(person, eyes);
+            Assert.That(vision.IsBlind, Is.False);
+            Assert.That(SEntMan.GetComponent<Content.Shared._DreamFall.Levels.DreamFallStairMotionComponent>(person).Lift, Is.Positive);
+            SEntMan.System<SharedTransformSystem>().SetCoordinates(person,
+                new Robust.Shared.Map.EntityCoordinates(ground, -2.5f, 2.5f));
         });
         await RunTicksSync(15);
         await Server.WaitAssertion(() =>
         {
+            Assert.That(Server.Transform(ghost).MapUid, Is.EqualTo(Server.Transform(upper).MapUid));
+            var levels = SEntMan.System<DreamFallFloorSystem>();
+            Assert.That(levels.MoveGhost(ghost, true), Is.False);
+            Assert.That(levels.MoveGhost(ghost, false), Is.True);
+            Assert.That(Server.Transform(ghost).MapUid, Is.EqualTo(Server.Transform(ground).MapUid));
+            SEntMan.System<SharedTransformSystem>().SetCoordinates(ghost,
+                new Robust.Shared.Map.EntityCoordinates(ground, -2.5f, 2.5f));
             Assert.That(Server.Transform(person).GridUid, Is.EqualTo(upper));
             Assert.That(Server.Transform(person).LocalPosition.X, Is.EqualTo(-2.5f).Within(0.05f));
             var map = Server.Transform(upper).MapUid!.Value;
@@ -139,6 +174,18 @@ public sealed class DreamFallWorldTest : GameTest
         {
             Assert.That(Server.Transform(person).GridUid, Is.EqualTo(ground));
             Assert.That(Server.Transform(person).LocalPosition.X, Is.EqualTo(-1.35f).Within(0.05f));
+            Assert.That(SEntMan.HasComponent<Content.Shared.Stunnable.KnockedDownComponent>(person), Is.True);
+            Assert.That(SEntMan.HasComponent<Content.Shared._DreamFall.Levels.DreamFallStairMotionComponent>(person), Is.False);
+            var levels = SEntMan.System<DreamFallFloorSystem>();
+            Assert.That(Server.Transform(ghost).MapUid, Is.EqualTo(Server.Transform(ground).MapUid));
+            Assert.That(levels.MoveGhost(ghost, true), Is.True);
+            Assert.That(Server.Transform(ghost).MapUid, Is.EqualTo(Server.Transform(upper).MapUid));
+            Assert.That(levels.MoveGhost(person, true), Is.False);
+            Assert.That(levels.CanLookUp(person, out var view), Is.True);
+            Assert.That(view.EntityId, Is.EqualTo(upper));
+            SEntMan.System<SharedTransformSystem>().SetCoordinates(person,
+                new Robust.Shared.Map.EntityCoordinates(ground, -9.5f, 6.5f));
+            Assert.That(levels.CanLookUp(person, out _), Is.False);
             var bottom = SEntMan.GetComponent<DreamFallFloorComponent>(ground).Below!.Value;
             foreach (var grid in new[] { upper, bottom, ground })
                 SDeleteNow(Server.Transform(grid).MapUid!.Value);
@@ -202,13 +249,11 @@ public sealed class DreamFallWorldTest : GameTest
             {
                 var go = new InteractHandEvent(traveler, entry.Owner);
                 SEntMan.EventBus.RaiseLocalEvent(entry.Owner, go);
-                Assert.That(go.Handled, Is.True);
-                var next = Server.Transform(traveler).GridUid;
-                Assert.That(next == floors.Above || next == floors.Below, Is.True);
-                var back = landings.Single(l => Server.Transform(l.Owner).GridUid == next &&
-                    Server.Transform(l.Owner).LocalPosition == Server.Transform(entry.Owner).LocalPosition);
-                SEntMan.EventBus.RaiseLocalEvent(back.Owner, new InteractHandEvent(traveler, back.Owner));
+                Assert.That(go.Handled, Is.False);
                 Assert.That(Server.Transform(traveler).GridUid, Is.EqualTo(grid));
+                Assert.That(entry.Target == floors.Above || entry.Target == floors.Below, Is.True);
+                Assert.That(landings.Any(l => Server.Transform(l.Owner).GridUid == entry.Target &&
+                    l.Target == grid && Server.Transform(l.Owner).LocalPosition == Server.Transform(entry.Owner).LocalPosition), Is.True);
             }
 
             SDeleteNow(Server.Transform(floors.Above.Value).MapUid.Value);

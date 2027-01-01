@@ -892,9 +892,9 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/OuterClothing/Coats/ClothingCloakHeavyGreatcoat.rsi
     slots:
+    - BACK
     - NECK
     - OUTERCLOTHING
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: clothing cloak heavy greatcoat
 - type: entity
@@ -910,9 +910,9 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/OuterClothing/Coats/ClothingCloakTrimmedGreatcoat.rsi
     slots:
+    - BACK
     - NECK
     - OUTERCLOTHING
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: clothing cloak trimmed greatcoat
 - type: entity
@@ -2528,11 +2528,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/OuterClothing/Marksman/CommandantCape.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: commandant cape
 - type: entity
@@ -2876,7 +2872,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/OuterClothing/Darksteel/DarksteelBracers.rsi
     slots:
-    - OUTERCLOTHING
+    - WRISTS
     equippedState: equipped-WRISTS
   - type: Armor
     modifiers:
@@ -5969,7 +5965,6 @@
     - INNERCLOTHING
     - NECK
     - OUTERCLOTHING
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: order bandolier
 - type: entity

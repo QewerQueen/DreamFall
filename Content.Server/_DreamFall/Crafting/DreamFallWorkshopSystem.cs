@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Crafting;
 using Content.Server._DreamFall.World;
 using Content.Shared.StatusEffectNew;
 using Content.Shared.Hands.EntitySystems;
@@ -8,14 +9,6 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 
 namespace Content.Server._DreamFall.Crafting;
-
-[RegisterComponent]
-public sealed partial class DreamFallWorkshopComponent : Component
-{
-    [DataField(required: true)] public Dictionary<string, EntProtoId> Recipes = new();
-    public EntProtoId? Product;
-    public float Remaining;
-}
 
 [RegisterComponent]
 public sealed partial class DreamFallClockComponent : Component;

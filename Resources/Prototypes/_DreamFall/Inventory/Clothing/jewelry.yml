@@ -66,7 +66,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: ancient arm harness
 - type: entity
@@ -83,7 +83,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: ancient bracers
 - type: entity
@@ -100,7 +100,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/AncientWeddingBand.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: ancient wedding band
 - type: entity
@@ -116,7 +116,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/AriaWristWraps.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: aria wrist wraps
 - type: entity
@@ -133,7 +133,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: bronze arm harness
 - type: entity
@@ -150,7 +150,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: bronze bracers
 - type: entity
@@ -167,7 +167,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/BronzeWeddingBand.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: bronze wedding band
 - type: entity
@@ -184,7 +184,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingAncient.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring ancient
 - type: entity
@@ -201,7 +201,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/ClothingRingBlacksteelEngagement.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring blacksteel engagement
 - type: entity
@@ -218,7 +218,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingCerulite.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring cerulite
 - type: entity
@@ -235,7 +235,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingDuelist.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring duelist
 - type: entity
@@ -252,7 +252,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingGold.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold
 - type: entity
@@ -269,7 +269,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingJade.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring jade
 - type: entity
@@ -286,7 +286,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingNullMagic.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring null magic
 - type: entity
@@ -303,7 +303,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingOnyxa.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring onyxa
 - type: entity
@@ -320,7 +320,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingOpal.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring opal
 - type: entity
@@ -337,7 +337,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/ClothingRingOrnateDorpel.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring ornate dorpel
 - type: entity
@@ -354,7 +354,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingRosestone.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring rosestone
 - type: entity
@@ -371,7 +371,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingSignet.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring signet
 - type: entity
@@ -388,7 +388,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingSilver.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver
 - type: entity
@@ -405,7 +405,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists bracers
 - type: entity
@@ -422,7 +422,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists brigandine rerebraces
 - type: entity
@@ -438,7 +438,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/ClothingWristsClothWraps.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists cloth wraps
 - type: entity
@@ -455,7 +455,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsFreedomBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists freedom bracers
 - type: entity
@@ -472,7 +472,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsHardenedLeatherBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists hardened leather bracers
 - type: entity
@@ -489,7 +489,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsJackChains.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists jack chains
 - type: entity
@@ -506,7 +506,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsLeatherBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists leather bracers
 - type: entity
@@ -523,7 +523,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingWristsRoyalSleeves.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists royal sleeves
 - type: entity
@@ -539,7 +539,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/ClothingWristsSolarWraps.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: clothing wrists solar wraps
 - type: entity
@@ -583,7 +583,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/CourageRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: courage ring
 - type: entity
@@ -627,7 +627,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: decrepit arm harness
 - type: entity
@@ -644,7 +644,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: decrepit bracers
 - type: entity
@@ -661,7 +661,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DragonstoneRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: dragonstone ring
 - type: entity
@@ -732,7 +732,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/GoldWeddingBand.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: gold wedding band
 - type: entity
@@ -749,7 +749,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: iron arm harness
 - type: entity
@@ -766,7 +766,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: iron bracers
 - type: entity
@@ -864,7 +864,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/OmnipotenceRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: omnipotence ring
 - type: entity
@@ -1043,7 +1043,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/SilverWeddingBand.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: silver wedding band
 - type: entity
@@ -1077,7 +1077,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/SolarBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: solar bracers
 - type: entity
@@ -1094,7 +1094,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBrigandineRerebraces.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: steel arm harness
 - type: entity
@@ -1111,7 +1111,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/SteelPauldrons.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: steel pauldrons
 - type: entity
@@ -1182,7 +1182,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SwiftnessRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: swiftness ring
 - type: entity
@@ -1199,7 +1199,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/TenPauldron.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: ten pauldron
 - type: entity
@@ -1243,7 +1243,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/VitalityRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: vitality ring
 - type: entity
@@ -1287,6 +1287,6 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/WisdomRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: wisdom ring

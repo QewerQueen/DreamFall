@@ -29,7 +29,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Wrists/Regional/AllfatherThornBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: allfather thorn bracers
 - type: entity
@@ -110,7 +110,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Wrists/Regional/BronzeWristguards.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: bronze wristguards
 - type: entity
@@ -930,7 +930,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Wrists/Regional/NorsiiIronBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: norsii iron bracers
 - type: entity

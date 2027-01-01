@@ -1,4 +1,6 @@
 using Content.Server._DreamFall.Combat;
+using Content.Shared.Ghost.Components;
+using Content.Shared.Stunnable;
 using Robust.Shared.Player;
 using Robust.Server.GameObjects;
 using Content.Shared._DreamFall.Levels;
@@ -28,6 +30,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
     [Dependency] private PullingSystem _pulling = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private DreamFallCombatSystem _combat = default!;
+    [Dependency] private SharedStunSystem _stuns = default!;
     private static readonly ProtoId<DamageTypePrototype> Blunt = "Blunt";
 
     private readonly Queue<(EntityUid Hole, EntityUid Subject)> _falls = new();
@@ -132,7 +135,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
 
     private void OnAttempt(Entity<DreamFallOpeningComponent> ent, ref StepTriggerAttemptEvent args)
     {
-        args.Continue = !Transform(args.Tripper).Anchored;
+        args.Continue = !Transform(args.Tripper).Anchored && !HasComp<GhostComponent>(args.Tripper);
     }
 
     private void OnStep(Entity<DreamFallOpeningComponent> ent, ref StepTriggeredOnEvent args)
@@ -204,7 +207,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
     private void Fall(EntityUid hole, EntityUid subject)
     {
         if (TerminatingOrDeleted(hole) || TerminatingOrDeleted(subject) ||
-            !HasComp<DreamFallOpeningComponent>(hole) ||
+            HasComp<GhostComponent>(subject) || !HasComp<DreamFallOpeningComponent>(hole) ||
             Transform(subject).Anchored || Transform(subject).GridUid != Transform(hole).GridUid ||
             TryComp<BuckleComponent>(subject, out var buckle) && buckle.Buckled ||
             !ResolveLanding(hole, out var landing, out _, out var depth))
@@ -222,6 +225,8 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
             _pulling.TryStopPull(puller.Pulling.Value, other);
 
         _transform.SetCoordinates(subject, landing);
+        if (HasComp<Content.Shared.Movement.Components.InputMoverComponent>(subject))
+            _stuns.TryKnockdown(subject, TimeSpan.FromSeconds(Math.Min(6, 2 * depth)), force: true);
         if (TryComp<DamageableComponent>(subject, out var body) &&
             _damage.TryChangeDamage((subject, body),
                 new DamageSpecifier(_prototypes.Index(Blunt), 12 * depth), out var actual))

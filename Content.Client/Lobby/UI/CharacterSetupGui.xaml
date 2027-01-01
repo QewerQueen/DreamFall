@@ -9,7 +9,8 @@
         <PanelContainer Name="BackgroundPanel" />
         <BoxContainer Orientation="Vertical" SeparationOverride="0">
             <BoxContainer Orientation="Horizontal" MinSize="0 40">
-                <Label Text="{Loc 'character-setup-gui-character-setup-label'}"
+                <Button Name="ChooseCharacter" ToggleMode="True" Text="{Loc 'df-change-character'}"/>
+                <Label Visible="False" Text="{Loc 'character-setup-gui-character-setup-label'}"
                        Margin="8 0 0 0" VAlign="Center"
                        StyleClasses="LabelHeadingBigger" />
 
@@ -33,12 +34,15 @@
             </BoxContainer>
             <PanelContainer StyleClasses="highlight" MinHeight="2" />
             <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="0">
-                <ScrollContainer MinSize="220 0" Margin="5 5 0 0">
+                <ScrollContainer Name="CharacterList" Visible="False" SetWidth="230" Margin="5 5 0 0">
                     <BoxContainer Name="Characters" Orientation="Vertical" />
                 </ScrollContainer>
                 <PanelContainer MinSize="2 0" StyleClasses="highlight">
                 </PanelContainer>
-                <BoxContainer Name="CharEditor" HorizontalExpand="True" />
+                <Control HorizontalExpand="True">
+                    <TextureRect Name="SheetPaper" CanShrink="True" Stretch="Scale" />
+                    <BoxContainer Name="CharEditor" HorizontalExpand="True" />
+                </Control>
             </BoxContainer>
         </BoxContainer>
     </Control>

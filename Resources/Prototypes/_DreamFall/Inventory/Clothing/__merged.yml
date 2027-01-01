@@ -96,7 +96,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetGold.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring allfather signet gold
 - type: entity
@@ -113,7 +113,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingAllfatherSignetSilver.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring allfather signet silver
 - type: entity
@@ -130,7 +130,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBlacksteel.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring blacksteel
 - type: entity
@@ -147,7 +147,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingBronze.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring bronze
 - type: entity
@@ -164,7 +164,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldBlortz.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold blortz
 - type: entity
@@ -181,7 +181,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldDorpel.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold dorpel
 - type: entity
@@ -198,7 +198,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldGemerald.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold gemerald
 - type: entity
@@ -215,7 +215,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldRontz.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold rontz
 - type: entity
@@ -232,7 +232,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldSaffira.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold saffira
 - type: entity
@@ -249,7 +249,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingGoldToper.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring gold toper
 - type: entity
@@ -266,7 +266,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverBlortz.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver blortz
 - type: entity
@@ -283,7 +283,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverDorpel.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver dorpel
 - type: entity
@@ -300,7 +300,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverGemerald.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver gemerald
 - type: entity
@@ -317,7 +317,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverRontz.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver rontz
 - type: entity
@@ -334,7 +334,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSaffira.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver saffira
 - type: entity
@@ -351,7 +351,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverSignet.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver signet
 - type: entity
@@ -368,7 +368,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ClothingRingSilverToper.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: clothing ring silver toper
 - type: entity

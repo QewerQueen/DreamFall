@@ -176,6 +176,8 @@
   id: OrganDreamFallHumanEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Human.rsi
@@ -233,6 +235,8 @@
   id: AppearanceDreamFallHuman
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -265,6 +269,10 @@
   - AppearanceDreamFallHuman
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -448,6 +456,8 @@
   id: OrganDreamFallHollowKinEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/HollowKin.rsi
@@ -507,6 +517,8 @@
   id: AppearanceDreamFallHollowKin
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -539,6 +551,10 @@
   - AppearanceDreamFallHollowKin
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -722,6 +738,8 @@
   id: OrganDreamFallMountainDwarfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/MountainDwarf.rsi
@@ -779,6 +797,8 @@
   id: AppearanceDreamFallMountainDwarf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -811,6 +831,10 @@
   - AppearanceDreamFallMountainDwarf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -994,6 +1018,8 @@
   id: OrganDreamFallJarositeDwarfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/JarositeDwarf.rsi
@@ -1051,6 +1077,8 @@
   id: AppearanceDreamFallJarositeDwarf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -1083,6 +1111,10 @@
   - AppearanceDreamFallJarositeDwarf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -1266,6 +1298,8 @@
   id: OrganDreamFallDwarfOrcEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/DwarfOrc.rsi
@@ -1323,6 +1357,8 @@
   id: AppearanceDreamFallDwarfOrc
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -1355,6 +1391,10 @@
   - AppearanceDreamFallDwarfOrc
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -1538,6 +1578,8 @@
   id: OrganDreamFallElfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Elf.rsi
@@ -1597,6 +1639,8 @@
   id: AppearanceDreamFallElf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -1629,6 +1673,10 @@
   - AppearanceDreamFallElf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -1812,6 +1860,8 @@
   id: OrganDreamFallDarkElfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/DarkElf.rsi
@@ -1871,6 +1921,8 @@
   id: AppearanceDreamFallDarkElf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -1903,6 +1955,10 @@
   - AppearanceDreamFallDarkElf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -2086,6 +2142,8 @@
   id: OrganDreamFallSnowElfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/SnowElf.rsi
@@ -2145,6 +2203,8 @@
   id: AppearanceDreamFallSnowElf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -2177,6 +2237,10 @@
   - AppearanceDreamFallSnowElf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -2360,6 +2424,8 @@
   id: OrganDreamFallHalflingEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Halfling.rsi
@@ -2417,6 +2483,8 @@
   id: AppearanceDreamFallHalfling
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -2449,6 +2517,10 @@
   - AppearanceDreamFallHalfling
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -2632,6 +2704,8 @@
   id: OrganDreamFallHarpyEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Harpy.rsi
@@ -2691,6 +2765,8 @@
   id: AppearanceDreamFallHarpy
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -2723,6 +2799,10 @@
   - AppearanceDreamFallHarpy
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -2906,6 +2986,8 @@
   id: OrganDreamFallKoboldEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Kobold.rsi
@@ -2965,6 +3047,8 @@
   id: AppearanceDreamFallKobold
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -2997,6 +3081,10 @@
   - AppearanceDreamFallKobold
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -3180,6 +3268,8 @@
   id: OrganDreamFallFormikragEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Formikrag.rsi
@@ -3239,6 +3329,8 @@
   id: AppearanceDreamFallFormikrag
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -3271,6 +3363,10 @@
   - AppearanceDreamFallFormikrag
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -3454,6 +3550,8 @@
   id: OrganDreamFallAasimarEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Aasimar.rsi
@@ -3511,6 +3609,8 @@
   id: AppearanceDreamFallAasimar
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -3543,6 +3643,10 @@
   - AppearanceDreamFallAasimar
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -3726,6 +3830,8 @@
   id: OrganDreamFallHalfDrowEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/HalfDrow.rsi
@@ -3785,6 +3891,8 @@
   id: AppearanceDreamFallHalfDrow
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -3817,6 +3925,10 @@
   - AppearanceDreamFallHalfDrow
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -4000,6 +4112,8 @@
   id: OrganDreamFallHalfElfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/HalfElf.rsi
@@ -4059,6 +4173,8 @@
   id: AppearanceDreamFallHalfElf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -4091,6 +4207,10 @@
   - AppearanceDreamFallHalfElf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -4274,6 +4394,8 @@
   id: OrganDreamFallHalfOrcEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/HalfOrc.rsi
@@ -4331,6 +4453,8 @@
   id: AppearanceDreamFallHalfOrc
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -4363,6 +4487,10 @@
   - AppearanceDreamFallHalfOrc
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -4546,6 +4674,8 @@
   id: OrganDreamFallHalfSnowElfEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/HalfSnowElf.rsi
@@ -4605,6 +4735,8 @@
   id: AppearanceDreamFallHalfSnowElf
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -4637,6 +4769,10 @@
   - AppearanceDreamFallHalfSnowElf
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -4820,6 +4956,8 @@
   id: OrganDreamFallTieflingEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Tiefling.rsi
@@ -4881,6 +5019,8 @@
   id: AppearanceDreamFallTiefling
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -4913,6 +5053,10 @@
   - AppearanceDreamFallTiefling
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -5096,6 +5240,8 @@
   id: OrganDreamFallRakshariEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Rakshari.rsi
@@ -5155,6 +5301,8 @@
   id: AppearanceDreamFallRakshari
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -5187,6 +5335,10 @@
   - AppearanceDreamFallRakshari
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -5370,6 +5522,8 @@
   id: OrganDreamFallTritonEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Triton.rsi
@@ -5429,6 +5583,8 @@
   id: AppearanceDreamFallTriton
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -5461,6 +5617,10 @@
   - AppearanceDreamFallTriton
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman
@@ -5644,6 +5804,8 @@
   id: OrganDreamFallMedicatorEyes
   parent: OrganHumanEyes
   components:
+  - type: EyeBlinking
+    eyeToggleAction: ActionToggleEyes
   - type: VisualOrgan
     data:
       sprite: _DreamFall/Vanderlin/Medicator.rsi
@@ -5703,6 +5865,8 @@
   id: AppearanceDreamFallMedicator
   parent: AppearanceHuman
   components:
+  - type: Inventory
+    templateId: DreamFallVanderlin
   - type: InitialBody
     organs:
       Brain: OrganHumanBrain
@@ -5735,6 +5899,10 @@
   - AppearanceDreamFallMedicator
   - BaseSpeciesMobOrganic
   components:
+  - type: JumpAbility
+    action: DreamFallLeap
+    jumpDistance: 1.6
+    jumpThrowSpeed: 5
   - type: Butcherable
     spawned:
     - id: FoodMeatHuman

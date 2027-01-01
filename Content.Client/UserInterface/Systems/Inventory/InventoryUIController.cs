@@ -370,8 +370,64 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
         control.HoverSpriteView.SetEntity(hoverEntity);
     }
 
+    // WEST-4 through WEST-2, descending from SOUTH+6 in Vanderlin's hud.dm.
+    private static readonly string[] EquipmentOrder =
+    [
+        "mask", "head", "mouth",
+        "back", "cloak", "backLeft",
+        "neck", "outerClothing", "wrists",
+        "ring", "jumpsuit", "gloves",
+        "pocket1", "belt", "pocket2",
+        "legs", "shoes",
+    ];
+
+    private GridContainer? _equipment;
+    private readonly Dictionary<string, SlotButton> _equipped = new();
+
+    internal void SetEquipmentGrid(GridContainer? grid)
+    {
+        _equipment?.RemoveAllChildren();
+        _equipped.Clear();
+        _equipment = grid;
+        if (grid != null)
+            CreateCells(grid);
+        if (grid != null && _playerInventory != null)
+            foreach (var data in _playerInventory.SlotData.Values)
+                AddEquipmentSlot(data);
+    }
+
+    private static void CreateCells(GridContainer grid)
+    {
+        foreach (var _ in EquipmentOrder)
+            grid.AddChild(new PanelContainer
+            {
+                SetSize = new Vector2(40),
+                PanelOverride = new Robust.Client.Graphics.StyleBoxFlat(Color.FromHex("#080909"))
+                {
+                    BorderColor = Color.FromHex("#313735"),
+                    BorderThickness = new Thickness(1),
+                },
+            });
+    }
+
+    private void AddEquipmentSlot(SlotData data)
+    {
+        var index = Array.IndexOf(EquipmentOrder, data.SlotName);
+        if (_equipment == null || index < 0 || _equipped.ContainsKey(data.SlotName))
+            return;
+        var button = CreateSlotButton(data);
+        button.UseCompactLayout();
+        _equipped.Add(data.SlotName, button);
+        _equipment.GetChild(index).AddChild(button);
+        var key = "df-slot-" + data.SlotName.ToLowerInvariant();
+        button.ButtonRect.ToolTip = Loc.GetString(key);
+        button.SetEntity(data.HeldEntity);
+        button.StorageButton.Visible = _entities.HasComponent<StorageComponent>(data.HeldEntity);
+    }
+
     private void AddSlot(SlotData data)
     {
+        AddEquipmentSlot(data);
         if (!_slotGroups.TryGetValue(data.SlotGroup, out var slotGroup))
             return;
 
@@ -381,6 +437,8 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
     private void RemoveSlot(SlotData data)
     {
+        if (_equipped.Remove(data.SlotName, out var removed))
+            removed.Parent?.RemoveChild(removed);
         if (!_slotGroups.TryGetValue(data.SlotGroup, out var slotGroup))
             return;
 
@@ -415,6 +473,10 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
         _playerUid = null;
         _playerInventory = null;
+        _equipment?.RemoveAllChildren();
+        _equipped.Clear();
+        if (_equipment != null)
+            CreateCells(_equipment);
         foreach (var slotGroup in _slotGroups.Values)
         {
             slotGroup.ClearButtons();
@@ -426,6 +488,13 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
     private void SpriteUpdated(SlotSpriteUpdate update)
     {
         var (entity, group, name, showStorage) = update;
+        if (_equipped.TryGetValue(name, out var equipped))
+        {
+            _entities.TryGetComponent(entity, out VirtualItemComponent? blocker);
+            equipped.Blocked = blocker != null;
+            equipped.SetEntity(blocker?.BlockingEntity ?? entity);
+            equipped.StorageButton.Visible = showStorage && blocker == null;
+        }
 
         if (_strippingWindow?.InventoryButtons.GetButton(update.Name) is { } inventoryButton)
         {

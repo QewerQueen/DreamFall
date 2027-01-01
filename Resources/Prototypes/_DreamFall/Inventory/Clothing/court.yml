@@ -223,7 +223,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: hand bracers
 - type: entity
@@ -296,8 +296,8 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Court/HeadMaidApron.rsi
     slots:
+    - BACK
     - NECK
-    - SUITSTORAGE
     equippedState: equipped-NECK
   - type: Item
     sprite: _DreamFall/Clothing/Neck/Aprons/apron_inhands.rsi
@@ -469,8 +469,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/LadyShortCloak.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   - type: Item
     sprite: _DreamFall/Clothing/Neck/Cloaks/short_cloak_inhands.rsi

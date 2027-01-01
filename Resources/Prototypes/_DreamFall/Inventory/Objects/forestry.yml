@@ -36,7 +36,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Tools/woodcutters_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:

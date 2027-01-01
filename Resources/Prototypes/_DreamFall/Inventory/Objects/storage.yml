@@ -94,7 +94,6 @@
     sprite: _DreamFall/Clothing/Back/satchel.rsi
     slots:
     - BACK
-    - SUITSTORAGE
     equippedState: equipped-BACKPACK
   name: black travel satchel
 - type: entity

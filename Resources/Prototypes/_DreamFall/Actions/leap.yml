@@ -1,0 +1,8 @@
+- type: entity
+  id: DreamFallLeap
+  parent: ActionGravityJump
+  name: jump
+  description: Jump a short distance forward.
+  components:
+  - type: Action
+    useDelay: 3

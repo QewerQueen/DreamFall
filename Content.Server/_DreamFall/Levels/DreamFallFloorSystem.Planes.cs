@@ -15,7 +15,16 @@ public sealed partial class DreamFallFloorSystem
 {
     private readonly Dictionary<ICommonSession, EntityUid> _observers = new();
     private readonly HashSet<ICommonSession> _watching = new();
-    private readonly HashSet<EntityUid> _onSteps = new();
+    private sealed class Traverse(EntityUid start, EntityUid target, Vector2i cell, System.Numerics.Vector2 direction, float sign)
+    {
+        public readonly EntityUid Start = start;
+        public readonly EntityUid Target = target;
+        public readonly Vector2i Cell = cell;
+        public readonly System.Numerics.Vector2 Direction = direction;
+        public readonly float Sign = sign;
+    }
+
+    private readonly Dictionary<EntityUid, Traverse> _onSteps = new();
     private readonly HashSet<EntityUid> _stepping = new();
     private float _planeTimer;
     private float _cameraTimer;
@@ -25,6 +34,7 @@ public sealed partial class DreamFallFloorSystem
         var map = Transform(grid.Owner).MapUid!.Value;
         var plane = EnsureComp<DreamFallPlaneComponent>(map);
         plane.Grid = grid.Owner;
+        plane.Height = below == null ? -1 : CompOrNull<DreamFallFloorComponent>(grid.Owner)?.Above == null ? 1 : 0;
         plane.LowerGrid = below;
         Dirty(map, plane);
     }
@@ -40,20 +50,21 @@ public sealed partial class DreamFallFloorSystem
         {
             _cameraTimer = 0.25f;
             RefreshObservers();
+            RefreshLookouts();
         }
 
         _stepping.Clear();
         var planes = EntityQueryEnumerator<DreamFallPlaneComponent>();
         if (!planes.MoveNext(out _, out _))
         {
-            _onSteps.Clear();
+            ClearSteps();
             return;
         }
 
         var bodies = EntityQueryEnumerator<PhysicsComponent, TransformComponent>();
         while (bodies.MoveNext(out var uid, out _, out var xform))
         {
-            if (xform.Anchored || xform.MapUid is not { } map ||
+            if (xform.Anchored || HasComp<Content.Shared.Ghost.Components.GhostComponent>(uid) || xform.MapUid is not { } map ||
                 !TryComp<DreamFallPlaneComponent>(map, out var plane) ||
                 xform.ParentUid != map && xform.ParentUid != plane.Grid ||
                 uid == plane.Grid || !TryComp<MapGridComponent>(plane.Grid, out var source) ||
@@ -86,21 +97,54 @@ public sealed partial class DreamFallFloorSystem
             {
                 if (!TryComp<DreamFallLandingComponent>(anchor, out var stair))
                     continue;
-                _stepping.Add(uid);
-                if (_onSteps.Contains(uid) || !TryComp<MapGridComponent>(stair.Target, out var target) ||
+                if (!TryComp<MapGridComponent>(stair.Target, out var target) ||
                     !_maps.TryGetTileRef(stair.Target, target, cell, out var dest) || dest.Tile.IsEmpty ||
                     _turf.IsTileBlocked(dest, CollisionGroup.Impassable) ||
                     TryComp<PullableComponent>(uid, out var pulled) && pulled.BeingPulled ||
                     TryComp<PullerComponent>(uid, out var puller) && puller.Pulling != null)
                     break;
 
-                // Hold until the actor leaves the paired tread, regardless of walking direction.
-                _transform.SetCoordinates(uid, new EntityCoordinates(stair.Target, position.Position));
+                _stepping.Add(uid);
+                var local = position.Position - _maps.GridTileToLocal(plane.Grid, source, cell).Position;
+                if (!_onSteps.TryGetValue(uid, out var path) || path.Cell != cell ||
+                    (path.Start != plane.Grid && path.Target != plane.Grid))
+                {
+                    // Ashford has approach paths on all four sides. Keep the entry axis until we leave.
+                    var direction = Math.Abs(local.X) > Math.Abs(local.Y)
+                        ? new System.Numerics.Vector2(local.X > 0 ? -1 : 1, 0)
+                        : new System.Numerics.Vector2(0, local.Y > 0 ? -1 : 1);
+                    var ascending = CompOrNull<DreamFallFloorComponent>(plane.Grid)?.Above == stair.Target;
+                    path = new Traverse(plane.Grid, stair.Target, cell, direction, ascending ? 1f : -1f);
+                    _onSteps[uid] = path;
+                }
+
+                var progress = Math.Clamp(0.5f + System.Numerics.Vector2.Dot(local, path.Direction), 0f, 1f);
+                var motion = EnsureComp<DreamFallStairMotionComponent>(uid);
+                var lift = path.Sign * 0.35f * (1f - Math.Abs(progress * 2f - 1f));
+                if (Math.Abs(motion.Lift - lift) > 0.001f)
+                {
+                    motion.Lift = lift;
+                    Dirty(uid, motion);
+                }
+                // Cross at the crest, with hysteresis for small corrections near the midpoint.
+                if (plane.Grid == path.Start ? progress >= 0.5f : progress < 0.45f)
+                    _transform.SetCoordinates(uid, new EntityCoordinates(stair.Target, position.Position));
                 break;
             }
         }
-        _onSteps.Clear();
-        _onSteps.UnionWith(_stepping);
+        ClearSteps();
+    }
+
+    private void ClearSteps()
+    {
+        foreach (var uid in _onSteps.Keys)
+        {
+            if (_stepping.Contains(uid))
+                continue;
+            _onSteps.Remove(uid);
+            if (!TerminatingOrDeleted(uid))
+                RemComp<DreamFallStairMotionComponent>(uid);
+        }
     }
 
     // One moving PVS origin per viewer, independent of the number of exposed cells.
@@ -118,8 +162,8 @@ public sealed partial class DreamFallFloorSystem
             var point = _transform.WithEntityId(xform.Coordinates, plane.Grid);
             var center = _maps.CoordinatesToTile(plane.Grid, source, point);
             var exposed = false;
-            for (var y = -10; y <= 10 && !exposed; y++)
-            for (var x = -12; x <= 12; x++)
+            for (var y = -14; y <= 14 && !exposed; y++)
+            for (var x = -18; x <= 18; x++)
             {
                 var cell = center + new Vector2i(x, y);
                 if ((!_maps.TryGetTileRef(plane.Grid, source, cell, out var tile) || tile.Tile.IsEmpty) &&

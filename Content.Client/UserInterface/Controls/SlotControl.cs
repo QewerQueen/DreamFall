@@ -227,6 +227,15 @@ namespace Content.Client.UserInterface.Controls
         /// <summary>
         /// Causes the control to display a placeholder prototype, optionally faded
         /// </summary>
+        internal void UseCompactLayout()
+        {
+            MinSize = SetSize = new Vector2(40);
+            ButtonRect.TextureScale = HighlightRect.TextureScale = BlockedRect.TextureScale = new Vector2(1.25f);
+            SpriteView.Scale = ProtoView.Scale = HoverSpriteView.Scale = new Vector2(1.25f);
+            SpriteView.SetSize = ProtoView.SetSize = HoverSpriteView.SetSize = new Vector2(40);
+            StorageButton.Scale = new Vector2(0.55f);
+        }
+
         public void SetEntity(EntityUid? ent)
         {
             SpriteView.SetEntity(ent);
@@ -277,7 +286,8 @@ namespace Content.Client.UserInterface.Controls
                 {
                     "head" => 28, "mask" => 21, "jumpsuit" => 23, "legs" => 25,
                     "neck" => 26, "gloves" => 29, "shoes" => 30, "belt" => 32,
-                    "back" => 33, "outerClothing" => 34, "pocket1" or "pocket2" => 27,
+                    "mouth" => 22, "ring" => 24, "wrists" => 35, "cloak" => 31,
+                    "back" or "backLeft" => 33, "outerClothing" => 34, "pocket1" or "pocket2" => 27,
                     _ => -1
                 }
             };
@@ -285,6 +295,12 @@ namespace Content.Client.UserInterface.Controls
             {
                 var atlas = IoCManager.Resolve<IResourceCache>()
                     .GetResource<TextureResource>("/Textures/_DreamFall/Vanderlin/roguehud.png").Texture;
+                if (cell is >= 21 and <= 35)
+                {
+                    ButtonRect.Modulate = Entity.HasValue ? Color.White : new Color(3.1f, 2.9f, 2.5f);
+                    if (Entity.HasValue)
+                        cell = 19;
+                }
                 var origin = new Vector2(cell % 20, cell / 20) * 32;
                 texture = new AtlasTexture(atlas, UIBox2.FromDimensions(origin, new Vector2(32)));
             }

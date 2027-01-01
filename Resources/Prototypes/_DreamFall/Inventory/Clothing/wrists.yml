@@ -12,7 +12,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Wristbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: wristbow
 - type: entity
   id: DreamFallGearWristbowBracers
@@ -28,6 +28,6 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingWristsBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: wristbow bracers

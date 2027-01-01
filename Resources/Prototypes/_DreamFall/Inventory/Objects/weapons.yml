@@ -11,7 +11,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AavnicLance.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -31,8 +31,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AgedShortSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -51,8 +51,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -95,7 +95,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AllfatherCovenantShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -114,8 +114,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/cudgel_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -137,8 +137,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -160,8 +160,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -222,8 +222,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/AncientAlloyAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -289,7 +289,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/AncientSiegebow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: ancient siegebow
 - type: entity
   id: DreamFallGearAnointedGreatsword
@@ -305,8 +305,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AnointedGreatsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -325,8 +325,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AnointedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -345,8 +345,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AnointedMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -407,7 +407,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -426,8 +426,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -484,8 +484,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AutumnElvenLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -505,8 +505,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AvantyneArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -578,8 +578,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AvantyneRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -599,8 +599,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/AvantyneThreadedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -620,7 +620,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AvantyneTowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -640,8 +640,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BailiffFlangedMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -661,8 +661,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BanneretBuckler.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -717,8 +717,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -762,8 +762,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BeardedAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -783,8 +783,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BellRinger.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -804,8 +804,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/AnointedGreatsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -825,8 +825,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -857,8 +857,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/blacksteel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -881,8 +881,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelBattleWrench.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -954,8 +954,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -991,7 +991,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelGreatAxe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1011,7 +1011,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelHalberd.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1099,7 +1099,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelLance.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1119,8 +1119,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1140,8 +1140,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1181,8 +1181,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelOrnateSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1218,7 +1218,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1238,8 +1238,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1283,7 +1283,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1303,7 +1303,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1363,7 +1363,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelTowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1383,8 +1383,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelWarhammer.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1426,8 +1426,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1447,8 +1447,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverBroadsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1468,8 +1468,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverExecutionerSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1489,8 +1489,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1510,8 +1510,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverFlangedMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1547,7 +1547,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverHalberd.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1624,8 +1624,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1645,8 +1645,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverShortSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1666,7 +1666,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1686,8 +1686,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverTomahawk.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1706,7 +1706,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/BloodlockRifle.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1750,8 +1750,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BluntTrainingLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1771,7 +1771,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BoStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1790,7 +1790,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -1813,8 +1813,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BoardingCutlass.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1833,7 +1833,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BoneShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1852,8 +1852,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -1875,8 +1875,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BrokenArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1896,8 +1896,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BrokenSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1916,8 +1916,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -1960,8 +1960,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeBattleAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2001,8 +2001,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeBattleWrench.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2034,8 +2034,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeBroadsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2075,8 +2075,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeFalchion.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2096,8 +2096,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/BronzeFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2129,8 +2129,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeGladius.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2149,7 +2149,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2172,8 +2172,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeGreatKhopesh.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2192,7 +2192,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2226,7 +2226,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2283,8 +2283,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeKhopesh.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2324,8 +2324,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2377,7 +2377,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2396,7 +2396,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BronzeTrident.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2416,8 +2416,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeWarclub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2459,7 +2459,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeWingedSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2479,8 +2479,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BucklerShield.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2515,8 +2515,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Ciupaga.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2551,8 +2551,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2592,9 +2592,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/CommandantSparkPistol.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: commandant spark pistol
 - type: entity
   id: DreamFallGearConjuredSkeletonWarSpear
@@ -2609,7 +2609,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2651,8 +2651,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/CopperBludgeon.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2672,8 +2672,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/CopperMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2693,8 +2693,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/CopperRhomphaia.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2749,7 +2749,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/CourtMagosStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2769,8 +2769,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/CupHiltRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2881,7 +2881,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Pact/DarksteelFlamberge.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2901,8 +2901,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Pact/DarksteelSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2942,7 +2942,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverScythe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2962,8 +2962,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SteelFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3002,8 +3002,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -3025,8 +3025,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -3069,8 +3069,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3090,8 +3090,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3111,8 +3111,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3162,8 +3162,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3231,8 +3231,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3252,7 +3252,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitFlamberge.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3272,8 +3272,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGladius.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3309,7 +3309,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGreatshield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3357,7 +3357,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitHoplon.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3389,8 +3389,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitKhopesh.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3427,8 +3427,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3448,8 +3448,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitShortSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3499,7 +3499,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3539,7 +3539,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitTowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3559,8 +3559,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitWarhammer.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3579,8 +3579,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/DesertRiderSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3600,8 +3600,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DivineLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3640,7 +3640,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/DwarvenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3715,8 +3715,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3736,8 +3736,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ElegantlyDecoratedRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3772,7 +3772,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/ElvenGlaive.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3791,8 +3791,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/ElvenLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3812,8 +3812,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ElvenSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3832,8 +3832,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ElvenShortsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3872,7 +3872,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/EmberSparkLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: ember spark launcher
 - type: entity
   id: DreamFallGearEmptyBoltPouch
@@ -3941,8 +3941,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/cudgel_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -3964,8 +3964,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -3987,7 +3987,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -4010,7 +4010,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Estoc.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4029,8 +4029,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4049,8 +4049,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -4072,8 +4072,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -4096,8 +4096,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4116,7 +4116,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/FarmScythe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4136,8 +4136,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4156,7 +4156,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
@@ -4175,7 +4175,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/AncientSiegebow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: filigree siegebow
 - type: entity
   id: DreamFallGearFiligreeSlurbow
@@ -4191,7 +4191,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: filigree slurbow
 - type: entity
   id: DreamFallGearFilledArrowQuiver
@@ -4291,8 +4291,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Flail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4312,7 +4312,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4352,7 +4352,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ForgeFlameblade.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4388,8 +4388,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ForgottenBlade.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4408,7 +4408,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/ForkedSparkLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: forked spark launcher
 - type: entity
   id: DreamFallGearFreifechterPlugDagger
@@ -4444,8 +4444,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/FreifechterSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4465,7 +4465,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GhastlyShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4485,8 +4485,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GildedBattleAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4506,8 +4506,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GildedGladius.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4545,8 +4545,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GildedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4566,8 +4566,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GildedSilverMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4587,8 +4587,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GildedSilverSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4608,8 +4608,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GildedWarclub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4628,7 +4628,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -4651,8 +4651,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/GoatHornBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: goat horn bow
 - type: entity
   id: DreamFallGearGoedendag
@@ -4719,8 +4719,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GoldenArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4740,7 +4740,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Pact/GoldenCrossStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4760,8 +4760,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/GoldenMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4781,7 +4781,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GoldenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4801,7 +4801,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GoldenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4837,7 +4837,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4856,7 +4856,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GreatHoplon.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4876,7 +4876,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4896,7 +4896,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Greatflail.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4933,7 +4933,6 @@
     sprite: _DreamFall/Objects/DunWorld/GreatweaponStrap.rsi
     slots:
     - BACK
-    - SUITSTORAGE
   name: greatweapon strap
 - type: entity
   id: DreamFallGearGrenzelZweihander
@@ -4949,7 +4948,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -4968,8 +4967,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GrenzelhoftLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5007,8 +5006,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/GronnicHinterblade.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5027,7 +5026,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
@@ -5045,8 +5044,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/cudgel_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5068,7 +5067,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5108,7 +5107,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5131,8 +5130,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/HankyuBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: hankyu bow
 - type: entity
   id: DreamFallGearHeaterShield
@@ -5148,8 +5147,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/HeaterShield.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5239,8 +5238,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/HookSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5300,9 +5299,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/HushedSparkPistol.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: hushed spark pistol
 - type: entity
   id: DreamFallGearHussarOfficerScabbard
@@ -5320,7 +5319,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: hussar officer scabbard
 - type: entity
   id: DreamFallGearHussarSparkPistol
@@ -5335,9 +5333,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/HussarSparkPistol.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: hussar spark pistol
 - type: entity
   id: DreamFallGearHwando
@@ -5353,8 +5351,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Hwando.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5376,7 +5374,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: hwang scabbard
 - type: entity
   id: DreamFallGearImprovisedBillhook
@@ -5407,8 +5404,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5431,8 +5428,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronBandedSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5452,8 +5449,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronBattleWrench.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5553,7 +5550,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronDory.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -5573,8 +5570,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5594,8 +5591,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronFistClub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5615,7 +5612,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Thresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -5650,7 +5647,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5673,8 +5670,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronHatchet.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5710,8 +5707,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronHuntingMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5761,8 +5758,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5781,8 +5778,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/iron_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5805,8 +5802,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5846,7 +5843,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/IronQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -5866,8 +5863,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5886,8 +5883,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -5910,8 +5907,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -5962,8 +5959,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronStuddedFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6015,8 +6012,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IronWarclub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6035,8 +6032,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/iron_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6058,7 +6055,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/JagerSparkArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: jager spark arquebus
 - type: entity
   id: DreamFallGearJagerWardArquebus
@@ -6073,7 +6070,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/JagerWardArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6093,8 +6090,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/JagerWorkBlade.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6113,8 +6110,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6136,7 +6133,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/JumonjiYari.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6176,7 +6173,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6310,7 +6307,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: kazengun scabbard
 - type: entity
   id: DreamFallGearKeepStandard
@@ -6325,7 +6321,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6348,7 +6344,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6367,8 +6363,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6387,8 +6383,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Kodachi.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6407,8 +6403,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6467,7 +6463,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/LacquerEmberLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: lacquer ember launcher
 - type: entity
   id: DreamFallGearLacquerForkedLauncher
@@ -6482,7 +6478,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/LacquerForkedLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: lacquer forked launcher
 - type: entity
   id: DreamFallGearLacquerScabbard
@@ -6500,7 +6496,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: lacquer scabbard
 - type: entity
   id: DreamFallGearLacquerSparkArquebus
@@ -6515,7 +6510,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/LacquerSparkArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: lacquer spark arquebus
 - type: entity
   id: DreamFallGearLance
@@ -6530,7 +6525,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6552,7 +6547,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/amethyst_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6574,7 +6569,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/topaz_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6597,8 +6592,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/LithmycMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6617,8 +6612,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -6697,8 +6692,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6734,8 +6729,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Maciejowski.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6817,7 +6812,7 @@
   - type: Clothing
     sprite: _DreamFall/Martyr/MartyrCharge.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6929,7 +6924,7 @@
   - type: Clothing
     sprite: _DreamFall/Martyr/MartyrReap.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6949,8 +6944,8 @@
   - type: Clothing
     sprite: _DreamFall/Martyr/MartyrVerdict.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6970,8 +6965,7 @@
   - type: Clothing
     sprite: _DreamFall/Martyr/MartyrVestments.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-CLOAK
   name: martyr vestments
 - type: entity
@@ -7027,7 +7021,6 @@
     sprite: _DreamFall/Objects/Weapons/Melee/Scabbards/MiaodaoScabbard.rsi
     slots:
     - BACK
-    - SUITSTORAGE
   name: miaodao scabbard
 - type: entity
   id: DreamFallGearMilitaryBillhook
@@ -7059,8 +7052,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/MilitiaFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7095,7 +7088,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/MilitiaScythe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7203,8 +7196,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7227,8 +7220,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7251,8 +7244,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7272,7 +7265,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7324,8 +7317,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7345,8 +7338,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7366,7 +7359,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7386,7 +7379,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7406,7 +7399,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7429,7 +7422,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7451,8 +7444,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7471,7 +7464,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7511,8 +7504,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7531,7 +7524,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/MosaicEmberLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: mosaic ember launcher
 - type: entity
   id: DreamFallGearMosaicForkedLauncher
@@ -7546,7 +7539,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/MosaicForkedLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: mosaic forked launcher
 - type: entity
   id: DreamFallGearMosaicSparkArquebus
@@ -7561,7 +7554,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/MosaicSparkArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: mosaic spark arquebus
 - type: entity
   id: DreamFallGearMushirScimitar
@@ -7577,8 +7570,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/MushirScimitar.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7616,7 +7609,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7639,7 +7632,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/NalediWarstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7679,8 +7672,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7717,7 +7710,6 @@
     sprite: _DreamFall/Objects/Weapons/Melee/Scabbards/NodachiSaya.rsi
     slots:
     - BACK
-    - SUITSTORAGE
   name: nodachi saya
 - type: entity
   id: DreamFallGearOakHuntingBow
@@ -7732,8 +7724,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/oak_hunting_bow_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/oak_hunting_bow_inhands.rsi
@@ -7751,8 +7743,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/OathAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7771,8 +7763,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/OathkeeperLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7811,8 +7803,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7852,8 +7844,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -7874,7 +7866,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/PantheonTowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7926,8 +7918,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/PhysicianCaneBlade.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7947,8 +7939,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Pact/PlagueAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7967,8 +7959,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7987,7 +7979,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -8081,8 +8073,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/PulaskiAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8102,7 +8094,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/PurgatoryCulverin.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8218,8 +8210,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8239,7 +8231,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitFlamberge.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8259,8 +8251,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGladius.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8296,7 +8288,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGreatshield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8316,7 +8308,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitHoplon.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8366,8 +8358,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitKhopesh.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8403,8 +8395,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -8427,8 +8419,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8448,8 +8440,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitShortSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8499,7 +8491,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8539,7 +8531,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitTowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8559,8 +8551,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitWarhammer.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8580,8 +8572,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8601,8 +8593,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/RecurveBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: recurve bow
 - type: entity
   id: DreamFallGearReformistBanner
@@ -8617,7 +8609,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/ReformistBanner.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8636,8 +8628,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ReformistLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8673,8 +8665,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -8697,7 +8689,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/RiderShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8717,7 +8709,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/RubyGreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8737,8 +8729,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/RumaHwando.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8757,9 +8749,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/RuneSparkPistol.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: rune spark pistol
 - type: entity
   id: DreamFallGearRuneSparkRifle
@@ -8774,7 +8766,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/RuneSparkRifle.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -8812,8 +8804,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8853,8 +8845,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Samjeongdo.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8873,8 +8865,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -8957,8 +8949,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -8998,8 +8990,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9019,7 +9011,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/ShepherdQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9039,7 +9031,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Shillelagh.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9059,8 +9051,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9100,8 +9092,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverBattleWrench.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9120,8 +9112,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9218,8 +9210,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9242,8 +9234,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverFlangedMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9279,7 +9271,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverHalberd.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9334,7 +9326,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow_inhands.rsi
@@ -9353,7 +9345,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: silver inlay slurbow
 - type: entity
   id: DreamFallGearSilverJavelin
@@ -9402,8 +9394,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9425,8 +9417,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9449,8 +9441,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverMorningstar.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9469,8 +9461,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9490,7 +9482,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9510,8 +9502,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9531,7 +9523,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverScythe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9551,8 +9543,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverShortSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9590,7 +9582,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -9610,8 +9602,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SilverThreadedCaneSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9651,8 +9643,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverTomahawk.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9692,8 +9684,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverWarAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9713,8 +9705,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverWarclub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9734,8 +9726,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SilverWarhammer.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9779,7 +9771,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: simple scabbard
 - type: entity
   id: DreamFallGearSlayerAxe
@@ -9794,8 +9785,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SlayerAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9814,8 +9805,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SlayerGreataxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -9846,7 +9837,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: slurbow
 - type: entity
   id: DreamFallGearSmallSparkCapsulePouch
@@ -9879,7 +9870,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9901,8 +9892,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9922,8 +9913,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9945,8 +9936,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -9984,7 +9975,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: spark arquebus
 - type: entity
   id: DreamFallGearSparkCapsule
@@ -10028,9 +10019,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/SparkPistol.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: spark pistol
 - type: entity
   id: DreamFallGearSparringSpear
@@ -10082,8 +10073,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SpiderFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10103,7 +10094,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SpiderFlamberge.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10161,8 +10152,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10182,8 +10173,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/StalkerRecurveBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: stalker recurve bow
 - type: entity
   id: DreamFallGearStalkerSmallsword
@@ -10199,8 +10190,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/StalkerSmallsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10219,8 +10210,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10254,7 +10245,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SteelAssegai.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10294,8 +10285,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelBattleWrench.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10314,8 +10305,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10360,7 +10351,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelDoubleAxe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10380,8 +10371,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10401,7 +10392,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelFishingSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10421,8 +10412,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SteelFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10442,8 +10433,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelFlangedMace.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10482,7 +10473,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10505,8 +10496,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelHeavyScimitar.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10526,8 +10517,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelHuntingMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10584,8 +10575,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10607,8 +10598,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SteelMorningstar.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10668,7 +10659,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10708,7 +10699,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelScutum.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -10728,8 +10719,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelShamshir.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10748,8 +10739,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10772,8 +10763,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10890,8 +10881,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteelWarclub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -10910,8 +10901,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10933,8 +10924,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/steel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -10956,8 +10947,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/stone_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11025,8 +11016,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11067,7 +11058,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11086,8 +11077,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11110,7 +11101,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: sword cane sheath
 - type: entity
   id: DreamFallGearSwordOfTheMadDuke
@@ -11126,8 +11116,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SwordOfTheMadDuke.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11146,7 +11136,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/SzorendnizinaBanner.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11165,8 +11155,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11186,8 +11176,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11208,8 +11198,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SteelFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11229,8 +11219,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/TempleLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11249,8 +11239,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11271,7 +11261,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11291,7 +11281,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/TempleSpear.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11311,8 +11301,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Pact/TestamentRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11368,8 +11358,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/ThreadedCaneSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11389,7 +11379,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/TowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11408,8 +11398,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/TownHuntingBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: town hunting bow
 - type: entity
   id: DreamFallGearTownHuntingSword
@@ -11425,8 +11415,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/TownHuntingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11485,8 +11475,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/Valaska.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11521,7 +11511,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11543,7 +11533,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/SparkLaunchers/WardArquebus.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11563,8 +11553,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/WardenRecurveBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: warden recurve bow
 - type: entity
   id: DreamFallGearWardenSAxe
@@ -11580,8 +11570,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WardenSAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11621,8 +11611,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/WarpedClub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11641,8 +11631,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/watchman_bow_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/watchman_bow_inhands.rsi
@@ -11697,8 +11687,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoadRecurveBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: woad recurve bow
 - type: entity
   id: DreamFallGearWoodenDagger
@@ -11734,7 +11724,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11754,7 +11744,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -11773,7 +11763,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/wooden_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11808,8 +11798,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11829,8 +11819,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenWarClub.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11938,8 +11928,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -11958,8 +11948,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -11982,8 +11972,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12003,8 +11993,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12023,8 +12013,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12047,7 +12037,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Estoc.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -12066,8 +12056,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12090,7 +12080,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -12109,7 +12099,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/topaz_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12132,8 +12122,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12152,8 +12142,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12176,8 +12166,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12196,8 +12186,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12216,8 +12206,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12239,8 +12229,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12259,8 +12249,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12282,8 +12272,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12305,8 +12295,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12328,8 +12318,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12352,8 +12342,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12372,8 +12362,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12396,8 +12386,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12417,8 +12407,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12525,8 +12515,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12549,8 +12539,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12570,8 +12560,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12591,8 +12581,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12612,8 +12602,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12633,8 +12623,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12653,8 +12643,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12677,8 +12667,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12698,8 +12688,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12721,7 +12711,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: workshop commandant scane
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForArmingSword
@@ -12736,8 +12725,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12759,8 +12748,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12782,7 +12771,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12804,8 +12793,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12848,8 +12837,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12869,8 +12858,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12890,8 +12879,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -12926,7 +12915,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -12949,7 +12938,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Estoc.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -12968,8 +12957,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13024,7 +13013,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13043,7 +13032,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13066,7 +13055,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Thresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13107,7 +13096,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13129,8 +13118,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13153,8 +13142,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -13174,8 +13163,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -13194,8 +13183,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13217,8 +13206,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13263,8 +13252,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -13284,8 +13273,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SteelFlail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -13304,7 +13293,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13326,8 +13315,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13350,7 +13339,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13369,8 +13358,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13392,8 +13381,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13415,8 +13404,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/steel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13439,7 +13428,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13459,8 +13448,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -13495,7 +13484,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13517,7 +13506,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13555,7 +13544,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13578,7 +13567,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13597,8 +13586,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13620,8 +13609,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13643,8 +13632,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13666,7 +13655,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13688,7 +13677,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13742,8 +13731,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13765,8 +13754,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -13789,7 +13778,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13825,7 +13814,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -13860,8 +13849,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14013,7 +14002,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14035,7 +14024,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14058,8 +14047,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BucklerShield.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14079,8 +14068,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/HeaterShield.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14099,7 +14088,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14122,7 +14111,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -14142,7 +14131,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/TowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -14162,8 +14151,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14183,8 +14172,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14203,8 +14192,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14226,8 +14215,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14250,8 +14239,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14270,8 +14259,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14294,8 +14283,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14315,8 +14304,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14336,8 +14325,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14356,8 +14345,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14380,8 +14369,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BoardingCutlass.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14400,8 +14389,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14424,8 +14413,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14445,8 +14434,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14481,7 +14470,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14504,8 +14493,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14525,8 +14514,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14578,7 +14567,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -14598,7 +14587,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -14618,7 +14607,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -14637,7 +14626,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/topaz_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14660,8 +14649,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14681,8 +14670,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14702,8 +14691,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14722,8 +14711,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14742,8 +14731,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14765,8 +14754,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14788,8 +14777,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -14808,8 +14797,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14853,8 +14842,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -14987,8 +14976,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15007,8 +14996,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15030,8 +15019,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15053,8 +15042,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15073,8 +15062,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15093,8 +15082,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15116,8 +15105,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15140,8 +15129,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DivineLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15160,8 +15149,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15184,7 +15173,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -15203,7 +15192,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/topaz_staff_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15357,7 +15346,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15379,7 +15368,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15401,8 +15390,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15424,8 +15413,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15444,8 +15433,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15468,8 +15457,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15488,8 +15477,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15512,8 +15501,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15532,8 +15521,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15555,8 +15544,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15575,7 +15564,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15597,7 +15586,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15619,8 +15608,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15639,8 +15628,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KnightPoleaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15659,7 +15648,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15681,8 +15670,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15704,8 +15693,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15727,8 +15716,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15750,8 +15739,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15770,8 +15759,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15794,8 +15783,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverArmingSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15814,8 +15803,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15838,8 +15827,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BucklerShield.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15923,8 +15912,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15943,8 +15932,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -15963,8 +15952,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -15986,8 +15975,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16009,8 +15998,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16033,8 +16022,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16053,8 +16042,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16073,8 +16062,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16096,8 +16085,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16120,8 +16109,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16157,7 +16146,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -16192,8 +16181,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16215,8 +16204,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16239,8 +16228,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16260,7 +16249,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -16279,8 +16268,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16303,8 +16292,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16323,8 +16312,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16362,7 +16351,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16385,8 +16374,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16493,8 +16482,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16517,8 +16506,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -16537,8 +16526,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16560,8 +16549,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16583,8 +16572,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16646,8 +16635,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/cudgel_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16669,8 +16658,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/cudgel_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16736,7 +16725,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16758,7 +16747,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16868,8 +16857,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/iron_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16891,8 +16880,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/iron_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16914,8 +16903,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16937,8 +16926,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16960,8 +16949,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_warhammer_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -16983,8 +16972,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17007,8 +16996,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17028,8 +17017,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17048,8 +17037,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17071,8 +17060,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17094,8 +17083,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17117,8 +17106,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17140,8 +17129,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17181,8 +17170,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedRapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17202,8 +17191,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17222,7 +17211,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17267,7 +17256,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Estoc.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17287,8 +17276,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17308,7 +17297,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Thresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17360,7 +17349,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17396,7 +17385,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17416,7 +17405,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17435,8 +17424,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17458,8 +17447,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17482,8 +17471,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17503,8 +17492,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17523,8 +17512,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17546,8 +17535,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17570,7 +17559,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Thresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17590,7 +17579,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17610,7 +17599,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -17629,8 +17618,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17652,7 +17641,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17674,7 +17663,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17696,7 +17685,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17718,8 +17707,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17742,8 +17731,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17763,8 +17752,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17784,8 +17773,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17805,8 +17794,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17825,8 +17814,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17845,8 +17834,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -17953,8 +17942,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecoratedLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17973,8 +17962,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/EtruscanLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -17993,8 +17982,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18016,8 +18005,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18040,8 +18029,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18061,8 +18050,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18082,8 +18071,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ElvenSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18103,8 +18092,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18123,7 +18112,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/great_axe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18145,7 +18134,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18167,7 +18156,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18189,8 +18178,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18212,8 +18201,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18235,8 +18224,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/blacksteel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18258,8 +18247,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/steel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18281,8 +18270,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/ReformistLongsword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18301,8 +18290,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/stone_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18341,7 +18330,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -18392,8 +18381,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18415,8 +18404,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18439,8 +18428,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18460,8 +18449,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Maciejowski.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18497,7 +18486,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -18532,8 +18521,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18751,8 +18740,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18775,8 +18764,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18796,8 +18785,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18832,8 +18821,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Kriegmesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18852,8 +18841,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18876,7 +18865,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrenzelZweihander.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -18895,8 +18884,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18919,8 +18908,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18939,8 +18928,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -18963,8 +18952,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -18984,8 +18973,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Sabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19005,8 +18994,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19026,7 +19015,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GreaterStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -19045,8 +19034,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -19068,8 +19057,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -19092,7 +19081,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -19111,8 +19100,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -19135,8 +19124,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19156,8 +19145,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19177,8 +19166,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19198,8 +19187,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronMesser.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -19219,7 +19208,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Estoc.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -19238,8 +19227,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -19264,7 +19253,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: xinyi gold scabbard
 - type: entity
   id: DreamFallGearYewLongbow
@@ -19280,8 +19268,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/YewLongbow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: yew longbow
 - type: entity
   id: DreamFallGearYumiBow
@@ -19297,6 +19285,6 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/YumiBow.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   name: yumi bow

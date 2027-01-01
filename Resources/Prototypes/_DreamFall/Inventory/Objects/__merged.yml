@@ -100,7 +100,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -120,7 +120,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodenQuarterstaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:

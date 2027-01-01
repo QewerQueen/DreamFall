@@ -12,9 +12,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/AllfatherOpenTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: allfather open tabard
 - type: entity
@@ -30,11 +28,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BanneretCape.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: banneret cape
 - type: entity
@@ -50,11 +44,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BishopCape.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: bishop cape
 - type: entity
@@ -70,11 +60,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BishopStole.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: bishop stole
 - type: entity
@@ -90,11 +76,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BlackBlessedRobe.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: black blessed robe
 - type: entity
@@ -111,8 +93,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakFur.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: black fur cloak
 - type: entity
@@ -128,9 +109,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BlacksmithLeatherApron.rsi
     slots:
-    - BELT
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: blacksmith leather apron
 - type: entity
@@ -146,11 +125,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/BloodSash.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: blood sash
 - type: entity
@@ -166,11 +141,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/CataphractCloak.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: cataphract cloak
 - type: entity
@@ -187,8 +158,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakAllfatherDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak allfather devotee tabard
 - type: entity
@@ -205,9 +175,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakAllfatherTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak allfather tabard
 - type: entity
@@ -224,8 +192,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakChasuble.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak chasuble
 - type: entity
@@ -242,8 +209,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakDeathDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak death devotee tabard
 - type: entity
@@ -260,8 +226,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakDeathTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak death tabard
 - type: entity
@@ -278,8 +243,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakDesertCape.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak desert cape
 - type: entity
@@ -296,8 +260,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakForgeDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak forge devotee tabard
 - type: entity
@@ -314,8 +277,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakForgeTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak forge tabard
 - type: entity
@@ -332,8 +294,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakFur.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak fur
 - type: entity
@@ -350,8 +311,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakGoldenOrder.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak golden order
 - type: entity
@@ -367,9 +327,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenOrderSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak golden order surcoat
 - type: entity
@@ -385,9 +343,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenPantheonSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak golden pantheon surcoat
 - type: entity
@@ -403,9 +359,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakGoldenSunSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak golden sun surcoat
 - type: entity
@@ -422,9 +376,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakGuardHood.rsi
     slots:
-    - HEAD
-    - MASK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak guard hood
 - type: entity
@@ -441,9 +393,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakGuardJupon.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak guard jupon
 - type: entity
@@ -460,9 +410,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakGuardSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak guard surcoat
 - type: entity
@@ -478,8 +426,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakJinbaori.rsi
     slots:
-    - BACK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak jinbaori
 - type: entity
@@ -496,9 +443,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakJupon.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak jupon
 - type: entity
@@ -514,10 +459,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakJusticeCleric.rsi
     slots:
-    - BACK
-    - MASK
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak justice cleric
 - type: entity
@@ -534,8 +476,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakJusticeDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak justice devotee tabard
 - type: entity
@@ -552,9 +493,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakJusticeTabard.rsi
     slots:
-    - MASK
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak justice tabard
 - type: entity
@@ -571,9 +510,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakKnightTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak knight tabard
 - type: entity
@@ -590,8 +527,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakLordly.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak lordly
 - type: entity
@@ -608,8 +544,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakLoveDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak love devotee tabard
 - type: entity
@@ -626,8 +561,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakLoveTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak love tabard
 - type: entity
@@ -644,9 +578,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakMartyr.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak martyr
 - type: entity
@@ -663,7 +595,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakMatron.rsi
     slots:
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak matron
 - type: entity
@@ -680,8 +612,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakMoonDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak moon devotee tabard
 - type: entity
@@ -697,9 +628,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOathkeeperJupon.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak oathkeeper jupon
 - type: entity
@@ -715,9 +644,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOathkeeperSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak oathkeeper surcoat
 - type: entity
@@ -733,8 +660,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakOrderOfSun.rsi
     slots:
-    - BACK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak order of sun
 - type: entity
@@ -751,8 +677,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakPantheon.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak pantheon
 - type: entity
@@ -769,8 +694,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakPantheonTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak pantheon tabard
 - type: entity
@@ -787,8 +711,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakPlagueDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak plague devotee tabard
 - type: entity
@@ -805,8 +728,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakPlagueTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak plague tabard
 - type: entity
@@ -822,9 +744,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakPlainSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak plain surcoat
 - type: entity
@@ -841,9 +761,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakRetinueTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak retinue tabard
 - type: entity
@@ -860,8 +778,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSeaDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak sea devotee tabard
 - type: entity
@@ -878,9 +795,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakSeaTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak sea tabard
 - type: entity
@@ -896,9 +811,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakShortJupon.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak short jupon
 - type: entity
@@ -914,9 +827,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverOrderSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak silver order surcoat
 - type: entity
@@ -932,9 +843,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverPantheonSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak silver pantheon surcoat
 - type: entity
@@ -950,9 +859,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSilverSunSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak silver sun surcoat
 - type: entity
@@ -968,8 +875,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSleevedTabard.rsi
     slots:
-    - BACK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak sleeved tabard
 - type: entity
@@ -986,8 +892,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakSunDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak sun devotee tabard
 - type: entity
@@ -1004,8 +909,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakSunTabard.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak sun tabard
 - type: entity
@@ -1022,9 +926,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak tabard
 - type: entity
@@ -1040,9 +942,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakTraditionalWhiteTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak traditional white tabard
 - type: entity
@@ -1059,8 +959,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakTrickery.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak trickery
 - type: entity
@@ -1077,8 +976,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakTrickeryDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak trickery devotee tabard
 - type: entity
@@ -1095,8 +993,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakWardenFur.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak warden fur
 - type: entity
@@ -1113,8 +1010,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/ClothingCloakWildsDevoteeTabard.rsi
     slots:
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: clothing cloak wilds devotee tabard
 - type: entity
@@ -1130,11 +1026,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/CloudPatternCloak.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: cloud pattern cloak
 - type: entity
@@ -1151,9 +1043,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakGuardHood.rsi
     slots:
-    - HEAD
-    - MASK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: crimson magos mantle
 - type: entity
@@ -1170,9 +1060,7 @@
   - type: Clothing
     sprite: _DreamFall/RealmColors/ClothingCloakGuardSurcoat.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: crimson surcoat
 - type: entity
@@ -1189,9 +1077,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: crimson tabard
 - type: entity
@@ -1208,9 +1094,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakJupon.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: decrepit jupon
 - type: entity
@@ -1227,9 +1111,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingCloakTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: decrepit tabard
 - type: entity
@@ -1245,11 +1127,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/FurOvercoat.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: fur overcoat
 - type: entity
@@ -1265,11 +1143,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/HierophantSash.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: hierophant sash
 - type: entity
@@ -1285,11 +1159,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/LeopardPeltCloak.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: leopard pelt cloak
 - type: entity
@@ -1305,11 +1175,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/LirvanSilks.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: lirvan silks
 - type: entity
@@ -1325,8 +1191,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/MinotaurHideCloak.rsi
     slots:
-    - BACK
-    - NECK
+    - CLOAK
     equippedState: equipped-NECK
   name: minotaur hide cloak
 - type: entity
@@ -1342,11 +1207,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/OrdinatorCape.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: ordinator cape
 - type: entity
@@ -1362,11 +1223,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Cloaks/Regional/PsaltristStole.rsi
     slots:
-    - BACK
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: psaltrist stole
 - type: entity
@@ -1382,9 +1239,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/SunEmblemTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: sun emblem tabard
 - type: entity
@@ -1400,9 +1255,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/SuppleLeatherTabard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: supple leather tabard
 - type: entity
@@ -1419,9 +1272,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/TrickeryFaschingLeotard.rsi
     slots:
-    - INNERCLOTHING
-    - NECK
-    - OUTERCLOTHING
+    - CLOAK
     equippedState: equipped-NECK
   name: trickery fasching leotard
 - type: entity
@@ -1437,7 +1288,6 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Neck/Cloaks/TyescaBannerCloak.rsi
     slots:
-    - NECK
-    - SUITSTORAGE
+    - CLOAK
     equippedState: equipped-NECK
   name: tyesca banner cloak

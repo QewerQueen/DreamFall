@@ -22,9 +22,13 @@ public sealed partial class SeparatedChatGameScreen : InGameScreen
         IoCManager.InjectDependencies(this);
         RobustXamlLoader.Load(this);
 
+        Hotbar.UseSideEquipment();
+        Tabs.OptionsChanged += visible => TopBar.Visible = visible;
+        Chat.ChatWindowPanel.PanelOverride = new Robust.Client.Graphics.StyleBoxFlat(Robust.Shared.Maths.Color.Black);
+
         AutoscaleMaxResolution = new Vector2i(1080, 770);
 
-        SetAnchorPreset(ScreenContainer, LayoutPreset.Wide);
+        SetAnchorPreset(HudRoot, LayoutPreset.Wide);
         SetAnchorPreset(ViewportContainer, LayoutPreset.Wide);
         SetAnchorPreset(MainViewport, LayoutPreset.Wide);
         SetAnchorAndMarginPreset(Inventory, LayoutPreset.BottomLeft, margin: 5);

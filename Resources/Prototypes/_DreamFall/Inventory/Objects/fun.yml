@@ -25,7 +25,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:

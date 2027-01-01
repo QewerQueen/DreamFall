@@ -12,6 +12,7 @@ namespace Content.Client.UserInterface.Systems.Crafting;
 public sealed class CraftingUIController : UIController, IOnStateChanged<GameplayState>
 {
     private ConstructionMenuPresenter? _presenter;
+    private Content.Client._DreamFall.Hud.VanderlinRecipeBook? _book;
     private MenuButton? CraftingButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.CraftingButton;
 
     public void OnStateEntered(GameplayState state)
@@ -22,6 +23,8 @@ public sealed class CraftingUIController : UIController, IOnStateChanged<Gamepla
 
     public void OnStateExited(GameplayState state)
     {
+        _book?.Close();
+        _book = null;
         if (_presenter == null)
             return;
         UnloadButton(_presenter);
@@ -47,6 +50,26 @@ public sealed class CraftingUIController : UIController, IOnStateChanged<Gamepla
 
         CraftingButton.Pressed = false;
         CraftingButton.OnToggled -= presenter.OnHudCraftingButtonToggled;
+    }
+
+    internal void ToggleFromSidePanel()
+    {
+        if (_book is { IsOpen: true })
+        {
+            _book.Close();
+            return;
+        }
+
+        if (_book == null)
+        {
+            _book = new Content.Client._DreamFall.Hud.VanderlinRecipeBook();
+            _book.OpenConstruction += () =>
+            {
+                if (CraftingButton is { } button && !button.Disabled)
+                    button.SetClickPressed(!button.Pressed);
+            };
+        }
+        _book.OpenCentered();
     }
 
     public void LoadButton()

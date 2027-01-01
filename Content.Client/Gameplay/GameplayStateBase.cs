@@ -220,7 +220,7 @@ namespace Content.Client.Gameplay
 
             var kArgs = args.KeyEventArgs;
             var func = kArgs.Function;
-            var funcId = _inputManager.NetworkBindMap.KeyFunctionID(func);
+
 
             EntityCoordinates coordinates = default;
             EntityUid? entityToClick = null;
@@ -248,6 +248,22 @@ namespace Content.Client.Gameplay
                 coordinates = EntityCoordinates.Invalid;
             }
 
+            if (func == EngineKeyFunctions.Use && kArgs.State == BoundKeyState.Down &&
+                UserInterfaceManager.ActiveScreen is Content.Client.UserInterface.Screens.InGameScreen game &&
+                game.FindControl<Content.Client._DreamFall.Hud.VanderlinPanel>("SidePanel").TakeIntent() is { } intent)
+            {
+                if (intent == "throw" || intent == "grab")
+                    func = intent == "throw" ? ContentKeyFunctions.ThrowItemInHand : ContentKeyFunctions.TryPullObject;
+                else
+                {
+                    if (entityToClick is { } target && _entityManager.TryGetNetEntity(target, out var targetId))
+                        _conHost.ExecuteCommand($"dfhud {intent} {targetId.Value.Id}");
+                    kArgs.Handle();
+                    return;
+                }
+            }
+
+            var funcId = _inputManager.NetworkBindMap.KeyFunctionID(func);
             var message = new ClientFullInputCmdMessage(_timing.CurTick, _timing.TickFraction, funcId)
             {
                 State = kArgs.State,

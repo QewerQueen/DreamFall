@@ -105,7 +105,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingRingGold.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: rontzring
 - type: entity

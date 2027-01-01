@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Crafting;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
@@ -13,15 +14,7 @@ public sealed partial class DreamFallHearthSystem : EntitySystem
     [Dependency] private SharedStackSystem _stacks = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
 
-    private static readonly Dictionary<string, EntProtoId> Recipes = new()
-    {
-        ["FoodMeat"] = "FoodMeatCooked",
-        ["FoodMeatChicken"] = "FoodMeatChickenCooked",
-        ["FoodMeatCutlet"] = "FoodMeatCutletCooked",
-        ["FoodPotato"] = "FoodSoupPotato",
-        ["FoodEgg"] = "FoodEggBoiled",
-        ["FoodDough"] = "FoodBreadPlain",
-    };
+
 
     public override void Initialize()
     {
@@ -69,7 +62,7 @@ public sealed partial class DreamFallHearthSystem : EntitySystem
             return "dreamfall-hearth-busy";
         if (hearth.Fuel == 0)
             return "dreamfall-hearth-cold";
-        if (MetaData(item).EntityPrototype is not { } prototype || !Recipes.TryGetValue(prototype.ID, out var meal))
+        if (MetaData(item).EntityPrototype is not { } prototype || !DreamFallRecipes.Meals.TryGetValue(prototype.ID, out var meal))
             return "dreamfall-hearth-invalid";
 
         QueueDel(item);

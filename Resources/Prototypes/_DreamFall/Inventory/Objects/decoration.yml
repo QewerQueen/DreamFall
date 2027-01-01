@@ -867,7 +867,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Coastal/JadeBracelets.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: jade bracelets
 - type: entity
@@ -1245,8 +1245,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Coastal/ShellRungu.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:

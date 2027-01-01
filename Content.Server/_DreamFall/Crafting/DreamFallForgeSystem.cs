@@ -51,7 +51,7 @@ public sealed partial class DreamFallForgeSystem : EntitySystem
             return "dreamfall-forge-help";
 
         forge.Heat--;
-        EntProtoId result = smelting ? "SheetSteel1" : "DreamFallParryingDagger";
+        EntProtoId result = smelting ? Content.Shared._DreamFall.Crafting.DreamFallRecipes.Steel : Content.Shared._DreamFall.Crafting.DreamFallRecipes.Dagger;
         product = SpawnAtPosition(result, Transform(uid).Coordinates);
         return smelting ? "dreamfall-forge-steel" : "dreamfall-forge-blade";
     }

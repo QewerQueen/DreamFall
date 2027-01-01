@@ -1,0 +1,101 @@
+- type: inventoryTemplate
+  id: DreamFallVanderlin
+  slots:
+  - name: mask
+    slotFlags: MASK
+    uiWindowPos: 0,5
+    strippingWindowPos: 0,0
+    displayName: Mask
+  - name: head
+    slotFlags: HEAD
+    uiWindowPos: 1,5
+    strippingWindowPos: 1,0
+    displayName: Head
+  - name: mouth
+    slotFlags: MOUTH
+    uiWindowPos: 2,5
+    strippingWindowPos: 2,0
+    displayName: Mouth
+  - name: back
+    slotFlags: BACK
+    uiWindowPos: 0,4
+    strippingWindowPos: 0,1
+    displayName: Right back
+    blacklist:
+      tags:
+      - PetOnly
+    slotGroup: SecondHotbar
+  - name: cloak
+    slotFlags: CLOAK
+    uiWindowPos: 1,4
+    strippingWindowPos: 1,1
+    displayName: Cloak
+  - name: backLeft
+    slotFlags: BACK
+    uiWindowPos: 2,4
+    strippingWindowPos: 2,1
+    displayName: Left back
+    blacklist:
+      tags:
+      - PetOnly
+    slotGroup: SecondHotbar
+  - name: neck
+    slotFlags: NECK
+    uiWindowPos: 0,3
+    strippingWindowPos: 0,2
+    displayName: Neck
+  - name: outerClothing
+    slotFlags: OUTERCLOTHING
+    uiWindowPos: 1,3
+    strippingWindowPos: 1,2
+    displayName: Armour
+  - name: wrists
+    slotFlags: WRISTS
+    uiWindowPos: 2,3
+    strippingWindowPos: 2,2
+    displayName: Wrists
+  - name: ring
+    slotFlags: RING
+    uiWindowPos: 0,2
+    strippingWindowPos: 0,3
+    displayName: Ring
+  - name: jumpsuit
+    slotFlags: INNERCLOTHING
+    uiWindowPos: 1,2
+    strippingWindowPos: 1,3
+    displayName: Shirt
+  - name: gloves
+    slotFlags: GLOVES
+    uiWindowPos: 2,2
+    strippingWindowPos: 2,3
+    displayName: Gloves
+  - name: pocket1
+    slotFlags: POCKET
+    uiWindowPos: 0,1
+    strippingWindowPos: 0,4
+    displayName: Right hip
+    stripHidden: true
+    slotGroup: MainHotbar
+  - name: belt
+    slotFlags: BELT
+    uiWindowPos: 1,1
+    strippingWindowPos: 1,4
+    displayName: Belt
+    slotGroup: SecondHotbar
+  - name: pocket2
+    slotFlags: POCKET
+    uiWindowPos: 2,1
+    strippingWindowPos: 2,4
+    displayName: Left hip
+    stripHidden: true
+    slotGroup: MainHotbar
+  - name: legs
+    slotFlags: LEGS
+    uiWindowPos: 0,0
+    strippingWindowPos: 0,5
+    displayName: Trousers
+  - name: shoes
+    slotFlags: FEET
+    uiWindowPos: 1,0
+    strippingWindowPos: 1,5
+    displayName: Shoes

@@ -148,7 +148,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingMouthLongPipe.rsi
     slots:
-    - BELT
+    - MOUTH
     equippedState: equipped-MOUTH
   name: clothing mouth long pipe
 - type: entity
@@ -165,7 +165,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Consumable/Smoke/ClothingMouthOrnateEasternPipe.rsi
     slots:
-    - BELT
+    - MOUTH
     equippedState: equipped-MOUTH
   name: clothing mouth ornate eastern pipe
 - type: entity
@@ -182,7 +182,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/DunWorld/ClothingMouthPipe.rsi
     slots:
-    - BELT
+    - MOUTH
     equippedState: equipped-MOUTH
   name: clothing mouth pipe
 - type: entity

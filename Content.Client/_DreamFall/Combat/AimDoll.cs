@@ -12,13 +12,13 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._DreamFall.Combat;
 
-/// <summary>Interactive combat doll. The 64px source atlas contains thirteen columns.</summary>
-public sealed class AimDoll : Control
+/// <summary>Interactive combat doll. The 64px source atlas contains twelve columns.</summary>
+public sealed partial class AimDoll : Control
 {
-    [Dependency] private readonly IClientConsoleHost _console = default!;
-    [Dependency] private readonly IEntityManager _entities = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly IResourceCache _resources = default!;
+    [Dependency] private IClientConsoleHost _console = default!;
+    [Dependency] private IEntityManager _entities = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private IResourceCache _resources = default!;
 
     private readonly TextureRect _body = new();
     private readonly TextureRect _left = new();

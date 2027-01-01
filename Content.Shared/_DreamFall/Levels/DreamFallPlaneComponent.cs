@@ -6,6 +6,13 @@ namespace Content.Shared._DreamFall.Levels;
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class DreamFallPlaneComponent : Component
 {
+    [DataField, AutoNetworkedField] public int Height;
     [DataField, AutoNetworkedField] public EntityUid Grid;
     [DataField, AutoNetworkedField] public EntityUid? LowerGrid;
+}
+
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+public sealed partial class DreamFallLookingUpComponent : Component
+{
+    [DataField, AutoNetworkedField] public EntityUid UpperGrid;
 }

@@ -22,7 +22,7 @@ namespace Content.Client.Lobby.UI
             RobustXamlLoader.Load(this);
             IoCManager.InjectDependencies(this);
             DreamTitle.FontOverride = IoCManager.Resolve<IResourceCache>()
-                .GetFont(new[] { "/Fonts/_DreamFall/Vanderlin/Nosfer.ttf", "/Fonts/_DreamFall/Cyrillic/Lora-Regular.ttf" }, 24);
+                .GetFont(new[] { "/Fonts/_DreamFall/Ratwood/nosfer.ttf", "/Fonts/_DreamFall/Ratwood/Mookmania.otf", "/Fonts/_DreamFall/Cyrillic/Lora-Regular.ttf" }, 24);
             DreamTitle.FontColorOverride = Color.FromHex("#c5bc94");
             Background.PanelOverride = new StyleBoxFlat { BackgroundColor = Color.FromHex("#090B09") };
             var panel = new StyleBoxTexture

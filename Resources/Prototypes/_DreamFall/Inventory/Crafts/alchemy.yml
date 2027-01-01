@@ -2175,7 +2175,6 @@
     sprite: _DreamFall/Clothing/Back/satchel.rsi
     slots:
     - BACK
-    - SUITSTORAGE
     equippedState: equipped-BACKPACK
   name: summoning bag
 - type: entity
@@ -2376,8 +2375,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2434,7 +2433,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -2457,8 +2456,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:

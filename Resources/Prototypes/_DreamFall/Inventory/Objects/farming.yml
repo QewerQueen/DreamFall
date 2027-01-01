@@ -137,7 +137,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Tools/field_hoe_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Tools/field_hoe_inhands.rsi

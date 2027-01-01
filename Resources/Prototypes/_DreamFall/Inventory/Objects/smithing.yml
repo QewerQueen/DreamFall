@@ -48,7 +48,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ArcaneBombard.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: arcane bombard
 - type: entity
   id: DreamFallGearArtificerHalfplate
@@ -357,7 +357,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/CourtCeremonialBracers.rsi
     slots:
-    - GLOVES
+    - WRISTS
     equippedState: equipped-WRISTS
   name: court ceremonial bracers
 - type: entity
@@ -675,7 +675,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/HunterEmberLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: hunter ember launcher
 - type: entity
   id: DreamFallGearIgnitedEmberLauncher
@@ -691,7 +691,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/IgnitedEmberLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: ignited ember launcher
 - type: entity
   id: DreamFallGearIgnitedWhetstone
@@ -831,9 +831,9 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/PocketSparkMortar.rsi
     slots:
+    - BACK
     - BELT
     - POCKET
-    - SUITSTORAGE
   name: pocket spark mortar
 - type: entity
   id: DreamFallGearRawIronHeap
@@ -900,7 +900,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/ShepherdEmberLauncher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: shepherd ember launcher
 - type: entity
   id: DreamFallGearSilverIngot
@@ -1026,7 +1026,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: skikuldic crossbow
 - type: entity
   id: DreamFallGearSkikuldicDirk
@@ -1062,8 +1062,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicFalx.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1100,8 +1100,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicGreatflail.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1238,7 +1238,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicRelevement.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1258,8 +1258,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSabre.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1303,7 +1303,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: skikuldic slurbow
 - type: entity
   id: DreamFallGearSkikuldicSpiderShield
@@ -1319,7 +1319,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSpiderShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1339,8 +1339,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicSword.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1424,7 +1424,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SparkCulverin.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   name: spark culverin
 - type: entity
   id: DreamFallGearSpentSparkCore
@@ -1464,7 +1464,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/SteamShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:

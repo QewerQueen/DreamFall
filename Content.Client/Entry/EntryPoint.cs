@@ -44,6 +44,8 @@ namespace Content.Client.Entry
 {
     public sealed partial class EntryPoint : GameClient
     {
+        [Dependency] private Robust.Client.ResourceManagement.IResourceCache _dreamResources = default!;
+        [Dependency] private Robust.Client.UserInterface.RichText.FontTagHijackHolder _dreamTags = default!;
         [Dependency] private IBaseClient _baseClient = default!;
         [Dependency] private IGameController _gameController = default!;
         [Dependency] private IStateManager _stateManager = default!;
@@ -149,6 +151,16 @@ namespace Content.Client.Entry
         public override void PostInit()
         {
             base.PostInit();
+
+            var dreamFonts = new Content.Client.Stylesheets.Fonts.NotoFontFamilyStack(
+                _dreamResources);
+            _dreamTags.Hijack =
+                (id, size) => id.Id switch
+                {
+                    "Default" or "DefaultItalic" => dreamFonts.GetFont(size),
+                    "DefaultBold" or "DefaultBoldItalic" => dreamFonts.GetFont(size, Content.Client.Stylesheets.Fonts.FontKind.Bold),
+                    _ => null,
+                };
 
             _stylesheetManager.Initialize();
 

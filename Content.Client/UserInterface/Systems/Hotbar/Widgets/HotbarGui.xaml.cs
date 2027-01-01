@@ -8,6 +8,11 @@ namespace Content.Client.UserInterface.Systems.Hotbar.Widgets;
 [GenerateTypedNameReferences]
 public sealed partial class HotbarGui : UIWidget
 {
+    internal void UseSideEquipment()
+    {
+        MainHotbar.Visible = SecondHotbar.Visible = false;
+    }
+
     public HotbarGui()
     {
         RobustXamlLoader.Load(this);

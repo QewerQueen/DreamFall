@@ -10,5 +10,8 @@ public sealed partial class CharacterWindow : DefaultWindow
     public CharacterWindow()
     {
         RobustXamlLoader.Load(this);
+        OpenSheet.OnPressed += _ => IoCManager.Resolve<Robust.Client.Console.IClientConsoleHost>().ExecuteCommand("dfsheet");
+        OpenGear.OnPressed += _ => UserInterfaceManager.GetUIController<Content.Client.UserInterface.Systems.Inventory.InventoryUIController>().ToggleStrippingMenu();
+        Recipes.OnPressed += _ => UserInterfaceManager.GetUIController<Content.Client.UserInterface.Systems.Crafting.CraftingUIController>().ToggleFromSidePanel();
     }
 }

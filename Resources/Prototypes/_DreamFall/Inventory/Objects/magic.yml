@@ -42,8 +42,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Magic/arcana_book_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Magic/arcana_book_inhands.rsi
@@ -395,8 +395,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
@@ -519,7 +519,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/spear_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:

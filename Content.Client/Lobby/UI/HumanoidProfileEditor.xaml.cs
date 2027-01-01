@@ -106,6 +106,31 @@ namespace Content.Client.Lobby.UI
             _maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);
             _allowFlavorText = true;
 
+            PortraitFrame.Texture = IoCManager.Resolve<Robust.Client.ResourceManagement.IResourceCache>()
+                .GetResource<Robust.Client.ResourceManagement.TextureResource>("/Textures/_DreamFall/Vanderlin/portrait.png").Texture;
+            FilesButton.OnToggled += args => FilesPanel.Visible = args.Pressed;
+            void BindPage(Button button, int page)
+            {
+                button.OnPressed += _ =>
+                {
+                    if (page >= TabContainer.ChildCount)
+                        return;
+                    TabContainer.CurrentTab = page;
+                    SheetName.Text = $"{NameEdit.Text}  ·  {button.Text}";
+                };
+            }
+            BindPage(BodyPage, 0);
+            BindPage(RolePage, 1);
+            BindPage(TraitsPage, 3);
+            BindPage(FeaturesPage, 4);
+            BindPage(StoryPage, 5);
+            RandomOptions.OnToggled += args => RandomPanel.Visible = args.Pressed;
+            ShowClothesPortrait.OnPressed += _ =>
+            {
+                ShowClothes.SetClickPressed(!ShowClothes.Pressed);
+                ReloadPreview();
+            };
+            ShowClothes.OnToggled += _ => ShowClothesPortrait.Text = ShowClothes.Text;
             Markings.SetModel(_markingsModel);
 
             ImportButton.OnPressed += args =>
@@ -145,7 +170,7 @@ namespace Content.Client.Lobby.UI
             NameEdit.OnTextChanged += args => { SetName(args.Text); };
             NameEdit.IsValid = args => args.Length <= _maxNameLength;
             RandomizeUnlockedButton.OnPressed += args => { RandomizeProfile(); };
-            WarningLabel.SetMarkup($"[color=red]{Loc.GetString("humanoid-profile-editor-naming-rules-warning")}[/color]");
+            WarningLabel.SetMarkup($"[color=#E9B789]{Loc.GetString("humanoid-profile-editor-naming-rules-warning")}[/color]");
 
             #endregion Name
 
@@ -349,7 +374,20 @@ namespace Content.Client.Lobby.UI
             if (Profile == null)
                 return;
 
+            var section = TabContainer.CurrentTab switch
+            {
+                1 => RolePage.Text,
+                3 => TraitsPage.Text,
+                4 => FeaturesPage.Text,
+                5 => StoryPage.Text,
+                _ => BodyPage.Text,
+            };
+            SheetName.Text = $"{Profile.Name}  ·  {section}";
             SpriteView.LoadPreview(Profile, JobOverride, ShowClothes.Pressed);
+            PortraitNorth.SetEntity(SpriteView.PreviewDummy);
+            PortraitEast.SetEntity(SpriteView.PreviewDummy);
+            PortraitWest.SetEntity(SpriteView.PreviewDummy);
+            ShowClothesPortrait.Text = ShowClothes.Text;
 
             // Check and set the dirty flag to enable the save/reset buttons as appropriate.
             SetDirty();
@@ -439,6 +477,9 @@ namespace Content.Client.Lobby.UI
         private void SetPreviewRotation(Direction direction)
         {
             SpriteView.OverrideDirection = (Direction)((int)direction % 4 * 2);
+            PortraitNorth.OverrideDirection = (Direction)(((int)SpriteView.OverrideDirection.Value + 4) % 8);
+            PortraitEast.OverrideDirection = (Direction)(((int)SpriteView.OverrideDirection.Value + 2) % 8);
+            PortraitWest.OverrideDirection = (Direction)(((int)SpriteView.OverrideDirection.Value + 6) % 8);
         }
     }
 }

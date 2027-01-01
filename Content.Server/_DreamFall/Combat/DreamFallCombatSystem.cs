@@ -21,6 +21,7 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
         SubscribeLocalEvent<DreamFallParryComponent, GetMeleeDamageEvent>(OnBladeDamage);
         SubscribeLocalEvent<DreamFallParryComponent, DreamFallStrikeEvent>(OnStrike);
         SubscribeLocalEvent<DreamFallFighterComponent, RefreshMovementSpeedModifiersEvent>(OnMovement);
+        SubscribeLocalEvent<DreamFallFighterComponent, DamageModifyEvent>(OnGuard);
         SubscribeLocalEvent<DreamFallFighterComponent, DamageDealtEvent>(OnHealing);
         SubscribeLocalEvent<DreamFallFighterComponent, RejuvenateEvent>(OnRejuvenate);
     }
@@ -72,7 +73,28 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
 
     private void OnMovement(EntityUid uid, DreamFallFighterComponent fighter, RefreshMovementSpeedModifiersEvent args)
     {
-        args.ModifySpeed(1f - fighter.LegPenalty);
+        var stance = CompOrNull<DreamFallStanceComponent>(uid);
+        var pace = stance?.Pace switch { "sneak" => 0.48f, "run" => 1.12f, _ => 1f };
+        args.ModifySpeed((1f - fighter.LegPenalty) * pace * (stance?.Guard == "parry" ? 0.8f : 1f));
+    }
+
+    private void OnGuard(EntityUid uid, DreamFallFighterComponent fighter, DamageModifyEvent args)
+    {
+        if (args.Origin is not { } attacker || attacker == uid ||
+            !HasComp<BloodstreamComponent>(attacker) ||
+            !EntityManager.System<Content.Shared.ActionBlocker.ActionBlockerSystem>().CanConsciouslyPerformAction(uid) ||
+            !EntityManager.System<Content.Shared.Interaction.SharedInteractionSystem>().InRangeUnobstructed(uid, attacker))
+            return;
+        if (TryComp<DreamFallStanceComponent>(attacker, out var rival) && rival.Feint)
+        {
+            rival.Feint = false;
+            Dirty(attacker, rival);
+            return;
+        }
+        var factor = CompOrNull<DreamFallStanceComponent>(uid)?.Guard switch { "parry" => 0.8f, "dodge" => 0.9f, _ => 1f };
+        foreach (var type in new[] { "Blunt", "Slash", "Piercing" })
+            if (args.Damage.DamageDict.TryGetValue(type, out var value) && value > 0)
+                args.Damage.DamageDict[type] = value * factor;
     }
 
     private void OnHealing(Entity<DreamFallFighterComponent> ent, ref DamageDealtEvent args)

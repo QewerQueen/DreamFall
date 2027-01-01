@@ -4,8 +4,6 @@ using Content.Server.Atmos.EntitySystems;
 using Content.Server.GameTicking;
 using Content.Shared.Atmos;
 using Content.Shared.Interaction;
-using Content.Shared.Buckle.Components;
-using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.GameTicking;
 using Content.Shared.Gravity;
 using Content.Shared.Atmos.Components;
@@ -23,14 +21,12 @@ public sealed partial class DreamFallAirComponent : Component { }
 [RegisterComponent]
 public sealed partial class DreamFallLandingComponent : Component
 {
-    public EntityCoordinates Exit;
     public EntityUid Target;
 }
 
 /// <summary>Builds the village on the grid that owns the job and late-join markers.</summary>
 public sealed partial class AshfordSystem : EntitySystem
 {
-    [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedMapSystem _maps = default!;
     [Dependency] private ITileDefinitionManager _tiles = default!;
     [Dependency] private AtmosphereSystem _atmos = default!;
@@ -40,7 +36,6 @@ public sealed partial class AshfordSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
-        SubscribeLocalEvent<DreamFallLandingComponent, InteractHandEvent>(Climb);
         SubscribeLocalEvent<PostGameMapLoad>(OnLoad);
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawn);
     }
@@ -222,8 +217,8 @@ public sealed partial class AshfordSystem : EntitySystem
         Border(loft, -13, 3, -5, 11, "DreamFallWallRoughWood", -5, 4);
         Place(loft, "DreamFallInnBed", -10, 5);
         Place(loft, "DreamFallInnBed", -8, 5);
-        Place(loft, "DreamFallOpening", -7, 9);
-        Place(loft, "DreamFallOpening", -7, 8);
+        _maps.SetTile(loft, new Vector2i(-7, 9), Tile.Empty);
+        _maps.SetTile(loft, new Vector2i(-7, 8), Tile.Empty);
 
         Fill(mine, 1, -12, 15, -2, "DreamFallMine");
         Border(mine, 1, -12, 15, -2, "DreamFallWallNaturalRock", 2, -2);
@@ -262,7 +257,7 @@ public sealed partial class AshfordSystem : EntitySystem
         // Open edge, without a trigger or an invisible floor.
         _maps.SetTile(loft, new Vector2i(-2, 4), Tile.Empty);
         _maps.SetTile(loft, new Vector2i(-2, 5), Tile.Empty);
-        Place(village, "DreamFallOpening", 4, -5);
+        _maps.SetTile(village, new Vector2i(4, -5), Tile.Empty);
         Stairs(village, loft, -3, 2);
         Stairs(village, mine, 2, -1);
         foreach (var grid in new[] { village, loft, mine })
@@ -319,20 +314,5 @@ public sealed partial class AshfordSystem : EntitySystem
         var bottom = Place(second, "DreamFallWalkStair", x, y);
         EnsureComp<DreamFallLandingComponent>(top).Target = second.Owner;
         EnsureComp<DreamFallLandingComponent>(bottom).Target = first.Owner;
-        // Exit next to the trigger so clicking a ladder cannot immediately send the player back.
-        var exit = new Vector2i(x == 12 ? x - 1 : x + 1, y);
-        EnsureComp<DreamFallLandingComponent>(top).Exit = _maps.GridTileToLocal(second.Owner, second.Comp, exit);
-        EnsureComp<DreamFallLandingComponent>(bottom).Exit = _maps.GridTileToLocal(first.Owner, first.Comp, exit);
-    }
-
-    private void Climb(EntityUid uid, DreamFallLandingComponent landing, InteractHandEvent args)
-    {
-        if (args.Handled || Transform(args.User).Anchored || !landing.Exit.IsValid(EntityManager) ||
-            TryComp<BuckleComponent>(args.User, out var buckle) && buckle.Buckled ||
-            TryComp<PullableComponent>(args.User, out var pulled) && pulled.BeingPulled ||
-            TryComp<PullerComponent>(args.User, out var puller) && puller.Pulling != null)
-            return;
-        args.Handled = true;
-        _transform.SetCoordinates(args.User, landing.Exit);
     }
 }

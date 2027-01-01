@@ -156,6 +156,13 @@ for id,(x,kind,group) in sorted(items.items()):
             elif re.search('Gloves|Gauntlets|Mittens',id):
                 slots = ['GLOVES']
         parent = 'ClothingBackpack' if id=='ClothingBackTravelSatchel' else 'Clothing'
+        equipped_slot = (equip or '').split('-')[-1].upper()
+        if equipped_slot in ('RING', 'WRISTS', 'MOUTH', 'CLOAK', 'LEGS', 'PANTS'):
+            slots = ['LEGS' if equipped_slot == 'PANTS' else equipped_slot]
+        elif group == 'Cloaks' or id.endswith(('Cloak', 'Cape')):
+            slots = ['CLOAK']
+        elif 'SUITSTORAGE' in slots:
+            slots = sorted((set(slots) - {'SUITSTORAGE'}) | {'BACK'})
         garment = comp('Clothing',sprite=target(worn),slots=slots)
         if equip:
             garment['equippedState'] = equip

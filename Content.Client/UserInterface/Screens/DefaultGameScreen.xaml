@@ -1,5 +1,6 @@
-﻿<screens:DefaultGameScreen
+<screens:DefaultGameScreen
     xmlns="https://spacestation14.io"
+    xmlns:hud="clr-namespace:Content.Client._DreamFall.Hud"
     xmlns:screens="clr-namespace:Content.Client.UserInterface.Screens"
     xmlns:menuBar="clr-namespace:Content.Client.UserInterface.Systems.MenuBar.Widgets"
     xmlns:actions="clr-namespace:Content.Client.UserInterface.Systems.Actions.Widgets"
@@ -13,6 +14,7 @@
     VerticalExpand="False"
     VerticalAlignment="Bottom"
     HorizontalAlignment="Center">
+    <hud:VanderlinPanel Name="SidePanel" />
     <LayoutContainer Name="ViewportContainer" HorizontalExpand="True" VerticalExpand="True">
         <controls:MainViewport Name="MainViewport"/>
     </LayoutContainer>

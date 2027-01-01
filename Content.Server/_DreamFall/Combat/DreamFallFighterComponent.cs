@@ -6,6 +6,7 @@ public sealed partial class DreamFallFighterComponent : Component
 {
     public StrikeZone Aim;
     public int Practice;
+    public TimeSpan NextMove;
     public int Skill => Math.Min(5, Practice / 5);
 
     [DataField] public int Strength = 10;

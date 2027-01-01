@@ -875,7 +875,7 @@
   - type: Clothing
     sprite: _DreamFall/Clothing/Jewelry/PorcelainRing.rsi
     slots:
-    - GLOVES
+    - RING
     equippedState: equipped-RING
   name: porcelain ring
 - type: entity

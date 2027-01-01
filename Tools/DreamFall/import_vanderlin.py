@@ -117,7 +117,7 @@ for row in roster:
     for slot,state in parts.items():
         organs[slot]='Organ'+race+slot
         data=dict(sprite=sprite,state=state+'_m')
-        layers=[] if slot=='Eyes' else [dict(type='Sprite',**data)]
+        layers=[dict(type='EyeBlinking', eyeToggleAction='ActionToggleEyes')] if slot=='Eyes' else [dict(type='Sprite',**data)]
         layers.append(dict(type='VisualOrgan',data=data,sexStateOverrides=dict(Male=state+'_m',Female=state+'_f')))
         if slot in ('Head','Torso'):
             layers.append(dict(type='VisualOrganMarkings',markingData=dict(group=race)))
@@ -125,8 +125,8 @@ for row in roster:
     groups[code] = {'enum.HumanoidVisualLayers.'+part:dict(limit=1,required=False,onlyGroupWhitelisted=True)
         for part in 'Hair FacialHair HeadTop HeadSide Snout SnoutCover Tail Overlay Head Chest'.split()}
     body.append(dict(type='markingsGroup',id=race,parent='Human',limits=groups[code]))
-    entity('Appearance'+race,'AppearanceHuman',[dict(type='InitialBody',organs=organs),dict(type='HumanoidProfile',species=race)],categories=['HideSpawnMenu'])
-    entity('Mob'+race,['Appearance'+race,'BaseSpeciesMobOrganic'],[dict(type='Butcherable',spawned=[dict(id='FoodMeatHuman',amount=5)])],name=en.replace('_',' ').strip())
+    entity('Appearance'+race,'AppearanceHuman',[dict(type='Inventory',templateId='DreamFallVanderlin'),dict(type='InitialBody',organs=organs),dict(type='HumanoidProfile',species=race)],categories=['HideSpawnMenu'])
+    entity('Mob'+race,['Appearance'+race,'BaseSpeciesMobOrganic'],[dict(type='JumpAbility',action='DreamFallLeap',jumpDistance=1.6,jumpThrowSpeed=5),dict(type='Butcherable',spawned=[dict(id='FoodMeatHuman',amount=5)])],name=en.replace('_',' ').strip())
 
 def mark(code,part,path,states,allowed,en,ru,required=True):
     key = 'DreamFallV'+code
@@ -178,3 +178,11 @@ for font in ('WernickeSchwabacher','pterra','Nosfer'):
     folder.mkdir(exist_ok=True)
     shutil.copyfile(root/'interface/fonts'/(font+'.ttf'),folder/(font+'.ttf'))
 print(len(groups),'species',sum(x['type']=='marking' for x in body),'markings')
+
+# The SS13 backdrop has a 160px control strip left of the 480px world view.
+for state in ("human", "dead"):
+    frame = dmi(icons/"mob/roguehudback2.dmi")[state][0]
+    frame.crop((0,0,160,480)).save(textures/("side_"+state+".png"))
+
+for asset,name in [('background&reference/Charsheet_BG.1.png','sheet'),('character_preview/charpreview_bg.png','portrait')]:
+    shutil.copyfile(root/'html/character_ui/parchment'/asset,textures/(name+'.png'))

@@ -1,5 +1,6 @@
 <screens:SeparatedChatGameScreen
     xmlns="https://spacestation14.io"
+    xmlns:hud="clr-namespace:Content.Client._DreamFall.Hud"
     xmlns:screens="clr-namespace:Content.Client.UserInterface.Screens"
     xmlns:menuBar="clr-namespace:Content.Client.UserInterface.Systems.MenuBar.Widgets"
     xmlns:actions="clr-namespace:Content.Client.UserInterface.Systems.Actions.Widgets"
@@ -14,6 +15,8 @@
     VerticalExpand="False"
     VerticalAlignment="Bottom"
     HorizontalAlignment="Center">
+    <BoxContainer Name="HudRoot" Orientation="Horizontal" SeparationOverride="0">
+    <hud:VanderlinPanel Name="SidePanel" Access="Public" />
     <SplitContainer Name="ScreenContainer" HorizontalExpand="True" VerticalExpand="True" SplitWidth="0" StretchDirection="TopLeft">
         <LayoutContainer Name="ViewportContainer" HorizontalExpand="True" VerticalExpand="True">
             <controls:MainViewport Name="MainViewport"/>
@@ -28,13 +31,20 @@
         </LayoutContainer>
         <PanelContainer Name="SeparatedChatPanel" MinWidth="300">
             <PanelContainer.PanelOverride>
-                <graphics:StyleBoxFlat BackgroundColor="#2B2C3B" />
+                <graphics:StyleBoxFlat BackgroundColor="#000000" />
             </PanelContainer.PanelOverride>
 
-            <BoxContainer Orientation="Vertical" HorizontalExpand="True" SeparationOverride="10" Margin="10">
-                <menuBar:GameTopMenuBar Name="TopBar" HorizontalExpand="True" Access="Public" />
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True" SeparationOverride="1" Margin="3">
+                <hud:VanderlinTabs Name="Tabs" />
+                <menuBar:GameTopMenuBar Visible="False" Name="TopBar" HorizontalExpand="True" Access="Public" />
+                <PanelContainer SetHeight="1">
+                    <PanelContainer.PanelOverride>
+                        <graphics:StyleBoxFlat BackgroundColor="#ACACA4" />
+                    </PanelContainer.PanelOverride>
+                </PanelContainer>
                 <chat:ChatBox StyleClasses="ChatOutput" VerticalExpand="True" HorizontalExpand="True" Name="Chat" Access="Protected" MinSize="0 0"/>
             </BoxContainer>
         </PanelContainer>
     </SplitContainer>
+    </BoxContainer>
 </screens:SeparatedChatGameScreen>

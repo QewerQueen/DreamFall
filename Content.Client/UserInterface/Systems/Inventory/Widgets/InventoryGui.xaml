@@ -1,4 +1,4 @@
-﻿<widgets:InventoryGui
+<widgets:InventoryGui
     xmlns="https://spacestation14.io"
     xmlns:inventory="clr-namespace:Content.Client.UserInterface.Systems.Inventory.Controls"
     xmlns:widgets="clr-namespace:Content.Client.UserInterface.Systems.Inventory.Widgets"
@@ -6,7 +6,7 @@
     Name="InventoryInterface"
     VerticalExpand="True"
     VerticalAlignment="Bottom"
-    Orientation="Horizontal"
+    Orientation="Vertical"
     HorizontalAlignment="Center">
     <Control HorizontalAlignment="Center">
         <!-- Needs to default to invisible because if we attach to a non-slots entity this will never get unset -->

@@ -196,7 +196,7 @@ public sealed partial class CharacterUIController : UIController, IOnStateEntere
             _window.Objectives.AddChild(control);
         }
 
-        _window.RolePlaceholder.Visible = briefing == null && !controls.Any() && !objectives.Any();
+
     }
 
     private void OnRoleTypeChanged(MindRoleTypeChangedEvent ev, EntitySessionEventArgs _)
@@ -238,7 +238,7 @@ public sealed partial class CharacterUIController : UIController, IOnStateEntere
         _window?.Close();
     }
 
-    private void ToggleWindow()
+    internal void ToggleWindow()
     {
         if (_window == null)
             return;

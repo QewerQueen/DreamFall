@@ -310,7 +310,7 @@ public sealed partial class ActionUIController : UIController, IOnStateChanged<G
         ToggleWindow();
     }
 
-    private void ToggleWindow()
+    internal void ToggleWindow()
     {
         if (_window == null)
             return;

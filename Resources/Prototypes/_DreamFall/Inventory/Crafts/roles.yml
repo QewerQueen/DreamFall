@@ -147,8 +147,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
@@ -167,7 +167,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/GrandStaff.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -187,8 +187,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -222,8 +222,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -274,8 +274,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/axes/blacksteel_axe_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -298,8 +298,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -322,8 +322,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -345,7 +345,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/polearms/halberd_inhands.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -429,7 +429,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/TowerShield.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -489,7 +489,6 @@
     slots:
     - BACK
     - BELT
-    - SUITSTORAGE
   name: heir scabbard
 - type: entity
   id: DreamFallGearHeirSpellbook
@@ -504,8 +503,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
@@ -523,8 +522,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
     damage:
@@ -557,8 +556,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
     equippedState: equipped-SUITSTORAGE
   - type: Item
     sprite: _DreamFall/Objects/Magic/book_inhands.rsi

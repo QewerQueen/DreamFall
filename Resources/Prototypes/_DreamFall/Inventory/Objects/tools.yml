@@ -755,7 +755,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelHoe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -795,7 +795,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelPitchfork.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -815,8 +815,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -856,7 +856,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelThresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -887,8 +887,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1089,7 +1089,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BronzeHoe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1141,7 +1141,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzePitchfork.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1163,7 +1163,6 @@
     - BACK
     - NECK
     - POCKET
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: bronze pocket clock
 - type: entity
@@ -1180,8 +1179,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/BronzeShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1241,7 +1240,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeThresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1261,8 +1260,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1585,7 +1584,6 @@
     - BACK
     - NECK
     - POCKET
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: clock compass
 - type: entity
@@ -1670,8 +1668,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/CopperHatchet.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -1691,7 +1689,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/CopperHoe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1751,7 +1749,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/CopperPitchfork.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -1996,7 +1994,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecrepitHoe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2048,7 +2046,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecrepitPitchfork.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -2068,8 +2066,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/DecrepitShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -2109,7 +2107,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitThresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -3052,7 +3050,6 @@
     - BACK
     - NECK
     - POCKET
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: golden pocket clock
 - type: entity
@@ -3683,7 +3680,6 @@
     - BACK
     - NECK
     - POCKET
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: iron pocket clock
 - type: entity
@@ -3732,8 +3728,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -3753,8 +3749,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -4901,7 +4897,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Pitchfork.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -5964,7 +5960,6 @@
     - BACK
     - NECK
     - POCKET
-    - SUITSTORAGE
     equippedState: equipped-NECK
   name: silver pocket clock
 - type: entity
@@ -5981,8 +5976,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/SilverShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6002,8 +5997,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -6483,7 +6478,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/StoneHoe.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -6791,7 +6786,7 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/Thresher.rsi
     slots:
-    - SUITSTORAGE
+    - BACK
   - type: MeleeWeapon
     damage:
       types:
@@ -7378,8 +7373,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/WoodcutterSHandaxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7487,8 +7482,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronShovel.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7508,8 +7503,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7529,8 +7524,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7550,8 +7545,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:
@@ -7571,8 +7566,8 @@
   - type: Clothing
     sprite: _DreamFall/Objects/DunWorld/IronWoodcuttingAxe.rsi
     slots:
+    - BACK
     - BELT
-    - SUITSTORAGE
   - type: MeleeWeapon
     damage:
       types:

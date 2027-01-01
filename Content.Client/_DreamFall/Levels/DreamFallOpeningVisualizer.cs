@@ -45,12 +45,45 @@ public sealed partial class DreamFallOpeningVisualizer : VisualizerSystem<DreamF
     [Dependency] private SharedMapSystem _maps = default!;
     private readonly Robust.Shared.Graphics.Eye _lowerEye = new() { DrawFov = false };
 
+    [Dependency] private Robust.Client.Player.IPlayerManager _players = default!;
+    private readonly Robust.Shared.Graphics.Eye _upperEye = new();
+
     public void RenderPlanes(IClydeViewport viewport, IEye main)
+    {
+        RenderGround(viewport, main);
+        if (_players.LocalEntity is not { } player ||
+            !TryComp<DreamFallLookingUpComponent>(player, out var looking) ||
+            Transform(player).MapID != main.Position.MapId ||
+            !TryComp<TransformComponent>(looking.UpperGrid, out var upper) ||
+            upper.MapID == MapId.Nullspace || upper.MapID == main.Position.MapId)
+            return;
+
+        var clear = viewport.ClearColor;
+        try
+        {
+            _upperEye.Position = new MapCoordinates(main.Position.Position, upper.MapID);
+            _upperEye.Rotation = main.Rotation;
+            _upperEye.Scale = main.Scale;
+            _upperEye.Offset = main.Offset;
+            _upperEye.DrawFov = main.DrawFov;
+            _upperEye.DrawLight = main.DrawLight;
+            viewport.Eye = _upperEye;
+            viewport.ClearColor = null;
+            viewport.Render();
+        }
+        finally
+        {
+            viewport.Eye = main;
+            viewport.ClearColor = clear;
+        }
+    }
+
+    private void RenderGround(IClydeViewport viewport, IEye main)
     {
         var origin = main.Position;
         RenderBelow(origin.MapId);
         if (!TryComp<DreamFallPlaneComponent>(_maps.GetMapOrInvalid(origin.MapId), out var plane) ||
-            !TryComp<MapGridComponent>(plane.Grid, out var grid) ||
+            !HasComp<MapGridComponent>(plane.Grid) ||
             !TryComp<TransformComponent>(plane.LowerGrid, out var lower) ||
             lower.MapID == MapId.Nullspace || lower.MapID == origin.MapId)
         {
@@ -58,27 +91,8 @@ public sealed partial class DreamFallOpeningVisualizer : VisualizerSystem<DreamF
             return;
         }
 
-        var center = new Vector2i((int)MathF.Floor(origin.X), (int)MathF.Floor(origin.Y));
-        var exposed = false;
-        for (var y = -10; y <= 10 && !exposed; y++)
-        for (var x = -12; x <= 12; x++)
-        {
-            var cell = center + new Vector2i(x, y);
-            if ((!_maps.TryGetTileRef(plane.Grid, grid, cell, out var tile) || tile.Tile.IsEmpty)
-                && TryComp<MapGridComponent>(plane.LowerGrid, out var bottom)
-                && _maps.TryGetTileRef(plane.LowerGrid.Value, bottom, cell, out var under) && !under.Tile.IsEmpty)
-            {
-                exposed = true;
-                break;
-            }
-        }
-
-        if (!exposed)
-        {
-            viewport.Render();
-            return;
-        }
-
+        // The server already scopes the lower grid to viewers near an opening.
+        // A second tile scan races chunk delivery and can hide the first frame below.
         var clear = viewport.ClearColor;
         try
         {

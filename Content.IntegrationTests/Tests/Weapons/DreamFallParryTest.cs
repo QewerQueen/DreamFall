@@ -1,3 +1,4 @@
+using Content.Shared._DreamFall.Crafting;
 using Content.Shared._DreamFall.Combat;
 using System.Linq;
 using Content.IntegrationTests.Fixtures.Attributes;
