@@ -1,4 +1,5 @@
 using Content.Client.Message;
+using Content.Client.UserInterface.Systems.Guidebook;
 using Content.Client.Resources;
 using Robust.Client.ResourceManagement;
 using Robust.Client.Graphics;
@@ -21,23 +22,31 @@ namespace Content.Client.Lobby.UI
             RobustXamlLoader.Load(this);
             IoCManager.InjectDependencies(this);
             DreamTitle.FontOverride = IoCManager.Resolve<IResourceCache>()
-                .GetFont(new[] { "/Fonts/_DreamFall/nosfer.ttf", "/Fonts/_DreamFall/Cyrillic/Lora-Regular.ttf" }, 24);
-            DreamTitle.FontColorOverride = Color.FromHex("#ae3636");
-            RightSide.PanelOverride = new StyleBoxFlat
+                .GetFont(new[] { "/Fonts/_DreamFall/Vanderlin/Nosfer.ttf", "/Fonts/_DreamFall/Cyrillic/Lora-Regular.ttf" }, 24);
+            DreamTitle.FontColorOverride = Color.FromHex("#c5bc94");
+            Background.PanelOverride = new StyleBoxFlat { BackgroundColor = Color.FromHex("#090B09") };
+            var panel = new StyleBoxTexture
             {
-                BackgroundColor = Color.FromHex("#100000E6"),
-                BorderColor = Color.FromHex("#7b5353"),
-                BorderThickness = new Thickness(2),
+                Texture = IoCManager.Resolve<IResourceCache>().GetTexture("/Textures/_DreamFall/Vanderlin/menu_background.png"),
             };
-            ChatFrame.PanelOverride = new StyleBoxFlat { BackgroundColor = Color.FromHex("#100000FA") };
+            panel.SetPatchMargin(StyleBox.Margin.All, 14);
+            RightSide.PanelOverride = Roster.PanelOverride = ChatFrame.PanelOverride = panel;
+            Lore.OnPressed += _ => UserInterfaceManager.GetUIController<GuidebookUIController>().OpenGuidebook();
+            Actors.OnToggled += args => Roster.Visible = args.Pressed;
+            Fold.OnToggled += args =>
+            {
+                RightSide.Visible = !args.Pressed;
+                Roster.Visible = !args.Pressed && Actors.Pressed;
+                Fold.Text = Loc.GetString(args.Pressed ? "dreamfall-vander-show" : "dreamfall-vander-hide");
+            };
             ChatToggle.OnToggled += args => ChatFrame.Visible = args.Pressed;
             foreach (var button in new Button[] { ReadyButton, ObserveButton, OptionsButton, LeaveButton,
-                         AHelpButton, ChatToggle, CallVoteButton, CharacterPreview.CharacterSetupButton })
+                         AHelpButton, ChatToggle, CallVoteButton, Fold, Actors, Lore, CharacterPreview.CharacterSetupButton })
             {
                 var box = new StyleBoxFlat
                 {
-                    BackgroundColor = Color.FromHex("#000000B0"),
-                    BorderColor = Color.FromHex("#583535"),
+                    BackgroundColor = Color.FromHex("#222920"),
+                    BorderColor = Color.FromHex("#59604F"),
                     BorderThickness = new Thickness(1),
                     ContentMarginLeftOverride = 9,
                     ContentMarginRightOverride = 9,
@@ -45,9 +54,9 @@ namespace Content.Client.Lobby.UI
                     ContentMarginBottomOverride = 4,
                 };
                 button.StyleBoxOverride = box;
-                button.Label.FontColorOverride = Color.FromHex("#CFABA4");
-                button.OnMouseEntered += _ => box.BorderColor = Color.FromHex("#EAC0B9");
-                button.OnMouseExited += _ => box.BorderColor = Color.FromHex("#583535");
+                button.Label.FontColorOverride = Color.FromHex("#DFD9BB");
+                button.OnMouseEntered += _ => box.BorderColor = Color.FromHex("#E2C784");
+                button.OnMouseExited += _ => box.BorderColor = Color.FromHex("#59604F");
             }
             SetAnchorPreset(MainContainer, LayoutPreset.Wide);
             SetAnchorPreset(Background, LayoutPreset.Wide);

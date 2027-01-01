@@ -284,8 +284,8 @@ namespace Content.Client.UserInterface.Controls
             if (cell >= 0)
             {
                 var atlas = IoCManager.Resolve<IResourceCache>()
-                    .GetResource<TextureResource>("/Textures/_DreamFall/Interface/hud.png").Texture;
-                var origin = new Vector2(cell % 23, cell / 23) * 32;
+                    .GetResource<TextureResource>("/Textures/_DreamFall/Vanderlin/roguehud.png").Texture;
+                var origin = new Vector2(cell % 20, cell / 20) * 32;
                 texture = new AtlasTexture(atlas, UIBox2.FromDimensions(origin, new Vector2(32)));
             }
             ButtonRect.Texture = texture;

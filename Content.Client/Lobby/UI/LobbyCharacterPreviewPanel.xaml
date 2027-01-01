@@ -9,12 +9,12 @@
         </controls:NanoHeading>
         <BoxContainer Name="Loaded" Orientation="Vertical"
                       Visible="False">
-            <Label ClipText="True" Name="Summary" Align="Center" SetWidth="288" Margin="3 3"/>
+            <Label ClipText="True" Name="Summary" Align="Center" SetWidth="185" Margin="3 3"/>
             <BoxContainer Name="ViewBox" Orientation="Horizontal" HorizontalAlignment="Center">
                 <profile:ProfilePreviewSpriteView Name="ProfilePreviewSpriteView"
                                                   OverrideDirection="South"
-                                                  Scale="4 4"
-                                                  MaxSize="112 112"
+                                                  Scale="3 3"
+                                                  MaxSize="96 96"
                                                   Stretch="Fill"
                                                   Access="Public" />
             </BoxContainer>

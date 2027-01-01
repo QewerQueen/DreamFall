@@ -37,15 +37,12 @@ namespace Content.Client.Lobby.UI
             RobustXamlLoader.Load(this);
             IoCManager.InjectDependencies(this);
 
-            var panelTex = _resourceCache.GetTexture("/Textures/Interface/Nano/button.svg.96dpi.png");
-            var back = new StyleBoxTexture
+            BackgroundPanel.PanelOverride = new StyleBoxFlat
             {
-                Texture = panelTex,
-                Modulate = new Color(42, 19, 22)
+                BackgroundColor = Color.FromHex("#090D0BF8"),
+                BorderColor = Color.FromHex("#515A48"),
+                BorderThickness = new Thickness(2),
             };
-            back.SetPatchMargin(StyleBox.Margin.All, 10);
-
-            BackgroundPanel.PanelOverride = back;
 
             _createNewCharacterButton = new Button
             {

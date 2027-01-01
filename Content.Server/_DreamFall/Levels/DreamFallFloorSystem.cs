@@ -144,6 +144,7 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
+        UpdatePlanes(frameTime);
         while (_falls.TryDequeue(out var entry))
             Fall(entry.Hole, entry.Subject);
 
@@ -209,6 +210,11 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
             !ResolveLanding(hole, out var landing, out _, out var depth))
             return;
 
+        Land(subject, landing, depth);
+    }
+
+    private void Land(EntityUid subject, EntityCoordinates landing, int depth)
+    {
         if (TryComp<PullableComponent>(subject, out var pulled) && pulled.BeingPulled)
             _pulling.TryStopPull(subject, pulled);
         if (TryComp<PullerComponent>(subject, out var puller) &&

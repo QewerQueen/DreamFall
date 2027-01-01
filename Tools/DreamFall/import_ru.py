@@ -51,6 +51,7 @@ for x in records(protos):
     if x.get('type')!='entity' or x.get('abstract')=='true':continue
     id=x['id']
     if id.startswith(('AppearanceDreamFall','OrganDreamFall')):continue
+    if 'ent-'+id in existing:continue
     if id.startswith('MobDreamFall'):
         values['ent-'+id]=existing['dreamfall-species-'+id[12:].lower()].lower()
         continue

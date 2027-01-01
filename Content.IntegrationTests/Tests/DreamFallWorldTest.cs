@@ -40,19 +40,19 @@ public sealed class DreamFallWorldTest : GameTest
             var merchant = legacy.WithTraitPreference("DreamFallSavings", Server.ProtoMan);
             merchant.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
             Assert.That(merchant.TraitPreferences.Any(t => t.Id == "DreamFallSavings"), Is.True);
-            var goblin = HumanoidCharacterAppearance.DefaultWithSpecies("DreamFallGoblin", Sex.Female);
-            var elf = HumanoidCharacterAppearance.EnsureValid(goblin, "DreamFallWoodElf", Sex.Female);
-            var model = merchant.WithSpecies("DreamFallWoodElf").WithCharacterAppearance(elf)
+            var rakshari = HumanoidCharacterAppearance.DefaultWithSpecies("DreamFallRakshari", Sex.Female);
+            var elf = HumanoidCharacterAppearance.EnsureValid(rakshari, "DreamFallElf", Sex.Female);
+            var model = merchant.WithSpecies("DreamFallElf").WithCharacterAppearance(elf)
                 .WithJobPriority("DreamFallSmith", JobPriority.High);
             model.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
             var parts = model.Appearance.Markings.Values.SelectMany(v => v.Values)
                 .SelectMany(v => v).Select(v => v.MarkingId.Id).ToArray();
-            Assert.That(parts, Does.Contain("DreamFallEarsElf"));
-            Assert.That(parts, Does.Not.Contain("DreamFallEarsGoblin"));
+            Assert.That(parts, Does.Contain("DreamFallVElfEars"));
+            Assert.That(parts, Does.Not.Contain("DreamFallVCatEars"));
 
             var races = Server.ProtoMan.EnumeratePrototypes<SpeciesPrototype>()
                 .Where(r => r.ID.StartsWith("DreamFall", System.StringComparison.Ordinal)).ToArray();
-            Assert.That(races.Length, Is.EqualTo(27));
+            Assert.That(races.Length, Is.EqualTo(21));
             foreach (var sex in new[] { Sex.Male, Sex.Female })
             {
                 var total = 0;
@@ -69,7 +69,7 @@ public sealed class DreamFallWorldTest : GameTest
                     Assert.That(actual, Is.EquivalentTo(expected), $"{race.ID} {sex}");
                     total += actual.Length;
                 }
-                Assert.That(total, Is.EqualTo(37));
+                Assert.That(total, Is.EqualTo(15));
             }
         });
     }
@@ -113,6 +113,39 @@ public sealed class DreamFallWorldTest : GameTest
     }
 
     [Test]
+    public async Task AshfordWalkAndFall()
+    {
+        EntityUid ground = default, upper = default, person = default;
+        await Server.WaitAssertion(() =>
+        {
+            var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
+            var ticker = SEntMan.System<ServerGameTicker>();
+            ground = ticker.LoadGameMap(map, out _, DeserializationOptions.Default with { InitializeMaps = true }).Single();
+            upper = SEntMan.GetComponent<DreamFallFloorComponent>(ground).Above!.Value;
+            foreach (var landing in SEntMan.EntityQuery<DreamFallLandingComponent>())
+                Assert.That(SEntMan.HasComponent<Content.Shared.Teleportation.Components.PortalComponent>(landing.Owner), Is.False);
+            person = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, -2.5f, 2.5f));
+        });
+        await RunTicksSync(15);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(person).GridUid, Is.EqualTo(upper));
+            Assert.That(Server.Transform(person).LocalPosition.X, Is.EqualTo(-2.5f).Within(0.05f));
+            var map = Server.Transform(upper).MapUid!.Value;
+            SEntMan.System<SharedTransformSystem>().SetCoordinates(person, new Robust.Shared.Map.EntityCoordinates(map, -1.35f, 4.45f));
+        });
+        await RunTicksSync(12);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(person).GridUid, Is.EqualTo(ground));
+            Assert.That(Server.Transform(person).LocalPosition.X, Is.EqualTo(-1.35f).Within(0.05f));
+            var bottom = SEntMan.GetComponent<DreamFallFloorComponent>(ground).Below!.Value;
+            foreach (var grid in new[] { upper, bottom, ground })
+                SDeleteNow(Server.Transform(grid).MapUid!.Value);
+        });
+    }
+
+    [Test]
     public async Task LoadAshfordAndSpawnResidents()
     {
         await Server.WaitAssertion(() =>
@@ -145,7 +178,14 @@ public sealed class DreamFallWorldTest : GameTest
             }
 
             var species = Server.ProtoMan.EnumeratePrototypes<SpeciesPrototype>().Where(s => s.RoundStart).ToArray();
-            Assert.That(species.Length, Is.EqualTo(26));
+            Assert.That(species.Select(s => s.ID), Is.EquivalentTo(new[]
+            {
+                "DreamFallHuman", "DreamFallHollowKin", "DreamFallMountainDwarf", "DreamFallJarositeDwarf",
+                "DreamFallDwarfOrc", "DreamFallElf", "DreamFallDarkElf", "DreamFallSnowElf",
+                "DreamFallHalfling", "DreamFallHarpy", "DreamFallKobold", "DreamFallFormikrag",
+                "DreamFallAasimar", "DreamFallHalfDrow", "DreamFallHalfElf", "DreamFallHalfOrc",
+                "DreamFallHalfSnowElf", "DreamFallTiefling", "DreamFallRakshari", "DreamFallTriton", "DreamFallMedicator",
+            }));
             foreach (var race in species)
             {
                 Assert.That(race.ID, Does.StartWith("DreamFall"));

@@ -69,8 +69,8 @@ public sealed class AimDoll : Control
     {
         if (_frames.TryGetValue(cell, out var frame))
             return frame;
-        var atlas = _resources.GetResource<TextureResource>("/Textures/_DreamFall/Interface/aim.png").Texture;
-        var origin = new Vector2(cell % 13, cell / 13) * 64;
+        var atlas = _resources.GetResource<TextureResource>("/Textures/_DreamFall/Vanderlin/roguehud64.png").Texture;
+        var origin = new Vector2(cell % 12, cell / 12) * 64;
         return _frames[cell] = new AtlasTexture(atlas, UIBox2.FromDimensions(origin, new Vector2(64)));
     }
 

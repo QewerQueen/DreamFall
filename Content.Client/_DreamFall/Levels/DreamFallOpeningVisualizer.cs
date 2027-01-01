@@ -4,6 +4,7 @@ using Content.Shared.Maps;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Shared.Map;
+using Robust.Shared.Map.Components;
 using Robust.Shared.Graphics;
 using Robust.Shared.Utility;
 
@@ -41,7 +42,66 @@ public sealed partial class DreamFallOpeningVisualizer : VisualizerSystem<DreamF
     }
 
     // Render a tile of the lower map with its own lighting before the main viewport.
-    public void RenderBelow(Robust.Shared.Map.MapId currentMap)
+    [Dependency] private SharedMapSystem _maps = default!;
+    private readonly Robust.Shared.Graphics.Eye _lowerEye = new() { DrawFov = false };
+
+    public void RenderPlanes(IClydeViewport viewport, IEye main)
+    {
+        var origin = main.Position;
+        RenderBelow(origin.MapId);
+        if (!TryComp<DreamFallPlaneComponent>(_maps.GetMapOrInvalid(origin.MapId), out var plane) ||
+            !TryComp<MapGridComponent>(plane.Grid, out var grid) ||
+            !TryComp<TransformComponent>(plane.LowerGrid, out var lower) ||
+            lower.MapID == MapId.Nullspace || lower.MapID == origin.MapId)
+        {
+            viewport.Render();
+            return;
+        }
+
+        var center = new Vector2i((int)MathF.Floor(origin.X), (int)MathF.Floor(origin.Y));
+        var exposed = false;
+        for (var y = -10; y <= 10 && !exposed; y++)
+        for (var x = -12; x <= 12; x++)
+        {
+            var cell = center + new Vector2i(x, y);
+            if ((!_maps.TryGetTileRef(plane.Grid, grid, cell, out var tile) || tile.Tile.IsEmpty)
+                && TryComp<MapGridComponent>(plane.LowerGrid, out var bottom)
+                && _maps.TryGetTileRef(plane.LowerGrid.Value, bottom, cell, out var under) && !under.Tile.IsEmpty)
+            {
+                exposed = true;
+                break;
+            }
+        }
+
+        if (!exposed)
+        {
+            viewport.Render();
+            return;
+        }
+
+        var clear = viewport.ClearColor;
+        try
+        {
+            _lowerEye.Position = new MapCoordinates(origin.Position, lower.MapID);
+            _lowerEye.Rotation = main.Rotation;
+            _lowerEye.Scale = main.Scale;
+            _lowerEye.Offset = main.Offset;
+            _lowerEye.DrawLight = main.DrawLight;
+            viewport.Eye = _lowerEye;
+            viewport.ClearColor = Color.Black;
+            viewport.Render();
+            viewport.Eye = main;
+            viewport.ClearColor = null;
+            viewport.Render();
+        }
+        finally
+        {
+            viewport.Eye = main;
+            viewport.ClearColor = clear;
+        }
+    }
+
+    private void RenderBelow(Robust.Shared.Map.MapId currentMap)
     {
         foreach (var (uid, target) in _targets)
         {

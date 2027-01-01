@@ -1,0 +1,18 @@
+- type: entity
+  id: DreamFallWalkStair
+  name: wooden steps
+  components:
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: Sprite
+    sprite: Structures/stairs.rsi
+    state: stairs_wood
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      steps:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        hard: false

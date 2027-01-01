@@ -166,9 +166,10 @@ namespace Content.Client.Viewport
 
             DebugTools.AssertNotNull(_viewport);
 
-            if (_eye != null)
-                _entityManager.System<Content.Client._DreamFall.Levels.DreamFallOpeningVisualizer>().RenderBelow(_eye.Position.MapId);
-            _viewport!.Render();
+            if (_eye == null)
+                _viewport!.Render();
+            else
+                _entityManager.System<Content.Client._DreamFall.Levels.DreamFallOpeningVisualizer>().RenderPlanes(_viewport!, _eye);
 
             if (_queuedScreenshots.Count != 0)
             {

@@ -249,9 +249,7 @@ namespace Content.Client.Lobby
 
         private void UpdateLobbyBackground()
         {
-            Lobby!.Background.Texture = _resourceCache.GetResource<TextureResource>(
-                "/Textures/_DreamFall/Interface/flowers.png").Texture;
-            Lobby.Emblem.Texture = _resourceCache.GetResource<TextureResource>(
+            Lobby!.Emblem.Texture = _resourceCache.GetResource<TextureResource>(
                 "/Textures/_DreamFall/Interface/dreamfall-ravens.png").Texture;
         }
 

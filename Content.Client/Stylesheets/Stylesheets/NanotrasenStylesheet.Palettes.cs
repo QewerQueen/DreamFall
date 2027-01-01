@@ -4,9 +4,9 @@ namespace Content.Client.Stylesheets.Stylesheets;
 
 public partial class NanotrasenStylesheet
 {
-    public override ColorPalette PrimaryPalette { get; } = ColorPalette.FromHexBase("#7b5353");
-    public override ColorPalette SecondaryPalette { get; } = ColorPalette.FromHexBase("#493035");
+    public override ColorPalette PrimaryPalette { get; } = ColorPalette.FromHexBase("#485144");
+    public override ColorPalette SecondaryPalette { get; } = ColorPalette.FromHexBase("#2c342e");
     public override ColorPalette PositivePalette => Palettes.Green;
     public override ColorPalette NegativePalette => Palettes.Red;
-    public override ColorPalette HighlightPalette { get; } = ColorPalette.FromHexBase("#d59a58");
+    public override ColorPalette HighlightPalette { get; } = ColorPalette.FromHexBase("#c8bd8c");
 }

@@ -55,3 +55,7 @@ dreamfall-guide = Эшфорд
 dreamfall-tip-1 = Чтобы сменить профессию, откройте «Персонализацию» в лобби.
 dreamfall-tip-2 = Смотрите под ноги. Падение в проём может повредить ноги.
 dreamfall-tip-3 = Нажмите на силуэт в бою, чтобы выбрать зону удара.
+dreamfall-vander-lore = Справочник
+dreamfall-vander-actors = Участники
+dreamfall-vander-hide = Свернуть
+dreamfall-vander-show = Развернуть

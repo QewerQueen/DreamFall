@@ -10,7 +10,7 @@ using Content.Shared.GameTicking;
 using Content.Shared.Gravity;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Light.Components;
-using Content.Shared.Teleportation.Systems;
+using Content.Shared._DreamFall.Levels;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Prototypes;
@@ -24,6 +24,7 @@ public sealed partial class DreamFallAirComponent : Component { }
 public sealed partial class DreamFallLandingComponent : Component
 {
     public EntityCoordinates Exit;
+    public EntityUid Target;
 }
 
 /// <summary>Builds the village on the grid that owns the job and late-join markers.</summary>
@@ -34,7 +35,7 @@ public sealed partial class AshfordSystem : EntitySystem
     [Dependency] private ITileDefinitionManager _tiles = default!;
     [Dependency] private AtmosphereSystem _atmos = default!;
     [Dependency] private DreamFallFloorSystem _floors = default!;
-    [Dependency] private LinkedEntitySystem _links = default!;
+
 
     public override void Initialize()
     {
@@ -248,6 +249,9 @@ public sealed partial class AshfordSystem : EntitySystem
         Place(mine, "DreamFallIronOreBoulder", 4, -9);
         if (!_floors.Link(loft, village) || !_floors.Link(village, mine))
             throw new InvalidOperationException("Ashford floor links are invalid.");
+        _floors.EnablePlane(loft, village.Owner);
+        _floors.EnablePlane(village, mine.Owner);
+        _floors.EnablePlane(mine, null);
         Stairs(village, loft, -12, 9);
         Stairs(village, mine, 12, -9);
         // Direct access to both levels from the main road.
@@ -255,8 +259,9 @@ public sealed partial class AshfordSystem : EntitySystem
         Fill(loft, -3, 2, -2, 2, "DreamFallBoards");
         Fill(mine, 2, -1, 3, -1, "DreamFallMine");
         // The balcony overlooks the road. The square also opens onto the mineshaft.
-        Place(loft, "DreamFallOpening", -2, 4);
-        Place(loft, "DreamFallOpening", -2, 5);
+        // Open edge, without a trigger or an invisible floor.
+        _maps.SetTile(loft, new Vector2i(-2, 4), Tile.Empty);
+        _maps.SetTile(loft, new Vector2i(-2, 5), Tile.Empty);
         Place(village, "DreamFallOpening", 4, -5);
         Stairs(village, loft, -3, 2);
         Stairs(village, mine, 2, -1);
@@ -310,10 +315,10 @@ public sealed partial class AshfordSystem : EntitySystem
 
     private void Stairs(Entity<MapGridComponent> first, Entity<MapGridComponent> second, int x, int y)
     {
-        var top = Place(first, "DreamFallWoodenLadder", x, y);
-        var bottom = Place(second, "DreamFallWoodenLadder", x, y);
-        if (!_links.TryLink(top, bottom))
-            throw new InvalidOperationException("Ashford stair link failed.");
+        var top = Place(first, "DreamFallWalkStair", x, y);
+        var bottom = Place(second, "DreamFallWalkStair", x, y);
+        EnsureComp<DreamFallLandingComponent>(top).Target = second.Owner;
+        EnsureComp<DreamFallLandingComponent>(bottom).Target = first.Owner;
         // Exit next to the trigger so clicking a ladder cannot immediately send the player back.
         var exit = new Vector2i(x == 12 ? x - 1 : x + 1, y);
         EnsureComp<DreamFallLandingComponent>(top).Exit = _maps.GridTileToLocal(second.Owner, second.Comp, exit);

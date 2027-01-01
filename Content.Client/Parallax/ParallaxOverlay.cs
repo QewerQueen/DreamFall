@@ -34,6 +34,8 @@ public sealed partial class ParallaxOverlay : Overlay
 
     protected override bool BeforeDraw(in OverlayDrawArgs args)
     {
+        if (_entManager.HasComponent<Content.Shared._DreamFall.Levels.DreamFallPlaneComponent>(_mapSystem.GetMapOrInvalid(args.MapId)))
+            return false;
         if (args.MapId == MapId.Nullspace || _entManager.HasComponent<BiomeComponent>(_mapSystem.GetMapOrInvalid(args.MapId)))
             return false;
 

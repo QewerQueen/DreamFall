@@ -15,3 +15,7 @@ dreamfall-guide = Ashford
 dreamfall-tip-1 = Open character setup in the lobby to change your profession.
 dreamfall-tip-2 = Watch your step. A fall through an opening can hurt your legs.
 dreamfall-tip-3 = Click the silhouette in combat to aim at a body part.
+dreamfall-vander-lore = Lore
+dreamfall-vander-actors = Actors
+dreamfall-vander-hide = Collapse
+dreamfall-vander-show = Expand

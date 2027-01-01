@@ -8,29 +8,38 @@
     xmlns:lobbyUi="clr-namespace:Content.Client.Lobby.UI"
     xmlns:info="clr-namespace:Content.Client.Info"
     xmlns:widgets="clr-namespace:Content.Client.UserInterface.Systems.Chat.Widgets">
-    <lobbyUi:LobbyPattern Name="Background" Access="Public" />
+    <PanelContainer Name="Background" />
     <Control Name="MainContainer">
         <Control Name="DefaultState">
-            <BoxContainer Orientation="Horizontal" Margin="12 12 12 60" SeparationOverride="14">
-                <TextureRect Name="Emblem" CanShrink="True" Access="Public" HorizontalExpand="True" Stretch="KeepAspectCentered" />
-                <PanelContainer Name="RightSide" VerticalAlignment="Center" SetWidth="330" MinHeight="430">
-                    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="6">
-                        <Label Name="DreamTitle" Text="DreamFall" HorizontalAlignment="Center"/>
-                        <Label Name="StartTime" Access="Public" HorizontalAlignment="Center"/>
-                        <BoxContainer Name="JoinRoundStripeBack" HorizontalAlignment="Center">
-                            <BoxContainer Name="JoinRoundPanel" Orientation="Horizontal" SeparationOverride="8">
-                                <Button Name="ReadyButton" Access="Public" ToggleMode="True" Text="{Loc 'ui-lobby-ready-up-button'}" MinWidth="110"/>
-                                <cc:UICommandButton Command="observe" Name="ObserveButton" Access="Public" Text="{Loc 'ui-lobby-observe-button'}" WindowType="{x:Type lobbyUi:ObserveWarningWindow}"/>
+            <BoxContainer Orientation="Horizontal" Margin="12 10 12 58" SeparationOverride="12">
+                <BoxContainer Orientation="Vertical" VerticalAlignment="Top" SetWidth="235" SeparationOverride="0">
+                    <PanelContainer Name="RightSide" MinHeight="400">
+                        <BoxContainer Orientation="Vertical" Margin="17 18" SeparationOverride="5">
+                            <Label Name="DreamTitle" Text="DreamFall" HorizontalAlignment="Center"/>
+                            <lobbyUi:LobbyCharacterPreviewPanel Name="CharacterPreview" Access="Public" />
+                            <BoxContainer Name="JoinRoundStripeBack" HorizontalAlignment="Center">
+                                <BoxContainer Name="JoinRoundPanel" Orientation="Vertical" SeparationOverride="4">
+                                    <Button Name="ReadyButton" Access="Public" ToggleMode="True" Text="{Loc 'ui-lobby-ready-up-button'}" MinWidth="190"/>
+                                    <cc:UICommandButton Command="observe" Name="ObserveButton" Access="Public" Text="{Loc 'ui-lobby-observe-button'}" WindowType="{x:Type lobbyUi:ObserveWarningWindow}"/>
+                                </BoxContainer>
                             </BoxContainer>
+                            <Button Name="Lore" Text="{Loc 'dreamfall-vander-lore'}"/>
+                            <Button Name="Actors" Text="{Loc 'dreamfall-vander-actors'}" ToggleMode="True"/>
+                            <RichTextLabel Name="PlaytimeComment" Visible="False" Access="Public"/>
                         </BoxContainer>
-                        <RichTextLabel Name="PlaytimeComment" Visible="False" Access="Public"/>
-                        <info:ServerInfo Name="ServerInfo" Access="Public" HorizontalAlignment="Center" MinHeight="28"/>
-                        <Label Name="StationTime" Access="Public" HorizontalAlignment="Center"/>
-                        <lobbyUi:LobbyCharacterPreviewPanel Name="CharacterPreview" Access="Public" />
-                    </BoxContainer>
-                </PanelContainer>
+                    </PanelContainer>
+                    <Button Name="Fold" ToggleMode="True" Text="{Loc 'dreamfall-vander-hide'}"/>
+                </BoxContainer>
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True" SeparationOverride="3">
+                    <TextureRect Name="Emblem" CanShrink="True" Access="Public" VerticalExpand="True" Stretch="KeepAspectCentered" />
+                    <Label Name="StartTime" Access="Public" HorizontalAlignment="Center"/>
+                    <Label Name="StationTime" Access="Public" HorizontalAlignment="Center"/>
+                </BoxContainer>
             </BoxContainer>
-            <PanelContainer Name="ChatFrame" Visible="False" VerticalAlignment="Bottom" HorizontalAlignment="Left" SetSize="470 245" Margin="10 0 0 52">
+            <PanelContainer Name="Roster" Visible="False" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="262 24 0 0" SetWidth="330">
+                <info:ServerInfo Name="ServerInfo" Access="Public" Margin="20"/>
+            </PanelContainer>
+            <PanelContainer Name="ChatFrame" Visible="False" VerticalAlignment="Bottom" HorizontalAlignment="Left" SetSize="470 245" Margin="258 0 0 52">
                 <widgets:ChatBox Name="Chat" Access="Public" Margin="6"/>
             </PanelContainer>
             <BoxContainer Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0 0 0 12" SeparationOverride="6">
