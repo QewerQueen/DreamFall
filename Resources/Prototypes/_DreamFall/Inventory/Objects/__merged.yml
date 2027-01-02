@@ -102,6 +102,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -124,6 +130,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 18.0

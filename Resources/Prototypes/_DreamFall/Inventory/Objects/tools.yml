@@ -777,6 +777,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallPickHit
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1134,6 +1140,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallPickHit
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1243,6 +1255,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 24.0
@@ -1286,6 +1304,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1696,6 +1720,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 13.0
@@ -1738,6 +1768,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -2065,6 +2101,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallPickHit
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -2817,6 +2859,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -3810,6 +3858,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -6061,6 +6115,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -6583,6 +6643,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 18.0
@@ -7441,6 +7507,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7574,6 +7646,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7597,6 +7675,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7620,6 +7704,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7643,6 +7733,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0

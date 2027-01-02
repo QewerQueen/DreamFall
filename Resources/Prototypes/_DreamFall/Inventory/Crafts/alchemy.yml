@@ -2425,6 +2425,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -2508,6 +2514,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0

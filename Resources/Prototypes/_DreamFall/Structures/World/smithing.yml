@@ -59,6 +59,7 @@
   parent: BaseStructure
   name: anvil
   components:
+  - type: DreamFallAnvil
   - type: Sprite
     sprite: _DreamFall/Structures/Smithing/anvil.rsi
     layers:

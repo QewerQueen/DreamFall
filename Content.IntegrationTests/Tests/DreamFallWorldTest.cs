@@ -641,6 +641,36 @@ public sealed class DreamFallWorldTest : GameTest
     }
 
     [Test]
+    public async Task AlloyAndValidateAnvilPlans()
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            foreach (var recipe in DreamFallAnvilSystem.Plans)
+            {
+                Assert.That(Server.ProtoMan.HasIndex<EntityPrototype>(recipe.Input), Is.True, recipe.Input);
+                Assert.That(Server.ProtoMan.HasIndex<EntityPrototype>(recipe.Product), Is.True, recipe.Product);
+                Assert.That(recipe.Count, Is.Positive);
+            }
+            var furnace = SSpawnAtPosition("DreamFallSmithingForge", map.GridCoords);
+            var actor = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            SEntMan.System<AshfordSystem>().Train(actor, "DreamFallBlacksmith");
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            var forge = SEntMan.System<DreamFallForgeSystem>();
+            var copper = SSpawnAtPosition("DreamFallGearCopperIngot", map.GridCoords);
+            var tin = SSpawnAtPosition("DreamFallGearTinIngot", map.GridCoords);
+            Assert.That(hands.TryPickupAnyHand(actor, copper), Is.True);
+            Assert.That(hands.TryPickupAnyHand(actor, tin), Is.True);
+            Assert.That(forge.Alloy(furnace, actor, copper, tin), Is.EqualTo("dreamfall-forge-cold"));
+            var coal = SSpawnAtPosition("DreamFallGearCoalChunk", map.GridCoords);
+            Assert.That(forge.Process(furnace, coal, out _, actor), Is.EqualTo("dreamfall-forge-lit"));
+            Assert.That(forge.Alloy(furnace, actor, copper, tin), Is.EqualTo("df-forge-ingot"));
+            Assert.That(forge.Alloy(furnace, actor, copper, tin), Is.EqualTo("dreamfall-forge-help"));
+            Assert.That(SEntMan.GetComponent<DreamFallForgeComponent>(furnace).Heat, Is.EqualTo(2));
+        });
+    }
+
+    [Test]
     public async Task SmeltAndForge()
     {
         var map = await CreateTestMap();

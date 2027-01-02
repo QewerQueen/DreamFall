@@ -169,6 +169,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -193,6 +199,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -233,6 +245,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -263,6 +281,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 23.0
@@ -292,6 +316,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -318,6 +348,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -344,6 +380,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -454,6 +496,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15

@@ -79,7 +79,8 @@ bases.append("""- type: entity
         hard: false
         mask: [Impassable, BulletImpassable]
   - type: EmbeddableProjectile
-    sound: /Audio/Weapons/star_hit.ogg
+    sound:
+      collection: DreamFallArrowHit
     embedOnThrow: false
   - type: ThrowingAngle
     angle: 0
@@ -166,6 +167,8 @@ def bind(block):
         kind = ('Arrow' if key.endswith('Arrow') else 'HeavyBolt' if 'Heavy' in key else
                 'LightBolt' if 'Light' in key else 'Bolt')
         parent('DreamFallShaft')
+        if kind != 'Arrow':
+            add('EmbeddableProjectile', '    sound:\n      collection: DreamFallBoltHit\n')
         add('Tag', f'    tags: [DreamFall{kind}]\n')
         damage = {'Arrow': 23, 'Bolt': 30, 'LightBolt': 18, 'HeavyBolt': 38}[kind]
         if key.startswith(('Decrepit','Stone','Bronze')):
@@ -198,6 +201,23 @@ def bind(block):
     if '  - type: MeleeWeapon\n' in block:
         for skill, pattern in WEAPON_SKILLS.items():
             if re.search(pattern, key, re.I):
+                if '    soundSwing:' not in block:
+                    swing, hit = {
+                        'knives': ('KnifeSwing', 'Stab'),
+                        'swords': ('SwordSwing', 'Slash'),
+                        'polearms': ('PoleSwing', 'Thrust'),
+                        'axesmaces': ('HeavySwing', 'Chop' if 'axe' in key.lower() else 'Blunt'),
+                        'shields': ('HeavySwing', 'Blunt'),
+                        'whipsflails': ('HeavySwing', 'Blunt'),
+                    }[skill]
+                    if key.endswith('Pickaxe'):
+                        hit = 'PickHit'
+                    spec = 'collection: DreamFall' + swing
+                    if skill == 'whipsflails':
+                        spec = 'path: /Audio/_DreamFall/' + ('whip' if 'whip' in key.lower() else 'flail') + '.ogg'
+                    fields = (f'    soundSwing:\n      {spec}\n    soundHit:\n      collection: DreamFall{hit}\n'
+                              '    soundNoDamage:\n      collection: DreamFallGlance\n')
+                    block = block.replace('  - type: MeleeWeapon\n', '  - type: MeleeWeapon\n' + fields, 1)
                 add('DreamFallWeaponSkill', f'    skill: {skill}\n')
                 break
     if '  - type: MeleeWeapon\n' in block and key.endswith(('Sword','sword','Dagger','Rapier','Sabre','Saber','Katana','Cutlass','Scimitar')):
@@ -208,7 +228,7 @@ def bind(block):
     shield = SHIELDS.get(key.removeprefix('WorkshopDominionShieldFor'))
     if shield:
         coverage, durability, bash, kg = shield
-        block, count = re.subn(r'(  - type: MeleeWeapon\n    damage:\n      types:\n)        (?:Slash|Blunt): [\d.]+',
+        block, count = re.subn(r'(  - type: MeleeWeapon\n(?:    sound\w+:\n      [^\n]+\n)*    damage:\n      types:\n)        (?:Slash|Blunt): [\d.]+',
                                rf'\g<1>        Blunt: {bash}', block)
         assert count == 1, key
         add('Blocking', f"""    blockingToggleAction: DreamFallRaiseShield

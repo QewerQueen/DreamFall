@@ -13,6 +13,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -36,6 +42,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -62,6 +74,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -86,6 +104,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -111,6 +135,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -165,6 +195,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -190,6 +226,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -217,6 +259,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -239,6 +287,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -262,6 +316,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -285,6 +345,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -303,6 +369,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -329,6 +401,9 @@
     damage:
       types:
         Piercing: 38
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: ancient heavy bolt
 - type: entity
   id: DreamFallGearAncientHeavyBoltPouch
@@ -393,6 +468,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -418,6 +499,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -443,6 +530,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 22.0
@@ -464,6 +557,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -486,6 +585,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -510,6 +615,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -561,6 +672,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -584,6 +701,12 @@
     sprite: _DreamFall/Objects/Weapons/Melee/Regional/AutumnElvenBardiche.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -605,6 +728,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -630,6 +759,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -656,6 +791,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -677,6 +818,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/AvantyneBillhook.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -699,6 +846,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -720,6 +873,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/AvantyneGreatsword.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -746,6 +905,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -772,6 +937,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -797,6 +968,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -851,6 +1028,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -874,6 +1057,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -920,6 +1109,12 @@
     sprite: _DreamFall/Objects/DunWorld/Bardiche.rsi
     state: bardiche
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -963,6 +1158,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1009,6 +1210,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -1053,6 +1260,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1079,6 +1292,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1123,6 +1342,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -1169,6 +1394,9 @@
     damage:
       types:
         Piercing: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: blacksteel bolt
 - type: entity
   id: DreamFallGearBlacksteelClaws
@@ -1206,6 +1434,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -1232,6 +1466,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 35.0
@@ -1270,6 +1510,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1292,6 +1538,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1330,6 +1582,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -1387,6 +1645,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1410,6 +1674,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 27.0
@@ -1436,6 +1706,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -1479,6 +1755,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1500,6 +1782,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelPolehammer.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1522,6 +1810,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -1545,6 +1839,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 27.0
@@ -1594,6 +1894,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -1616,6 +1922,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -1638,6 +1950,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -1680,6 +1998,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -1734,6 +2058,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -1756,6 +2086,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -1781,6 +2117,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -1807,6 +2149,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1833,6 +2181,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -1859,6 +2213,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -1882,6 +2242,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 27.0
@@ -1900,6 +2266,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/BlessedSilverGrandMace.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15.0
@@ -1922,6 +2294,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -1944,6 +2322,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -2007,6 +2391,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -2033,6 +2423,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -2058,6 +2454,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -2121,6 +2523,9 @@
     damage:
       types:
         Blunt: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: blunt crossbow bolt
 - type: entity
   id: DreamFallGearBluntPracticeArrow
@@ -2157,6 +2562,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 7.0
@@ -2182,6 +2593,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15.0
@@ -2204,6 +2621,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -2229,6 +2652,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -2253,6 +2682,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -2304,6 +2739,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -2331,6 +2772,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -2357,6 +2804,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -2383,6 +2836,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -2410,6 +2869,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -2433,6 +2898,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -2497,6 +2968,9 @@
     damage:
       types:
         Piercing: 25
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: bronze bolt
 - type: entity
   id: DreamFallGearBronzeBroadsword
@@ -2515,6 +2989,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -2540,6 +3020,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -2571,6 +3057,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -2594,6 +3086,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 27.0
@@ -2655,6 +3153,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -2700,6 +3204,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -2756,6 +3266,9 @@
     damage:
       types:
         Piercing: 33
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: bronze heavy bolt
 - type: entity
   id: DreamFallGearBronzeHoplon
@@ -2881,6 +3394,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -2912,6 +3431,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 23.0
@@ -2966,6 +3491,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -2987,6 +3518,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -3010,6 +3547,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -3032,6 +3575,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -3056,6 +3605,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -3079,6 +3634,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -3161,6 +3722,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -3187,6 +3754,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -3249,6 +3822,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -3351,6 +3930,12 @@
     sprite: _DreamFall/Objects/DunWorld/CopperSpear.rsi
     state: cspear
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 18.0
@@ -3372,6 +3957,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -3397,6 +3988,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -3420,6 +4017,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -3444,6 +4047,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 21.0
@@ -3502,6 +4111,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 7.0
@@ -3523,6 +4138,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -3569,6 +4190,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -3594,6 +4221,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -3640,6 +4273,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 35.0
@@ -3706,6 +4345,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -3733,6 +4378,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -3759,6 +4410,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -3785,6 +4442,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -3811,6 +4474,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -3885,6 +4554,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 17.0
@@ -3903,6 +4578,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBardiche.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -3926,6 +4607,9 @@
     damage:
       types:
         Piercing: 25
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: decrepit bolt
 - type: entity
   id: DreamFallGearDecrepitDagger
@@ -3943,6 +4627,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 12.0
@@ -3969,6 +4659,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 22.0
@@ -4028,6 +4724,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGrandMace.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 12.0
@@ -4050,6 +4752,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -4099,6 +4807,12 @@
     sprite: _DreamFall/Objects/DunWorld/DecrepitGreatsword.rsi
     state: ancient_gsw
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -4125,6 +4839,9 @@
     damage:
       types:
         Piercing: 33
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: decrepit heavy bolt
 - type: entity
   id: DreamFallGearDecrepitHoplon
@@ -4244,6 +4961,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 17.0
@@ -4267,6 +4990,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -4322,6 +5051,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 13.0
@@ -4364,6 +5099,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -4418,6 +5159,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 17.0
@@ -4440,6 +5187,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -4466,6 +5219,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -4490,6 +5249,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -4512,6 +5277,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -4600,6 +5371,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 30.0
@@ -4626,6 +5403,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -4652,6 +5435,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -4692,6 +5481,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -4714,6 +5509,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -4740,6 +5541,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -4765,6 +5572,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -4790,6 +5603,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -4890,6 +5709,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -4915,6 +5740,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -4942,6 +5773,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -4966,6 +5803,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -4988,6 +5831,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -5014,6 +5863,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -5042,6 +5897,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -5086,6 +5947,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -5109,6 +5976,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -5324,6 +6197,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -5366,6 +6245,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -5407,6 +6292,12 @@
     sprite: _DreamFall/Objects/Weapons/Temple/ForgeMaul.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -5465,6 +6356,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 18.0
@@ -5491,6 +6388,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -5516,6 +6419,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -5567,6 +6476,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -5609,6 +6524,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -5639,6 +6560,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -5665,6 +6592,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -5688,6 +6621,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -5714,6 +6653,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -5736,6 +6681,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -5829,6 +6780,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 35.0
@@ -5854,6 +6811,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -5877,6 +6840,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 35.0
@@ -5899,6 +6868,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -5921,6 +6896,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -5970,6 +6951,12 @@
     sprite: _DreamFall/Objects/DunWorld/GrandMace.rsi
     state: polemace
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15.0
@@ -5992,6 +6979,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -6064,6 +7057,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -6086,6 +7085,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -6104,6 +7109,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -6145,6 +7156,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -6167,6 +7184,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -6250,6 +7273,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -6274,6 +7303,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -6316,6 +7351,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -6358,6 +7399,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -6457,6 +7504,9 @@
     damage:
       types:
         Piercing: 38
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: heavy steel bolt
 - type: entity
   id: DreamFallGearHerdingWhip
@@ -6474,6 +7524,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -6499,6 +7555,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -6524,6 +7586,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -6555,6 +7623,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -6665,6 +7739,12 @@
     sprite: _DreamFall/Objects/DunWorld/ImprovisedBillhook.rsi
     state: billhook
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -6688,6 +7768,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -6716,6 +7802,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 7.0
@@ -6763,6 +7855,9 @@
     damage:
       types:
         Blunt: 38
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: iron blunt heavy bolt
 - type: entity
   id: DreamFallGearIronBroadheadArrow
@@ -6821,6 +7916,9 @@
     damage:
       types:
         Piercing: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: iron crossbow bolt
 - type: entity
   id: DreamFallGearIronDagger
@@ -6838,6 +7936,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -6907,6 +8011,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20.0
@@ -6929,6 +8039,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -6947,6 +8063,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -6972,6 +8094,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -7028,6 +8156,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 19.0
@@ -7106,6 +8240,9 @@
     damage:
       types:
         Piercing: 18
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: iron light bolt
 - type: entity
   id: DreamFallGearIronLongsword
@@ -7124,6 +8261,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -7150,6 +8293,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 22.0
@@ -7195,6 +8344,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 12.0
@@ -7220,6 +8375,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 16.0
@@ -7243,6 +8404,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -7269,6 +8436,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -7349,6 +8522,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -7404,6 +8583,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7427,6 +8612,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -7507,6 +8698,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -7553,6 +8750,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -7630,6 +8833,12 @@
     sprite: _DreamFall/Objects/Weapons/Temple/JusticeMaul.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -7751,6 +8960,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -7804,6 +9019,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -7867,6 +9088,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -7978,6 +9205,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -8002,6 +9235,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -8026,6 +9265,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -8051,6 +9296,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -8074,6 +9325,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -8101,6 +9358,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -8142,6 +9405,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 10.0
@@ -8168,6 +9437,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -8346,6 +9621,12 @@
     sprite: _DreamFall/Martyr/MartyrHammerfall.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20.0
@@ -8464,6 +9745,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -8516,6 +9803,12 @@
     sprite: _DreamFall/Objects/DunWorld/MilitaryBillhook.rsi
     state: billhook
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -8539,6 +9832,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 27.0
@@ -8576,6 +9875,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -8594,6 +9899,12 @@
     sprite: _DreamFall/Objects/DunWorld/MilitiaSpear.rsi
     state: peasantwarspear
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 18.0
@@ -8612,6 +9923,12 @@
     sprite: _DreamFall/Objects/DunWorld/MilitiaWarAxe.rsi
     state: peasantwaraxe
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -8650,6 +9967,12 @@
     sprite: _DreamFall/Objects/DunWorld/MinotaurGreataxe.rsi
     state: minotaurgreataxe
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -8672,6 +9995,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -8699,6 +10028,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 19.0
@@ -8725,6 +10060,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 38.0
@@ -8770,6 +10111,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -8788,6 +10135,12 @@
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     state: rapier
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -8809,6 +10162,12 @@
     sprite: _DreamFall/Objects/DunWorld/Rapier.rsi
     state: rapier
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -8832,6 +10191,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 16.0
@@ -8858,6 +10223,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 32.0
@@ -8880,6 +10251,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -8930,6 +10307,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -8981,6 +10364,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 17.0
@@ -9006,6 +10395,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 34.0
@@ -9050,6 +10445,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -9072,6 +10473,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -9168,6 +10575,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 27.0
@@ -9234,6 +10647,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -9277,6 +10696,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -9353,6 +10778,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -9375,6 +10806,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -9421,6 +10858,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -9446,6 +10889,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -9472,6 +10921,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 28.0
@@ -9497,6 +10952,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -9604,6 +11065,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -9646,6 +11113,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -9733,6 +11206,12 @@
     sprite: _DreamFall/Objects/DunWorld/PsydonicGreatsword.rsi
     state: silverexealt
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -9759,6 +11238,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -9845,6 +11330,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBardiche.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -9868,6 +11359,9 @@
     damage:
       types:
         Piercing: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: purified bolt
 - type: entity
   id: DreamFallGearPurifiedBoltPouch
@@ -9915,6 +11409,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -9941,6 +11441,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -10000,6 +11506,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitGrandMace.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15.0
@@ -10022,6 +11534,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -10195,6 +11713,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -10223,6 +11747,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -10246,6 +11776,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -10301,6 +11837,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -10343,6 +11885,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -10397,6 +11945,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -10420,6 +11974,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -10481,6 +12041,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -10546,6 +12112,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -10596,6 +12168,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -10694,6 +12272,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -10719,6 +12303,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -10766,6 +12356,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -10788,6 +12384,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -10917,6 +12519,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 16.0
@@ -10960,6 +12568,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -11027,6 +12641,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11074,6 +12694,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -11135,6 +12761,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11163,6 +12795,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 27.0
@@ -11181,6 +12819,12 @@
     sprite: _DreamFall/Objects/Smithing/Forged/SilverGreatsword.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -11206,6 +12850,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -11244,6 +12894,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -11343,6 +12999,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11371,6 +13033,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -11416,6 +13084,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -11438,6 +13112,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -11461,6 +13141,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -11486,6 +13172,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -11509,6 +13201,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -11552,6 +13250,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -11575,6 +13279,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -11662,6 +13372,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11685,6 +13401,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 28.0
@@ -11708,6 +13430,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11730,6 +13458,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -11771,6 +13505,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -11793,6 +13533,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -11860,6 +13606,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -11906,6 +13658,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -11934,6 +13692,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -12031,6 +13795,12 @@
     sprite: _DreamFall/Objects/DunWorld/SparringSpear.rsi
     state: spear_trainer
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 7.0
@@ -12053,6 +13823,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -12079,6 +13855,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -12120,6 +13902,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -12142,6 +13930,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 12.0
@@ -12205,6 +13999,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -12332,6 +14132,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -12359,6 +14165,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -12386,6 +14198,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -12429,6 +14247,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -12452,6 +14276,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -12475,6 +14305,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 27.0
@@ -12497,6 +14333,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -12519,6 +14361,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -12544,6 +14392,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -12629,6 +14483,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -12673,6 +14533,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 10.0
@@ -12698,6 +14564,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -12723,6 +14595,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -12807,6 +14685,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -12884,6 +14768,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -12955,6 +14845,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 28.0
@@ -12978,6 +14874,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -13003,6 +14905,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -13028,6 +14936,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -13078,6 +14992,12 @@
     sprite: _DreamFall/Objects/DunWorld/StoneSpear.rsi
     state: stonespear
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -13121,6 +15041,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -13146,6 +15072,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -13169,6 +15101,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -13209,6 +15147,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -13251,6 +15195,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -13277,6 +15227,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -13300,6 +15256,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -13323,6 +15285,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -13349,6 +15317,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -13371,6 +15345,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -13393,6 +15373,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 25.0
@@ -13416,6 +15402,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -13457,6 +15449,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -13480,6 +15478,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -13505,6 +15509,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -13575,6 +15585,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -13600,6 +15616,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -13625,6 +15647,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 24.0
@@ -13683,6 +15711,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -13744,6 +15778,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -13787,6 +15827,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20.0
@@ -13828,6 +15874,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -13849,6 +15901,12 @@
     sprite: _DreamFall/Objects/Weapons/Temple/WildsScythe.rsi
     state: icon
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -13888,6 +15946,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 5.0
@@ -13913,6 +15977,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -13935,6 +16005,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10
@@ -13985,6 +16061,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -14022,6 +16104,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 5.0
@@ -14048,6 +16136,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15.0
@@ -14070,6 +16164,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -14094,6 +16194,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -14118,6 +16224,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -14142,6 +16254,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -14167,6 +16285,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14193,6 +16317,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14221,6 +16351,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14247,6 +16383,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14270,6 +16412,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14297,6 +16445,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -14320,6 +16474,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -14344,6 +16504,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -14366,6 +16532,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -14435,6 +16607,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14460,6 +16638,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14486,6 +16670,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14557,6 +16747,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14585,6 +16781,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14613,6 +16815,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14641,6 +16849,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14667,6 +16881,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14695,6 +16915,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14721,6 +16947,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14746,6 +16978,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -14778,6 +17016,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -14805,6 +17049,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -14829,6 +17079,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -14857,6 +17113,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -14945,6 +17207,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -14992,6 +17260,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15020,6 +17294,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15046,6 +17326,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15089,6 +17375,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15117,6 +17409,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15141,6 +17439,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -15166,6 +17470,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15193,6 +17503,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -15219,6 +17535,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15245,6 +17567,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15271,6 +17599,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15312,6 +17646,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -15336,6 +17676,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -15359,6 +17705,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15398,6 +17750,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -15423,6 +17781,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -15445,6 +17809,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -15469,6 +17839,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -15513,6 +17889,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15538,6 +17920,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15566,6 +17954,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15592,6 +17986,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15618,6 +18018,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -15665,6 +18071,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -15714,6 +18126,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 30.0
@@ -15736,6 +18154,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -15761,6 +18185,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -15785,6 +18215,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -15808,6 +18244,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15836,6 +18278,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -15861,6 +18309,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -15885,6 +18339,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -15936,6 +18396,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -15957,6 +18423,12 @@
     sprite: _DreamFall/Objects/DunWorld/EagleSBeak.rsi
     state: eaglebeak
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -15979,6 +18451,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -16003,6 +18481,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -16023,6 +18507,12 @@
     sprite: _DreamFall/Objects/DunWorld/Partizan.rsi
     state: partizan
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 8.0
@@ -16045,6 +18535,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -16069,6 +18565,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -16092,6 +18594,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16120,6 +18628,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16148,6 +18662,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16175,6 +18695,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -16199,6 +18725,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -16219,6 +18751,12 @@
     sprite: _DreamFall/Objects/DunWorld/BlacksteelFlamberge.rsi
     state: blackflamb
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16237,6 +18775,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -16263,6 +18807,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16291,6 +18841,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16318,6 +18874,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -16336,6 +18898,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -16361,6 +18929,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -16379,6 +18953,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -16405,6 +18985,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -16432,6 +19018,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -16456,6 +19048,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -16483,6 +19081,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -16507,6 +19111,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -16531,6 +19141,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -16558,6 +19174,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 10.0
@@ -16583,6 +19205,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16638,6 +19266,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16694,6 +19328,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16745,6 +19385,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16795,6 +19441,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16850,6 +19502,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -16903,6 +19561,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -16999,6 +19663,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17027,6 +19697,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17052,6 +19728,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17075,6 +19757,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17103,6 +19791,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17129,6 +19823,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17176,6 +19876,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17204,6 +19910,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -17230,6 +19942,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17255,6 +19973,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17297,6 +20021,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -17322,6 +20052,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -17368,6 +20104,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17389,6 +20131,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -17410,6 +20158,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -17435,6 +20189,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -17457,6 +20217,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -17479,6 +20245,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -17501,6 +20273,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -17526,6 +20304,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17573,6 +20357,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17598,6 +20388,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17624,6 +20420,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17652,6 +20454,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -17697,6 +20505,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17747,6 +20561,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -17774,6 +20594,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -17798,6 +20624,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -17822,6 +20654,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -17846,6 +20684,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -17870,6 +20714,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -17895,6 +20745,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -17921,6 +20777,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18012,6 +20874,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18040,6 +20908,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18068,6 +20942,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -18094,6 +20974,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18121,6 +21007,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -18143,6 +21035,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -18233,6 +21131,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -18282,6 +21186,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -18309,6 +21219,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18333,6 +21249,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18358,6 +21280,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18429,6 +21357,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18455,6 +21389,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18483,6 +21423,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18506,6 +21452,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18533,6 +21485,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18555,6 +21513,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18579,6 +21543,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18603,6 +21573,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18625,6 +21601,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18647,6 +21629,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -18672,6 +21660,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18700,6 +21694,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18728,6 +21728,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18752,6 +21758,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18775,6 +21787,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18803,6 +21821,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -18829,6 +21853,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -18857,6 +21887,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -18929,6 +21965,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -18954,6 +21996,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -18982,6 +22030,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19007,6 +22061,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19033,6 +22093,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19061,6 +22127,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19112,6 +22184,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19137,6 +22215,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19163,6 +22247,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19191,6 +22281,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -19216,6 +22312,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19237,6 +22339,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -19278,6 +22386,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -19304,6 +22418,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19332,6 +22452,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19360,6 +22486,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19385,6 +22517,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -19408,6 +22546,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19436,6 +22580,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19462,6 +22612,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19485,6 +22641,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -19510,6 +22672,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19535,6 +22703,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19560,6 +22734,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -19592,6 +22772,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -19619,6 +22805,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -19643,6 +22835,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -19671,6 +22869,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19699,6 +22903,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -19725,6 +22935,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19753,6 +22969,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -19803,6 +23025,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -19828,6 +23056,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -19854,6 +23088,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -19879,6 +23119,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -19903,6 +23149,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -19930,6 +23182,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -19957,6 +23215,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -19981,6 +23245,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -20005,6 +23275,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -20029,6 +23305,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -20053,6 +23335,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -20077,6 +23365,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/whip.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 21.0
@@ -20102,6 +23396,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 22.0
@@ -20127,6 +23427,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20.0
@@ -20152,6 +23458,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -20177,6 +23489,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -20202,6 +23520,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 25.0
@@ -20227,6 +23551,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20252,6 +23582,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20275,6 +23611,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20301,6 +23643,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20329,6 +23677,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20357,6 +23711,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20385,6 +23745,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20413,6 +23779,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20458,6 +23830,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20484,6 +23862,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20574,6 +23958,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20599,6 +23989,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -20633,6 +24029,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -20674,6 +24076,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -20699,6 +24107,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -20721,6 +24135,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20
@@ -20775,6 +24195,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20803,6 +24229,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20831,6 +24263,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20857,6 +24295,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -20883,6 +24327,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20911,6 +24361,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -20938,6 +24394,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 10.0
@@ -20960,6 +24422,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -20982,6 +24450,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -21027,6 +24501,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -21051,6 +24531,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -21075,6 +24561,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -21100,6 +24592,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21167,6 +24665,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21234,6 +24738,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21261,6 +24771,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -21286,6 +24802,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -21313,6 +24835,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -21338,6 +24866,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -21366,6 +24900,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21391,6 +24931,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21417,6 +24963,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21445,6 +24997,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -21470,6 +25028,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21496,6 +25060,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21522,6 +25092,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 23.0
@@ -21548,6 +25124,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21573,6 +25155,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -21597,6 +25185,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 15.0
@@ -21621,6 +25215,12 @@
     - BACK
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 22.0
@@ -21646,6 +25246,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21671,6 +25277,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21696,6 +25308,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -21721,6 +25339,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 26.0
@@ -21766,6 +25390,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallChop
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -21786,6 +25416,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -21811,6 +25447,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -21829,6 +25471,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -21850,6 +25498,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -21876,6 +25530,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -21904,6 +25564,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21932,6 +25598,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -21955,6 +25627,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 18.0
@@ -21973,6 +25651,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -22014,6 +25698,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -22062,6 +25752,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -22094,6 +25790,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -22121,6 +25823,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -22145,6 +25853,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -22172,6 +25886,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22194,6 +25914,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 12.0
@@ -22218,6 +25944,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 15.0
@@ -22245,6 +25977,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 12.0
@@ -22269,6 +26007,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -22297,6 +26041,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22325,6 +26075,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22351,6 +26107,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22372,6 +26134,12 @@
     sprite: _DreamFall/Objects/DunWorld/ClaymoreGreatsword.rsi
     state: claymore
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 14.0
@@ -22418,6 +26186,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22466,6 +26240,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22494,6 +26274,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22520,6 +26306,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22566,6 +26358,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22592,6 +26390,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22617,6 +26421,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallPoleSwing
+    soundHit:
+      collection: DreamFallThrust
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0
@@ -22640,6 +26450,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22668,6 +26484,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22695,6 +26517,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -22746,6 +26574,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22771,6 +26605,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22794,6 +26634,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -22817,6 +26663,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22843,6 +26695,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 25.0
@@ -22865,6 +26723,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0
@@ -22888,6 +26752,12 @@
     - BELT
     equippedState: equipped-SUITSTORAGE
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0

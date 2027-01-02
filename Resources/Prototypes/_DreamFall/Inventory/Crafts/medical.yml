@@ -403,6 +403,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 10.0

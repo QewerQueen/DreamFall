@@ -275,6 +275,9 @@
       types:
         Piercing: 30
         Heat: 6
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: inquisition pyrobolt
 - type: entity
   id: DreamFallGearInquisitionPyroboltPouch
@@ -357,6 +360,9 @@
     damage:
       types:
         Piercing: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: inquisition silver bolt
 - type: entity
   id: DreamFallGearInquisitionSilverHeavyBolt
@@ -375,6 +381,9 @@
     damage:
       types:
         Piercing: 38
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: inquisition silver heavy bolt
 - type: entity
   id: DreamFallGearInquisitionSilverSiegestakePouch
@@ -534,6 +543,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0

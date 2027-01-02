@@ -241,7 +241,8 @@ public sealed partial class AshfordSystem : EntitySystem
         Place(village, "DreamFallInnBed", -7, -9);
         Place(village, "DreamFallSmithingForge", 10, -7);
         Place(village, "Pickaxe", 9, -7);
-        Place(village, "SteelOre1", 9, -8);
+        Place(village, "DreamFallGearIronOreChunk", 9, -8);
+        Place(village, "DreamFallGearSmithingHammer", 11, -8);
         Place(village, "Coal1", 10, -8);
         Place(village, "Torch", 7, -7);
 
@@ -271,7 +272,11 @@ public sealed partial class AshfordSystem : EntitySystem
             var lever = Place(mine, "DreamFallFloorLever", x, -6);
             Comp<DreamFallLeverComponent>(lever).Gate = gate;
         }
-        Place(mine, "Pickaxe", 10, -9);
+        Place(mine, "DreamFallGearTunnelPickaxe", 10, -9);
+        Place(mine, "DreamFallWallCopperOre", 2, -10);
+        Place(mine, "DreamFallWallTinOre", 2, -9);
+        Place(mine, "DreamFallWallSilverOre", 14, -10);
+        Place(mine, "DreamFallWallGoldOre", 14, -9);
         Place(mine, "DreamFallCoalBoulder", 4, -5);
         Place(mine, "DreamFallIronOreBoulder", 4, -9);
         if (!_floors.Link(loft, village) || !_floors.Link(village, mine))

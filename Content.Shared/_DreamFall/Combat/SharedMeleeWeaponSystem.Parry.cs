@@ -25,7 +25,10 @@ public abstract partial class SharedMeleeWeaponSystem
         weapon.NextAttack = Timing.CurTime + parry.Recovery;
         DirtyField(item.Value, weapon, nameof(MeleeWeaponComponent.NextAttack));
         if (_netMan.IsServer)
+        {
+            _audio.PlayPvs(new Robust.Shared.Audio.SoundCollectionSpecifier("DreamFallParry"), defender);
             PopupSystem.PopupEntity(Loc.GetString("dreamfall-parry-success"), defender);
+        }
 
         return true;
     }

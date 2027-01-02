@@ -185,6 +185,53 @@ public sealed class DreamFallParryTest : InteractionTest
     }
 
     [Test]
+    public async Task HammerOutDaggers()
+    {
+        await AddAtmosphere();
+        var anvil = ToServer(await SpawnTarget("DreamFallAnvil"));
+        await PlaceInHands("DreamFallGearIronIngot");
+        var state = SEntMan.GetComponent<DreamFallAnvilComponent>(anvil);
+        await Server.WaitAssertion(() =>
+        {
+            var name = Server.ProtoMan.Index<EntityPrototype>("DreamFallGearIronDagger").Name;
+            var plan = _verbs.GetLocalVerbs(anvil, SPlayer, typeof(Verb))
+                .Single(v => v.Text.Contains(name) && v.Text.Contains("× 2"));
+            _verbs.ExecuteVerb(plan, SPlayer, anvil);
+            Assert.That(state.Current?.Product, Is.EqualTo("DreamFallGearIronDagger"));
+        });
+        await RunTicks(3);
+        var hammer = ToServer(await PlaceInHands("DreamFallGearSmithingHammer"));
+        await Interact();
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(state.Hits, Is.EqualTo(1));
+            Assert.That(SEntMan.System<DreamFallAnvilSystem>().Strike(anvil, SPlayer, hammer), Is.False);
+        });
+        await Pair.RunSeconds(1f);
+        await Interact();
+        Assert.That(state.Current, Is.Null);
+        var forged = await DoEntityLookup();
+        Assert.That(forged.Count(item => SEntMan.GetComponent<Robust.Shared.GameObjects.MetaDataComponent>(item)
+            .EntityPrototype?.ID == "DreamFallGearIronDagger"), Is.EqualTo(2));
+    }
+
+    [TestCase("DreamFallGearIronOreChunk", "DreamFallGearIronIngot")]
+    [TestCase("DreamFallGearIronIngot", "DreamFallGearSteelIngot")]
+    [TestCase("DreamFallTinOreChunk", "DreamFallGearTinIngot")]
+    [TestCase("DreamFallCopperOreChunk", "DreamFallGearCopperIngot")]
+    [TestCase("GoldOre1", "DreamFallGearGoldIngot")]
+    [TestCase("SilverOre1", "DreamFallGearSilverIngot")]
+    public async Task SmeltBars(string ore, string bar)
+    {
+        await AddAtmosphere();
+        var forge = ToServer(await SpawnTarget("DreamFallSmithingForge"));
+        await InteractUsing("DreamFallGearCoalChunk");
+        await InteractUsing(ore);
+        Assert.That(SEntMan.GetComponent<DreamFallForgeComponent>(forge).Heat, Is.EqualTo(1));
+        await FindEntity((bar, 1));
+    }
+
+    [Test]
     public async Task BakeBread()
     {
         await AddAtmosphere();

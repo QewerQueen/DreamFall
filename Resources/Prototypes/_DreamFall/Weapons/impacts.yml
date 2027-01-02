@@ -1,0 +1,94 @@
+- type: soundCollection
+  id: DreamFallSwordSwing
+  files:
+  - /Audio/_DreamFall/swordswing1.ogg
+  - /Audio/_DreamFall/swordswing2.ogg
+  - /Audio/_DreamFall/swordswing3.ogg
+- type: soundCollection
+  id: DreamFallKnifeSwing
+  files:
+  - /Audio/_DreamFall/knifeswing1.ogg
+  - /Audio/_DreamFall/knifeswing2.ogg
+  - /Audio/_DreamFall/knifeswing3.ogg
+- type: soundCollection
+  id: DreamFallPoleSwing
+  files:
+  - /Audio/_DreamFall/poleswing1.ogg
+  - /Audio/_DreamFall/poleswing2.ogg
+  - /Audio/_DreamFall/poleswing3.ogg
+- type: soundCollection
+  id: DreamFallHeavySwing
+  files:
+  - /Audio/_DreamFall/heavyswing1.ogg
+  - /Audio/_DreamFall/heavyswing2.ogg
+  - /Audio/_DreamFall/heavyswing3.ogg
+- type: soundCollection
+  id: DreamFallSlash
+  files:
+  - /Audio/_DreamFall/slash1.ogg
+  - /Audio/_DreamFall/slash2.ogg
+  - /Audio/_DreamFall/slash3.ogg
+- type: soundCollection
+  id: DreamFallChop
+  files:
+  - /Audio/_DreamFall/chop1.ogg
+  - /Audio/_DreamFall/chop2.ogg
+  - /Audio/_DreamFall/chop3.ogg
+- type: soundCollection
+  id: DreamFallStab
+  files:
+  - /Audio/_DreamFall/stab1.ogg
+  - /Audio/_DreamFall/stab2.ogg
+  - /Audio/_DreamFall/stab3.ogg
+- type: soundCollection
+  id: DreamFallThrust
+  files:
+  - /Audio/_DreamFall/thrust1.ogg
+  - /Audio/_DreamFall/thrust2.ogg
+- type: soundCollection
+  id: DreamFallBlunt
+  files:
+  - /Audio/_DreamFall/blunt1.ogg
+  - /Audio/_DreamFall/blunt2.ogg
+- type: soundCollection
+  id: DreamFallPickHit
+  files:
+  - /Audio/_DreamFall/pickhit1.ogg
+  - /Audio/_DreamFall/pickhit2.ogg
+- type: soundCollection
+  id: DreamFallParry
+  files:
+  - /Audio/_DreamFall/parry1.ogg
+  - /Audio/_DreamFall/parry2.ogg
+  - /Audio/_DreamFall/parry3.ogg
+- type: soundCollection
+  id: DreamFallGlance
+  files:
+  - /Audio/_DreamFall/glance1.ogg
+  - /Audio/_DreamFall/glance2.ogg
+- type: soundCollection
+  id: DreamFallBreakBone
+  files:
+  - /Audio/_DreamFall/breakbone1.ogg
+  - /Audio/_DreamFall/breakbone2.ogg
+  - /Audio/_DreamFall/breakbone3.ogg
+- type: soundCollection
+  id: DreamFallSever
+  files:
+  - /Audio/_DreamFall/sever1.ogg
+  - /Audio/_DreamFall/sever2.ogg
+  - /Audio/_DreamFall/sever3.ogg
+  - /Audio/_DreamFall/sever4.ogg
+  - /Audio/_DreamFall/sever5.ogg
+- type: soundCollection
+  id: DreamFallBoltHit
+  files:
+  - /Audio/_DreamFall/bolthit1.ogg
+  - /Audio/_DreamFall/bolthit2.ogg
+  - /Audio/_DreamFall/bolthit3.ogg
+- type: soundCollection
+  id: DreamFallArrowHit
+  files:
+  - /Audio/_DreamFall/arrow1.ogg
+  - /Audio/_DreamFall/arrow2.ogg
+  - /Audio/_DreamFall/arrow3.ogg

@@ -102,6 +102,7 @@ public sealed partial class DreamFallCombatSystem
                 continue;
             if (_detach.Detach((part, detachable)) == null)
                 return false;
+            _injuryAudio.PlayPvs(new Robust.Shared.Audio.SoundCollectionSpecifier("DreamFallSever"), patient.Owner);
             patient.Comp.Missing[(int)zone] = true;
             patient.Comp.Surgery[(int)zone] = 1;
             _blood.TryModifyBleedAmount(patient.Owner, 6);
@@ -212,6 +213,7 @@ public sealed partial class DreamFallCombatSystem
             case DreamFallProcedure.Amputate:
                 if (!Sever(patient, args.Zone))
                     return;
+                _injuryAudio.PlayPvs(new Robust.Shared.Audio.SoundPathSpecifier("/Audio/_DreamFall/amputate.ogg"), patient.Owner);
                 break;
             case DreamFallProcedure.Suture:
                 fighter.Surgery[i] = 0;
@@ -221,6 +223,9 @@ public sealed partial class DreamFallCombatSystem
                 _blood.TryModifyBleedAmount(patient.Owner, -2);
                 break;
         }
+        if (procedure != DreamFallProcedure.Amputate)
+            _injuryAudio.PlayPvs(new Robust.Shared.Audio.SoundPathSpecifier(
+                $"/Audio/_DreamFall/{procedure.ToString().ToLowerInvariant()}.ogg"), patient.Owner);
         _popup.PopupEntity(Loc.GetString("df-med-done", ("zone", DreamFallVerbSystem.ZoneName(args.Zone))), patient.Owner, args.User);
     }
 }

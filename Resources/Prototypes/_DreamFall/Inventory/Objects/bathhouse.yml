@@ -602,6 +602,9 @@
     damage:
       types:
         Piercing: 30
+  - type: EmbeddableProjectile
+    sound:
+      collection: DreamFallBoltHit
   name: water bolt
 - type: entity
   id: DreamFallGearZigBox

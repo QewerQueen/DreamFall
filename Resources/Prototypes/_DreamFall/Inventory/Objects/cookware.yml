@@ -205,6 +205,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -235,6 +241,12 @@
     - BELT
     equippedState: equipped-BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0

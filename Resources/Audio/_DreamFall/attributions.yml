@@ -1,39 +1,334 @@
 - files: ["draw.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from combat/Ranged/bow-draw-01.ogg"
+  copyright: "Vanderlin contributors, combat/Ranged/bow-draw-01.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/bow-draw-01.ogg"
 
 - files: ["reload.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow_medium_reload-01.ogg"
+  copyright: "Vanderlin contributors, combat/Ranged/crossbow_medium_reload-01.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow_medium_reload-01.ogg"
 
 - files: ["bow.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from combat/Ranged/flatbow-shot-01.ogg"
+  copyright: "Vanderlin contributors, combat/Ranged/flatbow-shot-01.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/flatbow-shot-01.ogg"
 
 - files: ["crossbow.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow-small-shot-02.ogg"
+  copyright: "Vanderlin contributors, combat/Ranged/crossbow-small-shot-02.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow-small-shot-02.ogg"
 
 - files: ["siege.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow_big_shot.ogg"
+  copyright: "Vanderlin contributors, combat/Ranged/crossbow_big_shot.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow_big_shot.ogg"
 
 - files: ["bandage.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from foley/bandage.ogg"
+  copyright: "Vanderlin contributors, foley/bandage.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/bandage.ogg"
 
 - files: ["fall.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from foley/bodyfall (1).ogg"
+  copyright: "Vanderlin contributors, foley/bodyfall (1).ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/bodyfall%20(1).ogg"
 
 - files: ["grind.ogg"]
   license: "CC-BY-SA-3.0"
-  copyright: "Vanderlin contributors, renamed from foley/grindblade.ogg"
+  copyright: "Vanderlin contributors, foley/grindblade.ogg (renamed, stereo effects mixed to mono)"
   source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/grindblade.ogg"
+
+- files: ["hammer1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, items/bsmith1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/items/bsmith1.ogg"
+
+- files: ["hammer2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, items/bsmith2.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/items/bsmith2.ogg"
+
+- files: ["hammer3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, items/bsmith3.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/items/bsmith3.ogg"
+
+- files: ["hammer4.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, items/bsmith4.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/items/bsmith4.ogg"
+
+- files: ["flail.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/flail_swing.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/flail_swing.ogg"
+
+- files: ["whip.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/whip_crack1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/whip_crack1.ogg"
+
+- files: ["incise.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/scalpel1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/scalpel1.ogg"
+
+- files: ["clamp.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/hemostat1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/hemostat1.ogg"
+
+- files: ["retract.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/retractor1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/retractor1.ogg"
+
+- files: ["cauterize.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/cautery1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/cautery1.ogg"
+
+- files: ["amputate.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/saw.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/saw.ogg"
+
+- files: ["suture.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/organ1.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/organ1.ogg"
+
+- files: ["reduce.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, surgery/organ2.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/surgery/organ2.ogg"
+
+- files: ["swordswing1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshmed (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshmed%20(1).ogg"
+
+- files: ["swordswing2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshmed (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshmed%20(2).ogg"
+
+- files: ["swordswing3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshmed (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshmed%20(3).ogg"
+
+- files: ["knifeswing1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshsmall (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshsmall%20(1).ogg"
+
+- files: ["knifeswing2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshsmall (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshsmall%20(2).ogg"
+
+- files: ["knifeswing3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshsmall (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshsmall%20(3).ogg"
+
+- files: ["poleswing1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshlarge (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshlarge%20(1).ogg"
+
+- files: ["poleswing2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshlarge (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshlarge%20(2).ogg"
+
+- files: ["poleswing3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/bladed/wooshlarge (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/bladed/wooshlarge%20(3).ogg"
+
+- files: ["heavyswing1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/blunt/wooshlarge (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/blunt/wooshlarge%20(1).ogg"
+
+- files: ["heavyswing2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/blunt/wooshlarge (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/blunt/wooshlarge%20(2).ogg"
+
+- files: ["heavyswing3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/wooshes/blunt/wooshlarge (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/wooshes/blunt/wooshlarge%20(3).ogg"
+
+- files: ["slash1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genslash (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genslash%20(1).ogg"
+
+- files: ["slash2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genslash (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genslash%20(2).ogg"
+
+- files: ["slash3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genslash (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genslash%20(3).ogg"
+
+- files: ["chop1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genchop (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genchop%20(1).ogg"
+
+- files: ["chop2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genchop (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genchop%20(2).ogg"
+
+- files: ["chop3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genchop (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genchop%20(3).ogg"
+
+- files: ["stab1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genstab (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genstab%20(1).ogg"
+
+- files: ["stab2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genstab (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genstab%20(2).ogg"
+
+- files: ["stab3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genstab (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genstab%20(3).ogg"
+
+- files: ["thrust1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genthrust (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genthrust%20(1).ogg"
+
+- files: ["thrust2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/bladed/genthrust (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/bladed/genthrust%20(2).ogg"
+
+- files: ["blunt1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/blunt/bluntsmall (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/blunt/bluntsmall%20(1).ogg"
+
+- files: ["blunt2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/blunt/bluntsmall (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/blunt/bluntsmall%20(2).ogg"
+
+- files: ["pickhit1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/pick/genpick (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/pick/genpick%20(1).ogg"
+
+- files: ["pickhit2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/pick/genpick (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/pick/genpick%20(2).ogg"
+
+- files: ["parry1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/parry/bladed/bladedmedium (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/parry/bladed/bladedmedium%20(1).ogg"
+
+- files: ["parry2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/parry/bladed/bladedmedium (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/parry/bladed/bladedmedium%20(2).ogg"
+
+- files: ["parry3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/parry/bladed/bladedmedium (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/parry/bladed/bladedmedium%20(3).ogg"
+
+- files: ["glance1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/nodmg (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/nodmg%20(1).ogg"
+
+- files: ["glance2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/nodmg (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/nodmg%20(2).ogg"
+
+- files: ["breakbone1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/fracture/fracturedry (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/fracture/fracturedry%20(1).ogg"
+
+- files: ["breakbone2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/fracture/fracturedry (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/fracture/fracturedry%20(2).ogg"
+
+- files: ["breakbone3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/fracture/fracturedry (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/fracture/fracturedry%20(3).ogg"
+
+- files: ["sever1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/dismemberment/dismem (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/dismemberment/dismem%20(1).ogg"
+
+- files: ["sever2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/dismemberment/dismem (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/dismemberment/dismem%20(2).ogg"
+
+- files: ["sever3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/dismemberment/dismem (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/dismemberment/dismem%20(3).ogg"
+
+- files: ["sever4.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/dismemberment/dismem (5).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/dismemberment/dismem%20(5).ogg"
+
+- files: ["sever5.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/dismemberment/dismem (6).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/dismemberment/dismem%20(6).ogg"
+
+- files: ["bolthit1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_bolt (1).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_bolt%20(1).ogg"
+
+- files: ["bolthit2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_bolt (2).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_bolt%20(2).ogg"
+
+- files: ["bolthit3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_bolt (3).ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_bolt%20(3).ogg"
+
+- files: ["arrow1.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_arrow.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_arrow.ogg"
+
+- files: ["arrow2.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_arrow2.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_arrow2.ogg"
+
+- files: ["arrow3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, combat/hits/hi_arrow3.ogg (renamed, stereo effects mixed to mono)"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/hits/hi_arrow3.ogg"

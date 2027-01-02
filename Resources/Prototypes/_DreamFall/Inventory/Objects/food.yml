@@ -12147,6 +12147,12 @@
         - ReagentId: Nutriment
           Quantity: 3.0
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 20.0

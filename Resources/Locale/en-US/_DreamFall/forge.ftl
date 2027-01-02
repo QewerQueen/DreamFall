@@ -1,6 +1,15 @@
-dreamfall-forge-help = Use coal, iron ore or steel here.
+dreamfall-forge-help = Add coal and ore. Smelt an iron bar again for steel. For bronze, hold copper in your active hand and tin in the other and open the forge menu.
 dreamfall-forge-cold = Add coal first.
 dreamfall-forge-hot = The hearth still has fuel.
-dreamfall-forge-lit = The coal will last for two operations.
+dreamfall-forge-lit = The forge is lit.
 dreamfall-forge-steel = The steel is ready. Use it on the hearth to make a dagger.
 dreamfall-forge-blade = The parrying dagger is ready.
+df-forge-check = Heat remaining — { $heat }
+df-forge-iron = Smelt an iron bar
+df-forge-bronze = Alloy copper and tin into bronze
+df-forge-ingot = Metal ready. Hold a bar and open the anvil menu.
+df-anvil-plan = { $item } × { $count }
+df-anvil-help = Hold a bar and select a recipe from the anvil context menu.
+df-anvil-progress = Forging { $item }. Strikes left with a smithing hammer — { $hits }.
+df-anvil-return = Recover the bar and stop forging { $item }
+df-anvil-ready = Finished { $item } × { $count }.

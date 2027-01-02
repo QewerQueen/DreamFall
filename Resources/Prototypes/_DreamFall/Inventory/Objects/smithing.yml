@@ -14,6 +14,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 21.0
@@ -127,6 +133,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 28.0
@@ -251,6 +263,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 21.0
@@ -345,6 +363,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 20.0
@@ -594,6 +618,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 12.0
@@ -1090,6 +1120,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 12.0
@@ -1151,6 +1187,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      path: /Audio/_DreamFall/flail.ogg
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 30.0
@@ -1228,6 +1270,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallKnifeSwing
+    soundHit:
+      collection: DreamFallStab
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Piercing: 20.0
@@ -1316,6 +1364,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -1381,6 +1435,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15
@@ -1435,6 +1495,12 @@
     - BACK
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallSwordSwing
+    soundHit:
+      collection: DreamFallSlash
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Slash: 22.0
@@ -1477,6 +1543,12 @@
     slots:
     - BELT
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 21.0
@@ -1566,6 +1638,12 @@
     slots:
     - BACK
   - type: MeleeWeapon
+    soundSwing:
+      collection: DreamFallHeavySwing
+    soundHit:
+      collection: DreamFallBlunt
+    soundNoDamage:
+      collection: DreamFallGlance
     damage:
       types:
         Blunt: 15

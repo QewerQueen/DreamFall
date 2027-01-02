@@ -171,7 +171,8 @@
         hard: false
         mask: [Impassable, BulletImpassable]
   - type: EmbeddableProjectile
-    sound: /Audio/Weapons/star_hit.ogg
+    sound:
+      collection: DreamFallArrowHit
     embedOnThrow: false
   - type: ThrowingAngle
     angle: 0

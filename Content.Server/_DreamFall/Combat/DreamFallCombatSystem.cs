@@ -12,6 +12,7 @@ namespace Content.Server._DreamFall.Combat;
 public sealed partial class DreamFallCombatSystem : EntitySystem
 {
     [Dependency] private Content.Shared.StatusEffectNew.StatusEffectsSystem _status = default!;
+    [Dependency] private readonly Robust.Shared.Audio.Systems.SharedAudioSystem _injuryAudio = default!;
     [Dependency] private MovementSpeedModifierSystem _speed = default!;
     [Dependency] private SharedStaminaSystem _stamina = default!;
 
@@ -116,6 +117,7 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
     private void OnWounds(Entity<DreamFallFighterComponent> ent, ref DamageDealtEvent args)
     {
         var fighter = ent.Comp;
+        var fractured = fighter.Fracture;
         var oldPenalty = fighter.LegPenalty;
         var zone = CompOrNull<DreamFallFighterComponent>(args.Origin)?.Aim ?? StrikeZone.Torso;
         if (args.Damage.DamageDict.TryGetValue("Blunt", out var blunt))
@@ -133,6 +135,8 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
         }
         if (args.Damage.DamageDict.TryGetValue("Piercing", out var piercing))
             RecordWound(fighter.Punctures, zone, piercing.Float());
+        if (!fractured && fighter.Fracture)
+            _injuryAudio.PlayPvs(new Robust.Shared.Audio.SoundCollectionSpecifier("DreamFallBreakBone"), ent.Owner);
         if (oldPenalty != fighter.LegPenalty)
             _speed.RefreshMovementSpeedModifiers(ent.Owner);
     }
