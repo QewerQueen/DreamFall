@@ -1,0 +1,77 @@
+absolver|Исповедник|NunHabit|HolyBookAllfather
+adept|Адепт|DarkJacket|IronDagger
+adventurer|Искатель приключений|Explorer|IronShortSword
+alchemist|Алхимик|Apothshirt|GlassFlute
+apothecary|Аптекарь|Apothshirt|ClothBandage HealingNeedle
+archivist|Архивариус|Archivist|PapyrusScroll
+artificer|Механик|Artishirt|ClawHammer ClockworkShears
+bapprentice|Подмастерье кузнеца|LinenShirt|ClawHammer
+bard|Бард|GildedDressShirt|Lute
+blacksmith|Кузнец|GuildGarb|SmithingHammer
+bog_apprentice|Ученик болотной ведьмы|Rags|StoneHoe
+bogwitch|Болотная ведьма|DendorRobe|BoStaff
+butcher|Мясник|ShortShirt|ChefKnife
+butler|Дворецкий|Butlershirt|TavernTankard
+captain|Капитан стражи|ScarletTabard|Longsword +WoodenBuckler|IronCoatOfPlates
+carpenter|Плотник|GuildGarb|BronzeHandsaw ClawHammer
+cheesemaker|Сыровар|LinenShirt|BronzeKnife
+churchling|Послушник|WhiteTabard|HolyBookAllfather
+clinicapprentice|Ученик лекаря|LinenShirt|+Gauze ClothBandage
+consort|Супруг монарха|RoyalGown|LoveDagger
+cook|Повар|LinenShirt|ChefKnife WoodenRollingPin
+courtagent|Придворный агент|DarkJacket|IronDagger
+courtphys|Придворный врач|FeldsherRobe|+Gauze HealingNeedle
+dungeoneer|Тюремщик|BlackTabard|IronWarclub|IronBandedArmor
+farmer|Земледелец|ShortShirt|BronzeHoe BronzeSickle
+feldsher|Фельдшер|FeldsherRobe|+Gauze HealingNeedle
+fisher|Рыбак|SailorShirt|FishersRod FishingWorm
+forestenforcer|Лесной дозорный|HeavyGambeson|GuardCrossbow FilledBoltPouch
+forestguard_classic|Лесной страж|Explorer|MilitiaSpear
+forestpreacher|Лесной проповедник|DendorRobe|BoStaff
+forestsupport|Лесной помощник|Explorer|+Gauze HuntingKnife
+forestwarden|Хранитель леса|Explorer|WardenRecurveBow FilledArrowQuiver
+forestwarden_classic|Старший лесничий|Explorer|RecurveBow FilledArrowQuiver
+gatemaster|Смотритель ворот|HeavyGambeson|GuardCrossbow FilledBoltPouch|IronBandedArmor
+gmtemplar|Великий магистр|WhiteTabard|Greatsword|GildedHalfplate
+grabber|Грузчик|SailorShirt|ClawHammer
+guardsman|Городской стражник|HeavyGambeson|MilitiaSpear +WoodenBuckler|IronHaubyrnie
+hand|Десница|Noblecoat|ArmingSword
+hunter|Охотник|Explorer|OakHuntingBow FilledArrowQuiver
+innkeep|Трактирщик|FittedDoublet|TavernTankard HouseBeerBottle
+innkeep_son|Сын трактирщика|ShortShirt|TavernTankard
+inquisitor|Инквизитор|BlackTabard|PurifiedSpear|IronCoatOfPlates
+jester|Шут|Jestershirt|PanFlute
+lieutenant|Лейтенант|ScarletTabard|ArmingSword +WoodenBuckler|IronBandedArmor
+lord|Монарх|RegalSilks|RealmCrown ArmingSword
+mageapprentice|Ученик мага|StargazerRobe|MagicScroll
+magician|Придворный маг|StargazerRobe|GrandStaff MagicScroll
+mason|Каменщик|GuildGarb|MasonryChisel ClawHammer
+matron|Настоятельница|NunHabit|HolyBookAllfather
+matron_assistant|Помощница настоятельницы|NunHabit|ClothBandage
+men_at_arms|Латник|HeavyGambeson|IronLongsword|IronCoatOfPlates
+mercenary|Наёмник|HeavyGambeson|BattleAxe|IronHaubyrnie
+merchant|Купец|FormalSilks|PapyrusScroll IronDagger
+miner|Рудокоп|LinenShirt|+Pickaxe +Torch
+minor_noble|Мелкий дворянин|Noblecoat|ArmingSword
+monk|Монах|NunHabit|BoStaff
+orphan|Сирота|Rags|+FoodBreadPlain
+orthodoxist|Ризничий|WhiteTabard|HolyBookAllfather
+pilgrim|Паломник|Traveler|+Torch +FoodBreadPlain
+priest|Священник|WhiteTabard|HolyBookAllfather +Torch
+prince|Наследник|RegalSilks|GildedKnife
+prisoner|Заключённый|Rags|
+royalknight|Королевский рыцарь|ScarletTabard|Greatsword|GildedPlateHarness
+servant|Слуга|Butlershirt|TwigBroom
+shophand|Приказчик|FittedDoublet|PapyrusScroll
+soilchild|Дитя земли|Rags|StoneHoe
+squire|Оруженосец|HeavyGambeson|IronShortSword +WoodenBuckler
+steward|Управляющий|Stewardtunic|PapyrusScroll
+sweeper|Уборщик|Rags|TwigBroom
+tailor|Портной|GuildGarb|TailorNeedle IronScissors
+tapster|Разливщик|Taverndress|TavernTankard HouseBeerBottle
+templar|Храмовник|WhiteTabard|IronLongsword|IronCoatOfPlates
+tomb_warden|Хранитель гробниц|BlackTabard|IronWarhammer +Torch
+town_elder|Старейшина|Wintercoat|BoStaff
+undertaker|Могильщик|DarkJacket|IronShovel +Torch
+vagrant|Бродяга|Rags|+FoodBreadPlain
+villager|Селянин|LinenShirt|LaborersKnife

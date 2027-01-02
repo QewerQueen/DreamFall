@@ -64,7 +64,7 @@
   name: black breechcloth belt
 - type: entity
   id: DreamFallGearBoltPouchSkirmisher
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -80,6 +80,18 @@
     equippedState: equipped-BELT
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearIronCrossbowBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: bolt pouch skirmisher
 - type: entity
   id: DreamFallGearBreechclothBelt
@@ -598,7 +610,7 @@
   name: pouched cloth sash
 - type: entity
   id: DreamFallGearQuiverSkirmisher
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/quivers.rsi
@@ -614,6 +626,18 @@
     equippedState: equipped-BELT
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/quiver_inhands.rsi
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearSteelArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: quiver skirmisher
 - type: entity
   id: DreamFallGearRuggedDwarvenBelt

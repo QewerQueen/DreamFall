@@ -50,6 +50,15 @@ public sealed partial class AshfordSystem : EntitySystem
 
     private void OnSpawn(PlayerSpawnCompleteEvent ev)
     {
+        if (ev.JobId is { } job && AshfordTraining.Roles.TryGetValue(job, out var training))
+        {
+            var fighter = EnsureComp<DreamFallFighterComponent>(ev.Mob);
+            fighter.Strength = training.Strength;
+            fighter.Endurance = training.Endurance;
+            fighter.Practice = training.Practice;
+            return;
+        }
+
         switch (ev.JobId)
         {
             case "DreamFallSettler":
@@ -206,6 +215,10 @@ public sealed partial class AshfordSystem : EntitySystem
         Place(village, "DreamFallParryingDagger", -11, -8);
         Place(village, "WoodenBuckler", -11, -8);
         Place(village, "Spear", -10, -8);
+        Place(village, "DreamFallGearOakHuntingBow", -11, -7);
+        Place(village, "DreamFallGearFilledArrowQuiver", -10, -7);
+        Place(village, "DreamFallGearGuardCrossbow", -11, -6);
+        Place(village, "DreamFallGearFilledBoltPouch", -10, -6);
         Place(village, "DreamFallInnBed", -7, -9);
         Place(village, "DreamFallSmithingForge", 10, -7);
         Place(village, "Pickaxe", 9, -7);

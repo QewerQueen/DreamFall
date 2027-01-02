@@ -623,7 +623,7 @@
   name: knee high stockings
 - type: entity
   id: DreamFallGearLightBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledBoltPouch.rsi
@@ -637,6 +637,18 @@
     slots:
     - BACK
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallLightBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearIronLightBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: light bolt pouch
 - type: entity
   id: DreamFallGearLinenBraies

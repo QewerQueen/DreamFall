@@ -1499,7 +1499,7 @@
   name: plant mutation reagent
 - type: entity
   id: DreamFallGearPoisonedIronArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -1509,10 +1509,17 @@
     state: ironarrow
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
+        Poison: 5
   name: poisoned iron arrow
 - type: entity
   id: DreamFallGearPoisonedStoneArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -1522,6 +1529,13 @@
     state: ironarrow
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
+        Poison: 5
   name: poisoned stone arrow
 - type: entity
   id: DreamFallGearPowderedOzium
@@ -2042,7 +2056,7 @@
   name: steelbound might
 - type: entity
   id: DreamFallGearStoneArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -2052,6 +2066,12 @@
     state: ironarrow
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
   name: stone arrow
 - type: entity
   id: DreamFallGearStorageTincture
@@ -2465,6 +2485,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: wyrd sword
 - type: entity
   id: DreamFallGearXanthosisCatalyst

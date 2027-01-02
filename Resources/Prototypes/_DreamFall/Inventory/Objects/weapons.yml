@@ -37,6 +37,9 @@
     damage:
       types:
         Slash: 21.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: aged short sword
 - type: entity
   id: DreamFallGearAllfatherBattleAxe
@@ -80,6 +83,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: allfather combat dagger
 - type: entity
   id: DreamFallGearAllfatherCovenantShield
@@ -146,6 +152,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: allfather longsword
 - type: entity
   id: DreamFallGearAllfatherPoleaxe
@@ -244,10 +253,13 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: ancient greatsword
 - type: entity
   id: DreamFallGearAncientHeavyBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
@@ -256,10 +268,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
     state: ancientheavybolt
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 38
   name: ancient heavy bolt
 - type: entity
   id: DreamFallGearAncientHeavyBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBoltPouch.rsi
@@ -274,10 +292,22 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallHeavyBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearAncientHeavyBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: ancient heavy bolt pouch
 - type: entity
   id: DreamFallGearAncientSiegebow
-  parent: Clothing
+  parent: DreamFallHeavyBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientSiegebow.rsi
@@ -311,6 +341,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: anointed greatsword
 - type: entity
   id: DreamFallGearAnointedLongsword
@@ -331,6 +364,9 @@
     damage:
       types:
         Slash: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: anointed longsword
 - type: entity
   id: DreamFallGearAnointedMace
@@ -435,6 +471,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: arming sword
 - type: entity
   id: DreamFallGearAutumnElvenBardiche
@@ -470,6 +509,9 @@
     damage:
       types:
         Piercing: 15.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: autumn elven dagger
 - type: entity
   id: DreamFallGearAutumnElvenLongsword
@@ -490,6 +532,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: autumn elven longsword
 - type: entity
   id: DreamFallGearAvantyneArmingSword
@@ -511,6 +556,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: avantyne arming sword
 - type: entity
   id: DreamFallGearAvantyneBillhook
@@ -547,6 +595,9 @@
     damage:
       types:
         Piercing: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: avantyne dagger
 - type: entity
   id: DreamFallGearAvantyneGreatsword
@@ -563,6 +614,9 @@
     damage:
       types:
         Slash: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: avantyne greatsword
 - type: entity
   id: DreamFallGearAvantyneRapier
@@ -584,6 +638,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: avantyne rapier
 - type: entity
   id: DreamFallGearAvantyneThreadedLongsword
@@ -605,6 +662,9 @@
     damage:
       types:
         Slash: 30.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: avantyne threaded longsword
 - type: entity
   id: DreamFallGearAvantyneTowerShield
@@ -810,6 +870,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: berserker greatsword
 - type: entity
   id: DreamFallGearBlacksteelArmingSword
@@ -831,10 +894,13 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel arming sword
 - type: entity
   id: DreamFallGearBlacksteelArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelArrow.rsi
@@ -843,6 +909,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelArrow.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: blacksteel arrow
 - type: entity
   id: DreamFallGearBlacksteelAxe
@@ -890,7 +962,7 @@
   name: blacksteel battle wrench
 - type: entity
   id: DreamFallGearBlacksteelBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelBolt.rsi
@@ -899,6 +971,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/BlacksteelBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
   name: blacksteel bolt
 - type: entity
   id: DreamFallGearBlacksteelClaws
@@ -939,6 +1017,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel dagger
 - type: entity
   id: DreamFallGearBlacksteelFlail
@@ -1052,6 +1133,9 @@
     damage:
       types:
         Piercing: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel heavy dagger
 - type: entity
   id: DreamFallGearBlacksteelHurlbat
@@ -1125,6 +1209,9 @@
     damage:
       types:
         Slash: 27.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel longsword
 - type: entity
   id: DreamFallGearBlacksteelMace
@@ -1187,6 +1274,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel ornate sword
 - type: entity
   id: DreamFallGearBlacksteelPolehammer
@@ -1244,6 +1334,9 @@
     damage:
       types:
         Slash: 27.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blacksteel rapier
 - type: entity
   id: DreamFallGearBlacksteelScattershot
@@ -1432,6 +1525,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver arming sword
 - type: entity
   id: DreamFallGearBlessedSilverBroadsword
@@ -1453,6 +1549,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver broadsword
 - type: entity
   id: DreamFallGearBlessedSilverExecutionerSword
@@ -1474,6 +1573,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver executioner sword
 - type: entity
   id: DreamFallGearBlessedSilverFlail
@@ -1572,6 +1674,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver heavy dagger
 - type: entity
   id: DreamFallGearBlessedSilverKatar
@@ -1630,6 +1735,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver rapier
 - type: entity
   id: DreamFallGearBlessedSilverShortSword
@@ -1651,6 +1759,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blessed silver short sword
 - type: entity
   id: DreamFallGearBlessedSilverSpear
@@ -1714,7 +1825,7 @@
   name: bloodlock rifle
 - type: entity
   id: DreamFallGearBluntCrossbowBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/BluntCrossbowBolt.rsi
@@ -1723,10 +1834,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/BluntCrossbowBolt.rsi
     state: bolt_blunt
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 30
   name: blunt crossbow bolt
 - type: entity
   id: DreamFallGearBluntPracticeArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -1735,6 +1852,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
     state: ironarrow
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 4
   name: blunt practice arrow
 - type: entity
   id: DreamFallGearBluntTrainingLongsword
@@ -1756,6 +1879,9 @@
     damage:
       types:
         Slash: 7.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: blunt training longsword
 - type: entity
   id: DreamFallGearBoStaff
@@ -1819,6 +1945,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: boarding cutlass
 - type: entity
   id: DreamFallGearBoneShield
@@ -1861,6 +1990,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: broadsword
 - type: entity
   id: DreamFallGearBrokenArmingSword
@@ -1881,6 +2013,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: broken arming sword
 - type: entity
   id: DreamFallGearBrokenSword
@@ -1902,6 +2037,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: broken sword
 - type: entity
   id: DreamFallGearBronzeArmingSword
@@ -1925,6 +2063,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: bronze arming sword
 - type: entity
   id: DreamFallGearBronzeAxeGauntlet
@@ -2010,7 +2151,7 @@
   name: bronze battle wrench
 - type: entity
   id: DreamFallGearBronzeBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeBolt.rsi
@@ -2019,6 +2160,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
   name: bronze bolt
 - type: entity
   id: DreamFallGearBronzeBroadsword
@@ -2040,6 +2187,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: bronze broadsword
 - type: entity
   id: DreamFallGearBronzeCombatKnife
@@ -2105,7 +2255,7 @@
   name: bronze flail
 - type: entity
   id: DreamFallGearBronzeFlightArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -2114,6 +2264,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
     state: ironarrow
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
   name: bronze flight arrow
 - type: entity
   id: DreamFallGearBronzeGladius
@@ -2203,7 +2359,7 @@
   name: bronze greatshield
 - type: entity
   id: DreamFallGearBronzeHeavyBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeHeavyBolt.rsi
@@ -2212,6 +2368,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/BronzeHeavyBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 33
   name: bronze heavy bolt
 - type: entity
   id: DreamFallGearBronzeHoplon
@@ -2537,6 +2699,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: claymore greatsword
 - type: entity
   id: DreamFallGearClothboundExecutionerSword
@@ -2560,6 +2725,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: clothbound executioner sword
 - type: entity
   id: DreamFallGearClusterSparkOrbPouch
@@ -2734,6 +2902,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: corroded dagger
 - type: entity
   id: DreamFallGearCourtMagosStaff
@@ -2775,6 +2946,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: cup hilt rapier
 - type: entity
   id: DreamFallGearCurvedDagger
@@ -2794,6 +2968,9 @@
     damage:
       types:
         Piercing: 21.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: curved dagger
 - type: entity
   id: DreamFallGearDaemonSlayer
@@ -2866,6 +3043,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: darksteel dagger
 - type: entity
   id: DreamFallGearDarksteelFlamberge
@@ -2907,6 +3087,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: darksteel sabre
 - type: entity
   id: DreamFallGearDeathDagger
@@ -2927,6 +3110,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: death dagger
 - type: entity
   id: DreamFallGearDeathEquipoise
@@ -3034,6 +3220,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decorated arming sword
 - type: entity
   id: DreamFallGearDecoratedDagger
@@ -3054,6 +3243,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decorated dagger
 - type: entity
   id: DreamFallGearDecoratedLongsword
@@ -3075,6 +3267,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decorated longsword
 - type: entity
   id: DreamFallGearDecoratedRapier
@@ -3096,6 +3291,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decorated rapier
 - type: entity
   id: DreamFallGearDecoratedSabre
@@ -3117,10 +3315,13 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decorated sabre
 - type: entity
   id: DreamFallGearDecrepitArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitArrow.rsi
@@ -3129,10 +3330,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitArrow.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
   name: decrepit arrow
 - type: entity
   id: DreamFallGearDecrepitArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledArrowQuiver.rsi
@@ -3147,6 +3354,18 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearDecrepitArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: decrepit arrow quiver
 - type: entity
   id: DreamFallGearDecrepitAxe
@@ -3187,7 +3406,7 @@
   name: decrepit bardiche
 - type: entity
   id: DreamFallGearDecrepitBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBolt.rsi
@@ -3196,6 +3415,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
   name: decrepit bolt
 - type: entity
   id: DreamFallGearDecrepitDagger
@@ -3216,6 +3441,9 @@
     damage:
       types:
         Piercing: 12.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decrepit dagger
 - type: entity
   id: DreamFallGearDecrepitFlail
@@ -3330,10 +3558,13 @@
     damage:
       types:
         Slash: 10.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decrepit greatsword
 - type: entity
   id: DreamFallGearDecrepitHeavyBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitHeavyBolt.rsi
@@ -3342,6 +3573,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitHeavyBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 33
   name: decrepit heavy bolt
 - type: entity
   id: DreamFallGearDecrepitHoplon
@@ -3454,6 +3691,9 @@
     damage:
       types:
         Slash: 18.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: decrepit short sword
 - type: entity
   id: DreamFallGearDecrepitSlingBullet
@@ -3585,6 +3825,9 @@
     damage:
       types:
         Slash: 26.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: desert rider sabre
 - type: entity
   id: DreamFallGearDivineLongsword
@@ -3606,6 +3849,9 @@
     damage:
       types:
         Slash: 30.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: divine longsword
 - type: entity
   id: DreamFallGearDwarvenMaul
@@ -3700,6 +3946,9 @@
     damage:
       types:
         Piercing: 30.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: eclipsum dagger
 - type: entity
   id: DreamFallGearEdictSabre
@@ -3721,6 +3970,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: edict sabre
 - type: entity
   id: DreamFallGearElegantlyDecoratedRapier
@@ -3742,6 +3994,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: elegantly decorated rapier
 - type: entity
   id: DreamFallGearElvenCurveblade
@@ -3797,6 +4052,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: elven longsword
 - type: entity
   id: DreamFallGearElvenSabre
@@ -3818,6 +4076,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: elven sabre
 - type: entity
   id: DreamFallGearElvenShortsword
@@ -3838,6 +4099,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: elven shortsword
 - type: entity
   id: DreamFallGearElvishDagger
@@ -3858,6 +4122,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: elvish dagger
 - type: entity
   id: DreamFallGearEmberSparkLauncher
@@ -3876,7 +4143,7 @@
   name: ember spark launcher
 - type: entity
   id: DreamFallGearEmptyBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/EmptyBoltPouch.rsi
@@ -3891,6 +4158,11 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
   name: empty bolt pouch
 - type: entity
   id: DreamFallGearEmptySlingPouch
@@ -3973,6 +4245,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: enduring longsword
 - type: entity
   id: DreamFallGearEnduringSpear
@@ -4035,6 +4310,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: etruscan longsword
 - type: entity
   id: DreamFallGearExecutionerSword
@@ -4058,6 +4336,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: executioner sword
 - type: entity
   id: DreamFallGearFalchion
@@ -4142,10 +4423,13 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: fencer sabre
 - type: entity
   id: DreamFallGearFiligreeGuardCrossbow
-  parent: Clothing
+  parent: DreamFallBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow.rsi
@@ -4163,7 +4447,7 @@
   name: filigree guard crossbow
 - type: entity
   id: DreamFallGearFiligreeSiegebow
-  parent: Clothing
+  parent: DreamFallHeavyBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientSiegebow.rsi
@@ -4179,7 +4463,7 @@
   name: filigree siegebow
 - type: entity
   id: DreamFallGearFiligreeSlurbow
-  parent: Clothing
+  parent: DreamFallLightBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
@@ -4195,7 +4479,7 @@
   name: filigree slurbow
 - type: entity
   id: DreamFallGearFilledArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledArrowQuiver.rsi
@@ -4210,10 +4494,22 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearSteelArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: filled arrow quiver
 - type: entity
   id: DreamFallGearFilledBluntArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledBluntArrowQuiver.rsi
@@ -4228,10 +4524,22 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearBluntPracticeArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: filled blunt arrow quiver
 - type: entity
   id: DreamFallGearFilledBluntBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledBluntBoltPouch.rsi
@@ -4246,10 +4554,22 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearBluntCrossbowBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: filled blunt bolt pouch
 - type: entity
   id: DreamFallGearFilledBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledBoltPouch.rsi
@@ -4264,10 +4584,22 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearIronCrossbowBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: filled bolt pouch
 - type: entity
   id: DreamFallGearFireArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -4276,6 +4608,13 @@
   - type: Icon
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
     state: ironarrow
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
+        Heat: 6
   name: fire arrow
 - type: entity
   id: DreamFallGearFlail
@@ -4337,6 +4676,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: forge dagger
 - type: entity
   id: DreamFallGearForgeFlameblade
@@ -4429,6 +4771,9 @@
     damage:
       types:
         Piercing: 18.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: freifechter plug dagger
 - type: entity
   id: DreamFallGearFreifechterSabre
@@ -4450,6 +4795,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: freifechter sabre
 - type: entity
   id: DreamFallGearGhastlyShield
@@ -4551,6 +4899,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: gilded longsword
 - type: entity
   id: DreamFallGearGildedSilverMace
@@ -4593,6 +4944,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: gilded silver sword
 - type: entity
   id: DreamFallGearGildedWarclub
@@ -4639,7 +4993,7 @@
   name: glaive
 - type: entity
   id: DreamFallGearGoatHornBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/GoatHornBow.rsi
@@ -4725,6 +5079,9 @@
     damage:
       types:
         Slash: 35.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: golden arming sword
 - type: entity
   id: DreamFallGearGoldenCrossStaff
@@ -4917,6 +5274,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: greatsword
 - type: entity
   id: DreamFallGearGreatweaponStrap
@@ -4973,6 +5333,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: grenzelhoft longsword
 - type: entity
   id: DreamFallGearGrenzelhoftSeax
@@ -5015,7 +5378,7 @@
   name: gronnic hinterblade
 - type: entity
   id: DreamFallGearGuardCrossbow
-  parent: Clothing
+  parent: DreamFallBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow.rsi
@@ -5118,7 +5481,7 @@
   name: halberd
 - type: entity
   id: DreamFallGearHankyuBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/HankyuBow.rsi
@@ -5156,7 +5519,7 @@
   name: heater shield
 - type: entity
   id: DreamFallGearHeavyBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBoltPouch.rsi
@@ -5171,6 +5534,18 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallHeavyBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearHeavySteelBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: heavy bolt pouch
 - type: entity
   id: DreamFallGearHeavySparkOrbPouch
@@ -5192,7 +5567,7 @@
   name: heavy spark orb pouch
 - type: entity
   id: DreamFallGearHeavySteelBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/HeavySteelBolt.rsi
@@ -5201,6 +5576,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/HeavySteelBolt.rsi
     state: heavybolt
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 38
   name: heavy steel bolt
 - type: entity
   id: DreamFallGearHerdingWhip
@@ -5244,6 +5625,9 @@
     damage:
       types:
         Slash: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: hook sword
 - type: entity
   id: DreamFallGearHuntingKnife
@@ -5285,6 +5669,9 @@
     damage:
       types:
         Piercing: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: hush dagger
 - type: entity
   id: DreamFallGearHushedSparkPistol
@@ -5413,6 +5800,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron arming sword
 - type: entity
   id: DreamFallGearIronBandedSword
@@ -5434,6 +5824,9 @@
     damage:
       types:
         Slash: 7.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron banded sword
 - type: entity
   id: DreamFallGearIronBattleWrench
@@ -5458,7 +5851,7 @@
   name: iron battle wrench
 - type: entity
   id: DreamFallGearIronBluntHeavyBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/IronBluntHeavyBolt.rsi
@@ -5467,10 +5860,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/IronBluntHeavyBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 38
   name: iron blunt heavy bolt
 - type: entity
   id: DreamFallGearIronBroadheadArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -5480,6 +5879,12 @@
     state: ironarrow
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: iron broadhead arrow
 - type: entity
   id: DreamFallGearIronClaws
@@ -5503,7 +5908,7 @@
   name: iron claws
 - type: entity
   id: DreamFallGearIronCrossbowBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -5513,6 +5918,12 @@
     state: bolt
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
   name: iron crossbow bolt
 - type: entity
   id: DreamFallGearIronDagger
@@ -5535,6 +5946,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron dagger
 - type: entity
   id: DreamFallGearIronDory
@@ -5633,6 +6047,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron greatsword
 - type: entity
   id: DreamFallGearIronGuardShield
@@ -5734,7 +6151,7 @@
   name: iron javelin bag
 - type: entity
   id: DreamFallGearIronLightBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/IronLightBolt.rsi
@@ -5743,6 +6160,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/IronLightBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallLightBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
   name: iron light bolt
 - type: entity
   id: DreamFallGearIronLongsword
@@ -5764,6 +6187,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron longsword
 - type: entity
   id: DreamFallGearIronMace
@@ -5828,6 +6254,9 @@
     damage:
       types:
         Piercing: 12.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron parrying dagger
 - type: entity
   id: DreamFallGearIronQuarterstaff
@@ -5869,6 +6298,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron sabre
 - type: entity
   id: DreamFallGearIronShortSword
@@ -5892,6 +6324,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: iron short sword
 - type: entity
   id: DreamFallGearIronShotel
@@ -6119,6 +6554,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: judgement longsword
 - type: entity
   id: DreamFallGearJumonjiYari
@@ -6158,6 +6596,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: justice dagger
 - type: entity
   id: DreamFallGearJusticeFlamberge
@@ -6621,6 +7062,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: longsword
 - type: entity
   id: DreamFallGearLoveDagger
@@ -6641,6 +7085,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: love dagger
 - type: entity
   id: DreamFallGearLoveKnuckles
@@ -6677,6 +7124,9 @@
     damage:
       types:
         Piercing: 10.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: love parrying dagger
 - type: entity
   id: DreamFallGearLoveRapier
@@ -6698,6 +7148,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: love rapier
 - type: entity
   id: DreamFallGearLucerne
@@ -7181,6 +7634,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: moon dagger
 - type: entity
   id: DreamFallGearMoonHammer
@@ -7286,6 +7742,9 @@
     damage:
       types:
         Slash: 15.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: moon rapier
 - type: entity
   id: DreamFallGearMoonRapierNight
@@ -7323,6 +7782,9 @@
     damage:
       types:
         Slash: 16.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: moon sabre
 - type: entity
   id: DreamFallGearMoonSabreNight
@@ -7576,6 +8038,9 @@
     damage:
       types:
         Slash: 27.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: mushir scimitar
 - type: entity
   id: DreamFallGearNagaika
@@ -7678,6 +8143,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: noble hunting sword
 - type: entity
   id: DreamFallGearNodachi
@@ -7713,7 +8181,7 @@
   name: nodachi saya
 - type: entity
   id: DreamFallGearOakHuntingBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bows.rsi
@@ -7769,6 +8237,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: oathkeeper longsword
 - type: entity
   id: DreamFallGearOtavanStake
@@ -7810,6 +8281,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: pantheon arming sword
 - type: entity
   id: DreamFallGearPantheonDagger
@@ -7830,6 +8304,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: pantheon dagger
 - type: entity
   id: DreamFallGearPantheonLongsword
@@ -7851,6 +8328,9 @@
     damage:
       types:
         Slash: 28.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: pantheon longsword
 - type: entity
   id: DreamFallGearPantheonTowerShield
@@ -8027,7 +8507,7 @@
   name: pleasure misericorde
 - type: entity
   id: DreamFallGearPoisonedArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledArrowQuiver.rsi
@@ -8042,6 +8522,18 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearPoisonedIronArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: poisoned arrow quiver
 - type: entity
   id: DreamFallGearPsydonicGreatsword
@@ -8058,6 +8550,9 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: psydonic greatsword
 - type: entity
   id: DreamFallGearPulaskiAxe
@@ -8102,7 +8597,7 @@
   name: purgatory culverin
 - type: entity
   id: DreamFallGearPurifiedArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitArrow.rsi
@@ -8111,10 +8606,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitArrow.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: purified arrow
 - type: entity
   id: DreamFallGearPurifiedArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/FilledArrowQuiver.rsi
@@ -8129,6 +8630,18 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearPurifiedArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: purified arrow quiver
 - type: entity
   id: DreamFallGearPurifiedBardiche
@@ -8148,7 +8661,7 @@
   name: purified bardiche
 - type: entity
   id: DreamFallGearPurifiedBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBolt.rsi
@@ -8157,10 +8670,16 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/DecrepitBolt.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
   name: purified bolt
 - type: entity
   id: DreamFallGearPurifiedBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/EmptyBoltPouch.rsi
@@ -8175,6 +8694,18 @@
     - BACK
     - BELT
     - POCKET
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearPurifiedBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: purified bolt pouch
 - type: entity
   id: DreamFallGearPurifiedDagger
@@ -8195,6 +8726,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: purified dagger
 - type: entity
   id: DreamFallGearPurifiedFlail
@@ -8404,6 +8938,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: purified longsword
 - type: entity
   id: DreamFallGearPurifiedMace
@@ -8446,6 +8983,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: purified short sword
 - type: entity
   id: DreamFallGearPurifiedSlingBullet
@@ -8578,10 +9118,13 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: rapier
 - type: entity
   id: DreamFallGearRecurveBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bows.rsi
@@ -8634,6 +9177,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: reformist longsword
 - type: entity
   id: DreamFallGearReliquaryScabbard
@@ -8810,6 +9356,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: sabre
 - type: entity
   id: DreamFallGearSailDagger
@@ -8830,6 +9379,9 @@
     damage:
       types:
         Piercing: 15.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: sail dagger
 - type: entity
   id: DreamFallGearSamjeongdo
@@ -8892,6 +9444,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: sea dagger
 - type: entity
   id: DreamFallGearSeaKatar
@@ -9057,6 +9612,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver arming sword
 - type: entity
   id: DreamFallGearSilverBattleChain
@@ -9121,6 +9679,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver broadsword
 - type: entity
   id: DreamFallGearSilverClaws
@@ -9161,6 +9722,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver combat dagger
 - type: entity
   id: DreamFallGearSilverDecoratedScabbard
@@ -9219,6 +9783,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver executioner sword
 - type: entity
   id: DreamFallGearSilverFlangedMace
@@ -9256,6 +9823,9 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver greatsword
 - type: entity
   id: DreamFallGearSilverHalberd
@@ -9315,7 +9885,7 @@
   name: silver hunting knife
 - type: entity
   id: DreamFallGearSilverInlayGuardCrossbow
-  parent: Clothing
+  parent: DreamFallBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/guard_crossbow.rsi
@@ -9333,7 +9903,7 @@
   name: silver inlay guard crossbow
 - type: entity
   id: DreamFallGearSilverInlaySlurbow
-  parent: Clothing
+  parent: DreamFallLightBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
@@ -9403,6 +9973,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver longsword
 - type: entity
   id: DreamFallGearSilverMace
@@ -9508,6 +10081,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver rapier
 - type: entity
   id: DreamFallGearSilverScythe
@@ -9549,6 +10125,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver short sword
 - type: entity
   id: DreamFallGearSilverSparkCapsulePouch
@@ -9608,6 +10187,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: silver threaded cane sword
 - type: entity
   id: DreamFallGearSilverTippedStake
@@ -9825,7 +10407,7 @@
   name: sling scatter pellet
 - type: entity
   id: DreamFallGearSlurbow
-  parent: Clothing
+  parent: DreamFallLightBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/Slurbow.rsi
@@ -9922,6 +10504,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: solar longsword
 - type: entity
   id: DreamFallGearSolarMace
@@ -10058,6 +10643,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: special steel dagger
 - type: entity
   id: DreamFallGearSpiderFlail
@@ -10138,6 +10726,9 @@
     damage:
       types:
         Piercing: 12.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: spymaster parrying dagger
 - type: entity
   id: DreamFallGearSsangsudo
@@ -10161,7 +10752,7 @@
   name: ssangsudo
 - type: entity
   id: DreamFallGearStalkerRecurveBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/StalkerRecurveBow.rsi
@@ -10196,6 +10787,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: stalker smallsword
 - type: entity
   id: DreamFallGearStecher
@@ -10222,7 +10816,7 @@
   name: stecher
 - type: entity
   id: DreamFallGearSteelArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/SteelArrow.rsi
@@ -10231,6 +10825,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/Smithing/Forged/SteelArrow.rsi
     state: icon
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: steel arrow
 - type: entity
   id: DreamFallGearSteelAssegai
@@ -10314,6 +10914,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel broadsword
 - type: entity
   id: DreamFallGearSteelDagger
@@ -10336,6 +10939,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel dagger
 - type: entity
   id: DreamFallGearSteelDoubleAxe
@@ -10502,6 +11108,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel heavy scimitar
 - type: entity
   id: DreamFallGearSteelHuntingMesser
@@ -10624,6 +11233,9 @@
     damage:
       types:
         Piercing: 10.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel parrying dagger
 - type: entity
   id: DreamFallGearSteelPunchDagger
@@ -10644,6 +11256,9 @@
     damage:
       types:
         Piercing: 15.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel punch dagger
 - type: entity
   id: DreamFallGearSteelQuarterstaff
@@ -10748,6 +11363,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: steel short sword
 - type: entity
   id: DreamFallGearSteelShotel
@@ -11043,6 +11661,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: sun dagger
 - type: entity
   id: DreamFallGearSunQuarterstaff
@@ -11162,6 +11783,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: temple arming sword
 - type: entity
   id: DreamFallGearTempleBattleAxe
@@ -11225,6 +11849,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: temple longsword
 - type: entity
   id: DreamFallGearTempleMace
@@ -11307,6 +11934,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: testament rapier
 - type: entity
   id: DreamFallGearTetsubo
@@ -11364,6 +11994,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: threaded cane sword
 - type: entity
   id: DreamFallGearTowerShield
@@ -11387,7 +12020,7 @@
   name: tower shield
 - type: entity
   id: DreamFallGearTownHuntingBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/TownHuntingBow.rsi
@@ -11421,6 +12054,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: town hunting sword
 - type: entity
   id: DreamFallGearTrickeryDagger
@@ -11441,6 +12077,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: trickery dagger
 - type: entity
   id: DreamFallGearTrickeryWhip
@@ -11541,7 +12180,7 @@
   name: ward arquebus
 - type: entity
   id: DreamFallGearWardenRecurveBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/WardenRecurveBow.rsi
@@ -11620,7 +12259,7 @@
   name: warped club
 - type: entity
   id: DreamFallGearWatchmanBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bows.rsi
@@ -11656,6 +12295,9 @@
     damage:
       types:
         Piercing: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: wilds dagger
 - type: entity
   id: DreamFallGearWildsScythe
@@ -11675,7 +12317,7 @@
   name: wilds scythe
 - type: entity
   id: DreamFallGearWoadRecurveBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bows.rsi
@@ -11709,6 +12351,9 @@
     damage:
       types:
         Piercing: 5.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: wooden dagger
 - type: entity
   id: DreamFallGearWoodenQuarterstaff
@@ -11804,6 +12449,9 @@
     damage:
       types:
         Slash: 5.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: wooden sword
 - type: entity
   id: DreamFallGearWoodenWarClub
@@ -11934,6 +12582,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop ash sabre
 - type: entity
   id: DreamFallGearWorkshopAzureRoseSwordForArmingSword
@@ -11957,6 +12608,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop azure rose sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopAzureRoseSwordForSabre
@@ -11978,6 +12632,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop azure rose sword for sabre
 - type: entity
   id: DreamFallGearWorkshopAzureRoseSwordForSteelDuelistMesser
@@ -12022,6 +12679,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop azure rose sword for steel short sword
 - type: entity
   id: DreamFallGearWorkshopAzurianEstocForEstoc
@@ -12172,6 +12832,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop black revel for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopBlackRevelForEtruscanLongsword
@@ -12192,6 +12855,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop black revel for etruscan longsword
 - type: entity
   id: DreamFallGearWorkshopBlackRevelForLongsword
@@ -12215,6 +12881,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop black revel for longsword
 - type: entity
   id: DreamFallGearWorkshopBlackRevelForSsangsudo
@@ -12281,6 +12950,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop borderland sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopBorderlandSwordForBronzeArmingSword
@@ -12304,6 +12976,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop borderland sword for bronze arming sword
 - type: entity
   id: DreamFallGearWorkshopBorderlandSwordForIronArmingSword
@@ -12327,6 +13002,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop borderland sword for iron arming sword
 - type: entity
   id: DreamFallGearWorkshopBorderlandSwordForSilverArmingSword
@@ -12348,6 +13026,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop borderland sword for silver arming sword
 - type: entity
   id: DreamFallGearWorkshopBoundToDutyForLongsword
@@ -12371,6 +13052,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop bound to duty for longsword
 - type: entity
   id: DreamFallGearWorkshopBoundToDutyForRapier
@@ -12392,6 +13076,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop bound to duty for rapier
 - type: entity
   id: DreamFallGearWorkshopBoundToDutyForSabre
@@ -12413,6 +13100,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop bound to duty for sabre
 - type: entity
   id: DreamFallGearWorkshopBrambleKnifeForHuntingKnife
@@ -12457,6 +13147,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop bramble knife for iron dagger
 - type: entity
   id: DreamFallGearWorkshopBrambleKnifeForSeax
@@ -12501,6 +13194,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop bramble knife for steel dagger
 - type: entity
   id: DreamFallGearWorkshopBroadSingleEdgeForFalchion
@@ -12608,6 +13304,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop broad single edge for noble hunting sword
 - type: entity
   id: DreamFallGearWorkshopBroadSingleEdgeForSteelDuelistMesser
@@ -12652,6 +13351,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop cleric slongsword
 - type: entity
   id: DreamFallGearWorkshopCommandantSBladeForRapier
@@ -12673,6 +13375,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop commandant sblade for rapier
 - type: entity
   id: DreamFallGearWorkshopCommandantSBladeForSabre
@@ -12694,6 +13399,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop commandant sblade for sabre
 - type: entity
   id: DreamFallGearWorkshopCommandantSCane
@@ -12734,6 +13442,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for arming sword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForBattleAxe
@@ -12802,6 +13513,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for decorated arming sword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForDecoratedDagger
@@ -12822,6 +13536,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for decorated dagger
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForDecoratedLongsword
@@ -12843,6 +13560,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForDecoratedRapier
@@ -12864,6 +13584,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for decorated rapier
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForDecoratedSabre
@@ -12885,6 +13608,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for decorated sabre
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForEagleSBeak
@@ -12966,6 +13692,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for executioner sword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForGoedendag
@@ -12998,6 +13727,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for greatsword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForGrenzelZweihander
@@ -13127,6 +13859,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for longsword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForRapier
@@ -13148,6 +13883,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for rapier
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForSabre
@@ -13169,6 +13907,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for sabre
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForSilverMace
@@ -13237,6 +13978,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for steel dagger
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForSteelDuelistMesser
@@ -13367,6 +14111,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop court armory for steel short sword
 - type: entity
   id: DreamFallGearWorkshopCourtArmoryForSteelWarhammer
@@ -13454,6 +14201,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop crescent sabre
 - type: entity
   id: DreamFallGearWorkshopCrestedSpearForEagleSBeak
@@ -13595,6 +14345,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop crossguard of faith for allfather longsword
 - type: entity
   id: DreamFallGearWorkshopCrossguardOfFaithForEnduringLongsword
@@ -13618,6 +14371,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop crossguard of faith for enduring longsword
 - type: entity
   id: DreamFallGearWorkshopCrossguardOfFaithForLongsword
@@ -13641,6 +14397,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop crossguard of faith for longsword
 - type: entity
   id: DreamFallGearWorkshopDesecratedGlaiveForHalberd
@@ -13717,6 +14476,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for claymore greatsword
 - type: entity
   id: DreamFallGearWorkshopDominionGreatswordForClothboundExecutionerSword
@@ -13740,6 +14502,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for clothbound executioner sword
 - type: entity
   id: DreamFallGearWorkshopDominionGreatswordForExecutionerSword
@@ -13763,6 +14528,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for executioner sword
 - type: entity
   id: DreamFallGearWorkshopDominionGreatswordForFlamberge
@@ -13799,6 +14567,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for greatsword
 - type: entity
   id: DreamFallGearWorkshopDominionGreatswordForGrenzelZweihander
@@ -13835,6 +14606,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for iron greatsword
 - type: entity
   id: DreamFallGearWorkshopDominionGreatswordForSilverExecutionerSword
@@ -13858,6 +14632,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion greatsword for silver executioner sword
 - type: entity
   id: DreamFallGearWorkshopDominionKnifeForBauernwehr
@@ -13902,6 +14679,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion knife for iron dagger
 - type: entity
   id: DreamFallGearWorkshopDominionKnifeForKampfmesser
@@ -13968,6 +14748,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion knife for steel dagger
 - type: entity
   id: DreamFallGearWorkshopDominionKnifeForSteelParryingDagger
@@ -13988,6 +14771,9 @@
     damage:
       types:
         Piercing: 10.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion knife for steel parrying dagger
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForBronzeGreatshield
@@ -14201,6 +14987,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopDominionSwordForFalchion
@@ -14268,6 +15057,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion sword for iron arming sword
 - type: entity
   id: DreamFallGearWorkshopDominionSwordForSilverArmingSword
@@ -14289,6 +15081,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dominion sword for silver arming sword
 - type: entity
   id: DreamFallGearWorkshopDuelistSSmallsword
@@ -14310,6 +15105,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop duelist ssmallsword
 - type: entity
   id: DreamFallGearWorkshopDuneLash
@@ -14354,6 +15152,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop dusk longsword
 - type: entity
   id: DreamFallGearWorkshopEasternEdgeForBoardingCutlass
@@ -14375,6 +15176,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop eastern edge for boarding cutlass
 - type: entity
   id: DreamFallGearWorkshopEasternEdgeForFalchion
@@ -14419,6 +15223,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop eastern edge for sabre
 - type: entity
   id: DreamFallGearWorkshopEmberTongue
@@ -14456,6 +15263,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop etched swordspear for greatsword
 - type: entity
   id: DreamFallGearWorkshopEtchedSwordspearForHalberd
@@ -14520,6 +15330,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop facet rapier
 - type: entity
   id: DreamFallGearWorkshopFallenSparkForAncientGreatsword
@@ -14536,6 +15349,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop fallen spark for ancient greatsword
 - type: entity
   id: DreamFallGearWorkshopFallenSparkForGreatsword
@@ -14552,6 +15368,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop fallen spark for greatsword
 - type: entity
   id: DreamFallGearWorkshopFellowshipStaffForCourtMageStaff
@@ -14655,6 +15474,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop fencer sshashka for fencer sabre
 - type: entity
   id: DreamFallGearWorkshopFencerSShashkaForShashka
@@ -14697,6 +15519,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop filigree longsword for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopFiligreeLongswordForEtruscanLongsword
@@ -14717,6 +15542,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop filigree longsword for etruscan longsword
 - type: entity
   id: DreamFallGearWorkshopFiligreeLongswordForLongsword
@@ -14740,6 +15568,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop filigree longsword for longsword
 - type: entity
   id: DreamFallGearWorkshopFiligreeLongswordForStecher
@@ -14806,6 +15637,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop final word for longsword
 - type: entity
   id: DreamFallGearWorkshopFineLash
@@ -14851,6 +15685,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop fine longsword
 - type: entity
   id: DreamFallGearWorkshopFineRibbonBladeForAllfatherWhip
@@ -14982,6 +15819,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop first thaw for sabre
 - type: entity
   id: DreamFallGearWorkshopFirstThawForSteelShortSword
@@ -15005,6 +15845,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop first thaw for steel short sword
 - type: entity
   id: DreamFallGearWorkshopFlickeringBladeForDecablade
@@ -15091,6 +15934,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop flickering blade for silver longsword
 - type: entity
   id: DreamFallGearWorkshopFlowerboundLongswordForAllfatherLongsword
@@ -15114,6 +15960,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop flowerbound longsword for allfather longsword
 - type: entity
   id: DreamFallGearWorkshopFlowerboundLongswordForDivineLongsword
@@ -15135,6 +15984,9 @@
     damage:
       types:
         Slash: 30.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop flowerbound longsword for divine longsword
 - type: entity
   id: DreamFallGearWorkshopFlowerboundLongswordForEnduringLongsword
@@ -15158,6 +16010,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop flowerbound longsword for enduring longsword
 - type: entity
   id: DreamFallGearWorkshopFrostOathForCourtMageStaff
@@ -15288,6 +16143,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop gentle repose for iron dagger
 - type: entity
   id: DreamFallGearWorkshopGentleReposeForSeax
@@ -15332,6 +16190,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop gentle repose for steel dagger
 - type: entity
   id: DreamFallGearWorkshopGiltGreataxe
@@ -15399,6 +16260,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop gleaming longsword
 - type: entity
   id: DreamFallGearWorkshopGreatBroadEdgeForKriegmesser
@@ -15463,6 +16327,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop green patina sabre
 - type: entity
   id: DreamFallGearWorkshopGrenzelShortswordForArmingSword
@@ -15486,6 +16353,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop grenzel shortsword for arming sword
 - type: entity
   id: DreamFallGearWorkshopGrenzelShortswordForSteelDuelistMesser
@@ -15530,6 +16400,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop grenzel shortsword for steel short sword
 - type: entity
   id: DreamFallGearWorkshopHarborPromiseForAllfatherPoleaxe
@@ -15679,6 +16552,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop inlaid longsword
 - type: entity
   id: DreamFallGearWorkshopInlaidSabreForArmingSword
@@ -15702,6 +16578,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop inlaid sabre for arming sword
 - type: entity
   id: DreamFallGearWorkshopInlaidSabreForFalchion
@@ -15768,6 +16647,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop inlaid sabre for longsword
 - type: entity
   id: DreamFallGearWorkshopInlaidSabreForSilverArmingSword
@@ -15789,6 +16671,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop inlaid sabre for silver arming sword
 - type: entity
   id: DreamFallGearWorkshopInlaidSabreForSilverLongsword
@@ -15812,6 +16697,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop inlaid sabre for silver longsword
 - type: entity
   id: DreamFallGearWorkshopIvoryBuckler
@@ -15875,6 +16763,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop jester sdagger for decorated dagger
 - type: entity
   id: DreamFallGearWorkshopJesterSDaggerForSteelDagger
@@ -15897,6 +16788,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop jester sdagger for steel dagger
 - type: entity
   id: DreamFallGearWorkshopJudgeSChronicleForDecoratedLongsword
@@ -15918,6 +16812,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop judge schronicle for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopJudgeSChronicleForEtruscanLongsword
@@ -15938,6 +16835,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop judge schronicle for etruscan longsword
 - type: entity
   id: DreamFallGearWorkshopJudgeSChronicleForJudgementLongsword
@@ -15961,6 +16861,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop judge schronicle for judgement longsword
 - type: entity
   id: DreamFallGearWorkshopJudgeSChronicleForLongsword
@@ -15984,6 +16887,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop judge schronicle for longsword
 - type: entity
   id: DreamFallGearWorkshopJudgeSChronicleForStecher
@@ -16028,6 +16934,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop lake longsword for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopLakeLongswordForEtruscanLongsword
@@ -16048,6 +16957,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop lake longsword for etruscan longsword
 - type: entity
   id: DreamFallGearWorkshopLakeLongswordForLongsword
@@ -16071,6 +16983,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop lake longsword for longsword
 - type: entity
   id: DreamFallGearWorkshopLakeLongswordForStecher
@@ -16115,6 +17030,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop last word rapier
 - type: entity
   id: DreamFallGearWorkshopLateRegretForClaymoreGreatsword
@@ -16131,6 +17049,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop late regret for claymore greatsword
 - type: entity
   id: DreamFallGearWorkshopLateRegretForFlamberge
@@ -16167,6 +17088,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop late regret for greatsword
 - type: entity
   id: DreamFallGearWorkshopLongguardSwordForArmingSword
@@ -16190,6 +17114,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop longguard sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopLongguardSwordForIronArmingSword
@@ -16213,6 +17140,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop longguard sword for iron arming sword
 - type: entity
   id: DreamFallGearWorkshopLongguardSwordForRapier
@@ -16234,6 +17164,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop longguard sword for rapier
 - type: entity
   id: DreamFallGearWorkshopLuminousStarryStaff
@@ -16277,6 +17210,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop mica longsword
 - type: entity
   id: DreamFallGearWorkshopMoonlitDussackForSabre
@@ -16298,6 +17234,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop moonlit dussack for sabre
 - type: entity
   id: DreamFallGearWorkshopMoonlitDussackForSteelShortSword
@@ -16321,6 +17260,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop moonlit dussack for steel short sword
 - type: entity
   id: DreamFallGearWorkshopMountainGreatsword
@@ -16337,6 +17279,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop mountain greatsword
 - type: entity
   id: DreamFallGearWorkshopNobleLance
@@ -16380,6 +17325,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop noble sabre
 - type: entity
   id: DreamFallGearWorkshopNorthernKnifeForHuntingKnife
@@ -16424,6 +17372,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop northern knife for iron dagger
 - type: entity
   id: DreamFallGearWorkshopNorthernKnifeForSeax
@@ -16468,6 +17419,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop northern knife for steel dagger
 - type: entity
   id: DreamFallGearWorkshopOfficerSSabreForLongsword
@@ -16491,6 +17445,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop officer ssabre for longsword
 - type: entity
   id: DreamFallGearWorkshopOfficerSSabreForSabre
@@ -16512,6 +17469,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop officer ssabre for sabre
 - type: entity
   id: DreamFallGearWorkshopOldCrownLongswordForJudgementLongsword
@@ -16535,6 +17495,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop old crown longsword for judgement longsword
 - type: entity
   id: DreamFallGearWorkshopOldCrownLongswordForLongsword
@@ -16558,6 +17521,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop old crown longsword for longsword
 - type: entity
   id: DreamFallGearWorkshopOlderThanIron
@@ -16601,6 +17567,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop pilgrim bramble knife for allfather combat dagger
 - type: entity
   id: DreamFallGearWorkshopPilgrimBrambleKnifeForSilverCombatDagger
@@ -16621,6 +17590,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop pilgrim bramble knife for silver combat dagger
 - type: entity
   id: DreamFallGearWorkshopPilgrimHandmaceForAllfatherHandmace
@@ -16689,6 +17661,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop plain hilt dagger for iron dagger
 - type: entity
   id: DreamFallGearWorkshopPlainHiltDaggerForSteelDagger
@@ -16711,6 +17686,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop plain hilt dagger for steel dagger
 - type: entity
   id: DreamFallGearWorkshopReedGlaiveForGlaive
@@ -17023,6 +18001,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop river sabre for sabre
 - type: entity
   id: DreamFallGearWorkshopRiverShortswordForIronShortSword
@@ -17046,6 +18027,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop river shortsword for iron short sword
 - type: entity
   id: DreamFallGearWorkshopRiverShortswordForSteelShortSword
@@ -17069,6 +18053,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/short_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop river shortsword for steel short sword
 - type: entity
   id: DreamFallGearWorkshopRockhillLongswordForBroadsword
@@ -17092,6 +18079,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop rockhill longsword for broadsword
 - type: entity
   id: DreamFallGearWorkshopRockhillLongswordForExecutionerSword
@@ -17115,6 +18105,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop rockhill longsword for executioner sword
 - type: entity
   id: DreamFallGearWorkshopRockhillLongswordForSteelBroadsword
@@ -17138,6 +18131,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop rockhill longsword for steel broadsword
 - type: entity
   id: DreamFallGearWorkshopRookCane
@@ -17176,6 +18172,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop rook cane blade for decorated rapier
 - type: entity
   id: DreamFallGearWorkshopRookCaneBladeForDecoratedSabre
@@ -17197,6 +18196,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop rook cane blade for decorated sabre
 - type: entity
   id: DreamFallGearWorkshopRookStandard
@@ -17282,6 +18284,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sea mist rapier
 - type: entity
   id: DreamFallGearWorkshopSerratedGreatflail
@@ -17334,6 +18339,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop silent testament for claymore greatsword
 - type: entity
   id: DreamFallGearWorkshopSilentTestamentForFlamberge
@@ -17370,6 +18378,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop silent testament for greatsword
 - type: entity
   id: DreamFallGearWorkshopSilentTestamentForGrenzelZweihander
@@ -17433,6 +18444,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop skikuldic sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopSkikuldicSwordForLongsword
@@ -17456,6 +18470,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop skikuldic sword for longsword
 - type: entity
   id: DreamFallGearWorkshopSkikuldicSwordForRapier
@@ -17477,6 +18494,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop skikuldic sword for rapier
 - type: entity
   id: DreamFallGearWorkshopSkikuldicSwordForSabre
@@ -17498,6 +18518,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop skikuldic sword for sabre
 - type: entity
   id: DreamFallGearWorkshopSlenderCrossguardForAllfatherLongsword
@@ -17521,6 +18544,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop slender crossguard for allfather longsword
 - type: entity
   id: DreamFallGearWorkshopSlenderCrossguardForEnduringLongsword
@@ -17544,6 +18570,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop slender crossguard for enduring longsword
 - type: entity
   id: DreamFallGearWorkshopSmoothGreatflail
@@ -17779,6 +18808,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop swallow blade for noble hunting sword
 - type: entity
   id: DreamFallGearWorkshopSwallowBladeForSteelDuelistMesser
@@ -17843,6 +18875,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop swept crossguard for longsword
 - type: entity
   id: DreamFallGearWorkshopSylvanDaggerForDecoratedDagger
@@ -17863,6 +18898,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan dagger for decorated dagger
 - type: entity
   id: DreamFallGearWorkshopSylvanDaggerForIronDagger
@@ -17885,6 +18923,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan dagger for iron dagger
 - type: entity
   id: DreamFallGearWorkshopSylvanDaggerForSpecialSteelDagger
@@ -17905,6 +18946,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan dagger for special steel dagger
 - type: entity
   id: DreamFallGearWorkshopSylvanDaggerForSteelDagger
@@ -17927,6 +18971,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan dagger for steel dagger
 - type: entity
   id: DreamFallGearWorkshopSylvanLongswordForDecoratedLongsword
@@ -17948,6 +18995,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan longsword for decorated longsword
 - type: entity
   id: DreamFallGearWorkshopSylvanLongswordForEtruscanLongsword
@@ -17968,6 +19018,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan longsword for etruscan longsword
 - type: entity
   id: DreamFallGearWorkshopSylvanLongswordForLongsword
@@ -17991,6 +19044,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan longsword for longsword
 - type: entity
   id: DreamFallGearWorkshopSylvanLongswordForStecher
@@ -18035,6 +19091,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan sabre for decorated sabre
 - type: entity
   id: DreamFallGearWorkshopSylvanSabreForEdictSabre
@@ -18056,6 +19115,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan sabre for edict sabre
 - type: entity
   id: DreamFallGearWorkshopSylvanSabreForElvenSabre
@@ -18077,6 +19139,9 @@
     damage:
       types:
         Slash: 23.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan sabre for elven sabre
 - type: entity
   id: DreamFallGearWorkshopSylvanSabreForSabre
@@ -18098,6 +19163,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop sylvan sabre for sabre
 - type: entity
   id: DreamFallGearWorkshopTurncoatSBladeForGuardGreatAxe
@@ -18315,6 +19383,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop valorian greatsword for claymore greatsword
 - type: entity
   id: DreamFallGearWorkshopValorianGreatswordForFlamberge
@@ -18351,6 +19422,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop valorian greatsword for greatsword
 - type: entity
   id: DreamFallGearWorkshopValorianGreatswordForIronGreatsword
@@ -18367,6 +19441,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop valorian greatsword for iron greatsword
 - type: entity
   id: DreamFallGearWorkshopValorianLongsword
@@ -18390,6 +19467,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop valorian longsword
 - type: entity
   id: DreamFallGearWorkshopValorianSwordForIronArmingSword
@@ -18413,6 +19493,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop valorian sword for iron arming sword
 - type: entity
   id: DreamFallGearWorkshopValorianSwordForIronDuellingMesser
@@ -18471,6 +19554,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop votive briar for claymore greatsword
 - type: entity
   id: DreamFallGearWorkshopVotiveBriarForFlamberge
@@ -18507,6 +19593,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop votive briar for greatsword
 - type: entity
   id: DreamFallGearWorkshopVowOfAffection
@@ -18574,6 +19663,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop watch bramble knife for iron dagger
 - type: entity
   id: DreamFallGearWorkshopWatchBrambleKnifeForSeax
@@ -18618,6 +19710,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop watch bramble knife for steel dagger
 - type: entity
   id: DreamFallGearWorkshopWatchBrambleKnifeForWardenSSeax
@@ -18682,6 +19777,9 @@
         Piercing: 15.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/iron_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wave dagger for iron dagger
 - type: entity
   id: DreamFallGearWorkshopWaveDaggerForSeax
@@ -18726,6 +19824,9 @@
         Piercing: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wave dagger for steel dagger
 - type: entity
   id: DreamFallGearWorkshopWaywardOneForLongsword
@@ -18749,6 +19850,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wayward one for longsword
 - type: entity
   id: DreamFallGearWorkshopWaywardOneForRapier
@@ -18770,6 +19874,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wayward one for rapier
 - type: entity
   id: DreamFallGearWorkshopWaywardOneForSabre
@@ -18791,6 +19898,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wayward one for sabre
 - type: entity
   id: DreamFallGearWorkshopWeepingEdgeForGreatsword
@@ -18807,6 +19917,9 @@
     damage:
       types:
         Slash: 14.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop weeping edge for greatsword
 - type: entity
   id: DreamFallGearWorkshopWeepingEdgeForKriegmesser
@@ -18850,6 +19963,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop weeping edge for silver broadsword
 - type: entity
   id: DreamFallGearWorkshopWhisperingFlamberge
@@ -18893,6 +20009,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wideguard longsword for longsword
 - type: entity
   id: DreamFallGearWorkshopWideguardLongswordForRapier
@@ -18914,6 +20033,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wideguard longsword for rapier
 - type: entity
   id: DreamFallGearWorkshopWillowHookForFalchion
@@ -18979,6 +20101,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop willow hook for sabre
 - type: entity
   id: DreamFallGearWorkshopWindwardRapier
@@ -19000,6 +20125,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop windward rapier
 - type: entity
   id: DreamFallGearWorkshopWingedStarryStaff
@@ -19043,6 +20171,9 @@
         Slash: 22.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wirebound sword for arming sword
 - type: entity
   id: DreamFallGearWorkshopWireboundSwordForLongsword
@@ -19066,6 +20197,9 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop wirebound sword for longsword
 - type: entity
   id: DreamFallGearWorkshopWoerdenShield
@@ -19172,6 +20306,9 @@
     damage:
       types:
         Slash: 25.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: workshop woodland cleaver for noble hunting sword
 - type: entity
   id: DreamFallGearWorkshopWoodlandCleaverForSteelDuelistMesser
@@ -19256,7 +20393,7 @@
   name: xinyi gold scabbard
 - type: entity
   id: DreamFallGearYewLongbow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bows.rsi
@@ -19273,7 +20410,7 @@
   name: yew longbow
 - type: entity
   id: DreamFallGearYumiBow
-  parent: Clothing
+  parent: DreamFallArrowLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/Regional/YumiBow.rsi

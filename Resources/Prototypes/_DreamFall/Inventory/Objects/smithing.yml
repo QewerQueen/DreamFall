@@ -753,7 +753,7 @@
   name: lock improver
 - type: entity
   id: DreamFallGearMechanicalArrowQuiver
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalArrowQuiver.rsi
@@ -766,10 +766,22 @@
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalArrowQuiver.rsi
     slots:
     - BACK
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallArrow]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearSteelArrow
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: mechanical arrow quiver
 - type: entity
   id: DreamFallGearMechanicalBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
@@ -782,10 +794,22 @@
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
     slots:
     - BACK
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearIronCrossbowBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: mechanical bolt pouch
 - type: entity
   id: DreamFallGearMechanicalHeavyBoltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
@@ -798,6 +822,18 @@
     sprite: _DreamFall/Objects/Smithing/Forged/MechanicalBoltPouch.rsi
     slots:
     - BACK
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallHeavyBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearHeavySteelBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: mechanical heavy bolt pouch
 - type: entity
   id: DreamFallGearMechanicalOreBag
@@ -1014,7 +1050,7 @@
   name: skikuldic chausses
 - type: entity
   id: DreamFallGearSkikuldicCrossbow
-  parent: Clothing
+  parent: DreamFallBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
@@ -1181,6 +1217,9 @@
     damage:
       types:
         Piercing: 20.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: skikuldic raider dagger
 - type: entity
   id: DreamFallGearSkikuldicRaiderGoggles
@@ -1264,6 +1303,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: skikuldic sabre
 - type: entity
   id: DreamFallGearSkikuldicSavoyard
@@ -1291,7 +1333,7 @@
   name: skikuldic savoyard
 - type: entity
   id: DreamFallGearSkikuldicSlurbow
-  parent: Clothing
+  parent: DreamFallLightBoltLauncher
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Smithing/Forged/SkikuldicCrossbow.rsi
@@ -1345,6 +1387,9 @@
     damage:
       types:
         Slash: 22.0
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: skikuldic sword
 - type: entity
   id: DreamFallGearSkikuldicWarMask

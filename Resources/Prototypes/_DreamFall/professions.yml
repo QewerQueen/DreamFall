@@ -1,0 +1,1626 @@
+- type: playTimeTracker
+  id: JobDreamFallAbsolver
+
+- type: job
+  id: DreamFallAbsolver
+  name: df-job-absolver
+  description: df-job-absolver-desc
+  playTimeTracker: JobDreamFallAbsolver
+  startingGear: DreamFallAbsolverGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallAbsolverGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNunHabit
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearHolyBookAllfather]
+
+- type: playTimeTracker
+  id: JobDreamFallAdept
+
+- type: job
+  id: DreamFallAdept
+  name: df-job-adept
+  description: df-job-adept-desc
+  playTimeTracker: JobDreamFallAdept
+  startingGear: DreamFallAdeptGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallAdeptGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformDarkJacket
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronDagger]
+
+- type: playTimeTracker
+  id: JobDreamFallAdventurer
+
+- type: job
+  id: DreamFallAdventurer
+  name: df-job-adventurer
+  description: df-job-adventurer-desc
+  playTimeTracker: JobDreamFallAdventurer
+  startingGear: DreamFallAdventurerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallAdventurerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronShortSword]
+
+- type: playTimeTracker
+  id: JobDreamFallAlchemist
+
+- type: job
+  id: DreamFallAlchemist
+  name: df-job-alchemist
+  description: df-job-alchemist-desc
+  playTimeTracker: JobDreamFallAlchemist
+  startingGear: DreamFallAlchemistGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallAlchemistGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformApothshirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearGlassFlute]
+
+- type: playTimeTracker
+  id: JobDreamFallApothecary
+
+- type: job
+  id: DreamFallApothecary
+  name: df-job-apothecary
+  description: df-job-apothecary-desc
+  playTimeTracker: JobDreamFallApothecary
+  startingGear: DreamFallApothecaryGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallApothecaryGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformApothshirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearClothBandage, DreamFallGearHealingNeedle]
+
+- type: playTimeTracker
+  id: JobDreamFallArchivist
+
+- type: job
+  id: DreamFallArchivist
+  name: df-job-archivist
+  description: df-job-archivist-desc
+  playTimeTracker: JobDreamFallArchivist
+  startingGear: DreamFallArchivistGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallArchivistGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformArchivist
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearPapyrusScroll]
+
+- type: playTimeTracker
+  id: JobDreamFallArtificer
+
+- type: job
+  id: DreamFallArtificer
+  name: df-job-artificer
+  description: df-job-artificer-desc
+  playTimeTracker: JobDreamFallArtificer
+  startingGear: DreamFallArtificerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallArtificerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformArtishirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearClawHammer, DreamFallGearClockworkShears]
+
+- type: playTimeTracker
+  id: JobDreamFallBapprentice
+
+- type: job
+  id: DreamFallBapprentice
+  name: df-job-bapprentice
+  description: df-job-bapprentice-desc
+  playTimeTracker: JobDreamFallBapprentice
+  startingGear: DreamFallBapprenticeGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallBapprenticeGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearClawHammer]
+
+- type: playTimeTracker
+  id: JobDreamFallBard
+
+- type: job
+  id: DreamFallBard
+  name: df-job-bard
+  description: df-job-bard-desc
+  playTimeTracker: JobDreamFallBard
+  startingGear: DreamFallBardGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallBardGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformGildedDressShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearLute]
+
+- type: playTimeTracker
+  id: JobDreamFallBlacksmith
+
+- type: job
+  id: DreamFallBlacksmith
+  name: df-job-blacksmith
+  description: df-job-blacksmith-desc
+  playTimeTracker: JobDreamFallBlacksmith
+  startingGear: DreamFallBlacksmithGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallBlacksmithGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformGuildGarb
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearSmithingHammer]
+
+- type: playTimeTracker
+  id: JobDreamFallBogApprentice
+
+- type: job
+  id: DreamFallBogApprentice
+  name: df-job-bog-apprentice
+  description: df-job-bog-apprentice-desc
+  playTimeTracker: JobDreamFallBogApprentice
+  startingGear: DreamFallBogApprenticeGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallBogApprenticeGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearStoneHoe]
+
+- type: playTimeTracker
+  id: JobDreamFallBogwitch
+
+- type: job
+  id: DreamFallBogwitch
+  name: df-job-bogwitch
+  description: df-job-bogwitch-desc
+  playTimeTracker: JobDreamFallBogwitch
+  startingGear: DreamFallBogwitchGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallBogwitchGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformDendorRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBoStaff]
+
+- type: playTimeTracker
+  id: JobDreamFallButcher
+
+- type: job
+  id: DreamFallButcher
+  name: df-job-butcher
+  description: df-job-butcher-desc
+  playTimeTracker: JobDreamFallButcher
+  startingGear: DreamFallButcherGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallButcherGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformShortShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearChefKnife]
+
+- type: playTimeTracker
+  id: JobDreamFallButler
+
+- type: job
+  id: DreamFallButler
+  name: df-job-butler
+  description: df-job-butler-desc
+  playTimeTracker: JobDreamFallButler
+  startingGear: DreamFallButlerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallButlerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformButlershirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTavernTankard]
+
+- type: playTimeTracker
+  id: JobDreamFallCaptain
+
+- type: job
+  id: DreamFallCaptain
+  name: df-job-captain
+  description: df-job-captain-desc
+  playTimeTracker: JobDreamFallCaptain
+  startingGear: DreamFallCaptainGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCaptainGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformScarletTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronCoatOfPlates
+  inhand: [DreamFallGearLongsword, WoodenBuckler]
+
+- type: playTimeTracker
+  id: JobDreamFallCarpenter
+
+- type: job
+  id: DreamFallCarpenter
+  name: df-job-carpenter
+  description: df-job-carpenter-desc
+  playTimeTracker: JobDreamFallCarpenter
+  startingGear: DreamFallCarpenterGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCarpenterGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformGuildGarb
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBronzeHandsaw, DreamFallGearClawHammer]
+
+- type: playTimeTracker
+  id: JobDreamFallCheesemaker
+
+- type: job
+  id: DreamFallCheesemaker
+  name: df-job-cheesemaker
+  description: df-job-cheesemaker-desc
+  playTimeTracker: JobDreamFallCheesemaker
+  startingGear: DreamFallCheesemakerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCheesemakerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBronzeKnife]
+
+- type: playTimeTracker
+  id: JobDreamFallChurchling
+
+- type: job
+  id: DreamFallChurchling
+  name: df-job-churchling
+  description: df-job-churchling-desc
+  playTimeTracker: JobDreamFallChurchling
+  startingGear: DreamFallChurchlingGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallChurchlingGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWhiteTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearHolyBookAllfather]
+
+- type: playTimeTracker
+  id: JobDreamFallClinicapprentice
+
+- type: job
+  id: DreamFallClinicapprentice
+  name: df-job-clinicapprentice
+  description: df-job-clinicapprentice-desc
+  playTimeTracker: JobDreamFallClinicapprentice
+  startingGear: DreamFallClinicapprenticeGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallClinicapprenticeGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Gauze, DreamFallGearClothBandage]
+
+- type: playTimeTracker
+  id: JobDreamFallConsort
+
+- type: job
+  id: DreamFallConsort
+  name: df-job-consort
+  description: df-job-consort-desc
+  playTimeTracker: JobDreamFallConsort
+  startingGear: DreamFallConsortGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallConsortGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRoyalGown
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearLoveDagger]
+
+- type: playTimeTracker
+  id: JobDreamFallCook
+
+- type: job
+  id: DreamFallCook
+  name: df-job-cook
+  description: df-job-cook-desc
+  playTimeTracker: JobDreamFallCook
+  startingGear: DreamFallCookGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCookGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearChefKnife, DreamFallGearWoodenRollingPin]
+
+- type: playTimeTracker
+  id: JobDreamFallCourtagent
+
+- type: job
+  id: DreamFallCourtagent
+  name: df-job-courtagent
+  description: df-job-courtagent-desc
+  playTimeTracker: JobDreamFallCourtagent
+  startingGear: DreamFallCourtagentGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCourtagentGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformDarkJacket
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronDagger]
+
+- type: playTimeTracker
+  id: JobDreamFallCourtphys
+
+- type: job
+  id: DreamFallCourtphys
+  name: df-job-courtphys
+  description: df-job-courtphys-desc
+  playTimeTracker: JobDreamFallCourtphys
+  startingGear: DreamFallCourtphysGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallCourtphysGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformFeldsherRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Gauze, DreamFallGearHealingNeedle]
+
+- type: playTimeTracker
+  id: JobDreamFallDungeoneer
+
+- type: job
+  id: DreamFallDungeoneer
+  name: df-job-dungeoneer
+  description: df-job-dungeoneer-desc
+  playTimeTracker: JobDreamFallDungeoneer
+  startingGear: DreamFallDungeoneerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallDungeoneerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformBlackTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronBandedArmor
+  inhand: [DreamFallGearIronWarclub]
+
+- type: playTimeTracker
+  id: JobDreamFallFarmer
+
+- type: job
+  id: DreamFallFarmer
+  name: df-job-farmer
+  description: df-job-farmer-desc
+  playTimeTracker: JobDreamFallFarmer
+  startingGear: DreamFallFarmerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallFarmerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformShortShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBronzeHoe, DreamFallGearBronzeSickle]
+
+- type: playTimeTracker
+  id: JobDreamFallFeldsher
+
+- type: job
+  id: DreamFallFeldsher
+  name: df-job-feldsher
+  description: df-job-feldsher-desc
+  playTimeTracker: JobDreamFallFeldsher
+  startingGear: DreamFallFeldsherGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallFeldsherGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformFeldsherRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Gauze, DreamFallGearHealingNeedle]
+
+- type: playTimeTracker
+  id: JobDreamFallFisher
+
+- type: job
+  id: DreamFallFisher
+  name: df-job-fisher
+  description: df-job-fisher-desc
+  playTimeTracker: JobDreamFallFisher
+  startingGear: DreamFallFisherGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallFisherGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformSailorShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearFishersRod, DreamFallGearFishingWorm]
+
+- type: playTimeTracker
+  id: JobDreamFallForestenforcer
+
+- type: job
+  id: DreamFallForestenforcer
+  name: df-job-forestenforcer
+  description: df-job-forestenforcer-desc
+  playTimeTracker: JobDreamFallForestenforcer
+  startingGear: DreamFallForestenforcerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestenforcerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearGuardCrossbow, DreamFallGearFilledBoltPouch]
+
+- type: playTimeTracker
+  id: JobDreamFallForestguardClassic
+
+- type: job
+  id: DreamFallForestguardClassic
+  name: df-job-forestguard-classic
+  description: df-job-forestguard-classic-desc
+  playTimeTracker: JobDreamFallForestguardClassic
+  startingGear: DreamFallForestguardClassicGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestguardClassicGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearMilitiaSpear]
+
+- type: playTimeTracker
+  id: JobDreamFallForestpreacher
+
+- type: job
+  id: DreamFallForestpreacher
+  name: df-job-forestpreacher
+  description: df-job-forestpreacher-desc
+  playTimeTracker: JobDreamFallForestpreacher
+  startingGear: DreamFallForestpreacherGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestpreacherGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformDendorRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBoStaff]
+
+- type: playTimeTracker
+  id: JobDreamFallForestsupport
+
+- type: job
+  id: DreamFallForestsupport
+  name: df-job-forestsupport
+  description: df-job-forestsupport-desc
+  playTimeTracker: JobDreamFallForestsupport
+  startingGear: DreamFallForestsupportGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestsupportGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Gauze, DreamFallGearHuntingKnife]
+
+- type: playTimeTracker
+  id: JobDreamFallForestwarden
+
+- type: job
+  id: DreamFallForestwarden
+  name: df-job-forestwarden
+  description: df-job-forestwarden-desc
+  playTimeTracker: JobDreamFallForestwarden
+  startingGear: DreamFallForestwardenGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestwardenGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearWardenRecurveBow, DreamFallGearFilledArrowQuiver]
+
+- type: playTimeTracker
+  id: JobDreamFallForestwardenClassic
+
+- type: job
+  id: DreamFallForestwardenClassic
+  name: df-job-forestwarden-classic
+  description: df-job-forestwarden-classic-desc
+  playTimeTracker: JobDreamFallForestwardenClassic
+  startingGear: DreamFallForestwardenClassicGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallForestwardenClassicGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearRecurveBow, DreamFallGearFilledArrowQuiver]
+
+- type: playTimeTracker
+  id: JobDreamFallGatemaster
+
+- type: job
+  id: DreamFallGatemaster
+  name: df-job-gatemaster
+  description: df-job-gatemaster-desc
+  playTimeTracker: JobDreamFallGatemaster
+  startingGear: DreamFallGatemasterGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallGatemasterGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronBandedArmor
+  inhand: [DreamFallGearGuardCrossbow, DreamFallGearFilledBoltPouch]
+
+- type: playTimeTracker
+  id: JobDreamFallGmtemplar
+
+- type: job
+  id: DreamFallGmtemplar
+  name: df-job-gmtemplar
+  description: df-job-gmtemplar-desc
+  playTimeTracker: JobDreamFallGmtemplar
+  startingGear: DreamFallGmtemplarGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallGmtemplarGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWhiteTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearGildedHalfplate
+  inhand: [DreamFallGearGreatsword]
+
+- type: playTimeTracker
+  id: JobDreamFallGrabber
+
+- type: job
+  id: DreamFallGrabber
+  name: df-job-grabber
+  description: df-job-grabber-desc
+  playTimeTracker: JobDreamFallGrabber
+  startingGear: DreamFallGrabberGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallGrabberGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformSailorShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearClawHammer]
+
+- type: playTimeTracker
+  id: JobDreamFallGuardsman
+
+- type: job
+  id: DreamFallGuardsman
+  name: df-job-guardsman
+  description: df-job-guardsman-desc
+  playTimeTracker: JobDreamFallGuardsman
+  startingGear: DreamFallGuardsmanGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallGuardsmanGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronHaubyrnie
+  inhand: [DreamFallGearMilitiaSpear, WoodenBuckler]
+
+- type: playTimeTracker
+  id: JobDreamFallHand
+
+- type: job
+  id: DreamFallHand
+  name: df-job-hand
+  description: df-job-hand-desc
+  playTimeTracker: JobDreamFallHand
+  startingGear: DreamFallHandGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallHandGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNoblecoat
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearArmingSword]
+
+- type: playTimeTracker
+  id: JobDreamFallHunter
+
+- type: job
+  id: DreamFallHunter
+  name: df-job-hunter
+  description: df-job-hunter-desc
+  playTimeTracker: JobDreamFallHunter
+  startingGear: DreamFallHunterGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallHunterGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformExplorer
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearOakHuntingBow, DreamFallGearFilledArrowQuiver]
+
+- type: playTimeTracker
+  id: JobDreamFallInnkeep
+
+- type: job
+  id: DreamFallInnkeep
+  name: df-job-innkeep
+  description: df-job-innkeep-desc
+  playTimeTracker: JobDreamFallInnkeep
+  startingGear: DreamFallInnkeepGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallInnkeepGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformFittedDoublet
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTavernTankard, DreamFallGearHouseBeerBottle]
+
+- type: playTimeTracker
+  id: JobDreamFallInnkeepSon
+
+- type: job
+  id: DreamFallInnkeepSon
+  name: df-job-innkeep-son
+  description: df-job-innkeep-son-desc
+  playTimeTracker: JobDreamFallInnkeepSon
+  startingGear: DreamFallInnkeepSonGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallInnkeepSonGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformShortShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTavernTankard]
+
+- type: playTimeTracker
+  id: JobDreamFallInquisitor
+
+- type: job
+  id: DreamFallInquisitor
+  name: df-job-inquisitor
+  description: df-job-inquisitor-desc
+  playTimeTracker: JobDreamFallInquisitor
+  startingGear: DreamFallInquisitorGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallInquisitorGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformBlackTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronCoatOfPlates
+  inhand: [DreamFallGearPurifiedSpear]
+
+- type: playTimeTracker
+  id: JobDreamFallJester
+
+- type: job
+  id: DreamFallJester
+  name: df-job-jester
+  description: df-job-jester-desc
+  playTimeTracker: JobDreamFallJester
+  startingGear: DreamFallJesterGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallJesterGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformJestershirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearPanFlute]
+
+- type: playTimeTracker
+  id: JobDreamFallLieutenant
+
+- type: job
+  id: DreamFallLieutenant
+  name: df-job-lieutenant
+  description: df-job-lieutenant-desc
+  playTimeTracker: JobDreamFallLieutenant
+  startingGear: DreamFallLieutenantGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallLieutenantGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformScarletTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronBandedArmor
+  inhand: [DreamFallGearArmingSword, WoodenBuckler]
+
+- type: playTimeTracker
+  id: JobDreamFallLord
+
+- type: job
+  id: DreamFallLord
+  name: df-job-lord
+  description: df-job-lord-desc
+  playTimeTracker: JobDreamFallLord
+  startingGear: DreamFallLordGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallLordGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRegalSilks
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearRealmCrown, DreamFallGearArmingSword]
+
+- type: playTimeTracker
+  id: JobDreamFallMageapprentice
+
+- type: job
+  id: DreamFallMageapprentice
+  name: df-job-mageapprentice
+  description: df-job-mageapprentice-desc
+  playTimeTracker: JobDreamFallMageapprentice
+  startingGear: DreamFallMageapprenticeGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMageapprenticeGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformStargazerRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearMagicScroll]
+
+- type: playTimeTracker
+  id: JobDreamFallMagician
+
+- type: job
+  id: DreamFallMagician
+  name: df-job-magician
+  description: df-job-magician-desc
+  playTimeTracker: JobDreamFallMagician
+  startingGear: DreamFallMagicianGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMagicianGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformStargazerRobe
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearGrandStaff, DreamFallGearMagicScroll]
+
+- type: playTimeTracker
+  id: JobDreamFallMason
+
+- type: job
+  id: DreamFallMason
+  name: df-job-mason
+  description: df-job-mason-desc
+  playTimeTracker: JobDreamFallMason
+  startingGear: DreamFallMasonGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMasonGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformGuildGarb
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearMasonryChisel, DreamFallGearClawHammer]
+
+- type: playTimeTracker
+  id: JobDreamFallMatron
+
+- type: job
+  id: DreamFallMatron
+  name: df-job-matron
+  description: df-job-matron-desc
+  playTimeTracker: JobDreamFallMatron
+  startingGear: DreamFallMatronGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMatronGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNunHabit
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearHolyBookAllfather]
+
+- type: playTimeTracker
+  id: JobDreamFallMatronAssistant
+
+- type: job
+  id: DreamFallMatronAssistant
+  name: df-job-matron-assistant
+  description: df-job-matron-assistant-desc
+  playTimeTracker: JobDreamFallMatronAssistant
+  startingGear: DreamFallMatronAssistantGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMatronAssistantGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNunHabit
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearClothBandage]
+
+- type: playTimeTracker
+  id: JobDreamFallMenAtArms
+
+- type: job
+  id: DreamFallMenAtArms
+  name: df-job-men-at-arms
+  description: df-job-men-at-arms-desc
+  playTimeTracker: JobDreamFallMenAtArms
+  startingGear: DreamFallMenAtArmsGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMenAtArmsGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronCoatOfPlates
+  inhand: [DreamFallGearIronLongsword]
+
+- type: playTimeTracker
+  id: JobDreamFallMercenary
+
+- type: job
+  id: DreamFallMercenary
+  name: df-job-mercenary
+  description: df-job-mercenary-desc
+  playTimeTracker: JobDreamFallMercenary
+  startingGear: DreamFallMercenaryGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMercenaryGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronHaubyrnie
+  inhand: [DreamFallGearBattleAxe]
+
+- type: playTimeTracker
+  id: JobDreamFallMerchant
+
+- type: job
+  id: DreamFallMerchant
+  name: df-job-merchant
+  description: df-job-merchant-desc
+  playTimeTracker: JobDreamFallMerchant
+  startingGear: DreamFallMerchantGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMerchantGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformFormalSilks
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearPapyrusScroll, DreamFallGearIronDagger]
+
+- type: playTimeTracker
+  id: JobDreamFallMiner
+
+- type: job
+  id: DreamFallMiner
+  name: df-job-miner
+  description: df-job-miner-desc
+  playTimeTracker: JobDreamFallMiner
+  startingGear: DreamFallMinerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMinerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Pickaxe, Torch]
+
+- type: playTimeTracker
+  id: JobDreamFallMinorNoble
+
+- type: job
+  id: DreamFallMinorNoble
+  name: df-job-minor-noble
+  description: df-job-minor-noble-desc
+  playTimeTracker: JobDreamFallMinorNoble
+  startingGear: DreamFallMinorNobleGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMinorNobleGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNoblecoat
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearArmingSword]
+
+- type: playTimeTracker
+  id: JobDreamFallMonk
+
+- type: job
+  id: DreamFallMonk
+  name: df-job-monk
+  description: df-job-monk-desc
+  playTimeTracker: JobDreamFallMonk
+  startingGear: DreamFallMonkGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallMonkGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformNunHabit
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBoStaff]
+
+- type: playTimeTracker
+  id: JobDreamFallOrphan
+
+- type: job
+  id: DreamFallOrphan
+  name: df-job-orphan
+  description: df-job-orphan-desc
+  playTimeTracker: JobDreamFallOrphan
+  startingGear: DreamFallOrphanGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallOrphanGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [FoodBreadPlain]
+
+- type: playTimeTracker
+  id: JobDreamFallOrthodoxist
+
+- type: job
+  id: DreamFallOrthodoxist
+  name: df-job-orthodoxist
+  description: df-job-orthodoxist-desc
+  playTimeTracker: JobDreamFallOrthodoxist
+  startingGear: DreamFallOrthodoxistGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallOrthodoxistGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWhiteTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearHolyBookAllfather]
+
+- type: playTimeTracker
+  id: JobDreamFallPilgrim
+
+- type: job
+  id: DreamFallPilgrim
+  name: df-job-pilgrim
+  description: df-job-pilgrim-desc
+  playTimeTracker: JobDreamFallPilgrim
+  startingGear: DreamFallPilgrimGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallPilgrimGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformTraveler
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [Torch, FoodBreadPlain]
+
+- type: playTimeTracker
+  id: JobDreamFallPriest
+
+- type: job
+  id: DreamFallPriest
+  name: df-job-priest
+  description: df-job-priest-desc
+  playTimeTracker: JobDreamFallPriest
+  startingGear: DreamFallPriestGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallPriestGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWhiteTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearHolyBookAllfather, Torch]
+
+- type: playTimeTracker
+  id: JobDreamFallPrince
+
+- type: job
+  id: DreamFallPrince
+  name: df-job-prince
+  description: df-job-prince-desc
+  playTimeTracker: JobDreamFallPrince
+  startingGear: DreamFallPrinceGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallPrinceGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRegalSilks
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearGildedKnife]
+
+- type: playTimeTracker
+  id: JobDreamFallPrisoner
+
+- type: job
+  id: DreamFallPrisoner
+  name: df-job-prisoner
+  description: df-job-prisoner-desc
+  playTimeTracker: JobDreamFallPrisoner
+  startingGear: DreamFallPrisonerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallPrisonerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+
+- type: playTimeTracker
+  id: JobDreamFallRoyalknight
+
+- type: job
+  id: DreamFallRoyalknight
+  name: df-job-royalknight
+  description: df-job-royalknight-desc
+  playTimeTracker: JobDreamFallRoyalknight
+  startingGear: DreamFallRoyalknightGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallRoyalknightGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformScarletTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearGildedPlateHarness
+  inhand: [DreamFallGearGreatsword]
+
+- type: playTimeTracker
+  id: JobDreamFallServant
+
+- type: job
+  id: DreamFallServant
+  name: df-job-servant
+  description: df-job-servant-desc
+  playTimeTracker: JobDreamFallServant
+  startingGear: DreamFallServantGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallServantGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformButlershirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTwigBroom]
+
+- type: playTimeTracker
+  id: JobDreamFallShophand
+
+- type: job
+  id: DreamFallShophand
+  name: df-job-shophand
+  description: df-job-shophand-desc
+  playTimeTracker: JobDreamFallShophand
+  startingGear: DreamFallShophandGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallShophandGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformFittedDoublet
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearPapyrusScroll]
+
+- type: playTimeTracker
+  id: JobDreamFallSoilchild
+
+- type: job
+  id: DreamFallSoilchild
+  name: df-job-soilchild
+  description: df-job-soilchild-desc
+  playTimeTracker: JobDreamFallSoilchild
+  startingGear: DreamFallSoilchildGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallSoilchildGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearStoneHoe]
+
+- type: playTimeTracker
+  id: JobDreamFallSquire
+
+- type: job
+  id: DreamFallSquire
+  name: df-job-squire
+  description: df-job-squire-desc
+  playTimeTracker: JobDreamFallSquire
+  startingGear: DreamFallSquireGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallSquireGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformHeavyGambeson
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronShortSword, WoodenBuckler]
+
+- type: playTimeTracker
+  id: JobDreamFallSteward
+
+- type: job
+  id: DreamFallSteward
+  name: df-job-steward
+  description: df-job-steward-desc
+  playTimeTracker: JobDreamFallSteward
+  startingGear: DreamFallStewardGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallStewardGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformStewardtunic
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearPapyrusScroll]
+
+- type: playTimeTracker
+  id: JobDreamFallSweeper
+
+- type: job
+  id: DreamFallSweeper
+  name: df-job-sweeper
+  description: df-job-sweeper-desc
+  playTimeTracker: JobDreamFallSweeper
+  startingGear: DreamFallSweeperGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallSweeperGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTwigBroom]
+
+- type: playTimeTracker
+  id: JobDreamFallTailor
+
+- type: job
+  id: DreamFallTailor
+  name: df-job-tailor
+  description: df-job-tailor-desc
+  playTimeTracker: JobDreamFallTailor
+  startingGear: DreamFallTailorGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallTailorGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformGuildGarb
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTailorNeedle, DreamFallGearIronScissors]
+
+- type: playTimeTracker
+  id: JobDreamFallTapster
+
+- type: job
+  id: DreamFallTapster
+  name: df-job-tapster
+  description: df-job-tapster-desc
+  playTimeTracker: JobDreamFallTapster
+  startingGear: DreamFallTapsterGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallTapsterGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformTaverndress
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearTavernTankard, DreamFallGearHouseBeerBottle]
+
+- type: playTimeTracker
+  id: JobDreamFallTemplar
+
+- type: job
+  id: DreamFallTemplar
+  name: df-job-templar
+  description: df-job-templar-desc
+  playTimeTracker: JobDreamFallTemplar
+  startingGear: DreamFallTemplarGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallTemplarGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWhiteTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+    outerClothing: DreamFallGearIronCoatOfPlates
+  inhand: [DreamFallGearIronLongsword]
+
+- type: playTimeTracker
+  id: JobDreamFallTombWarden
+
+- type: job
+  id: DreamFallTombWarden
+  name: df-job-tomb-warden
+  description: df-job-tomb-warden-desc
+  playTimeTracker: JobDreamFallTombWarden
+  startingGear: DreamFallTombWardenGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallTombWardenGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformBlackTabard
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronWarhammer, Torch]
+
+- type: playTimeTracker
+  id: JobDreamFallTownElder
+
+- type: job
+  id: DreamFallTownElder
+  name: df-job-town-elder
+  description: df-job-town-elder-desc
+  playTimeTracker: JobDreamFallTownElder
+  startingGear: DreamFallTownElderGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallTownElderGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformWintercoat
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearBoStaff]
+
+- type: playTimeTracker
+  id: JobDreamFallUndertaker
+
+- type: job
+  id: DreamFallUndertaker
+  name: df-job-undertaker
+  description: df-job-undertaker-desc
+  playTimeTracker: JobDreamFallUndertaker
+  startingGear: DreamFallUndertakerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallUndertakerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformDarkJacket
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearIronShovel, Torch]
+
+- type: playTimeTracker
+  id: JobDreamFallVagrant
+
+- type: job
+  id: DreamFallVagrant
+  name: df-job-vagrant
+  description: df-job-vagrant-desc
+  playTimeTracker: JobDreamFallVagrant
+  startingGear: DreamFallVagrantGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallVagrantGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformRags
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [FoodBreadPlain]
+
+- type: playTimeTracker
+  id: JobDreamFallVillager
+
+- type: job
+  id: DreamFallVillager
+  name: df-job-villager
+  description: df-job-villager-desc
+  playTimeTracker: JobDreamFallVillager
+  startingGear: DreamFallVillagerGear
+  icon: JobIconPassenger
+  supervisors: dreamfall-community
+
+- type: startingGear
+  id: DreamFallVillagerGear
+  equipment:
+    jumpsuit: DreamFallGearClothingUniformLinenShirt
+    legs: DreamFallGearClothingPantsCloth
+    shoes: DreamFallGearClothingShoesLeatherBoots
+    back: DreamFallGearClothingBackTravelSatchel
+  inhand: [DreamFallGearLaborersKnife]

@@ -199,7 +199,7 @@
   name: inquisition bottle bomb
 - type: entity
   id: DreamFallGearInquisitionLightSunderboltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -215,6 +215,18 @@
     equippedState: equipped-BELT
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallLightBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearIronLightBolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: inquisition light sunderbolt pouch
 - type: entity
   id: DreamFallGearInquisitionListeningDevice
@@ -246,7 +258,7 @@
   name: inquisition litany
 - type: entity
   id: DreamFallGearInquisitionPyrobolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -256,10 +268,17 @@
     state: bolt
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
+        Heat: 6
   name: inquisition pyrobolt
 - type: entity
   id: DreamFallGearInquisitionPyroboltPouch
-  parent: Clothing
+  parent: [Clothing, BaseStorageItem]
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -275,6 +294,18 @@
     equippedState: equipped-BELT
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/bolt_pouch_inhands.rsi
+  - type: Storage
+    grid:
+    - 0,0,3,2
+    whitelist:
+      tags: [DreamFallBolt]
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DreamFallGearInquisitionPyrobolt
+          amount: !type:ConstantNumberSelector
+            value: 6
   name: inquisition pyrobolt pouch
 - type: entity
   id: DreamFallGearInquisitionSeizingGarrote
@@ -290,7 +321,7 @@
   name: inquisition seizing garrote
 - type: entity
   id: DreamFallGearInquisitionSilverArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -300,10 +331,16 @@
     state: silvarrow
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: inquisition silver arrow
 - type: entity
   id: DreamFallGearInquisitionSilverBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/bolts.rsi
@@ -314,10 +351,16 @@
     state: bolt
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
   name: inquisition silver bolt
 - type: entity
   id: DreamFallGearInquisitionSilverHeavyBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
@@ -326,6 +369,12 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/AncientHeavyBolt.rsi
     state: ancientheavybolt
+  - type: Tag
+    tags: [DreamFallHeavyBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 38
   name: inquisition silver heavy bolt
 - type: entity
   id: DreamFallGearInquisitionSilverSiegestakePouch

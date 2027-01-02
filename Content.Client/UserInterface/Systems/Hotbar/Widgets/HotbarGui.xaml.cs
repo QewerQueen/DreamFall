@@ -14,9 +14,12 @@ public sealed partial class HotbarGui : UIWidget
         StatusPanelLeft.Visible = StatusPanelRight.Visible = false;
     }
 
+    public Content.Client.UserInterface.Systems.Hands.Controls.HandsContainer HandContainer { get; }
+
     public HotbarGui()
     {
         RobustXamlLoader.Load(this);
+        HandContainer = HandsWidget;
         StatusPanelRight.SetSide(HandLocation.Right);
         StatusPanelLeft.SetSide(HandLocation.Left);
         var hotbarController = UserInterfaceManager.GetUIController<HotbarUIController>();

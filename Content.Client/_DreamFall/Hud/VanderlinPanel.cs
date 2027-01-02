@@ -3,6 +3,7 @@ using Content.Client._DreamFall.Combat;
 using Content.Client.Resources;
 using Content.Client.UserInterface.Systems.Actions;
 using Content.Client.UserInterface.Systems.Crafting;
+using Content.Client.UserInterface.Systems.Inventory;
 using Content.Shared._DreamFall.Levels;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
@@ -91,6 +92,14 @@ public sealed partial class VanderlinPanel : Control
         _ghost.Margin = new Thickness(0, 110, 0, 0);
         AddLink(_ghost, "df-level-up", () => _console.ExecuteCommand("dflevel up"));
         AddLink(_ghost, "df-level-down", () => _console.ExecuteCommand("dflevel down"));
+    }
+
+    internal void AttachHands(Control hands)
+    {
+        hands.Orphan();
+        hands.HorizontalAlignment = HAlignment.Center;
+        hands.Margin = new Thickness(0, 4, 0, 0);
+        _living.AddChild(hands);
     }
 
     private static Button AddLink(Control parent, string text, Action callback)

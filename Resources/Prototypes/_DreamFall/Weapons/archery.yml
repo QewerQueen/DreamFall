@@ -1,0 +1,178 @@
+- type: Tag
+  id: DreamFallArrow
+
+- type: entity
+  id: DreamFallArrowLauncher
+  abstract: true
+  parent: Clothing
+  components:
+  - type: Clothing
+    quickEquip: false
+  - type: Gun
+    minAngle: 0
+    maxAngle: 4
+    fireRate: 1
+    projectileSpeed: 20
+    selectedMode: SemiAuto
+    availableModes: [SemiAuto]
+    soundGunshot:
+      collection: BulletMiss
+    soundEmpty: null
+  - type: ItemSlots
+    slots:
+      projectiles:
+        insertSound: /Audio/Weapons/Guns/Misc/arrow_nock.ogg
+        swap: false
+        whitelist:
+          tags: [DreamFallArrow]
+  - type: ContainerContainer
+    containers:
+      projectiles: !type:ContainerSlot
+  - type: ContainerAmmoProvider
+    container: projectiles
+  - type: Wieldable
+    wieldSound:
+      path: /Audio/Items/bow_pull.ogg
+  - type: GunRequiresWield
+  - type: UseDelay
+    delay: 1
+
+- type: Tag
+  id: DreamFallBolt
+
+- type: entity
+  id: DreamFallBoltLauncher
+  abstract: true
+  parent: Clothing
+  components:
+  - type: Clothing
+    quickEquip: false
+  - type: Gun
+    minAngle: 0
+    maxAngle: 4
+    fireRate: 0.25
+    projectileSpeed: 25
+    selectedMode: SemiAuto
+    availableModes: [SemiAuto]
+    soundGunshot:
+      collection: BulletMiss
+    soundEmpty: null
+  - type: ItemSlots
+    slots:
+      projectiles:
+        insertSound: /Audio/Weapons/Guns/Misc/arrow_nock.ogg
+        swap: false
+        whitelist:
+          tags: [DreamFallBolt]
+  - type: ContainerContainer
+    containers:
+      projectiles: !type:ContainerSlot
+  - type: ContainerAmmoProvider
+    container: projectiles
+  - type: DreamFallCrossbow
+    drawTime: 4
+    mobile: false
+
+- type: Tag
+  id: DreamFallLightBolt
+
+- type: entity
+  id: DreamFallLightBoltLauncher
+  abstract: true
+  parent: Clothing
+  components:
+  - type: Clothing
+    quickEquip: false
+  - type: Gun
+    minAngle: 0
+    maxAngle: 4
+    fireRate: 0.5
+    projectileSpeed: 21
+    selectedMode: SemiAuto
+    availableModes: [SemiAuto]
+    soundGunshot:
+      collection: BulletMiss
+    soundEmpty: null
+  - type: ItemSlots
+    slots:
+      projectiles:
+        insertSound: /Audio/Weapons/Guns/Misc/arrow_nock.ogg
+        swap: false
+        whitelist:
+          tags: [DreamFallLightBolt]
+  - type: ContainerContainer
+    containers:
+      projectiles: !type:ContainerSlot
+  - type: ContainerAmmoProvider
+    container: projectiles
+  - type: DreamFallCrossbow
+    drawTime: 2
+    mobile: true
+
+- type: Tag
+  id: DreamFallHeavyBolt
+
+- type: entity
+  id: DreamFallHeavyBoltLauncher
+  abstract: true
+  parent: Clothing
+  components:
+  - type: Clothing
+    quickEquip: false
+  - type: Gun
+    minAngle: 0
+    maxAngle: 4
+    fireRate: 0.2
+    projectileSpeed: 28
+    selectedMode: SemiAuto
+    availableModes: [SemiAuto]
+    soundGunshot:
+      collection: BulletMiss
+    soundEmpty: null
+  - type: ItemSlots
+    slots:
+      projectiles:
+        insertSound: /Audio/Weapons/Guns/Misc/arrow_nock.ogg
+        swap: false
+        whitelist:
+          tags: [DreamFallHeavyBolt]
+  - type: ContainerContainer
+    containers:
+      projectiles: !type:ContainerSlot
+  - type: ContainerAmmoProvider
+    container: projectiles
+  - type: DreamFallCrossbow
+    drawTime: 5
+    mobile: false
+
+- type: entity
+  id: DreamFallShaft
+  parent: BaseItem
+  abstract: true
+  components:
+  - type: Item
+    size: Tiny
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.2
+        density: 5
+        mask: [ItemMask]
+        restitution: 0.3
+        friction: 0.2
+      projectile:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.1,-0.3,0.1,-0.1"
+        hard: false
+        mask: [Impassable, BulletImpassable]
+  - type: EmbeddableProjectile
+    sound: /Audio/Weapons/star_hit.ogg
+    embedOnThrow: false
+  - type: ThrowingAngle
+    angle: 0
+  - type: Ammo
+    muzzleFlash: null
+  - type: Projectile
+    deleteOnCollide: false
+    onlyCollideWhenShot: true

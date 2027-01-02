@@ -567,7 +567,7 @@
   name: vanilla perfume
 - type: entity
   id: DreamFallGearWaterArrow
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_mob.rsi
@@ -577,10 +577,16 @@
     state: arrow_water
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/arrow_inhands.rsi
+  - type: Tag
+    tags: [DreamFallArrow]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
   name: water arrow
 - type: entity
   id: DreamFallGearWaterBolt
-  parent: BaseItem
+  parent: DreamFallShaft
   components:
   - type: Sprite
     sprite: _DreamFall/Objects/DunWorld/WaterBolt.rsi
@@ -590,6 +596,12 @@
     state: bolt_water
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Ranged/crossbow_bolt_inhands.rsi
+  - type: Tag
+    tags: [DreamFallBolt]
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
   name: water bolt
 - type: entity
   id: DreamFallGearZigBox

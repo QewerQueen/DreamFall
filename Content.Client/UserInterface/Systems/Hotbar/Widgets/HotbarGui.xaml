@@ -1,4 +1,4 @@
-﻿<widgets:HotbarGui
+<widgets:HotbarGui
     xmlns="https://spacestation14.io"
     xmlns:inventory="clr-namespace:Content.Client.UserInterface.Systems.Inventory.Controls"
     xmlns:hands="clr-namespace:Content.Client.UserInterface.Systems.Hands.Controls"
@@ -51,7 +51,7 @@
                 SetWidth="125"
                 SetHeight="60"/>
             <hands:HandsContainer
-                Name="HandContainer"
+                Name="HandsWidget"
                 Access="Public"
                 HorizontalAlignment="Center"
                 HorizontalExpand="False"

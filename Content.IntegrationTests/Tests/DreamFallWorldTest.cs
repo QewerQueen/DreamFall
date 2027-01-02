@@ -1,4 +1,7 @@
 using System.Linq;
+using Content.Shared._DreamFall.Combat;
+using Content.Shared.Weapons.Ranged.Components;
+using Content.Shared.Weapons.Ranged.Systems;
 using Robust.Shared.Prototypes;
 using Content.Server._DreamFall.World;
 using Content.Shared.Interaction;
@@ -25,6 +28,66 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class DreamFallWorldTest : GameTest
 {
+    [TestCase("OakHuntingBow", "SteelArrow", "IronCrossbowBolt")]
+    [TestCase("GuardCrossbow", "IronCrossbowBolt", "SteelArrow")]
+    [TestCase("Slurbow", "IronLightBolt", "HeavySteelBolt")]
+    [TestCase("AncientSiegebow", "HeavySteelBolt", "IronLightBolt")]
+    public async Task ArcheryFeed(string weapon, string ammo, string incompatible)
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var slots = SEntMan.System<Content.Shared.Containers.ItemSlots.ItemSlotsSystem>();
+            var gun = SSpawnAtPosition("DreamFallGear" + weapon, map.GridCoords);
+            var wrong = SSpawnAtPosition("DreamFallGear" + incompatible, map.GridCoords);
+            Assert.That(slots.TryInsert(gun, "projectiles", wrong, null), Is.False);
+            for (var i = 0; i < 2; i++)
+            {
+                var shot = SSpawnAtPosition("DreamFallGear" + ammo, map.GridCoords);
+                Assert.That(slots.TryInsert(gun, "projectiles", shot, null), Is.True);
+                var ev = new Content.Shared.Weapons.Ranged.Events.TakeAmmoEvent(1, [], map.GridCoords, null);
+                SEntMan.EventBus.RaiseLocalEvent(gun, ev);
+                Assert.That(ev.Ammo.Single().Entity, Is.EqualTo(shot));
+            }
+        });
+    }
+
+    [Test]
+    public async Task DrawAndShootCrossbow()
+    {
+        var map = await CreateTestMap();
+        EntityUid user = default;
+        EntityUid gun = default;
+        await Server.WaitAssertion(() =>
+        {
+            user = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            gun = SSpawnAtPosition("DreamFallGearGuardCrossbow", map.GridCoords);
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            Assert.That(hands.TryPickupAnyHand(user, gun), Is.True);
+            var bolt = SSpawnAtPosition("DreamFallGearIronCrossbowBolt", map.GridCoords);
+            var slots = SEntMan.System<Content.Shared.Containers.ItemSlots.ItemSlotsSystem>();
+            Assert.That(slots.TryInsert(gun, "projectiles", bolt, user), Is.True);
+            var check = new AttemptShootEvent(user, null);
+            SEntMan.EventBus.RaiseLocalEvent(gun, ref check);
+            Assert.That(check.Cancelled, Is.True);
+            var use = new Content.Shared.Interaction.Events.UseInHandEvent(user);
+            SEntMan.EventBus.RaiseLocalEvent(gun, use);
+            Assert.That(use.Handled, Is.True);
+            Assert.That(SEntMan.GetComponent<DreamFallCrossbowComponent>(gun).Cocked, Is.False);
+        });
+        await RunTicksSync(260);
+        await Server.WaitAssertion(() =>
+        {
+            var bow = SEntMan.GetComponent<DreamFallCrossbowComponent>(gun);
+            Assert.That(bow.Cocked, Is.True);
+            var gunSystem = SEntMan.System<SharedGunSystem>();
+            var target = new Robust.Shared.Map.EntityCoordinates(map.GridCoords.EntityId,
+                map.GridCoords.Position + new System.Numerics.Vector2(4, 0));
+            Assert.That(gunSystem.AttemptShoot(user, (gun, SEntMan.GetComponent<GunComponent>(gun)), target), Is.True);
+            Assert.That(bow.Cocked, Is.False);
+        });
+    }
+
     [Test]
     public async Task ValidateDreamFallProfiles()
     {
@@ -112,21 +175,26 @@ public sealed class DreamFallWorldTest : GameTest
         });
     }
 
-    [Test]
-    public async Task LeapAcrossMineShaft()
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task LeapAcrossOpening(bool blocked)
     {
-        EntityUid ground = default, person = default;
+        EntityUid ground = default, upper = default, person = default;
         await Server.WaitAssertion(() =>
         {
             var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
             ground = SEntMan.System<ServerGameTicker>().LoadGameMap(map, out _,
                 DeserializationOptions.Default with { InitializeMaps = true }).Single();
-            person = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, 3.5f, -4.5f));
+            upper = SEntMan.GetComponent<DreamFallFloorComponent>(ground).Above!.Value;
+            // The mine shaft borders the smithy's west wall. The loft opening has a clear far edge.
+            person = SSpawnAtPosition("MobDreamFallHuman", blocked
+                ? new Robust.Shared.Map.EntityCoordinates(ground, 3.5f, -4.5f)
+                : new Robust.Shared.Map.EntityCoordinates(upper, -7.5f, 8.5f));
         });
         await RunTicksSync(6);
         await Server.WaitAssertion(() =>
         {
-            SEntMan.System<SharedTransformSystem>().SetLocalRotation(person, Angle.FromDegrees(90));
+            SEntMan.System<SharedTransformSystem>().SetLocalRotation(person, Robust.Shared.Maths.Angle.FromDegrees(90));
             var actions = SEntMan.System<Content.Shared.Actions.SharedActionsSystem>();
             var jump = actions.GetActions(person).Single(a =>
                 SEntMan.GetComponent<MetaDataComponent>(a.Owner).EntityPrototype?.ID == "DreamFallLeap");
@@ -136,10 +204,12 @@ public sealed class DreamFallWorldTest : GameTest
         await RunTicksSync(36);
         await Server.WaitAssertion(() =>
         {
-            Assert.That(Server.Transform(person).GridUid, Is.EqualTo(ground));
-            Assert.That(Server.Transform(person).LocalPosition.X, Is.GreaterThanOrEqualTo(5f));
-            Assert.That(SEntMan.HasComponent<Content.Shared.Stunnable.KnockedDownComponent>(person), Is.False);
             var floors = SEntMan.GetComponent<DreamFallFloorComponent>(ground);
+            var position = Server.Transform(person);
+            Assert.That(position.GridUid, Is.EqualTo(blocked ? floors.Below!.Value : upper), $"Position {position.LocalPosition}");
+            if (!blocked)
+                Assert.That(position.LocalPosition.X, Is.GreaterThanOrEqualTo(-6f));
+            Assert.That(SEntMan.HasComponent<Content.Shared.Stunnable.KnockedDownComponent>(person), Is.EqualTo(blocked));
             foreach (var grid in new[] { floors.Above!.Value, floors.Below!.Value, ground })
                 SDeleteNow(Server.Transform(grid).MapUid!.Value);
         });
@@ -250,7 +320,8 @@ public sealed class DreamFallWorldTest : GameTest
             var station = SEntMan.System<ServerStationSystem>().GetOwningStation(grid);
             Assert.That(station, Is.Not.Null);
             var spawner = SEntMan.System<StationSpawningSystem>();
-            foreach (var role in new[] { "DreamFallSettler", "DreamFallSmith", "DreamFallHealer", "DreamFallWarden" })
+            foreach (var role in Server.ProtoMan.EnumeratePrototypes<Content.Shared.Roles.JobPrototype>()
+                         .Select(job => job.ID).Where(id => id.StartsWith("DreamFall", System.StringComparison.Ordinal)))
             {
                 var mob = spawner.SpawnPlayerCharacterOnStation(station, role, new HumanoidCharacterProfile());
                 Assert.That(mob, Is.Not.Null, role);

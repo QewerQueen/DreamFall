@@ -139,6 +139,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: ancient cuirass
 - type: entity
   id: DreamFallGearAncientFaceMask
@@ -196,6 +199,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: ancient halfplate
 - type: entity
   id: DreamFallGearAncientHaubergeon
@@ -219,6 +225,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: ancient haubergeon
 - type: entity
   id: DreamFallGearAncientHauberk
@@ -242,6 +251,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: ancient hauberk
 - type: entity
   id: DreamFallGearAncientKettleHelm
@@ -478,6 +490,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: avantyne mail
 - type: entity
   id: DreamFallGearAvantyneSabatons
@@ -598,6 +613,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: blacksteel antique halfplate
 - type: entity
   id: DreamFallGearBlacksteelArmet
@@ -696,6 +714,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: blacksteel cuirass
 - type: entity
   id: DreamFallGearBlacksteelFlutedHalfplate
@@ -719,6 +740,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: blacksteel fluted halfplate
 - type: entity
   id: DreamFallGearBlacksteelFlutedHarness
@@ -742,6 +766,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: blacksteel fluted harness
 - type: entity
   id: DreamFallGearBlacksteelSugarloaf
@@ -887,6 +914,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: bronze haubyrnie
 - type: entity
   id: DreamFallGearBronzeHeartplate
@@ -910,6 +940,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: bronze heartplate
 - type: entity
   id: DreamFallGearBronzeHorseshoes
@@ -968,6 +1001,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: bronze lamellar
 - type: entity
   id: DreamFallGearBronzeLeatherSkirt
@@ -1111,6 +1147,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: bronze panoply
 - type: entity
   id: DreamFallGearBronzePanoplyHalfplate
@@ -1134,6 +1173,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: bronze panoply halfplate
 - type: entity
   id: DreamFallGearBronzeSaigaChainBarding
@@ -1290,6 +1332,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: copper heartplate
 - type: entity
   id: DreamFallGearCopperLamellar
@@ -1313,6 +1358,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: copper lamellar
 - type: entity
   id: DreamFallGearCopperLamellarBoots
@@ -1395,6 +1443,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: decrepit haubergeon
 - type: entity
   id: DreamFallGearDecrepitHauberk
@@ -1418,6 +1469,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: decrepit hauberk
 - type: entity
   id: DreamFallGearDecrepitKettleHelm
@@ -1562,6 +1616,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: elven rider cuirass
 - type: entity
   id: DreamFallGearElvenRiderGloves
@@ -1602,6 +1659,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: fitted clothing outer fluted cuirass
 - type: entity
   id: DreamFallGearFittedClothingOuterHalfplate
@@ -1626,6 +1686,9 @@
         Piercing: 0.7
   - type: Item
     sprite: _DreamFall/Clothing/OuterClothing/Armor/halfplate_inhands.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: fitted clothing outer halfplate
 - type: entity
   id: DreamFallGearFittedClothingOuterPlateHarness
@@ -1650,6 +1713,9 @@
         Piercing: 0.55
   - type: Item
     sprite: _DreamFall/Clothing/OuterClothing/Armor/plate_harness_inhands.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: fitted clothing outer plate harness
 - type: entity
   id: DreamFallGearFittedClothingOuterSteelCuirass
@@ -1674,6 +1740,9 @@
         Piercing: 0.7
   - type: Item
     sprite: _DreamFall/Clothing/OuterClothing/Armor/steel_cuirass_inhands.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: fitted clothing outer steel cuirass
 - type: entity
   id: DreamFallGearFittedFencerCuirass
@@ -1696,6 +1765,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: fitted fencer cuirass
 - type: entity
   id: DreamFallGearFittedFlutedHalfplate
@@ -1718,6 +1790,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: fitted fluted halfplate
 - type: entity
   id: DreamFallGearFittedFlutedPlateHarness
@@ -1740,6 +1815,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: fitted fluted plate harness
 - type: entity
   id: DreamFallGearFrogmouthHelm
@@ -1809,6 +1887,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: gilded chestplate
 - type: entity
   id: DreamFallGearGildedCuirass
@@ -1832,6 +1913,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: gilded cuirass
 - type: entity
   id: DreamFallGearGildedHalfplate
@@ -1855,6 +1939,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: gilded halfplate
 - type: entity
   id: DreamFallGearGildedPlateHarness
@@ -1878,6 +1965,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: gilded plate harness
 - type: entity
   id: DreamFallGearGildedSugarloaf
@@ -1942,6 +2032,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: goblin mail
 - type: entity
   id: DreamFallGearGoldHorseshoes
@@ -2006,6 +2099,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: golden cuirass
 - type: entity
   id: DreamFallGearGoldenGorget
@@ -2075,6 +2171,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: golden heroic cuirass
 - type: entity
   id: DreamFallGearGoldenKnightArmet
@@ -2193,6 +2292,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: iron banded armor
 - type: entity
   id: DreamFallGearIronBandedGauntlets
@@ -2390,6 +2492,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: iron coat of plates
 - type: entity
   id: DreamFallGearIronDuelistGoggles
@@ -2481,6 +2586,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: iron haubyrnie
 - type: entity
   id: DreamFallGearIronHeadCage
@@ -3101,6 +3209,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: legate musculata
 - type: entity
   id: DreamFallGearLegionCoolus
@@ -3205,6 +3316,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: legion musculata
 - type: entity
   id: DreamFallGearLegionSegmentata
@@ -3228,6 +3342,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: legion segmentata
 - type: entity
   id: DreamFallGearMamlukHoundHelm
@@ -3383,6 +3500,9 @@
         Blunt: 0.55
         Slash: 0.55
         Piercing: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: raneshi plate
 - type: entity
   id: DreamFallGearRaneshiScalemail
@@ -3406,6 +3526,9 @@
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: raneshi scalemail
 - type: entity
   id: DreamFallGearRoyalGoldenHelm
@@ -3452,6 +3575,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: silk lined haubergeon
 - type: entity
   id: DreamFallGearSilverHorseshoes

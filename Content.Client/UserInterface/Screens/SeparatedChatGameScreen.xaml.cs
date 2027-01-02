@@ -23,6 +23,7 @@ public sealed partial class SeparatedChatGameScreen : InGameScreen
         RobustXamlLoader.Load(this);
 
         Hotbar.UseSideEquipment();
+        SidePanel.AttachHands(Hotbar.HandContainer);
         Tabs.OptionsChanged += visible => TopBar.Visible = visible;
         Chat.ChatWindowPanel.PanelOverride = new Robust.Client.Graphics.StyleBoxFlat(Robust.Shared.Maths.Color.Black);
 

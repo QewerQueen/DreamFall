@@ -196,6 +196,9 @@
         Slash: 26.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/arming_sword_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: cult absorbing sword
 - type: entity
   id: DreamFallGearCultAlloyIngot
@@ -259,6 +262,9 @@
         Piercing: 23.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/knives/steel_dagger_inhands.rsi
+  - type: DreamFallParry
+    staminaCost: 18
+    recovery: 0.8
   name: cult dagger
 - type: entity
   id: DreamFallGearCultGreatAxe
@@ -395,6 +401,9 @@
         Blunt: 0.85
         Slash: 0.85
         Piercing: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
   name: cult ritual robe
 - type: entity
   id: DreamFallGearCultScryingEye
