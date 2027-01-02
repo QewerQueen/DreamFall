@@ -1,3 +1,9 @@
+using System.Numerics;
+using Content.Client._DreamFall.Combat;
+using Robust.Client.UserInterface;
+using Robust.Shared.Input;
+using Robust.Shared.Maths;
+using Robust.UnitTesting;
 using Content.Shared._DreamFall.Crafting;
 using Content.Shared._DreamFall.Combat;
 using System.Linq;
@@ -19,6 +25,39 @@ namespace Content.IntegrationTests.Tests.Weapons;
 public sealed class DreamFallParryTest : InteractionTest
 {
     protected override string PlayerPrototype => "MobHuman";
+
+    [Test]
+    public async Task DollClickUpdatesServerAndClient()
+    {
+        AimDoll doll = null!;
+        await Client.WaitAssertion(() =>
+        {
+            doll = new AimDoll { SetSize = new Vector2(192) };
+            doll.Measure(new Vector2(192));
+            doll.Arrange(UIBox2.FromDimensions(Vector2.Zero, new Vector2(192)));
+            Assert.That(doll.Width, Is.EqualTo(192));
+        });
+
+        foreach (var (point, zone) in new[]
+        {
+            (new Vector2(96, 54), StrikeZone.Head),
+            (new Vector2(135, 105), StrikeZone.LeftArm),
+            (new Vector2(75, 156), StrikeZone.RightLeg),
+        })
+        {
+            foreach (var state in new[] { BoundKeyState.Down, BoundKeyState.Up })
+            {
+                var click = new GUIBoundKeyEventArgs(EngineKeyFunctions.UIClick, state, default, true, point, point);
+                await Client.DoGuiEvent(doll, click);
+                await RunTicks(2);
+            }
+            await RunTicks(8);
+            await Server.WaitAssertion(() =>
+                Assert.That(SEntMan.GetComponent<DreamFallFighterComponent>(SPlayer).Aim, Is.EqualTo(zone)));
+            await Client.WaitAssertion(() =>
+                Assert.That(CEntMan.GetComponent<DreamFallStanceComponent>(CPlayer).Aim, Is.EqualTo(zone)));
+        }
+    }
 
     [Test]
     public async Task LookThroughOpening()

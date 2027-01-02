@@ -14,7 +14,10 @@ public sealed partial class VanderlinTabs : BoxContainer
     [Dependency] private IPlayerManager _player = default!;
     public event Action<bool>? OptionsChanged;
     private readonly BoxContainer _head = new() { SeparationOverride = 1 };
-    private readonly Control _body = new() { SetHeight = 126, HorizontalExpand = true };
+    private readonly Control _body = new()
+    {
+        MinHeight = 126, VerticalAlignment = VAlignment.Top, HorizontalExpand = true, RectClipContent = true,
+    };
     private readonly List<Control> _pages = new();
     private readonly List<StyleBoxFlat> _styles = new();
     private readonly LineEdit _note = new();
@@ -26,6 +29,7 @@ public sealed partial class VanderlinTabs : BoxContainer
         IoCManager.InjectDependencies(this);
         Orientation = LayoutOrientation.Vertical;
         SeparationOverride = 1;
+        _head.MinHeight = 24;
         AddChild(_head);
         AddChild(_body);
         var stats = new BoxContainer { Orientation = LayoutOrientation.Vertical };
@@ -67,9 +71,9 @@ public sealed partial class VanderlinTabs : BoxContainer
         base.FrameUpdate(args);
         if (Parent is { Height: > 0 } container)
         {
-            var desired = MathF.Max(126, MathF.Round(container.Height * 0.21f));
-            if (_body.SetHeight != desired)
-                _body.SetHeight = desired;
+            var desired = MathF.Max(126, MathF.Round(container.Height * 0.18f));
+            if (_body.MinHeight != desired)
+                _body.MinHeight = desired;
         }
         if (_owner == _player.LocalEntity)
             return;
@@ -97,7 +101,7 @@ public sealed partial class VanderlinTabs : BoxContainer
         button.StyleBoxOverride = style;
         _styles.Add(style);
         _head.AddChild(button);
-        if (index is 1 or 2)
+        if (index != 3)
         {
             var scroll = new ScrollContainer { HScrollEnabled = false };
             scroll.AddChild(page);
