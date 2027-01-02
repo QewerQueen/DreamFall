@@ -397,6 +397,16 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
   inhand: [DreamFallGearBandageRollFull, DreamFallGearCalendulaOintment]
+  storage:
+    back:
+    - DreamFallGearRusticHemostat
+    - DreamFallGearRusticSurgicalScalpel
+    - DreamFallGearRusticSurgicalRetractor
+    - DreamFallGearRusticBoneForceps
+    - DreamFallGearRusticSurgicalSaw
+    - DreamFallGearRusticCauteryIron
+    - DreamFallGearBandageRollFull
+    - DreamFallGearHealingNeedle
 
 - type: playTimeTracker
   id: JobDreamFallConsort
@@ -481,6 +491,15 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
   inhand: [DreamFallGearBandageRollFull, DreamFallGearHealingNeedle]
+  storage:
+    back:
+    - DreamFallGearRusticHemostat
+    - DreamFallGearRusticSurgicalScalpel
+    - DreamFallGearRusticSurgicalRetractor
+    - DreamFallGearRusticBoneForceps
+    - DreamFallGearRusticSurgicalSaw
+    - DreamFallGearRusticCauteryIron
+    - DreamFallGearBandageRollFull
 
 - type: playTimeTracker
   id: JobDreamFallDungeoneer
@@ -545,6 +564,15 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
   inhand: [DreamFallGearBandageRollFull, DreamFallGearHealingNeedle]
+  storage:
+    back:
+    - DreamFallGearRusticHemostat
+    - DreamFallGearRusticSurgicalScalpel
+    - DreamFallGearRusticSurgicalRetractor
+    - DreamFallGearRusticBoneForceps
+    - DreamFallGearRusticSurgicalSaw
+    - DreamFallGearRusticCauteryIron
+    - DreamFallGearBandageRollFull
 
 - type: playTimeTracker
   id: JobDreamFallFisher

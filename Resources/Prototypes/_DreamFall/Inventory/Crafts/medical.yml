@@ -595,6 +595,8 @@
     sprite: _DreamFall/Objects/DunWorld/HealingNeedle.rsi
     slots:
     - BELT
+  - type: DreamFallInstrument
+    procedure: Suture
   name: healing needle
 - type: entity
   id: DreamFallGearImprovisedClamp
@@ -607,6 +609,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/ImprovisedClamp.rsi
     state: forceps_wood
+  - type: DreamFallInstrument
+    procedure: Clamp
   name: improvised clamp
 - type: entity
   id: DreamFallGearImprovisedSurgeonsBag
@@ -636,6 +640,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalRetractor.rsi
     state: speculum_wood
+  - type: DreamFallInstrument
+    procedure: Retract
   name: improvised surgical retractor
 - type: entity
   id: DreamFallGearImprovisedSurgicalSaw
@@ -648,6 +654,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/ImprovisedSurgicalSaw.rsi
     state: bonesaw_wood
+  - type: DreamFallInstrument
+    procedure: Amputate
   name: improvised surgical saw
 - type: entity
   id: DreamFallGearIncendiaryGasBelcher
@@ -935,6 +943,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/RusticBoneForceps.rsi
     state: bonesetter
+  - type: DreamFallInstrument
+    procedure: Reduce
   name: rustic bone forceps
 - type: entity
   id: DreamFallGearRusticCauteryIron
@@ -947,6 +957,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/RusticCauteryIron.rsi
     state: cauteryiron
+  - type: DreamFallInstrument
+    procedure: Cauterize
   name: rustic cautery iron
 - type: entity
   id: DreamFallGearRusticHemostat
@@ -963,6 +975,8 @@
     sprite: _DreamFall/Objects/DunWorld/RusticHemostat.rsi
     slots:
     - BELT
+  - type: DreamFallInstrument
+    procedure: Clamp
   name: rustic hemostat
 - type: entity
   id: DreamFallGearRusticSurgicalRetractor
@@ -975,6 +989,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/RusticSurgicalRetractor.rsi
     state: speculum
+  - type: DreamFallInstrument
+    procedure: Retract
   name: rustic surgical retractor
 - type: entity
   id: DreamFallGearRusticSurgicalSaw
@@ -987,6 +1003,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/RusticSurgicalSaw.rsi
     state: bonesaw
+  - type: DreamFallInstrument
+    procedure: Amputate
   name: rustic surgical saw
 - type: entity
   id: DreamFallGearRusticSurgicalScalpel
@@ -999,6 +1017,8 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/RusticSurgicalScalpel.rsi
     state: scalpel
+  - type: DreamFallInstrument
+    procedure: Incise
   name: rustic surgical scalpel
 - type: entity
   id: DreamFallGearSmartiumDose

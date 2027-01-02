@@ -15,4 +15,27 @@ public enum StrikeZone : byte
     Head,
     Arms,
     Legs,
+    LeftArm,
+    RightArm,
+    LeftLeg,
+    RightLeg,
+}
+
+[Serializable, NetSerializable]
+public enum DreamFallProcedure : byte
+{
+    Incise,
+    Clamp,
+    Retract,
+    Reduce,
+    Amputate,
+    Suture,
+    Cauterize,
+}
+
+[Serializable, NetSerializable]
+public sealed partial class DreamFallOperationEvent : Content.Shared.DoAfter.DoAfterEvent
+{
+    [DataField] public StrikeZone Zone;
+    public override Content.Shared.DoAfter.DoAfterEvent Clone() => new DreamFallOperationEvent { Zone = Zone };
 }

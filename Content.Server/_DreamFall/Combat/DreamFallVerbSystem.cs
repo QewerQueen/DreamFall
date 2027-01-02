@@ -45,33 +45,33 @@ public sealed partial class DreamFallVerbSystem : EntitySystem
         }
     }
 
-    public static string ZoneName(StrikeZone zone) => Robust.Shared.Localization.Loc.GetString(zone switch
-    {
-        StrikeZone.Head => "dreamfall-zone-head",
-        StrikeZone.Arms => "dreamfall-zone-arms",
-        StrikeZone.Legs => "dreamfall-zone-legs",
-        _ => "dreamfall-zone-torso"
-    });
+    public static string ZoneName(StrikeZone zone) =>
+        Robust.Shared.Localization.Loc.GetString("dreamfall-zone-" + zone.ToString().ToLowerInvariant());
 
     private void GetExamineVerb(EntityUid target, DreamFallFighterComponent fighter, GetVerbsEvent<Verb> args)
     {
         if (!args.CanAccess || !args.CanInteract || !HasComp<BloodstreamComponent>(args.User))
             return;
+        EntityManager.System<DreamFallCombatSystem>().GetOperation(target, args);
         args.Verbs.Add(new Verb
         {
             Text = Loc.GetString("dreamfall-check-injuries"),
             Act = () =>
             {
-                var lines = new List<string>();
+                var lines = new List<string> { EntityManager.System<DreamFallCombatSystem>().BloodReport(target) };
                 foreach (var zone in Enum.GetValues<StrikeZone>())
                 {
-                    var severity = fighter.Cuts[(int)zone];
+                    var severity = fighter.Wounds(zone);
+                    if (fighter.Missing[(int)zone])
+                        lines.Add(Loc.GetString("df-med-missing", ("zone", ZoneName(zone))));
+                    if (fighter.Surgery[(int)zone] > 0)
+                        lines.Add(Loc.GetString("df-med-stage-" + fighter.Surgery[(int)zone], ("zone", ZoneName(zone))));
                     if (severity > 0)
                         lines.Add(Loc.GetString("dreamfall-cut", ("zone", ZoneName(zone)), ("amount", MathF.Ceiling(severity))));
                 }
                 if (fighter.LegImpact > 0)
                     lines.Add(Loc.GetString(fighter.Fracture ? "dreamfall-broken-leg" : "dreamfall-bruised-leg"));
-                if (lines.Count == 0)
+                if (lines.Count == 1)
                     lines.Add(Loc.GetString("dreamfall-no-wounds"));
                 _popup.PopupEntity(string.Join("\n", lines), target, args.User);
             }

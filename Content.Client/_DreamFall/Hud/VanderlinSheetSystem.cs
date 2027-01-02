@@ -43,9 +43,14 @@ public sealed partial class VanderlinSheetSystem : EntitySystem
         Line(Loc.GetString("df-sheet-attributes", ("strength", sheet.Strength), ("endurance", sheet.Endurance)));
         Line(Loc.GetString("df-sheet-practice", ("skill", sheet.Skill), ("practice", sheet.Practice)));
         Line(Loc.GetString("df-sheet-wounds"), "#EAC377");
+        Line(sheet.Blood, "#E79982");
+        foreach (var line in sheet.Injuries)
+            Line(line, "#DE715C");
         foreach (var zone in Enum.GetValues<StrikeZone>())
         {
             var value = (int)MathF.Round(sheet.Cuts[(int)zone]);
+            if (value == 0 && zone is StrikeZone.Arms or StrikeZone.Legs)
+                continue;
             Line(Loc.GetString("dreamfall-zone-" + zone.ToString().ToLowerInvariant()) + "   " + value,
                 value > 0 ? "#E79982" : "#B6C59F");
         }

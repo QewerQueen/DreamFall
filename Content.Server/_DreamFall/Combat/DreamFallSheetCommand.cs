@@ -1,3 +1,4 @@
+using System.Linq;
 using Content.Shared._DreamFall.Combat;
 using Content.Shared.Administration;
 using Content.Shared.Body.Components;
@@ -29,6 +30,7 @@ public sealed partial class DreamFallCombatSystem
             return;
         var fighter = EnsureComp<DreamFallFighterComponent>(uid);
         RaiseNetworkEvent(new DreamFallSheetEvent(GetNetEntity(uid), fighter.Strength, fighter.Endurance,
-            fighter.Practice, fighter.Skill, (float[])fighter.Cuts.Clone(), fighter.LegImpact, fighter.Fracture), session);
+            fighter.Practice, fighter.Skill, Enum.GetValues<Content.Shared._DreamFall.Combat.StrikeZone>().Select(fighter.Wounds).ToArray(), fighter.LegImpact, fighter.Fracture,
+            BloodReport(uid), InjuryReport(fighter)), session);
     }
 }

@@ -269,6 +269,7 @@
   - AppearanceDreamFallHuman
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -551,6 +552,7 @@
   - AppearanceDreamFallHollowKin
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -831,6 +833,7 @@
   - AppearanceDreamFallMountainDwarf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -1111,6 +1114,7 @@
   - AppearanceDreamFallJarositeDwarf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -1391,6 +1395,7 @@
   - AppearanceDreamFallDwarfOrc
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -1673,6 +1678,7 @@
   - AppearanceDreamFallElf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -1955,6 +1961,7 @@
   - AppearanceDreamFallDarkElf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -2237,6 +2244,7 @@
   - AppearanceDreamFallSnowElf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -2517,6 +2525,7 @@
   - AppearanceDreamFallHalfling
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -2799,6 +2808,7 @@
   - AppearanceDreamFallHarpy
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -3081,6 +3091,7 @@
   - AppearanceDreamFallKobold
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -3363,6 +3374,7 @@
   - AppearanceDreamFallFormikrag
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -3643,6 +3655,7 @@
   - AppearanceDreamFallAasimar
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -3925,6 +3938,7 @@
   - AppearanceDreamFallHalfDrow
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -4207,6 +4221,7 @@
   - AppearanceDreamFallHalfElf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -4487,6 +4502,7 @@
   - AppearanceDreamFallHalfOrc
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -4769,6 +4785,7 @@
   - AppearanceDreamFallHalfSnowElf
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -5053,6 +5070,7 @@
   - AppearanceDreamFallTiefling
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -5335,6 +5353,7 @@
   - AppearanceDreamFallRakshari
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -5617,6 +5636,7 @@
   - AppearanceDreamFallTriton
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3
@@ -5899,6 +5919,7 @@
   - AppearanceDreamFallMedicator
   - BaseSpeciesMobOrganic
   components:
+  - type: DreamFallFighter
   - type: JumpAbility
     action: DreamFallLeap
     jumpDistance: 2.3

@@ -226,6 +226,16 @@ def bind(block):
         if kg >= 4:
             speed = round(1 - kg * 0.025, 3)
             add('HeldSpeedModifier', f'    walkModifier: {speed}\n    sprintModifier: {speed}\n')
+    procedure = {
+        'RusticSurgicalScalpel': 'Incise',
+        'ImprovisedClamp': 'Clamp', 'RusticHemostat': 'Clamp',
+        'RusticSurgicalRetractor': 'Retract', 'ImprovisedSurgicalRetractor': 'Retract',
+        'RusticBoneForceps': 'Reduce',
+        'RusticSurgicalSaw': 'Amputate', 'ImprovisedSurgicalSaw': 'Amputate',
+        'HealingNeedle': 'Suture', 'RusticCauteryIron': 'Cauterize',
+    }.get(key)
+    if procedure:
+        add('DreamFallInstrument', f'    procedure: {procedure}\n')
     if key in TOPICALS:
         doses, bleeding, treatment = TOPICALS[key]
         if doses:

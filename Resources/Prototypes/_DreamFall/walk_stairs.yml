@@ -4,6 +4,7 @@
   components:
   - type: Transform
     anchored: true
+  - type: DreamFallLanding
   - type: Clickable
   - type: Sprite
     sprite: Structures/stairs.rsi

@@ -4,8 +4,10 @@ namespace Content.Shared._DreamFall.Combat;
 
 [Serializable, NetSerializable]
 public sealed class DreamFallSheetEvent(NetEntity actor, int strength, int endurance, int practice,
-    int skill, float[] cuts, float impact, bool fracture) : EntityEventArgs
+    int skill, float[] cuts, float impact, bool fracture, string blood, string[] injuries) : EntityEventArgs
 {
+    public readonly string Blood = blood;
+    public readonly string[] Injuries = injuries;
     public readonly NetEntity Actor = actor;
     public readonly int Strength = strength;
     public readonly int Endurance = endurance;

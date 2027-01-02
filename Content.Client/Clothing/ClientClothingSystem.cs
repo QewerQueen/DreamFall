@@ -209,15 +209,18 @@ public sealed partial class ClientClothingSystem : ClothingSystem
             state = $"{ent.Comp.EquippedState}";
 
         System.Numerics.Vector2 fit = default;
+        var fitScale = System.Numerics.Vector2.One;
         if (rsi.Path.ToString().Contains("_DreamFall/", StringComparison.Ordinal)
             && TryComp<HumanoidProfileComponent>(wearer, out var profile))
         {
-            var (suffix, offset) = DreamFallFit.Get(profile.Species.Id, profile.Sex == Sex.Female, slot);
-            fit = offset;
-            if (suffix.Length > 0 && rsi.TryGetState(state + suffix, out _))
-                state += suffix;
-            else if (profile.Sex == Sex.Female && rsi.TryGetState(state + "_f", out _))
-                state += "_f";
+            var race = profile.Species.Id;
+            var female = profile.Sex == Sex.Female;
+            var small = DreamFallFit.Short(race);
+            var variant = small && female && rsi.TryGetState(state + "_f_dwarf", out _) ? "_f_dwarf"
+                : small && rsi.TryGetState(state + "_dwarf", out _) ? "_dwarf"
+                : female && rsi.TryGetState(state + "_f", out _) ? "_f" : "";
+            (fit, fitScale) = DreamFallFit.Get(race, female, slot, variant);
+            state += variant;
         }
 
         // species specific
@@ -231,7 +234,7 @@ public sealed partial class ClientClothingSystem : ClothingSystem
                 RsiPath = rsi.Path.ToString(),
                 State = state,
                 Offset = fit,
-                Scale = ent.Comp.Scale
+                Scale = ent.Comp.Scale * fitScale
             }
         };
 

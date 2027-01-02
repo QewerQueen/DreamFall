@@ -11,7 +11,7 @@ public sealed partial class DreamFallCombatCommand : IConsoleCommand
     [Dependency] private IEntityManager _entities = default!;
     public string Command => "dfcombat";
     public string Description => Loc.GetString("dreamfall-combat-command");
-    public string Help => "dfcombat [head|torso|arms|legs]";
+    public string Help => "dfcombat [head|torso|arms|legs|leftarm|rightarm|leftleg|rightleg]";
 
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
@@ -37,7 +37,7 @@ public sealed partial class DreamFallCombatCommand : IConsoleCommand
             ("zone", DreamFallVerbSystem.ZoneName(fighter.Aim)), ("skill", fighter.Skill),
             ("strength", fighter.Strength), ("endurance", fighter.Endurance),
             ("head", fighter.Cuts[(int)StrikeZone.Head]), ("torso", fighter.Cuts[(int)StrikeZone.Torso]),
-            ("arms", fighter.Cuts[(int)StrikeZone.Arms]), ("legs", fighter.Cuts[(int)StrikeZone.Legs]),
+            ("arms", fighter.ArmWounds), ("legs", fighter.LegWounds),
             ("impact", fighter.LegImpact)));
         if (fighter.Fracture)
             shell.WriteLine(Loc.GetString("dreamfall-combat-fracture"));

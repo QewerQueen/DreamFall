@@ -88,6 +88,11 @@ for line in read(P(__file__).with_name('professions.txt')).splitlines():
   held.append(item[1:] if item.startswith('+') else 'DreamFallGear'+item)
  if held:
   gear+='  inhand: ['+', '.join(held)+']\n'
+ if k in ('courtphys','feldsher','clinicapprentice'):
+  kit=['RusticHemostat','RusticSurgicalScalpel','RusticSurgicalRetractor','RusticBoneForceps','RusticSurgicalSaw','RusticCauteryIron','BandageRollFull']
+  if 'HealingNeedle' not in hands:
+   kit.append('HealingNeedle')
+  gear+='  storage:\n    back:\n'+''.join('    - DreamFallGear'+tool+'\n' for tool in kit)
  ru.extend([f'{loc} = {name}',f'{loc}-desc = {name}. Сила {strength}, выносливость {endurance}, навык ближнего боя {practice//5}/5.'])
  en.extend([f'{loc} = {title}',f'{loc}-desc = {title}. Strength {strength}, endurance {endurance}, melee skill {practice//5}/5.'])
  data.append(f"""- type: playTimeTracker

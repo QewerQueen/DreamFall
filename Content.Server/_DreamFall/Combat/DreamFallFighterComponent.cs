@@ -13,9 +13,18 @@ public sealed partial class DreamFallFighterComponent : Component
     [DataField] public int Endurance = 10;
 
     // Local injuries track actual physical damage after mitigation, not another health pool.
-    public readonly float[] Cuts = new float[4];
+    public readonly float[] Cuts = new float[Enum.GetValues<StrikeZone>().Length];
+    public readonly float[] Punctures = new float[Enum.GetValues<StrikeZone>().Length];
+    public readonly byte[] Surgery = new byte[Enum.GetValues<StrikeZone>().Length];
+    public readonly bool[] Missing = new bool[Enum.GetValues<StrikeZone>().Length];
+
+    public float Wounds(StrikeZone zone) => Cuts[(int)zone] + Punctures[(int)zone];
+    public float LegWounds => Wounds(StrikeZone.Legs) + Wounds(StrikeZone.LeftLeg) + Wounds(StrikeZone.RightLeg);
+    public float ArmWounds => Wounds(StrikeZone.Arms) + Wounds(StrikeZone.LeftArm) + Wounds(StrikeZone.RightArm);
     public float LegImpact;
     public bool Fracture => LegImpact >= 20;
-    public float LegPenalty => Fracture ? 0.45f : Math.Min(0.3f, (Cuts[(int)StrikeZone.Legs] + LegImpact) / 100);
-    public float ArmPenalty => Math.Min(0.35f, Cuts[(int)StrikeZone.Arms] / 100);
+    public float LegPenalty => Missing[(int)StrikeZone.LeftLeg] && Missing[(int)StrikeZone.RightLeg] ? 0.88f :
+        Missing[(int)StrikeZone.LeftLeg] || Missing[(int)StrikeZone.RightLeg] ? 0.65f :
+        Fracture ? 0.45f : Math.Min(0.3f, (LegWounds + LegImpact) / 100);
+    public float ArmPenalty => Math.Min(0.35f, ArmWounds / 100);
 }

@@ -1,3 +1,4 @@
+using Content.Server._DreamFall.Combat;
 using System.Linq;
 using Content.Shared._DreamFall.Combat;
 using Content.Shared.Weapons.Ranged.Components;
@@ -308,6 +309,128 @@ public sealed class DreamFallWorldTest : GameTest
             if (!blocked)
                 Assert.That(position.LocalPosition.X, Is.GreaterThanOrEqualTo(-6f));
             Assert.That(SEntMan.HasComponent<Content.Shared.Stunnable.KnockedDownComponent>(person), Is.EqualTo(blocked));
+            foreach (var grid in new[] { floors.Above!.Value, floors.Below!.Value, ground })
+                SDeleteNow(Server.Transform(grid).MapUid!.Value);
+        });
+    }
+
+    [Test]
+    public async Task SingleStairOnOpenUpperTile()
+    {
+        EntityUid lower = default, upper = default, walker = default, stair = default;
+        await Server.WaitAssertion(() =>
+        {
+            var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
+            lower = SEntMan.System<ServerGameTicker>().LoadGameMap(map, out _,
+                DeserializationOptions.Default with { InitializeMaps = true }).Single();
+            upper = SEntMan.GetComponent<DreamFallFloorComponent>(lower).Above!.Value;
+            stair = SSpawnAtPosition("DreamFallStairs", new Robust.Shared.Map.EntityCoordinates(lower, -1.5f, 4.5f));
+            walker = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(lower, -1.8f, 4.5f));
+        });
+        await RunTicksSync(6);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(walker).GridUid, Is.EqualTo(lower));
+            SEntMan.System<SharedTransformSystem>().SetCoordinates(walker,
+                new Robust.Shared.Map.EntityCoordinates(lower, -1.4f, 4.5f));
+        });
+        await RunTicksSync(8);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(walker).MapUid, Is.EqualTo(Server.Transform(upper).MapUid));
+            SDeleteNow(stair);
+        });
+        await RunTicksSync(10);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(Server.Transform(walker).GridUid, Is.EqualTo(lower));
+            var mine = SEntMan.GetComponent<DreamFallFloorComponent>(lower).Below!.Value;
+            foreach (var grid in new[] { upper, mine, lower })
+                SDeleteNow(Server.Transform(grid).MapUid!.Value);
+        });
+    }
+
+    [Test]
+    public async Task TargetedTraumaDetachesOnlySelectedArm()
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var user = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            var victim = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            SEntMan.EnsureComponent<DreamFallFighterComponent>(user).Aim = StrikeZone.LeftArm;
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            Assert.That(hands.GetHandCount(victim), Is.EqualTo(2));
+            var cut = new Content.Shared.Damage.DamageSpecifier(
+                Server.ProtoMan.Index<Content.Shared.Damage.Prototypes.DamageTypePrototype>("Slash"), 26);
+            var damage = SEntMan.System<Content.Shared.Damage.Systems.DamageableSystem>();
+            damage.ChangeDamage(victim, cut, true, origin: user);
+            var fighter = SEntMan.GetComponent<DreamFallFighterComponent>(victim);
+            Assert.That(fighter.Wounds(StrikeZone.LeftArm), Is.Positive);
+            Assert.That(hands.GetHandCount(victim), Is.EqualTo(2));
+            damage.ChangeDamage(victim, cut, true, origin: user);
+            Assert.That(fighter.Missing[(int)StrikeZone.LeftArm], Is.True);
+            Assert.That(fighter.Missing[(int)StrikeZone.RightArm], Is.False);
+            Assert.That(hands.GetHandCount(victim), Is.EqualTo(1));
+            Assert.That(SEntMan.System<Content.Shared.Body.Systems.HealthSeveritySystem>().GetBleedPercent(victim), Is.Positive);
+        });
+    }
+
+    [Test]
+    public async Task TargetedSurgery()
+    {
+        EntityUid ground = default;
+        Robust.Shared.Map.EntityCoordinates position = default;
+        EntityUid user = default, target = default, tool = default;
+        const StrikeZone zone = StrikeZone.RightArm;
+        await Server.WaitAssertion(() =>
+        {
+            var map = Server.ProtoMan.Index<GameMapPrototype>("DreamFallAshford");
+            ground = SEntMan.System<ServerGameTicker>().LoadGameMap(map, out _,
+                DeserializationOptions.Default with { InitializeMaps = true }).Single();
+            position = new Robust.Shared.Map.EntityCoordinates(ground, -2.5f, 0.5f);
+            user = SSpawnAtPosition("MobDreamFallHuman", position);
+            target = SSpawnAtPosition("MobDreamFallHuman", new Robust.Shared.Map.EntityCoordinates(ground, -1.5f, 0.5f));
+            SEntMan.EnsureComponent<DreamFallFighterComponent>(user).Aim = zone;
+            SEntMan.EnsureComponent<DreamFallFighterComponent>(target);
+            SEntMan.System<Content.Shared.Stunnable.SharedStunSystem>().TryKnockdown(target,
+                System.TimeSpan.FromSeconds(40), force: true);
+        });
+        await Server.WaitAssertion(() =>
+        {
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            var scalpel = SSpawnAtPosition("DreamFallGearRusticSurgicalScalpel", position);
+            Assert.That(hands.TryPickupAnyHand(user, scalpel), Is.True);
+            Assert.That(SEntMan.System<DreamFallCombatSystem>().StartOperation(user, target, scalpel, zone), Is.True);
+            Assert.That(hands.TryDrop(user, scalpel), Is.True);
+        });
+        await RunTicksSync(105);
+        await Server.WaitAssertion(() =>
+            Assert.That(SEntMan.GetComponent<DreamFallFighterComponent>(target).Surgery[(int)zone], Is.Zero));
+        foreach (var (name, expected) in new[] { ("RusticSurgicalScalpel", 1), ("RusticHemostat", 2),
+                     ("RusticSurgicalRetractor", 3), ("HealingNeedle", 0) })
+        {
+            await Server.WaitAssertion(() =>
+            {
+                var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+                tool = SSpawnAtPosition("DreamFallGear" + name, position);
+                Assert.That(hands.TryPickupAnyHand(user, tool), Is.True);
+                var medicine = SEntMan.System<DreamFallCombatSystem>();
+                Assert.That(medicine.StartOperation(user, target, tool, StrikeZone.LeftArm), Is.False);
+                Assert.That(medicine.StartOperation(user, target, tool, zone), Is.True, name);
+            });
+            await RunTicksSync(105);
+            await Server.WaitAssertion(() =>
+            {
+                var patient = SEntMan.GetComponent<DreamFallFighterComponent>(target);
+                Assert.That(patient.Surgery[(int)zone], Is.EqualTo(expected), name);
+                Assert.That(patient.Surgery[(int)StrikeZone.LeftArm], Is.Zero);
+                SDeleteNow(tool);
+            });
+        }
+        await Server.WaitAssertion(() =>
+        {
+            var floors = SEntMan.GetComponent<DreamFallFloorComponent>(ground);
             foreach (var grid in new[] { floors.Above!.Value, floors.Below!.Value, ground })
                 SDeleteNow(Server.Transform(grid).MapUid!.Value);
         });

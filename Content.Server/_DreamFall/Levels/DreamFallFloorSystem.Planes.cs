@@ -39,6 +39,57 @@ public sealed partial class DreamFallFloorSystem
         Dirty(map, plane);
     }
 
+    // A single anchored stair supplies both directions. Cache only the return
+    // cells. A stair can support a walker in an otherwise open upper tile.
+    private readonly Dictionary<(EntityUid Grid, Vector2i Cell), EntityUid> _returns = new();
+    [Dependency] private readonly Content.Shared.Teleportation.Systems.LinkedEntitySystem _links = default!;
+
+    private void RefreshStairs()
+    {
+        _returns.Clear();
+        var stairs = EntityQueryEnumerator<DreamFallLandingComponent, TransformComponent>();
+        while (stairs.MoveNext(out var id, out var stair, out var transform))
+        {
+            if (stair.Target.IsValid() || !transform.Anchored || transform.GridUid is not { } grid ||
+                _links.GetLink(id, out _) || !TryComp<MapGridComponent>(grid, out var source) ||
+                CompOrNull<DreamFallFloorComponent>(grid)?.Above is not { } above)
+                continue;
+
+            var cell = _maps.CoordinatesToTile(grid, source, transform.Coordinates);
+            _returns[(above, cell)] = id;
+        }
+    }
+
+    private bool TryStair(EntityUid grid, MapGridComponent source, Vector2i cell, out EntityUid destination)
+    {
+        destination = default;
+        if (_returns.TryGetValue((grid, cell), out var lower) &&
+            TryComp<TransformComponent>(lower, out var transform) && transform.Anchored &&
+            transform.GridUid is { } below && CompOrNull<DreamFallFloorComponent>(grid)?.Below == below &&
+            !_links.GetLink(lower, out _))
+        {
+            destination = below;
+            return true;
+        }
+
+        foreach (var anchor in _maps.GetAnchoredEntities(grid, source, cell))
+        {
+            if (!TryComp<DreamFallLandingComponent>(anchor, out var stair))
+                continue;
+            if (stair.Target.IsValid())
+            {
+                destination = stair.Target;
+                return true;
+            }
+            if (CompOrNull<DreamFallFloorComponent>(grid)?.Above is not { } upper ||
+                !_returns.TryGetValue((upper, cell), out var origin) || origin != anchor)
+                continue;
+            destination = upper;
+            return true;
+        }
+        return false;
+    }
+
     private void UpdatePlanes(float dt)
     {
         _planeTimer -= dt;
@@ -53,6 +104,7 @@ public sealed partial class DreamFallFloorSystem
             RefreshLookouts();
         }
 
+        RefreshStairs();
         _stepping.Clear();
         var planes = EntityQueryEnumerator<DreamFallPlaneComponent>();
         if (!planes.MoveNext(out _, out _))
@@ -77,7 +129,9 @@ public sealed partial class DreamFallFloorSystem
 
             var position = _transform.WithEntityId(xform.Coordinates, plane.Grid);
             var cell = _maps.CoordinatesToTile(plane.Grid, source, position);
-            if (!_maps.TryGetTileRef(plane.Grid, source, cell, out var tile) || tile.Tile.IsEmpty)
+            var walker = HasComp<InputMoverComponent>(uid);
+            var onReturn = walker && _returns.ContainsKey((plane.Grid, cell));
+            if (!onReturn && (!_maps.TryGetTileRef(plane.Grid, source, cell, out var tile) || tile.Tile.IsEmpty))
             {
                 var next = plane.LowerGrid;
                 var depth = 0;
@@ -94,47 +148,41 @@ public sealed partial class DreamFallFloorSystem
                 continue;
             }
 
-            if (!HasComp<InputMoverComponent>(uid))
+            if (!walker || !TryStair(plane.Grid, source, cell, out var destination) ||
+                !TryComp<MapGridComponent>(destination, out var target) ||
+                TryComp<PullableComponent>(uid, out var pulled) && pulled.BeingPulled ||
+                TryComp<PullerComponent>(uid, out var puller) && puller.Pulling != null)
                 continue;
 
-            foreach (var anchor in _maps.GetAnchoredEntities(plane.Grid, source, cell))
+            var solid = _maps.TryGetTileRef(destination, target, cell, out var dest) && !dest.Tile.IsEmpty;
+            if (solid ? _turf.IsTileBlocked(dest, CollisionGroup.Impassable) : !_returns.ContainsKey((destination, cell)))
+                continue;
+
+            _stepping.Add(uid);
+            var local = position.Position - _maps.GridTileToLocal(plane.Grid, source, cell).Position;
+            if (!_onSteps.TryGetValue(uid, out var path) || path.Cell != cell ||
+                (path.Start != plane.Grid && path.Target != plane.Grid))
             {
-                if (!TryComp<DreamFallLandingComponent>(anchor, out var stair))
-                    continue;
-                if (!TryComp<MapGridComponent>(stair.Target, out var target) ||
-                    !_maps.TryGetTileRef(stair.Target, target, cell, out var dest) || dest.Tile.IsEmpty ||
-                    _turf.IsTileBlocked(dest, CollisionGroup.Impassable) ||
-                    TryComp<PullableComponent>(uid, out var pulled) && pulled.BeingPulled ||
-                    TryComp<PullerComponent>(uid, out var puller) && puller.Pulling != null)
-                    break;
-
-                _stepping.Add(uid);
-                var local = position.Position - _maps.GridTileToLocal(plane.Grid, source, cell).Position;
-                if (!_onSteps.TryGetValue(uid, out var path) || path.Cell != cell ||
-                    (path.Start != plane.Grid && path.Target != plane.Grid))
-                {
-                    // Ashford has approach paths on all four sides. Keep the entry axis until we leave.
-                    var direction = Math.Abs(local.X) > Math.Abs(local.Y)
-                        ? new System.Numerics.Vector2(local.X > 0 ? -1 : 1, 0)
-                        : new System.Numerics.Vector2(0, local.Y > 0 ? -1 : 1);
-                    var ascending = CompOrNull<DreamFallFloorComponent>(plane.Grid)?.Above == stair.Target;
-                    path = new Traverse(plane.Grid, stair.Target, cell, direction, ascending ? 1f : -1f);
-                    _onSteps[uid] = path;
-                }
-
-                var progress = Math.Clamp(0.5f + System.Numerics.Vector2.Dot(local, path.Direction), 0f, 1f);
-                var motion = EnsureComp<DreamFallStairMotionComponent>(uid);
-                var lift = path.Sign * 0.35f * (1f - Math.Abs(progress * 2f - 1f));
-                if (Math.Abs(motion.Lift - lift) > 0.001f)
-                {
-                    motion.Lift = lift;
-                    Dirty(uid, motion);
-                }
-                // Cross at the crest, with hysteresis for small corrections near the midpoint.
-                if (plane.Grid == path.Start ? progress >= 0.5f : progress < 0.45f)
-                    _transform.SetCoordinates(uid, new EntityCoordinates(stair.Target, position.Position));
-                break;
+                // Ashford has approach paths on all four sides. Keep the entry axis until we leave.
+                var direction = Math.Abs(local.X) > Math.Abs(local.Y)
+                    ? new System.Numerics.Vector2(local.X > 0 ? -1 : 1, 0)
+                    : new System.Numerics.Vector2(0, local.Y > 0 ? -1 : 1);
+                var ascending = CompOrNull<DreamFallFloorComponent>(plane.Grid)?.Above == destination;
+                path = new Traverse(plane.Grid, destination, cell, direction, ascending ? 1f : -1f);
+                _onSteps[uid] = path;
             }
+
+            var progress = Math.Clamp(0.5f + System.Numerics.Vector2.Dot(local, path.Direction), 0f, 1f);
+            var motion = EnsureComp<DreamFallStairMotionComponent>(uid);
+            var lift = path.Sign * 0.35f * (1f - Math.Abs(progress * 2f - 1f));
+            if (Math.Abs(motion.Lift - lift) > 0.001f)
+            {
+                motion.Lift = lift;
+                Dirty(uid, motion);
+            }
+            // Cross at the crest, with hysteresis for small corrections near the midpoint.
+            if (plane.Grid == path.Start ? progress >= 0.5f : progress < 0.45f)
+                _transform.SetCoordinates(uid, new EntityCoordinates(destination, position.Position));
         }
         ClearSteps();
     }

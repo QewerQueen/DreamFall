@@ -56,12 +56,14 @@ public sealed partial class AimDoll : Control
     {
         if (y is >= 40 and <= 52 && x is >= 26 and <= 40)
             return StrikeZone.Head;
-        if (y is >= 15 and <= 39 && (x is >= 12 and <= 25 || x is >= 41 and <= 54))
-            return StrikeZone.Arms;
+        if (y is >= 1 and <= 15 && x is >= 18 and <= 49)
+            return x < 33 ? StrikeZone.RightLeg : StrikeZone.LeftLeg;
+        if (y is >= 16 and <= 39 && (x is >= 12 and <= 25 || x is >= 41 and <= 54))
+            return x < 32 ? StrikeZone.RightArm : StrikeZone.LeftArm;
         if (y is >= 20 and <= 39 && x is >= 26 and <= 40)
             return StrikeZone.Torso;
         if (y is >= 2 and <= 20 && x is >= 22 and <= 44)
-            return StrikeZone.Legs;
+            return x < 33 ? StrikeZone.RightLeg : StrikeZone.LeftLeg;
         return null;
     }
 
@@ -91,9 +93,17 @@ public sealed partial class AimDoll : Control
         var start = female ? 56 : 49;
         _body.Visible = _left.Visible = true;
         _body.Texture = Frame(start);
-        var index = zone switch { StrikeZone.Head => 1, StrikeZone.Arms => 3, StrikeZone.Legs => 5, _ => 2 };
+        var index = zone switch
+        {
+            StrikeZone.Head => 1,
+            StrikeZone.Arms or StrikeZone.RightArm => 3,
+            StrikeZone.LeftArm => 4,
+            StrikeZone.Legs or StrikeZone.RightLeg => 5,
+            StrikeZone.LeftLeg => 6,
+            _ => 2,
+        };
         _left.Texture = Frame(start + index);
-        _right.Visible = index >= 3;
+        _right.Visible = zone is StrikeZone.Arms or StrikeZone.Legs;
         if (_right.Visible)
             _right.Texture = Frame(start + index + 1);
         ToolTip = Loc.GetString("dreamfall-aim") + " · " + Loc.GetString("dreamfall-zone-" + zone.ToString().ToLowerInvariant());

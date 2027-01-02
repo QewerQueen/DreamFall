@@ -18,11 +18,12 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
+        InitializeMedicine();
         SubscribeLocalEvent<DreamFallParryComponent, GetMeleeDamageEvent>(OnBladeDamage);
         SubscribeLocalEvent<DreamFallParryComponent, DreamFallStrikeEvent>(OnStrike);
         SubscribeLocalEvent<DreamFallFighterComponent, RefreshMovementSpeedModifiersEvent>(OnMovement);
         SubscribeLocalEvent<DreamFallFighterComponent, DamageModifyEvent>(OnGuard);
-        SubscribeLocalEvent<DreamFallFighterComponent, DamageDealtEvent>(OnHealing);
+        SubscribeLocalEvent<DreamFallFighterComponent, DamageDealtEvent>(OnWounds);
         SubscribeLocalEvent<DreamFallFighterComponent, RejuvenateEvent>(OnRejuvenate);
     }
 
@@ -47,12 +48,14 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
             return;
 
         var source = EnsureComp<DreamFallFighterComponent>(attacker);
-        var target = EnsureComp<DreamFallFighterComponent>(defender);
+        // A non-DreamFall body can acquire its first local wound here.
+        if (!HasComp<DreamFallFighterComponent>(defender))
+            EnsureComp<DreamFallFighterComponent>(defender).Cuts[(int)source.Aim] = slash.Float();
         var zone = source.Aim;
-        target.Cuts[(int)zone] += slash.Float();
-        var amount = slash.Float() * Math.Clamp(1f - (target.Endurance - 10) * 0.04f, 0.5f, 1.5f);
+        // DamageDealtEvent tracks the actual wounds for all weapon types.
+        var amount = slash.Float() * Math.Clamp(1f - (Comp<DreamFallFighterComponent>(defender).Endurance - 10) * 0.04f, 0.5f, 1.5f);
         source.Practice = Math.Min(25, source.Practice + 1);
-        if (zone == StrikeZone.Legs)
+        if (zone is StrikeZone.Legs or StrikeZone.LeftLeg or StrikeZone.RightLeg)
             _speed.RefreshMovementSpeedModifiers(defender);
         else if (zone == StrikeZone.Head)
             _stamina.TakeStaminaDamage(defender, amount * 0.6f, source: attacker);
@@ -97,26 +100,26 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
                 args.Damage.DamageDict[type] = value * factor;
     }
 
-    private void OnHealing(Entity<DreamFallFighterComponent> ent, ref DamageDealtEvent args)
+    private void OnWounds(Entity<DreamFallFighterComponent> ent, ref DamageDealtEvent args)
     {
-        if (!args.AnyNegative)
-            return;
         var fighter = ent.Comp;
         var oldPenalty = fighter.LegPenalty;
-        if (args.Damage.DamageDict.TryGetValue("Blunt", out var blunt) && blunt < 0)
-            fighter.LegImpact = MathF.Max(0, fighter.LegImpact + blunt.Float());
-        if (args.Damage.DamageDict.TryGetValue("Slash", out var slash) && slash < 0)
+        var zone = CompOrNull<DreamFallFighterComponent>(args.Origin)?.Aim ?? StrikeZone.Torso;
+        if (args.Damage.DamageDict.TryGetValue("Blunt", out var blunt))
         {
-            var total = 0f;
-            foreach (var wound in fighter.Cuts)
-                total += wound;
-            if (total > 0)
-            {
-                var fraction = MathF.Max(0, 1f + slash.Float() / total);
-                for (var i = 0; i < fighter.Cuts.Length; i++)
-                    fighter.Cuts[i] *= fraction;
-            }
+            if (blunt < 0)
+                fighter.LegImpact = MathF.Max(0, fighter.LegImpact + blunt.Float());
+            else if (args.Origin != null && zone is StrikeZone.LeftLeg or StrikeZone.RightLeg or StrikeZone.Legs)
+                fighter.LegImpact += blunt.Float();
         }
+        if (args.Damage.DamageDict.TryGetValue("Slash", out var slash))
+        {
+            RecordWound(fighter.Cuts, zone, slash.Float());
+            if (slash >= 12 && fighter.Cuts[(int)zone] >= 50 && IsLimb(zone))
+                Sever((ent.Owner, fighter), zone);
+        }
+        if (args.Damage.DamageDict.TryGetValue("Piercing", out var piercing))
+            RecordWound(fighter.Punctures, zone, piercing.Float());
         if (oldPenalty != fighter.LegPenalty)
             _speed.RefreshMovementSpeedModifiers(ent.Owner);
     }
@@ -124,6 +127,8 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
     private void OnRejuvenate(EntityUid uid, DreamFallFighterComponent fighter, RejuvenateEvent args)
     {
         Array.Clear(fighter.Cuts);
+        Array.Clear(fighter.Punctures);
+        Array.Clear(fighter.Surgery);
         fighter.LegImpact = 0;
         _speed.RefreshMovementSpeedModifiers(uid);
     }

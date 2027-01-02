@@ -163,6 +163,15 @@
   inhand:
   - DreamFallGearBandageRollFull
   - DreamFallGearTaraxacumOintment
+  storage:
+    back:
+    - DreamFallGearRusticHemostat
+    - DreamFallGearRusticSurgicalScalpel
+    - DreamFallGearRusticSurgicalRetractor
+    - DreamFallGearRusticBoneForceps
+    - DreamFallGearRusticSurgicalSaw
+    - DreamFallGearRusticCauteryIron
+    - DreamFallGearHealingNeedle
 
 - type: playTimeTracker
   id: JobDreamFallSmith
