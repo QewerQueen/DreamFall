@@ -12,36 +12,36 @@ bog_apprentice|Ученик болотной ведьмы|Rags|StoneHoe
 bogwitch|Болотная ведьма|DendorRobe|BoStaff
 butcher|Мясник|ShortShirt|ChefKnife
 butler|Дворецкий|Butlershirt|TavernTankard
-captain|Капитан стражи|ScarletTabard|Longsword +WoodenBuckler|IronCoatOfPlates
+captain|Капитан стражи|ScarletTabard|Longsword BanneretBuckler|IronCoatOfPlates
 carpenter|Плотник|GuildGarb|BronzeHandsaw ClawHammer
 cheesemaker|Сыровар|LinenShirt|BronzeKnife
 churchling|Послушник|WhiteTabard|HolyBookAllfather
-clinicapprentice|Ученик лекаря|LinenShirt|+Gauze ClothBandage
+clinicapprentice|Ученик лекаря|LinenShirt|BandageRollFull CalendulaOintment
 consort|Супруг монарха|RoyalGown|LoveDagger
 cook|Повар|LinenShirt|ChefKnife WoodenRollingPin
 courtagent|Придворный агент|DarkJacket|IronDagger
-courtphys|Придворный врач|FeldsherRobe|+Gauze HealingNeedle
+courtphys|Придворный врач|FeldsherRobe|BandageRollFull HealingNeedle
 dungeoneer|Тюремщик|BlackTabard|IronWarclub|IronBandedArmor
 farmer|Земледелец|ShortShirt|BronzeHoe BronzeSickle
-feldsher|Фельдшер|FeldsherRobe|+Gauze HealingNeedle
+feldsher|Фельдшер|FeldsherRobe|BandageRollFull HealingNeedle
 fisher|Рыбак|SailorShirt|FishersRod FishingWorm
 forestenforcer|Лесной дозорный|HeavyGambeson|GuardCrossbow FilledBoltPouch
 forestguard_classic|Лесной страж|Explorer|MilitiaSpear
 forestpreacher|Лесной проповедник|DendorRobe|BoStaff
-forestsupport|Лесной помощник|Explorer|+Gauze HuntingKnife
+forestsupport|Лесной помощник|Explorer|BandageRollFull HuntingKnife
 forestwarden|Хранитель леса|Explorer|WardenRecurveBow FilledArrowQuiver
 forestwarden_classic|Старший лесничий|Explorer|RecurveBow FilledArrowQuiver
 gatemaster|Смотритель ворот|HeavyGambeson|GuardCrossbow FilledBoltPouch|IronBandedArmor
 gmtemplar|Великий магистр|WhiteTabard|Greatsword|GildedHalfplate
 grabber|Грузчик|SailorShirt|ClawHammer
-guardsman|Городской стражник|HeavyGambeson|MilitiaSpear +WoodenBuckler|IronHaubyrnie
+guardsman|Городской стражник|HeavyGambeson|MilitiaSpear IronGuardShield|IronHaubyrnie
 hand|Десница|Noblecoat|ArmingSword
 hunter|Охотник|Explorer|OakHuntingBow FilledArrowQuiver
 innkeep|Трактирщик|FittedDoublet|TavernTankard HouseBeerBottle
 innkeep_son|Сын трактирщика|ShortShirt|TavernTankard
 inquisitor|Инквизитор|BlackTabard|PurifiedSpear|IronCoatOfPlates
 jester|Шут|Jestershirt|PanFlute
-lieutenant|Лейтенант|ScarletTabard|ArmingSword +WoodenBuckler|IronBandedArmor
+lieutenant|Лейтенант|ScarletTabard|ArmingSword KiteShield|IronBandedArmor
 lord|Монарх|RegalSilks|RealmCrown ArmingSword
 mageapprentice|Ученик мага|StargazerRobe|MagicScroll
 magician|Придворный маг|StargazerRobe|GrandStaff MagicScroll
@@ -64,7 +64,7 @@ royalknight|Королевский рыцарь|ScarletTabard|Greatsword|GildedP
 servant|Слуга|Butlershirt|TwigBroom
 shophand|Приказчик|FittedDoublet|PapyrusScroll
 soilchild|Дитя земли|Rags|StoneHoe
-squire|Оруженосец|HeavyGambeson|IronShortSword +WoodenBuckler
+squire|Оруженосец|HeavyGambeson|IronShortSword BucklerShield
 steward|Управляющий|Stewardtunic|PapyrusScroll
 sweeper|Уборщик|Rags|TwigBroom
 tailor|Портной|GuildGarb|TailorNeedle IronScissors

@@ -720,9 +720,12 @@ namespace Content.Shared.Preferences
                 _ => PreferenceUnavailableMode.StayInLobby // Invalid enum values.
             };
 
-            var department = prototypeManager.Index<DepartmentPrototype>("DreamFall");
+            var availableJobs = prototypeManager.EnumeratePrototypes<DepartmentPrototype>()
+                .Where(department => department.IsDreamFall && !department.EditorHidden)
+                .SelectMany(department => department.Roles)
+                .ToHashSet();
             var priorities = new Dictionary<ProtoId<JobPrototype>, JobPriority>(JobPriorities
-                .Where(p => department.Roles.Contains(p.Key) &&
+                .Where(p => availableJobs.Contains(p.Key) &&
                             prototypeManager.TryIndex<JobPrototype>(p.Key, out var job) && job.SetPreference && p.Value switch
                 {
                     JobPriority.Never => false, // Drop never since that's assumed default.

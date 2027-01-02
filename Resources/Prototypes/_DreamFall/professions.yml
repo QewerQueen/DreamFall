@@ -312,7 +312,7 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
     outerClothing: DreamFallGearIronCoatOfPlates
-  inhand: [DreamFallGearLongsword, WoodenBuckler]
+  inhand: [DreamFallGearLongsword, DreamFallGearBanneretBuckler]
 
 - type: playTimeTracker
   id: JobDreamFallCarpenter
@@ -396,7 +396,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [Gauze, DreamFallGearClothBandage]
+  inhand: [DreamFallGearBandageRollFull, DreamFallGearCalendulaOintment]
 
 - type: playTimeTracker
   id: JobDreamFallConsort
@@ -480,7 +480,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [Gauze, DreamFallGearHealingNeedle]
+  inhand: [DreamFallGearBandageRollFull, DreamFallGearHealingNeedle]
 
 - type: playTimeTracker
   id: JobDreamFallDungeoneer
@@ -544,7 +544,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [Gauze, DreamFallGearHealingNeedle]
+  inhand: [DreamFallGearBandageRollFull, DreamFallGearHealingNeedle]
 
 - type: playTimeTracker
   id: JobDreamFallFisher
@@ -649,7 +649,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [Gauze, DreamFallGearHuntingKnife]
+  inhand: [DreamFallGearBandageRollFull, DreamFallGearHuntingKnife]
 
 - type: playTimeTracker
   id: JobDreamFallForestwarden
@@ -778,7 +778,7 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
     outerClothing: DreamFallGearIronHaubyrnie
-  inhand: [DreamFallGearMilitiaSpear, WoodenBuckler]
+  inhand: [DreamFallGearMilitiaSpear, DreamFallGearIronGuardShield]
 
 - type: playTimeTracker
   id: JobDreamFallHand
@@ -927,7 +927,7 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
     outerClothing: DreamFallGearIronBandedArmor
-  inhand: [DreamFallGearArmingSword, WoodenBuckler]
+  inhand: [DreamFallGearArmingSword, DreamFallGearKiteShield]
 
 - type: playTimeTracker
   id: JobDreamFallLord
@@ -1412,7 +1412,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [DreamFallGearIronShortSword, WoodenBuckler]
+  inhand: [DreamFallGearIronShortSword, DreamFallGearBucklerShield]
 
 - type: playTimeTracker
   id: JobDreamFallSteward

@@ -9,6 +9,19 @@
   - type: Icon
     sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
     state: quicksilverlux
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Slash: -8
+        Piercing: -8
   name: absolving silver poultice
 - type: entity
   id: DreamFallGearAbyssalFlame
@@ -1627,6 +1640,19 @@
   - type: Icon
     sprite: _DreamFall/Objects/Alchemy/silver_anointment.rsi
     state: quicksilver
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Blunt: -6
+        Piercing: -6
   name: quicksilver poultice
 - type: entity
   id: DreamFallGearRageMoss

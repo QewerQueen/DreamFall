@@ -1,0 +1,22 @@
+- type: entity
+  parent: BaseToggleAction
+  id: DreamFallRaiseShield
+  name: Raise shield
+  description: Brace behind your shield or lower it to move again.
+  components:
+  - type: Sprite
+    sprite: _DreamFall/Objects/DunWorld/KiteShield.rsi
+    layers:
+    - state: kitesh
+      map: ["enum.ActionVisuals.Icon"]
+    - state: kitesh
+      color: "#ffdf96"
+      map: ["enum.ActionVisuals.IconToggled"]
+      visible: false
+
+- type: stack
+  id: DreamFallBandage
+  name: df-stack-bandage
+  maxCount: 4
+  spawn: DreamFallGearBandageStrip
+  icon: { sprite: "/Textures/_DreamFall/Objects/DunWorld/BandageRoll.rsi", state: bandageroll1 }

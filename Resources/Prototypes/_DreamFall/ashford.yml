@@ -98,14 +98,6 @@
           DreamFallUndertaker: [3, 3]
           DreamFallVagrant: [15, 15]
 
-- type: department
-  id: DreamFall
-  name: dreamfall-department
-  description: dreamfall-description
-  color: "#CB9354"
-  ignoreForDepartmentFallback: true
-  roles: [DreamFallSettler, DreamFallWarden, DreamFallHealer, DreamFallSmith, DreamFallAbsolver, DreamFallAdept, DreamFallAdventurer, DreamFallApothecary, DreamFallArchivist, DreamFallArtificer, DreamFallBapprentice, DreamFallBard, DreamFallBlacksmith, DreamFallButler, DreamFallCaptain, DreamFallCarpenter, DreamFallChurchling, DreamFallClinicapprentice, DreamFallConsort, DreamFallCook, DreamFallCourtagent, DreamFallCourtphys, DreamFallDungeoneer, DreamFallFarmer, DreamFallFeldsher, DreamFallFisher, DreamFallForestenforcer, DreamFallForestpreacher, DreamFallForestsupport, DreamFallForestwarden, DreamFallGatemaster, DreamFallGrabber, DreamFallGuardsman, DreamFallHand, DreamFallHunter, DreamFallInnkeep, DreamFallInnkeepSon, DreamFallInquisitor, DreamFallJester, DreamFallLieutenant, DreamFallLord, DreamFallMageapprentice, DreamFallMagician, DreamFallMason, DreamFallMatron, DreamFallMenAtArms, DreamFallMercenary, DreamFallMerchant, DreamFallMiner, DreamFallMinorNoble, DreamFallMonk, DreamFallOrphan, DreamFallOrthodoxist, DreamFallPilgrim, DreamFallPriest, DreamFallPrince, DreamFallPrisoner, DreamFallRoyalknight, DreamFallServant, DreamFallShophand, DreamFallSoilchild, DreamFallSquire, DreamFallSteward, DreamFallSweeper, DreamFallTailor, DreamFallTapster, DreamFallTemplar, DreamFallTombWarden, DreamFallTownElder, DreamFallUndertaker, DreamFallVagrant]
-
 - type: playTimeTracker
   id: JobDreamFallSettler
 
@@ -148,7 +140,7 @@
     back: DreamFallGearClothingBackTravelSatchel
   inhand:
   - DreamFallParryingDagger
-  - WoodenBuckler
+  - DreamFallGearWoodenShield
 
 - type: playTimeTracker
   id: JobDreamFallHealer
@@ -169,8 +161,8 @@
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
   inhand:
-  - Gauze
-  - Brutepack
+  - DreamFallGearBandageRollFull
+  - DreamFallGearTaraxacumOintment
 
 - type: playTimeTracker
   id: JobDreamFallSmith
@@ -190,7 +182,7 @@
     jumpsuit: DreamFallGearClothingUniformEasternShirt
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-    outerClothing: DreamFallGearBlacksmithLeatherApron
+    cloak: DreamFallGearBlacksmithLeatherApron
   inhand:
   - Pickaxe
   - SheetSteel1

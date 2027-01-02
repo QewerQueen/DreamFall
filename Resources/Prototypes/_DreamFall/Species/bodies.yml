@@ -233,7 +233,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHuman
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -515,7 +515,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHollowKin
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -795,7 +795,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallMountainDwarf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -1075,7 +1075,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallJarositeDwarf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -1355,7 +1355,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallDwarfOrc
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -1637,7 +1637,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallElf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -1919,7 +1919,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallDarkElf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -2201,7 +2201,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallSnowElf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -2481,7 +2481,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHalfling
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -2763,7 +2763,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHarpy
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -3045,7 +3045,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallKobold
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -3327,7 +3327,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallFormikrag
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -3607,7 +3607,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallAasimar
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -3889,7 +3889,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHalfDrow
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -4171,7 +4171,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHalfElf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -4451,7 +4451,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHalfOrc
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -4733,7 +4733,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallHalfSnowElf
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -5017,7 +5017,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallTiefling
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -5299,7 +5299,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallRakshari
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -5581,7 +5581,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallTriton
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin
@@ -5863,7 +5863,7 @@
       onlyGroupWhitelisted: true
 - type: entity
   id: AppearanceDreamFallMedicator
-  parent: AppearanceHuman
+  parent: DreamFallAppearanceLayers
   components:
   - type: Inventory
     templateId: DreamFallVanderlin

@@ -105,7 +105,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.5
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 480
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.875
+    sprintModifier: 0.875
   name: allfather covenant shield
 - type: entity
   id: DreamFallGearAllfatherHandmace
@@ -447,7 +478,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 15.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: arcyne aegis shield
 - type: entity
   id: DreamFallGearArmingSword
@@ -684,7 +743,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 840
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: avantyne tower shield
 - type: entity
   id: DreamFallGearBailiffFlangedMace
@@ -726,7 +816,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.1
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: banneret buckler
 - type: entity
   id: DreamFallGearBardiche
@@ -1460,7 +1578,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 780
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: blacksteel tower shield
 - type: entity
   id: DreamFallGearBlacksteelWarhammer
@@ -1966,7 +2115,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 90
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: bone shield
 - type: entity
   id: DreamFallGearBroadsword
@@ -2353,9 +2530,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.75
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: bronze greatshield
 - type: entity
   id: DreamFallGearBronzeHeavyBolt
@@ -2393,9 +2601,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.75
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: bronze hoplon
 - type: entity
   id: DreamFallGearBronzeJavelin
@@ -2646,7 +2885,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.1
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: buckler shield
 - type: entity
   id: DreamFallGearChippedNodachi
@@ -3541,7 +3808,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 28.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: decrepit greatshield
 - type: entity
   id: DreamFallGearDecrepitGreatsword
@@ -3598,7 +3896,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: decrepit hoplon
 - type: entity
   id: DreamFallGearDecrepitJavelin
@@ -3783,7 +4112,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: decrepit tower shield
 - type: entity
   id: DreamFallGearDecrepitWarhammer
@@ -3890,7 +4250,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 22.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: dwarven shield
 - type: entity
   id: DreamFallGearDwarvenWarpick
@@ -4817,7 +5208,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: ghastly shield
 - type: entity
   id: DreamFallGearGildedBattleAxe
@@ -5162,7 +5581,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 780
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
   name: golden shield
 - type: entity
   id: DreamFallGearGrandMace
@@ -5217,7 +5667,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 28.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.75
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: great hoplon
 - type: entity
   id: DreamFallGearGreaterStaff
@@ -5515,7 +5996,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 15.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: heater shield
 - type: entity
   id: DreamFallGearHeavyBoltPouch
@@ -6069,9 +6578,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: iron guard shield
 - type: entity
   id: DreamFallGearIronHatchet
@@ -6789,7 +7329,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: kite shield
 - type: entity
   id: DreamFallGearKnightPoleaxe
@@ -7825,7 +8396,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: moon shield
 - type: entity
   id: DreamFallGearMoonShieldNight
@@ -7845,7 +8444,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: moon shield night
 - type: entity
   id: DreamFallGearMoonSpear
@@ -8350,7 +8977,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: pantheon tower shield
 - type: entity
   id: DreamFallGearPartizan
@@ -8826,7 +9484,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 28.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: purified greatshield
 - type: entity
   id: DreamFallGearPurifiedHoplon
@@ -8846,7 +9535,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: purified hoplon
 - type: entity
   id: DreamFallGearPurifiedJavelin
@@ -9075,7 +9795,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: purified tower shield
 - type: entity
   id: DreamFallGearPurifiedWarhammer
@@ -9239,7 +9990,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 25.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: rider shield
 - type: entity
   id: DreamFallGearRubyGreaterStaff
@@ -12016,7 +12795,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 6.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: tower shield
 - type: entity
   id: DreamFallGearTownHuntingBow
@@ -12393,7 +13203,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10.0
+        Blunt: 10
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 90
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: wooden shield
 - type: entity
   id: DreamFallGearWoodenStaff
@@ -14179,7 +15017,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: workshop court shield
 - type: entity
   id: DreamFallGearWorkshopCrescentSabre
@@ -14793,9 +15659,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.75
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: workshop dominion shield for bronze greatshield
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForBronzeHoplon
@@ -14815,9 +15712,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.75
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: workshop dominion shield for bronze hoplon
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForBucklerShield
@@ -14838,7 +15766,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.1
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: workshop dominion shield for buckler shield
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForHeaterShield
@@ -14859,7 +15815,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 15.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: workshop dominion shield for heater shield
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForIronGuardShield
@@ -14879,9 +15863,40 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/shields/iron_shield_inhands.rsi
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: workshop dominion shield for iron guard shield
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForKiteShield
@@ -14901,7 +15916,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.7
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: workshop dominion shield for kite shield
 - type: entity
   id: DreamFallGearWorkshopDominionShieldForTowerShield
@@ -14921,7 +15967,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 6.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: workshop dominion shield for tower shield
 - type: entity
   id: DreamFallGearWorkshopDominionShotelForIronShotel
@@ -16720,7 +17797,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.1
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: workshop ivory buckler
 - type: entity
   id: DreamFallGearWorkshopIvorySickle
@@ -18420,7 +19525,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 20
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.5
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 480
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.875
+    sprintModifier: 0.875
   name: workshop silvered shield
 - type: entity
   id: DreamFallGearWorkshopSkikuldicSwordForArmingSword
@@ -20219,7 +21355,35 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 20.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.6
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
   name: workshop woerden shield
 - type: entity
   id: DreamFallGearWorkshopWoodlandCleaverForFalchion

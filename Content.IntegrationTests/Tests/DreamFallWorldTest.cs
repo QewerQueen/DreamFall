@@ -88,11 +88,109 @@ public sealed class DreamFallWorldTest : GameTest
         });
     }
 
+    [TestCase("WoodenShield")]
+    [TestCase("BucklerShield")]
+    [TestCase("KiteShield")]
+    public async Task ShieldProtectsAndTakesWear(string model)
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var user = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            var shield = SSpawnAtPosition("DreamFallGear" + model, map.GridCoords);
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            Assert.That(hands.TryPickupAnyHand(user, shield), Is.True);
+            var block = SEntMan.GetComponent<Content.Shared.Blocking.Components.BlockingComponent>(shield);
+            var system = SEntMan.System<Content.Shared.Blocking.BlockingSystem>();
+            var damage = SEntMan.System<Content.Shared.Damage.Systems.DamageableSystem>();
+            var hit = new Content.Shared.Damage.DamageSpecifier(
+                Server.ProtoMan.Index<Content.Shared.Damage.Prototypes.DamageTypePrototype>("Slash"), 20);
+            var passive = damage.ChangeDamage(user, hit).GetTotal();
+            Assert.That(passive.Float(), Is.InRange(1f, 19.99f));
+            Assert.That(system.RaiseShield((shield, block), user), Is.True);
+            var active = damage.ChangeDamage(user, hit).GetTotal();
+            Assert.That(active.Float(), Is.LessThan(passive.Float()));
+            Assert.That(damage.GetTotalDamage(shield).Float(), Is.GreaterThan(20f));
+            Assert.That(system.LowerShield((shield, block), user), Is.True);
+        });
+    }
+
+    [Test]
+    public async Task BandageConsumesOneDose()
+    {
+        var map = await CreateTestMap();
+        EntityUid user = default;
+        EntityUid roll = default;
+        await Server.WaitAssertion(() =>
+        {
+            user = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            roll = SSpawnAtPosition("DreamFallGearBandageRollFull", map.GridCoords);
+            var hands = SEntMan.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>();
+            Assert.That(hands.TryPickupAnyHand(user, roll), Is.True);
+            var hit = new Content.Shared.Damage.DamageSpecifier(
+                Server.ProtoMan.Index<Content.Shared.Damage.Prototypes.DamageTypePrototype>("Slash"), 5);
+            var wounds = SEntMan.System<Content.Shared.Damage.Systems.DamageableSystem>();
+            wounds.ChangeDamage(user, hit);
+            Assert.That(wounds.GetAllDamage(user).DamageDict["Slash"].Float(), Is.EqualTo(5f));
+            var use = new Content.Shared.Interaction.Events.UseInHandEvent(user);
+            SEntMan.EventBus.RaiseLocalEvent(roll, use);
+            Assert.That(use.Handled, Is.True);
+            Assert.That(SEntMan.System<Content.Shared.Stacks.SharedStackSystem>().GetCount(roll), Is.EqualTo(4));
+        });
+        await RunTicksSync(210);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(SEntMan.System<Content.Shared.Stacks.SharedStackSystem>().GetCount(roll), Is.EqualTo(3));
+            var injuries = SEntMan.System<Content.Shared.Damage.Systems.DamageableSystem>().GetAllDamage(user);
+            injuries.DamageDict.TryGetValue("Slash", out var cut);
+            Assert.That(cut.Float(), Is.Zero);
+        });
+    }
+
+    [TestCase("AppearanceDreamFallHuman")]
+    [TestCase("AppearanceDreamFallElf")]
+    [TestCase("AppearanceDreamFallMountainDwarf")]
+    public async Task TrousersStayUnderArmour(string appearance)
+    {
+        await Client.WaitAssertion(() =>
+        {
+            var actor = CSpawn(appearance);
+            var inventory = CEntMan.System<Content.Shared.Inventory.InventorySystem>();
+            var sprites = CEntMan.System<Robust.Client.GameObjects.SpriteSystem>();
+            // Equip in reverse draw order to catch the missing-slot fallback.
+            Assert.That(inventory.TryEquip(actor, CSpawn("DreamFallGearBlacksmithLeatherApron"), "cloak", silent: true, force: true), Is.True);
+            Assert.That(inventory.TryEquip(actor, CSpawn("DreamFallGearIronBandedArmor"), "outerClothing", silent: true, force: true), Is.True);
+            Assert.That(inventory.TryEquip(actor, CSpawn("DreamFallGearClothingUniformTravelTunic"), "jumpsuit", silent: true, force: true), Is.True);
+            Assert.That(inventory.TryEquip(actor, CSpawn("DreamFallGearClothingPantsCloth"), "legs", silent: true, force: true), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, "legs-0", out var legs, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, "jumpsuit-0", out var shirt, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, "outerClothing-0", out var armour, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, "cloak-0", out var apron, false), Is.True);
+            Assert.That(armour, Is.LessThan(apron));
+            Assert.That(legs, Is.LessThan(shirt));
+            Assert.That(shirt, Is.LessThan(armour));
+        });
+    }
+
     [Test]
     public async Task ValidateDreamFallProfiles()
     {
         await Server.WaitAssertion(() =>
         {
+            var departments = Server.ProtoMan.EnumeratePrototypes<Content.Shared.Roles.DepartmentPrototype>()
+                .Where(d => d.IsDreamFall).ToArray();
+            Assert.That(departments.Length, Is.EqualTo(11));
+            var roles = departments.SelectMany(d => d.Roles).ToArray();
+            Assert.That(roles.Length, Is.EqualTo(71));
+            Assert.That(roles, Is.Unique);
+            foreach (var department in departments)
+            {
+                var job = department.Roles.First();
+                var profile = new HumanoidCharacterProfile().WithJobPriority(job, JobPriority.High);
+                profile.EnsureValid(ServerSession!, Robust.Shared.IoC.IoCManager.Instance!);
+                Assert.That(profile.JobPriorities.ContainsKey(job), Is.True, department.ID);
+            }
+
             var legacy = new HumanoidCharacterProfile()
                 .WithJobPriority("Passenger", JobPriority.High)
                 .WithAntagPreference("Traitor", true);

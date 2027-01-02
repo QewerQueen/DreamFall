@@ -90,6 +90,46 @@ bases.append("""- type: entity
 """)
 (ROOT/'Weapons/archery.yml').write_text('\n'.join(bases), encoding='utf8')
 
+
+# Shield profiles follow code/game/objects/items/weapons/shields.dm.
+# Coverage is a share of incoming physical damage in SS14. Related variants
+# without their own source definition share the closest construction.
+# (coverage %, durability, bash, weight in kg)
+SHIELDS = {}
+for profile, names in [
+    ((60, 90, 10, 1.4), 'WoodenShield BoneShield'),
+    ((60, 300, 15, 1.4), 'HeaterShield RiderShield WorkshopCourtShield WorkshopWoerdenShield'),
+    ((65, 450, 15, 4), 'TowerShield SkikuldicSpiderShield CultTowerShield IronGuardShield DwarvenShield SteamShield'),
+    ((65, 150, 15, 4), 'DecrepitGreatshield DecrepitTowerShield DecrepitHoplon'),
+    ((75, 300, 15, 4), 'BronzeHoplon BronzeGreatshield GreatHoplon'),
+    ((70, 600, 20, 4), 'KiteShield PantheonTowerShield PurifiedTowerShield PurifiedGreatshield PurifiedHoplon'),
+    ((50, 480, 20, 5), 'AllfatherCovenantShield WorkshopSilveredShield'),
+    ((70, 840, 20, 4), 'AvantyneTowerShield'),
+    ((70, 780, 20, 4), 'BlacksteelTowerShield'),
+    ((70, 780, 20, 6), 'GoldenShield'),
+    ((10, 450, 15, 0.7), 'BucklerShield WorkshopIvoryBuckler'),
+    ((10, 600, 15, 0.7), 'BanneretBuckler'),
+    ((60, 300, 10, 1.4), 'ArcyneAegisShield GhastlyShield MoonShield MoonShieldNight'),
+]:
+    for name in names.split():
+        SHIELDS[name] = profile
+
+# Negative damage uses SS14 damage units. Ointments are single doses.
+TOPICALS = {
+    'BandageRollFull': (4, 10, {'Slash': 6, 'Piercing': 4}),
+    'BandageRoll': (2, 10, {'Slash': 6, 'Piercing': 4}),
+    'BandageStrip': (1, 10, {'Slash': 6, 'Piercing': 4}),
+    'ClothBandage': (1, 10, {'Slash': 6, 'Piercing': 4}),
+    'CaleechtarOintment': (0, 0, {'Heat': 10, 'Slash': 5}),
+    'CaleleafOintment': (0, 0, {'Heat': 6}),
+    'CalendulaOintment': (0, 0, {'Heat': 10}),
+    'LeechOintment': (0, 0, {'Poison': 6}),
+    'TaraxacumOintment': (0, 0, {'Blunt': 10}),
+    'TaraxaleafOintment': (0, 0, {'Blunt': 6}),
+    'AbsolvingSilverPoultice': (0, 0, {'Slash': 8, 'Piercing': 8}),
+    'QuicksilverPoultice': (0, 0, {'Blunt': 6, 'Piercing': 6}),
+}
+
 def bind(block):
     match = re.search(r'^  id: DreamFallGear(\w+)$', block, re.M)
     if not match:
@@ -150,6 +190,58 @@ def bind(block):
     if '    - OUTERCLOTHING\n' in block and '    - INNERCLOTHING\n' not in block and 'Barding' not in key and '  - type: Armor\n' in block:
         speed = 0.85 if 'plate' in key.lower() else 0.94
         add('ClothingSpeedModifier', f'    walkModifier: {speed}\n    sprintModifier: {speed}\n')
+    shield = SHIELDS.get(key.removeprefix('WorkshopDominionShieldFor'))
+    if shield:
+        coverage, durability, bash, kg = shield
+        block, count = re.subn(r'(  - type: MeleeWeapon\n    damage:\n      types:\n)        (?:Slash|Blunt): [\d.]+',
+                               rf'\g<1>        Blunt: {bash}', block)
+        assert count == 1, key
+        add('Blocking', f"""    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: {coverage / 100}
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+""")
+        add('Damageable')
+        add('Injurable', '    damageContainer: Shield\n')
+        add('ExaminableDamage', '    messages: ShieldMessages\n')
+        sound = 'WoodDestroy' if key == 'WoodenShield' else 'MetalBreak'
+        add('Destructible', f"""    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: {durability}
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: {sound}
+      - !type:DoActsBehavior
+        acts: [Destruction]
+""")
+        if kg >= 4:
+            speed = round(1 - kg * 0.025, 3)
+            add('HeldSpeedModifier', f'    walkModifier: {speed}\n    sprintModifier: {speed}\n')
+    if key in TOPICALS:
+        doses, bleeding, treatment = TOPICALS[key]
+        if doses:
+            add('Stack', f'    stackType: DreamFallBandage\n    count: {doses}\n')
+        healing = f"""    damageContainers: [Biological]
+    delay: {4 if doses else 3}
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: {-bleeding}
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+"""
+        add('Healing', healing + ''.join(f'        {t}: {-value}\n' for t, value in treatment.items()))
     return block
 
 for path in sorted((ROOT/'Inventory').glob('*/*.yml')):

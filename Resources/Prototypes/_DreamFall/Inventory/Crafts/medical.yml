@@ -21,6 +21,22 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
     state: bandageroll1
+  - type: Stack
+    stackType: DreamFallBandage
+    count: 2
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 4
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: -10
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Slash: -6
+        Piercing: -4
   name: bandage roll
 - type: entity
   id: DreamFallGearBandageRollFull
@@ -33,6 +49,22 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/BandageRollFull.rsi
     state: bandageroll2
+  - type: Stack
+    stackType: DreamFallBandage
+    count: 4
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 4
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: -10
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Slash: -6
+        Piercing: -4
   name: bandage roll full
 - type: entity
   id: DreamFallGearBandageStrip
@@ -45,6 +77,22 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
     state: bandageroll1
+  - type: Stack
+    stackType: DreamFallBandage
+    count: 1
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 4
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: -10
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Slash: -6
+        Piercing: -4
   name: bandage strip
 - type: entity
   id: DreamFallGearBlackIchor
@@ -203,6 +251,19 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Heat: -10
+        Slash: -5
   name: caleechtar ointment
 - type: entity
   id: DreamFallGearCaleleafOintment
@@ -215,6 +276,18 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Heat: -6
   name: caleleaf ointment
 - type: entity
   id: DreamFallGearCalendulaOintment
@@ -227,6 +300,18 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Heat: -10
   name: calendula ointment
 - type: entity
   id: DreamFallGearClothBandage
@@ -239,6 +324,22 @@
   - type: Icon
     sprite: _DreamFall/Objects/DunWorld/BandageRoll.rsi
     state: bandageroll1
+  - type: Stack
+    stackType: DreamFallBandage
+    count: 1
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 4
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: -10
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Slash: -6
+        Piercing: -4
   name: cloth bandage
 - type: entity
   id: DreamFallGearCorpsDustDose
@@ -694,6 +795,18 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Poison: -6
   name: leech ointment
 - type: entity
   id: DreamFallGearLeechtick
@@ -1010,6 +1123,18 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Blunt: -10
   name: taraxacum ointment
 - type: entity
   id: DreamFallGearTaraxaleafOintment
@@ -1022,6 +1147,18 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/wooden_bowl.rsi
     state: icon
+  - type: Healing
+    damageContainers: [Biological]
+    delay: 3
+    selfHealPenaltyMultiplier: 1.5
+    bloodlossModifier: 0
+    healingBeginSound:
+      path: /Audio/Items/Medical/brutepack_begin.ogg
+    healingEndSound:
+      path: /Audio/Items/Medical/brutepack_end.ogg
+    damage:
+      types:
+        Blunt: -6
   name: taraxaleaf ointment
 - type: entity
   id: DreamFallGearWoodenProstheticArmLeft

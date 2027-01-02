@@ -125,7 +125,7 @@ for row in roster:
     groups[code] = {'enum.HumanoidVisualLayers.'+part:dict(limit=1,required=False,onlyGroupWhitelisted=True)
         for part in 'Hair FacialHair HeadTop HeadSide Snout SnoutCover Tail Overlay Head Chest'.split()}
     body.append(dict(type='markingsGroup',id=race,parent='Human',limits=groups[code]))
-    entity('Appearance'+race,'AppearanceHuman',[dict(type='Inventory',templateId='DreamFallVanderlin'),dict(type='InitialBody',organs=organs),dict(type='HumanoidProfile',species=race)],categories=['HideSpawnMenu'])
+    entity('Appearance'+race,'DreamFallAppearanceLayers',[dict(type='Inventory',templateId='DreamFallVanderlin'),dict(type='InitialBody',organs=organs),dict(type='HumanoidProfile',species=race)],categories=['HideSpawnMenu'])
     entity('Mob'+race,['Appearance'+race,'BaseSpeciesMobOrganic'],[dict(type='JumpAbility',action='DreamFallLeap',jumpDistance=2.3,jumpThrowSpeed=5),dict(type='Butcherable',spawned=[dict(id='FoodMeatHuman',amount=5)])],name=en.replace('_',' ').strip())
 
 def mark(code,part,path,states,allowed,en,ru,required=True):

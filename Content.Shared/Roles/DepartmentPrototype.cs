@@ -8,6 +8,8 @@ public sealed partial class DepartmentPrototype : IPrototype
     [IdDataField]
     public string ID { get; private set; } = string.Empty;
 
+    public bool IsDreamFall => ID.StartsWith("DreamFall", StringComparison.Ordinal);
+
     /// <summary>
     /// The name LocId of the department that will be displayed in the various menus.
     /// </summary>

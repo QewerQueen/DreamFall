@@ -1,0 +1,169 @@
+- type: department
+  id: DreamFallNoblemen
+  name: df-dept-noblemen
+  description: dreamfall-description
+  weight: 11
+  color: "#C59B52"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallArchivist
+  - DreamFallCaptain
+  - DreamFallConsort
+  - DreamFallCourtagent
+  - DreamFallCourtphys
+  - DreamFallHand
+  - DreamFallLord
+  - DreamFallMagician
+  - DreamFallMinorNoble
+  - DreamFallSteward
+
+- type: department
+  id: DreamFallGarrison
+  name: df-dept-garrison
+  description: dreamfall-description
+  weight: 10
+  color: "#B95D4C"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallWarden
+  - DreamFallDungeoneer
+  - DreamFallGatemaster
+  - DreamFallGuardsman
+  - DreamFallLieutenant
+  - DreamFallMenAtArms
+  - DreamFallRoyalknight
+  - DreamFallTownElder
+
+- type: department
+  id: DreamFallChurchmen
+  name: df-dept-churchmen
+  description: dreamfall-description
+  weight: 9
+  color: "#D6C8A5"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallMonk
+  - DreamFallPriest
+  - DreamFallTemplar
+  - DreamFallUndertaker
+
+- type: department
+  id: DreamFallSerfs
+  name: df-dept-serfs
+  description: dreamfall-description
+  weight: 8
+  color: "#86A289"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallSmith
+  - DreamFallHealer
+  - DreamFallApothecary
+  - DreamFallArtificer
+  - DreamFallBlacksmith
+  - DreamFallButler
+  - DreamFallFeldsher
+  - DreamFallInnkeep
+  - DreamFallTailor
+  - DreamFallTombWarden
+
+- type: department
+  id: DreamFallPeasants
+  name: df-dept-peasants
+  description: dreamfall-description
+  weight: 7
+  color: "#BB976F"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallSettler
+  - DreamFallBard
+  - DreamFallCarpenter
+  - DreamFallCook
+  - DreamFallFarmer
+  - DreamFallFisher
+  - DreamFallHunter
+  - DreamFallJester
+  - DreamFallMason
+  - DreamFallMatron
+  - DreamFallMiner
+  - DreamFallPrisoner
+  - DreamFallSweeper
+  - DreamFallVagrant
+
+- type: department
+  id: DreamFallApprentices
+  name: df-dept-apprentices
+  description: dreamfall-description
+  weight: 6
+  color: "#9BADBF"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallBapprentice
+  - DreamFallClinicapprentice
+  - DreamFallMageapprentice
+  - DreamFallPrince
+  - DreamFallServant
+  - DreamFallSquire
+  - DreamFallTapster
+
+- type: department
+  id: DreamFallYoungfolk
+  name: df-dept-youngfolk
+  description: dreamfall-description
+  weight: 5
+  color: "#A0BB77"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallChurchling
+  - DreamFallInnkeepSon
+  - DreamFallOrphan
+  - DreamFallSoilchild
+
+- type: department
+  id: DreamFallOutsiders
+  name: df-dept-outsiders
+  description: dreamfall-description
+  weight: 4
+  color: "#AA89B4"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallAdventurer
+  - DreamFallMercenary
+  - DreamFallPilgrim
+
+- type: department
+  id: DreamFallCompany
+  name: df-dept-company
+  description: dreamfall-description
+  weight: 3
+  color: "#DAAC70"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallGrabber
+  - DreamFallMerchant
+  - DreamFallShophand
+
+- type: department
+  id: DreamFallInquisition
+  name: df-dept-inquisition
+  description: dreamfall-description
+  weight: 2
+  color: "#C87788"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallAbsolver
+  - DreamFallAdept
+  - DreamFallInquisitor
+  - DreamFallOrthodoxist
+
+- type: department
+  id: DreamFallGallowband
+  name: df-dept-gallowband
+  description: dreamfall-description
+  weight: 1
+  color: "#829567"
+  ignoreForDepartmentFallback: true
+  roles:
+  - DreamFallForestenforcer
+  - DreamFallForestpreacher
+  - DreamFallForestsupport
+  - DreamFallForestwarden

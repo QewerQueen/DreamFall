@@ -121,7 +121,7 @@ public sealed partial class HumanoidProfileEditor
         var departments = new List<DepartmentPrototype>();
         foreach (var department in _prototypeManager.EnumeratePrototypes<DepartmentPrototype>())
         {
-            if (department.ID != "DreamFall" || department.EditorHidden)
+            if (!department.IsDreamFall || department.EditorHidden)
                 continue;
 
             departments.Add(department);

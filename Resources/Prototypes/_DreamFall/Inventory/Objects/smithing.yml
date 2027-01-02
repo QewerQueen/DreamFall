@@ -1365,7 +1365,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 6.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: skikuldic spider shield
 - type: entity
   id: DreamFallGearSkikuldicSword
@@ -1513,7 +1544,38 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10.0
+        Blunt: 15
+  - type: Blocking
+    blockingToggleAction: DreamFallRaiseShield
+    passiveBlockFraction: 0.65
+    passiveBlockModifier:
+      coefficients:
+        Blunt: 0.5
+        Piercing: 0.5
+        Slash: 0.5
+    activeBlockModifier:
+      coefficients:
+        Blunt: 0.25
+        Piercing: 0.2
+        Slash: 0.15
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: ExaminableDamage
+    messages: ShieldMessages
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: HeldSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
   name: steam shield
 - type: entity
   id: DreamFallGearSteelIngot
