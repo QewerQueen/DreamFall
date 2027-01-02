@@ -44,4 +44,6 @@
         Slash: 26.0
   - type: Item
     sprite: _DreamFall/Objects/Tools/woodcutters_axe_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: woodcutters axe

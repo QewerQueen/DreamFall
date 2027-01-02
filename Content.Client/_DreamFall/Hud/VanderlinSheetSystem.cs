@@ -35,13 +35,17 @@ public sealed partial class VanderlinSheetSystem : EntitySystem
         style.SetPatchMargin(StyleBox.Margin.All, 12);
         var frame = new PanelContainer { PanelOverride = style };
         var list = new BoxContainer { Orientation = BoxContainer.LayoutOrientation.Vertical, Margin = new Thickness(12), SeparationOverride = 6 };
-        frame.AddChild(list);
+        var scroll = new ScrollContainer { HScrollEnabled = false, MaxHeight = 495 };
+        scroll.AddChild(list);
+        frame.AddChild(scroll);
         _window.ContentsContainer.AddChild(frame);
         void Line(string text, string color = "#D3CEB5") =>
             list.AddChild(new Label { Text = text, FontColorOverride = Color.FromHex(color) });
         Line(Name(actor), "#EAC377");
         Line(Loc.GetString("df-sheet-attributes", ("strength", sheet.Strength), ("endurance", sheet.Endurance)));
         Line(Loc.GetString("df-sheet-practice", ("skill", sheet.Skill), ("practice", sheet.Practice)));
+        foreach (var row in sheet.Training)
+            Line(row);
         Line(Loc.GetString("df-sheet-wounds"), "#EAC377");
         Line(sheet.Blood, "#E79982");
         foreach (var line in sheet.Injuries)

@@ -1,3 +1,4 @@
+using System.Linq;
 using Content.Shared._DreamFall.Combat;
 namespace Content.Server._DreamFall.Combat;
 
@@ -6,6 +7,31 @@ public sealed partial class DreamFallFighterComponent : Component
 {
     public StrikeZone Aim;
     public int Practice;
+    public int Perception = 10;
+    public int Intelligence = 10;
+    public int Constitution = 10;
+    public int Speed = 10;
+    public int Fortune = 10;
+    public Dictionary<string, int> Skills = new();
+
+    public float WorkTime(string skill) =>
+        Math.Clamp(1f - (Intelligence - 10) * 0.025f - Skills.GetValueOrDefault(skill) * 0.006f, 0.45f, 1.4f);
+
+    public float Accuracy(string skill) =>
+        Math.Clamp(1f + (Perception - 10) * 0.03f + Skills.GetValueOrDefault(skill) * 0.006f, 0.8f, 1.6f);
+
+    public string[] TrainingReport()
+    {
+        var rows = new List<string>
+        {
+            Loc.GetString("df-stats-mind", ("per", Perception), ("int", Intelligence)),
+            Loc.GetString("df-stats-body", ("con", Constitution), ("spd", Speed), ("luck", Fortune)),
+        };
+        foreach (var (key, value) in Skills.OrderByDescending(pair => pair.Value))
+            rows.Add($"{Loc.GetString("df-skill-" + key)}  {value}");
+        return rows.ToArray();
+    }
+
     public TimeSpan NextMove;
     public int Skill => Math.Min(5, Practice / 5);
 

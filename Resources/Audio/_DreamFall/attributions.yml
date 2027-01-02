@@ -1,0 +1,39 @@
+- files: ["draw.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from combat/Ranged/bow-draw-01.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/bow-draw-01.ogg"
+
+- files: ["reload.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow_medium_reload-01.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow_medium_reload-01.ogg"
+
+- files: ["bow.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from combat/Ranged/flatbow-shot-01.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/flatbow-shot-01.ogg"
+
+- files: ["crossbow.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow-small-shot-02.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow-small-shot-02.ogg"
+
+- files: ["siege.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from combat/Ranged/crossbow_big_shot.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/combat/Ranged/crossbow_big_shot.ogg"
+
+- files: ["bandage.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from foley/bandage.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/bandage.ogg"
+
+- files: ["fall.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from foley/bodyfall (1).ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/bodyfall%20(1).ogg"
+
+- files: ["grind.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Vanderlin contributors, renamed from foley/grindblade.ogg"
+  source: "https://github.com/Monkestation/Vanderlin/blob/main/sound/foley/grindblade.ogg"

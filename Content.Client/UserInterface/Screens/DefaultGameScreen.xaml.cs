@@ -30,6 +30,13 @@ public sealed partial class DefaultGameScreen : InGameScreen
         SetMarginLeft(TopLeft, 182);
         SetMarginLeft(Inventory, 182);
         SetMarginLeft(Hotbar, 176);
+        SidePanel.OnResized += () =>
+        {
+            SetMarginLeft(ViewportContainer, SidePanel.Width);
+            SetMarginLeft(TopLeft, SidePanel.Width + 6);
+            SetMarginLeft(Inventory, SidePanel.Width + 6);
+            SetMarginLeft(Hotbar, SidePanel.Width);
+        };
         Chat.OnResized += ChatOnResized;
         Chat.OnChatResizeFinish += ChatOnResizeFinish;
 

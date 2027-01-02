@@ -30,8 +30,7 @@ public sealed partial class DreamFallCombatCommand : IConsoleCommand
                 shell.WriteError(Help);
                 return;
             }
-            fighter.Aim = zone;
-            _entities.System<SharedAppearanceSystem>().SetData(uid, DreamFallCombatVisual.Aim, zone);
+            _entities.System<DreamFallCombatSystem>().SelectZone(uid, zone);
         }
         shell.WriteLine(Loc.GetString("dreamfall-combat-report",
             ("zone", DreamFallVerbSystem.ZoneName(fighter.Aim)), ("skill", fighter.Skill),

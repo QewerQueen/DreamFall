@@ -12150,6 +12150,8 @@
     damage:
       types:
         Slash: 20.0
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: swordfish
 - type: entity
   id: DreamFallGearTBoneBearSteak

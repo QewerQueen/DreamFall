@@ -208,6 +208,16 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallWeaponSkill
+    skill: knives
+  - type: Tag
+    tags: [Knife, KitchenKnife]
+  - type: Utensil
+    types: [Knife]
+  - type: Tool
+    qualities: [Slicing]
+    useSound:
+      path: /Audio/Items/Culinary/chop.ogg
   name: chef's knife
 - type: entity
   id: DreamFallGearCleaver
@@ -228,6 +238,8 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallWeaponSkill
+    skill: knives
   name: cleaver
 - type: entity
   id: DreamFallGearCookingPot
@@ -1015,6 +1027,10 @@
   - type: Icon
     sprite: _DreamFall/Objects/Cookware/rolling_pin.rsi
     state: icon
+  - type: Tag
+    tags: [RollingPin]
+  - type: Tool
+    qualities: [Rolling]
   name: rolling pin
 - type: entity
   id: DreamFallGearWoodenSpoon

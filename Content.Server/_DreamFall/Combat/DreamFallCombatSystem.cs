@@ -15,11 +15,19 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
     [Dependency] private MovementSpeedModifierSystem _speed = default!;
     [Dependency] private SharedStaminaSystem _stamina = default!;
 
+    public void SelectZone(EntityUid actor, StrikeZone zone)
+    {
+        EnsureComp<DreamFallFighterComponent>(actor).Aim = zone;
+        var stance = EnsureComp<DreamFallStanceComponent>(actor);
+        stance.Aim = zone;
+        Dirty(actor, stance);
+    }
+
     public override void Initialize()
     {
         base.Initialize();
         InitializeMedicine();
-        SubscribeLocalEvent<DreamFallParryComponent, GetMeleeDamageEvent>(OnBladeDamage);
+        SubscribeLocalEvent<DreamFallWeaponSkillComponent, GetMeleeDamageEvent>(OnWeaponDamage);
         SubscribeLocalEvent<DreamFallParryComponent, DreamFallStrikeEvent>(OnStrike);
         SubscribeLocalEvent<DreamFallFighterComponent, RefreshMovementSpeedModifiersEvent>(OnMovement);
         SubscribeLocalEvent<DreamFallFighterComponent, DamageModifyEvent>(OnGuard);
@@ -27,12 +35,15 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
         SubscribeLocalEvent<DreamFallFighterComponent, RejuvenateEvent>(OnRejuvenate);
     }
 
-    private void OnBladeDamage(Entity<DreamFallParryComponent> blade, ref GetMeleeDamageEvent args)
+    private void OnWeaponDamage(Entity<DreamFallWeaponSkillComponent> weapon, ref GetMeleeDamageEvent args)
     {
         if (!TryComp<DreamFallFighterComponent>(args.User, out var fighter))
             return;
 
-        var multiplier = 1f + (fighter.Strength - 10) * 0.03f + fighter.Skill * 0.04f - fighter.ArmPenalty;
+        var proficiency = fighter.Skills.Count == 0
+            ? fighter.Skill
+            : Math.Min(5f, fighter.Skills.GetValueOrDefault(weapon.Comp.Skill) / 10f);
+        var multiplier = 1f + (fighter.Strength - 10) * 0.03f + proficiency * 0.04f - fighter.ArmPenalty;
         if (_status.HasStatusEffect(args.User, "DreamFallPylonStrengthStatus"))
             multiplier += 0.03f;
         if (fighter.Aim != StrikeZone.Torso && _status.HasStatusEffect(args.User, "DreamFallPylonPerceptionStatus"))
@@ -78,7 +89,8 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
     {
         var stance = CompOrNull<DreamFallStanceComponent>(uid);
         var pace = stance?.Pace switch { "sneak" => 0.48f, "run" => 1.12f, _ => 1f };
-        args.ModifySpeed((1f - fighter.LegPenalty) * pace * (stance?.Guard == "parry" ? 0.8f : 1f));
+        var speed = Math.Clamp(1f + (fighter.Speed - 10) * 0.035f, 0.7f, 1.3f);
+        args.ModifySpeed(speed * (1f - fighter.LegPenalty) * pace * (stance?.Guard == "parry" ? 0.8f : 1f));
     }
 
     private void OnGuard(EntityUid uid, DreamFallFighterComponent fighter, DamageModifyEvent args)
@@ -95,6 +107,7 @@ public sealed partial class DreamFallCombatSystem : EntitySystem
             return;
         }
         var factor = CompOrNull<DreamFallStanceComponent>(uid)?.Guard switch { "parry" => 0.8f, "dodge" => 0.9f, _ => 1f };
+        factor *= Math.Clamp(1f - (fighter.Constitution - 10) * 0.02f, 0.8f, 1.2f);
         foreach (var type in new[] { "Blunt", "Slash", "Piercing" })
             if (args.Damage.DamageDict.TryGetValue(type, out var value) && value > 0)
                 args.Damage.DamageDict[type] = value * factor;

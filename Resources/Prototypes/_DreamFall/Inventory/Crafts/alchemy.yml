@@ -15,7 +15,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -1646,7 +1646,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -2430,6 +2430,8 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: wyrd axe
 - type: entity
   id: DreamFallGearWyrdBoonManifestation
@@ -2514,6 +2516,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: wyrd sword
 - type: entity
   id: DreamFallGearXanthosisCatalyst

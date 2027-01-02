@@ -323,4 +323,13 @@
         Slash: 17.0
   - type: Item
     sprite: _DreamFall/Objects/Tools/tunnel_pickaxe_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
+  - type: Tag
+    tags: [Pickaxe]
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Structural: 9
   name: tunnel pickaxe

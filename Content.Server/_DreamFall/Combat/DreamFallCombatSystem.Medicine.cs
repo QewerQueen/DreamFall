@@ -168,6 +168,8 @@ public sealed partial class DreamFallCombatSystem
             return false;
         }
         var seconds = procedure == DreamFallProcedure.Amputate ? 7f : 3f;
+        if (TryComp<DreamFallFighterComponent>(user, out var doctor))
+            seconds *= doctor.WorkTime("medicine");
         return _actions.TryStartDoAfter(new DoAfterArgs(EntityManager, user, seconds,
             new DreamFallOperationEvent { Zone = zone }, patient, patient, tool)
         {

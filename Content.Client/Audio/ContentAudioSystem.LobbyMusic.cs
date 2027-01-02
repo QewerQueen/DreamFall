@@ -128,6 +128,19 @@ public sealed partial class ContentAudioSystem
     private void OnLobbySongChanged(LobbyPlaylistChangedEvent playlistChangedEvent)
     {
         var playlist = playlistChangedEvent.Playlist;
+        // An optional local score follows the same rotation and volume controls.
+        var titles = new List<string>();
+        foreach (var suffix in new[] { "", "2", "3", "4", "5" })
+        {
+            var track = $"/Audio/_DreamFall/LocalScore/title{suffix}.ogg";
+            if (_resourceCache.ContentFileExists(new ResPath(track)))
+                titles.Add(track);
+        }
+        if (titles.Count > 0)
+        {
+            playlist = titles.ToArray();
+            System.Random.Shared.Shuffle(playlist);
+        }
         //playlist is already playing, no need to restart it
         if (_lobbySoundtrackInfo != null
             && _lobbyPlaylist != null
@@ -138,7 +151,7 @@ public sealed partial class ContentAudioSystem
         }
 
         EndLobbyMusic();
-        StartLobbyMusic(playlistChangedEvent.Playlist);
+        StartLobbyMusic(playlist);
     }
 
     /// <summary>

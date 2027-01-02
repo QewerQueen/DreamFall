@@ -319,3 +319,6 @@ error.glsl
 
 # C# Dev Kit cache file
 *.lscache
+
+# Optional soundtrack supplied locally by the player
+/Resources/Audio/_DreamFall/LocalScore/

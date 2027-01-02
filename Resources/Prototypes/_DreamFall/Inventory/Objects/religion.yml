@@ -537,6 +537,16 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallWeaponSkill
+    skill: knives
+  - type: Tag
+    tags: [Knife]
+  - type: Utensil
+    types: [Knife]
+  - type: Tool
+    qualities: [Slicing]
+    useSound:
+      path: /Audio/Items/Culinary/chop.ogg
   name: painted knife
 - type: entity
   id: DreamFallGearSacredPaintbrush

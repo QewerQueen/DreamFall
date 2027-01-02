@@ -105,6 +105,8 @@
     damage:
       types:
         Slash: 15.0
+  - type: DreamFallWeaponSkill
+    skill: polearms
   name: lampstaff
 - type: entity
   id: DreamFallGearLampwardenStaff
@@ -125,6 +127,8 @@
     damage:
       types:
         Blunt: 18.0
+  - type: DreamFallWeaponSkill
+    skill: polearms
   name: lampwarden staff
 - type: entity
   id: DreamFallGearMinotaurHead

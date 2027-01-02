@@ -29,6 +29,49 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class DreamFallWorldTest : GameTest
 {
+    [Test]
+    public async Task AimAndTrainingFollowTheFighter()
+    {
+        var map = await CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var actor = SSpawnAtPosition("MobDreamFallHuman", map.GridCoords);
+            var jobs = SEntMan.System<AshfordSystem>();
+            Assert.That(jobs.Train(actor, "DreamFallHunter"), Is.True);
+            var fighter = SEntMan.GetComponent<DreamFallFighterComponent>(actor);
+            var stance = SEntMan.GetComponent<DreamFallStanceComponent>(actor);
+            Assert.That(stance.Archery, Is.GreaterThan(stance.Crossbows));
+            var time = fighter.WorkTime("medicine");
+            var combat = SEntMan.System<DreamFallCombatSystem>();
+            foreach (var zone in new[] { StrikeZone.Head, StrikeZone.LeftArm, StrikeZone.RightLeg, StrikeZone.Torso })
+            {
+                combat.SelectZone(actor, zone);
+                Assert.That(fighter.Aim, Is.EqualTo(zone));
+                Assert.That(stance.Aim, Is.EqualTo(zone));
+            }
+
+            Assert.That(jobs.Train(actor, "DreamFallFeldsher"), Is.True);
+            Assert.That(fighter.WorkTime("medicine"), Is.LessThan(time));
+            Assert.That(fighter.Skills.ContainsKey("bows"), Is.False);
+            Assert.That(fighter.TrainingReport().Length, Is.GreaterThan(2));
+        });
+    }
+
+    [Test]
+    public void HudScalesAndReticleCoversBothSides()
+    {
+        var small = Content.Client._DreamFall.Hud.VanderlinPanel.HudScale(720, 1280);
+        var large = Content.Client._DreamFall.Hud.VanderlinPanel.HudScale(1440, 2560);
+        Assert.That(large, Is.EqualTo(small * 2).Within(0.01f));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(32, 46), Is.EqualTo(StrikeZone.Head));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(32, 33), Is.EqualTo(StrikeZone.Torso));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(45, 29), Is.EqualTo(StrikeZone.LeftArm));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(19, 29), Is.EqualTo(StrikeZone.RightArm));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(39, 12), Is.EqualTo(StrikeZone.LeftLeg));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(25, 12), Is.EqualTo(StrikeZone.RightLeg));
+        Assert.That(Content.Client._DreamFall.Combat.AimDoll.Pick(1, 1), Is.Null);
+    }
+
     [TestCase("OakHuntingBow", "SteelArrow", "IronCrossbowBolt")]
     [TestCase("GuardCrossbow", "IronCrossbowBolt", "SteelArrow")]
     [TestCase("Slurbow", "IronLightBolt", "HeavySteelBolt")]
@@ -151,6 +194,9 @@ public sealed class DreamFallWorldTest : GameTest
     [TestCase("AppearanceDreamFallHuman")]
     [TestCase("AppearanceDreamFallElf")]
     [TestCase("AppearanceDreamFallMountainDwarf")]
+    [TestCase("AppearanceDreamFallTiefling")]
+    [TestCase("AppearanceDreamFallKobold")]
+    [TestCase("AppearanceDreamFallRakshari")]
     public async Task TrousersStayUnderArmour(string appearance)
     {
         await Client.WaitAssertion(() =>
@@ -167,6 +213,11 @@ public sealed class DreamFallWorldTest : GameTest
             Assert.That(sprites.LayerMapTryGet(actor, "jumpsuit-0", out var shirt, false), Is.True);
             Assert.That(sprites.LayerMapTryGet(actor, "outerClothing-0", out var armour, false), Is.True);
             Assert.That(sprites.LayerMapTryGet(actor, "cloak-0", out var apron, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, HumanoidVisualLayers.Tail, out var tail, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, HumanoidVisualLayers.TailOverlay, out var tip, false), Is.True);
+            Assert.That(sprites.LayerMapTryGet(actor, HumanoidVisualLayers.Chest, out var body, false), Is.True);
+            Assert.That(tail, Is.LessThan(body));
+            Assert.That(tip, Is.LessThan(body));
             Assert.That(armour, Is.LessThan(apron));
             Assert.That(legs, Is.LessThan(shirt));
             Assert.That(shirt, Is.LessThan(armour));

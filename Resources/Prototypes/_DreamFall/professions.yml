@@ -1167,7 +1167,7 @@
     legs: DreamFallGearClothingPantsCloth
     shoes: DreamFallGearClothingShoesLeatherBoots
     back: DreamFallGearClothingBackTravelSatchel
-  inhand: [Pickaxe, Torch]
+  inhand: [DreamFallGearTunnelPickaxe, Torch]
 
 - type: playTimeTracker
   id: JobDreamFallMinorNoble

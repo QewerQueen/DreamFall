@@ -11,6 +11,8 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DreamFall.World;
 
+using Robust.Shared.Random;
+
 [RegisterComponent]
 public sealed partial class DreamFallPlantComponent : Component
 {
@@ -30,6 +32,7 @@ public sealed partial class DreamFallHazardComponent : Component
 
 public sealed partial class DreamFallWildernessSystem : EntitySystem
 {
+    [Dependency] private readonly IRobustRandom _harvestRandom = default!;
     [Dependency] private Content.Shared.StatusEffectNew.StatusEffectsSystem _status = default!;
     [Dependency] private IGameTiming _time = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
@@ -56,7 +59,10 @@ public sealed partial class DreamFallWildernessSystem : EntitySystem
         }
         plant.Ready = _time.CurTime + TimeSpan.FromSeconds(Math.Max(1, plant.Regrow));
         SpawnAtPosition(plant.Produce, Transform(uid).Coordinates);
-        if (_status.HasStatusEffect(args.User, "DreamFallPylonFortuneStatus"))
+        var bonus = TryComp<Combat.DreamFallFighterComponent>(args.User, out var gatherer)
+            ? Math.Clamp((gatherer.Fortune - 10) * 0.03f + gatherer.Skills.GetValueOrDefault("farming") * 0.005f, 0f, 0.6f)
+            : 0f;
+        if (_status.HasStatusEffect(args.User, "DreamFallPylonFortuneStatus") || bonus > 0f && _harvestRandom.Prob(bonus))
             SpawnAtPosition(plant.Produce, Transform(uid).Coordinates);
         if (plant.Regrow <= 0)
             QueueDel(uid);

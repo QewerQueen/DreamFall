@@ -51,7 +51,7 @@ matron_assistant|Помощница настоятельницы|NunHabit|ClothB
 men_at_arms|Латник|HeavyGambeson|IronLongsword|IronCoatOfPlates
 mercenary|Наёмник|HeavyGambeson|BattleAxe|IronHaubyrnie
 merchant|Купец|FormalSilks|PapyrusScroll IronDagger
-miner|Рудокоп|LinenShirt|+Pickaxe +Torch
+miner|Рудокоп|LinenShirt|TunnelPickaxe +Torch
 minor_noble|Мелкий дворянин|Noblecoat|ArmingSword
 monk|Монах|NunHabit|BoStaff
 orphan|Сирота|Rags|+FoodBreadPlain

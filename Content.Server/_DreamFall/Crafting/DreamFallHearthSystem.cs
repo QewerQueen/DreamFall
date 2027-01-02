@@ -40,7 +40,10 @@ public sealed partial class DreamFallHearthSystem : EntitySystem
         if (args.Handled || !_hands.IsHolding(args.User, args.Used))
             return;
         args.Handled = true;
-        _popup.PopupEntity(Loc.GetString(StartCooking(hearth, args.Used)), uid, args.User);
+        var result = StartCooking(hearth, args.Used);
+        if (result == "dreamfall-hearth-cooking" && TryComp<Combat.DreamFallFighterComponent>(args.User, out var cook))
+            hearth.Remaining *= cook.WorkTime("cooking");
+        _popup.PopupEntity(Loc.GetString(result), uid, args.User);
     }
 
     public string StartCooking(DreamFallHearthComponent hearth, EntityUid item)

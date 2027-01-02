@@ -63,6 +63,8 @@ public sealed partial class DreamFallWorkshopSystem : EntitySystem
 
         station.Product = product;
         station.Remaining = _power.IsPowered(uid) ? 2f : 4f;
+        if (TryComp<Combat.DreamFallFighterComponent>(args.User, out var artisan))
+            station.Remaining *= artisan.WorkTime("crafting");
         if (_status.HasStatusEffect(args.User, "DreamFallPylonIntelligenceStatus"))
             station.Remaining *= 0.75f;
         _popup.PopupEntity(Loc.GetString("dreamfall-station-time", ("seconds", station.Remaining)), uid, args.User);

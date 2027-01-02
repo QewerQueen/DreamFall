@@ -18,6 +18,7 @@ for kind, rate, speed in [('Arrow', 1, 20), ('Bolt', 0.25, 25), ('LightBolt', 0.
   components:
   - type: Clothing
     quickEquip: false
+  - type: DreamFallLauncher
   - type: Gun
     minAngle: 0
     maxAngle: 4
@@ -26,12 +27,12 @@ for kind, rate, speed in [('Arrow', 1, 20), ('Bolt', 0.25, 25), ('LightBolt', 0.
     selectedMode: SemiAuto
     availableModes: [SemiAuto]
     soundGunshot:
-      collection: BulletMiss
+      path: /Audio/_DreamFall/{'bow' if kind == 'Arrow' else 'siege' if kind == 'HeavyBolt' else 'crossbow'}.ogg
     soundEmpty: null
   - type: ItemSlots
     slots:
       projectiles:
-        insertSound: /Audio/Weapons/Guns/Misc/arrow_nock.ogg
+        insertSound: /Audio/_DreamFall/{'draw' if kind == 'Arrow' else 'reload'}.ogg
         swap: false
         whitelist:
           tags: [{tag}]
@@ -130,6 +131,15 @@ TOPICALS = {
     'QuicksilverPoultice': (0, 0, {'Blunt': 6, 'Piercing': 6}),
 }
 
+WEAPON_SKILLS = {
+    'shields': 'shield|buckler|pavise',
+    'knives': 'dagger|knife|stiletto|dirk|cleaver|tanto|scalpel',
+    'polearms': 'spear|pike|halberd|glaive|staff|lance|trident|poleaxe|billhook|bardiche|scythe',
+    'whipsflails': 'whip|flail',
+    'axesmaces': 'axe|hatchet|mace|hammer|club|maul|cudgel',
+    'swords': 'sword|rapier|sabr[e]|saber|katana|cutlass|scimitar|falchion|zweihander|claymore|estoc',
+}
+
 def bind(block):
     match = re.search(r'^  id: DreamFallGear(\w+)$', block, re.M)
     if not match:
@@ -185,6 +195,11 @@ def bind(block):
             fill = 'InquisitionPyrobolt'
         if not key.startswith('Empty'):
             add('EntityTableContainerFill', f'    containers:\n      storagebase: !type:AllSelector\n        children:\n        - id: DreamFallGear{fill}\n          amount: !type:ConstantNumberSelector\n            value: 6\n')
+    if '  - type: MeleeWeapon\n' in block:
+        for skill, pattern in WEAPON_SKILLS.items():
+            if re.search(pattern, key, re.I):
+                add('DreamFallWeaponSkill', f'    skill: {skill}\n')
+                break
     if '  - type: MeleeWeapon\n' in block and key.endswith(('Sword','sword','Dagger','Rapier','Sabre','Saber','Katana','Cutlass','Scimitar')):
         add('DreamFallParry', '    staminaCost: 18\n    recovery: 0.8\n')
     if '    - OUTERCLOTHING\n' in block and '    - INNERCLOTHING\n' not in block and 'Barding' not in key and '  - type: Armor\n' in block:
@@ -236,7 +251,22 @@ def bind(block):
     }.get(key)
     if procedure:
         add('DreamFallInstrument', f'    procedure: {procedure}\n')
+    if key.endswith('Pickaxe'):
+        add('Tag', '    tags: [Pickaxe]\n')
+        add('Wieldable')
+        add('IncreaseDamageOnWield', '    damage:\n      types:\n        Structural: 9\n')
+    if key.endswith('Shovel'):
+        add('Shovel')
+    if key.endswith('Knife'):
+        tags = 'Knife, KitchenKnife' if key == 'ChefKnife' else 'Knife'
+        add('Tag', f'    tags: [{tags}]\n')
+        add('Utensil', '    types: [Knife]\n')
+        add('Tool', '    qualities: [Slicing]\n    useSound:\n      path: /Audio/Items/Culinary/chop.ogg\n')
+    if key == 'WoodenRollingPin':
+        add('Tag', '    tags: [RollingPin]\n')
+        add('Tool', '    qualities: [Rolling]\n')
     if key in TOPICALS:
+        block = block.replace('/Audio/Items/Medical/brutepack_begin.ogg', '/Audio/_DreamFall/bandage.ogg')
         doses, bleeding, treatment = TOPICALS[key]
         if doses:
             add('Stack', f'    stackType: DreamFallBandage\n    count: {doses}\n')
@@ -245,7 +275,7 @@ def bind(block):
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: {-bleeding}
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:

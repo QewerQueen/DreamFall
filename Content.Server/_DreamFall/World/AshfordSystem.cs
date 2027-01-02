@@ -1,3 +1,5 @@
+using Content.Shared._DreamFall.Combat;
+using Content.Shared.Movement.Systems;
 using Content.Server._DreamFall.Combat;
 using Content.Server._DreamFall.Levels;
 using Content.Server.Atmos.EntitySystems;
@@ -48,16 +50,33 @@ public sealed partial class AshfordSystem : EntitySystem
         Build((grid, Comp<MapGridComponent>(grid)));
     }
 
+    public bool Train(EntityUid uid, string job)
+    {
+        if (!AshfordTraining.Roles.TryGetValue(job, out var training))
+            return false;
+
+        var fighter = EnsureComp<DreamFallFighterComponent>(uid);
+        fighter.Strength = training.Strength;
+        fighter.Endurance = training.Endurance;
+        fighter.Practice = training.Practice;
+        fighter.Perception = training.Perception;
+        fighter.Intelligence = training.Intelligence;
+        fighter.Constitution = training.Constitution;
+        fighter.Speed = training.Speed;
+        fighter.Fortune = training.Fortune;
+        fighter.Skills = new(training.Skills);
+        var stance = EnsureComp<DreamFallStanceComponent>(uid);
+        stance.Archery = fighter.Accuracy("bows");
+        stance.Crossbows = fighter.Accuracy("crossbows");
+        Dirty(uid, stance);
+        EntityManager.System<MovementSpeedModifierSystem>().RefreshMovementSpeedModifiers(uid);
+        return true;
+    }
+
     private void OnSpawn(PlayerSpawnCompleteEvent ev)
     {
-        if (ev.JobId is { } job && AshfordTraining.Roles.TryGetValue(job, out var training))
-        {
-            var fighter = EnsureComp<DreamFallFighterComponent>(ev.Mob);
-            fighter.Strength = training.Strength;
-            fighter.Endurance = training.Endurance;
-            fighter.Practice = training.Practice;
+        if (ev.JobId is { } job && Train(ev.Mob, job))
             return;
-        }
 
         switch (ev.JobId)
         {

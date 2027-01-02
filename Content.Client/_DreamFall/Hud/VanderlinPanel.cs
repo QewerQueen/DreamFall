@@ -29,6 +29,11 @@ public sealed partial class VanderlinPanel : Control
     private readonly BoxContainer _ghost = new() { Orientation = BoxContainer.LayoutOrientation.Vertical };
     private readonly TextureRect _frame = new() { Stretch = TextureRect.StretchMode.Scale, CanShrink = true };
     private readonly Button _look;
+    private readonly AimDoll _doll = new() { HorizontalAlignment = HAlignment.Center };
+    private Control? _hands;
+    private float _scale;
+    private float _slotSide = 40;
+    private readonly ScrollContainer _content = new() { HScrollEnabled = false };
     private readonly GridContainer _gear = new()
     {
         Columns = 3, HSeparationOverride = 1, VSeparationOverride = 1, HorizontalAlignment = HAlignment.Center,
@@ -54,13 +59,13 @@ public sealed partial class VanderlinPanel : Control
         IoCManager.InjectDependencies(this);
         SetWidth = 176;
         AddChild(_frame);
-        var content = new ScrollContainer { Margin = new Thickness(15, 8, 15, 12), HScrollEnabled = false };
+        var content = _content;
         AddChild(content);
         var layers = new Control();
         content.AddChild(layers);
         layers.AddChild(_living);
         layers.AddChild(_ghost);
-        _living.AddChild(new AimDoll { HorizontalAlignment = HAlignment.Center, SetSize = new Vector2(122) });
+        _living.AddChild(_doll);
         var icons = new GridContainer { Columns = 4, HorizontalAlignment = HAlignment.Center, HSeparationOverride = 1, VSeparationOverride = 1 };
         _living.AddChild(icons);
         AddIcon(icons, 64, "df-hud-craft", () => UserInterfaceManager.GetUIController<CraftingUIController>().ToggleFromSidePanel());
@@ -96,10 +101,59 @@ public sealed partial class VanderlinPanel : Control
 
     internal void AttachHands(Control hands)
     {
+        _hands = hands;
         hands.Orphan();
         hands.HorizontalAlignment = HAlignment.Center;
         hands.Margin = new Thickness(0, 4, 0, 0);
         _living.AddChild(hands);
+    }
+
+    // Size in logical UI units so OS and user zoom are applied only once.
+    public static float HudScale(float height, float width) =>
+        MathF.Max(0.86f, MathF.Min(height / 620f, width / 930f));
+
+    private void FitToScreen()
+    {
+        if (Parent == null || Height <= 0 || Parent.Width <= 0)
+            return;
+        var scale = MathF.Round(HudScale(Height, Parent.Width) * 100) / 100;
+        if (_scale != scale)
+        {
+            _scale = scale;
+            SetWidth = MathF.Ceiling(176 * scale);
+            _content.Margin = new Thickness(15 * scale, 8 * scale, 15 * scale, 12 * scale);
+            _doll.SetSize = new Vector2(MathF.Round(122 * scale));
+            _look.MinHeight = 23 * scale;
+            _slotSide = MathF.Floor(40 * scale);
+            foreach (var (cell, button) in _buttons)
+            {
+                button.SetSize = new Vector2(MathF.Floor(35 * scale), MathF.Round((cell is 120 or 320 ? 31 : 20) * scale));
+                button.Scale = new Vector2(0.55f * scale);
+            }
+        }
+        // Equipment and hands may be rebuilt on possession or species change.
+        foreach (var cell in _gear.Children)
+        {
+            if (cell.SetSize.X != _slotSide)
+                cell.SetSize = new Vector2(_slotSide);
+            ResizeSlots(cell);
+        }
+        if (_hands != null)
+            ResizeSlots(_hands);
+    }
+
+    private void ResizeSlots(Control parent)
+    {
+        foreach (var child in parent.Children)
+        {
+            if (child is Content.Client.UserInterface.Controls.SlotControl slot)
+            {
+                if (slot.SetSize.X != _slotSide)
+                    slot.UseCompactLayout(_slotSide);
+            }
+            else if (child.ChildCount != 0)
+                ResizeSlots(child);
+        }
     }
 
     private static Button AddLink(Control parent, string text, Action callback)
@@ -271,6 +325,7 @@ public sealed partial class VanderlinPanel : Control
     {
         base.FrameUpdate(args);
         var player = _player.LocalEntity;
+        FitToScreen();
         var observer = player is { } uid && _entities.HasComponent<GhostComponent>(uid);
         if (_observer != observer)
         {

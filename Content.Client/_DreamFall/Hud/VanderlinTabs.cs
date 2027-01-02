@@ -65,6 +65,12 @@ public sealed partial class VanderlinTabs : BoxContainer
     protected override void FrameUpdate(FrameEventArgs args)
     {
         base.FrameUpdate(args);
+        if (Parent is { Height: > 0 } container)
+        {
+            var desired = MathF.Max(126, MathF.Round(container.Height * 0.21f));
+            if (_body.SetHeight != desired)
+                _body.SetHeight = desired;
+        }
         if (_owner == _player.LocalEntity)
             return;
         _owner = _player.LocalEntity;

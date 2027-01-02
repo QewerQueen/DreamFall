@@ -17,6 +17,8 @@
     damage:
       types:
         Blunt: 21.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: ancient smithing hammer
 - type: entity
   id: DreamFallGearAncientTongs
@@ -128,6 +130,8 @@
     damage:
       types:
         Blunt: 28.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: blacksteel smithing hammer
 - type: entity
   id: DreamFallGearBlacksteelTongs
@@ -250,6 +254,8 @@
     damage:
       types:
         Blunt: 21.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: claw hammer
 - type: entity
   id: DreamFallGearClockworkDrill
@@ -342,6 +348,8 @@
     damage:
       types:
         Blunt: 20.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: copper smithing hammer
 - type: entity
   id: DreamFallGearCourtCeremonialBracers
@@ -589,6 +597,8 @@
     damage:
       types:
         Blunt: 12.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: decrepit smithing hammer
 - type: entity
   id: DreamFallGearDenseSparkCapsule
@@ -1083,6 +1093,8 @@
     damage:
       types:
         Slash: 12.0
+  - type: DreamFallWeaponSkill
+    skill: knives
   name: skikuldic dirk
 - type: entity
   id: DreamFallGearSkikuldicFalx
@@ -1142,6 +1154,8 @@
     damage:
       types:
         Slash: 30.0
+  - type: DreamFallWeaponSkill
+    skill: whipsflails
   name: skikuldic greatflail
 - type: entity
   id: DreamFallGearSkikuldicHalfplate
@@ -1220,6 +1234,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: knives
   name: skikuldic raider dagger
 - type: entity
   id: DreamFallGearSkikuldicRaiderGoggles
@@ -1306,6 +1322,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: skikuldic sabre
 - type: entity
   id: DreamFallGearSkikuldicSavoyard
@@ -1397,6 +1415,8 @@
   - type: HeldSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.9
+  - type: DreamFallWeaponSkill
+    skill: shields
   name: skikuldic spider shield
 - type: entity
   id: DreamFallGearSkikuldicSword
@@ -1421,6 +1441,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: skikuldic sword
 - type: entity
   id: DreamFallGearSkikuldicWarMask
@@ -1458,6 +1480,8 @@
     damage:
       types:
         Blunt: 21.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: hammer
 - type: entity
   id: DreamFallGearSmithingTongs
@@ -1576,6 +1600,8 @@
   - type: HeldSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.9
+  - type: DreamFallWeaponSkill
+    skill: shields
   name: steam shield
 - type: entity
   id: DreamFallGearSteelIngot

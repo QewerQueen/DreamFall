@@ -52,6 +52,15 @@ roles=[]
 limits=[]
 data=[]
 training=[]
+defaults={'guardsman':'garrison/footman','gatemaster':'gatemaster/bow','royalknight':'royalknight/longsword','squire':'squire/footman','prince':'heir/daring','town_elder':'town_elder/mayor','archivist':'chronicler','consort':'highborn','forestguard_classic':'forestguard_classic/infantry','men_at_arms':'menatarms/footman','orphan':'advclass/orphanadv/bbrat'}
+# These jobs select a subclass on joining. Use one matching the initial loadout.
+specializations={
+ 'adept':'adept/rthief', 'adventurer':'combat/sfighter', 'inquisitor':'puritan/ordinator',
+ 'mercenary':'mercenary/kern', 'orthodoxist':'sacrestant/confessor', 'pilgrim':'pilgrim/holy_pilgrim',
+}
+def profile(path,sheet):
+ return next((block for block in re.split(r'(?m)(?=^/)',read(path)) if block.split('\n')[0].strip()==sheet),'')
+
 ru=[]
 en=[]
 seen=set()
@@ -66,12 +75,27 @@ for line in read(P(__file__).with_name('professions.txt')).splitlines():
  loc='df-job-'+k.replace('_','-')
  title=titles.get(field(b,'title'),k.replace('_',' ').title())
  sheet=field(b,'attribute_sheet','/datum/attribute_holder/sheet/job/'+k)
- stats=next((block for block in re.split(r'(?m)(?=^/)',read(p)) if block.split('\n')[0].strip()==sheet),'')
- strength=10+modifier(stats,'STAT_STRENGTH')
- endurance=10+modifier(stats,'STAT_ENDURANCE')
- practice=max([0]+[int(x) for x in re.findall(r'/datum/attribute/skill/combat/(?:swords|axesmaces|knives|polearms|wrestling|unarmed)\s*=\s*(\d+)',stats)])//2
- practice=min(25,practice)
- training.append(f'        ["{job}"] = ({strength}, {endurance}, {practice}),')
+ stats=profile(p,sheet)
+ if not stats and k in defaults:
+  stats=profile(p,'/datum/attribute_holder/sheet/job/'+defaults[k])
+ if not stats and k in specializations:
+  subclass,path=J['advclass/'+specializations[k]]
+  stats=profile(path,field(subclass,'attribute_sheet'))
+  assert stats,k
+ sheets=[stats]
+ if k=='hunter':
+  sheets.append(profile(p,sheet+'/bowandknife'))
+ def stat(key):
+  return 10+sum(modifier(part,'STAT_'+key) for part in sheets)
+ strength,endurance,perception,intelligence,constitution,speed,fortune=map(stat,'STRENGTH ENDURANCE PERCEPTION INTELLIGENCE CONSTITUTION SPEED FORTUNE'.split())
+ skills={}
+ for part in sheets:
+  for key,low,high in re.findall(r'/datum/attribute/skill/\w+/(\w+)\s*=\s*(?:list\()?(-?\d+)(?:,\s*(-?\d+)\))?',part):
+   skills[key]=skills.get(key,0)+(int(low)+int(high or low))//2
+ assert any(sheets) or k=='villager', k
+ practice=min(25,max(skills.get(key,0) for key in 'swords axesmaces knives polearms wrestling unarmed'.split())//2)
+ entries=', '.join(f'["{key}"] = {val}' for key,val in sorted(skills.items()) if val>0)
+ training.append(f'        ["{job}"] = new({strength}, {endurance}, {practice}, {perception}, {intelligence}, {constitution}, {speed}, {fortune}, new() {{ {entries} }}),')
  if start or total:
   roles.append(job)
   departments[field(b,'department_flag')][3].append(job)
@@ -139,10 +163,13 @@ namespace Content.Server._DreamFall.World;
 
 internal static class AshfordTraining
 {
-    internal static readonly Dictionary<string, (int Strength, int Endurance, int Practice)> Roles = new()
+    internal sealed record Training(int Strength, int Endurance, int Practice, int Perception,
+        int Intelligence, int Constitution, int Speed, int Fortune, Dictionary<string, int> Skills);
+
+    internal static readonly Dictionary<string, Training> Roles = new()
     {
 '''+'\n'.join(training)+'''
     };
 }
 ''')
-print(len(data),'roles,',len(roles),'enabled,',sum('(10, 10, 0)' not in t for t in training),'non-default training')
+print(len(data),'roles,',len(roles),'enabled,',sum('new(10, 10, 0, 10, 10, 10, 10, 10, new() {  })' not in t for t in training),'non-default training')

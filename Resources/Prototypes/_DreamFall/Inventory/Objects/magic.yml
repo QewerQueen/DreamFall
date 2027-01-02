@@ -28,6 +28,8 @@
     damage:
       types:
         Slash: 15.0
+  - type: DreamFallWeaponSkill
+    skill: knives
   name: aetherknife
 - type: entity
   id: DreamFallGearArcanaPrimer

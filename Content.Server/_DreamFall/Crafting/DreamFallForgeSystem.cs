@@ -21,11 +21,11 @@ public sealed partial class DreamFallForgeSystem : EntitySystem
         if (args.Handled)
             return;
         args.Handled = true;
-        var message = Process(uid, args.Used, out _);
+        var message = Process(uid, args.Used, out _, args.User);
         _popup.PopupEntity(Loc.GetString(message), uid, args.User);
     }
 
-    public string Process(EntityUid uid, EntityUid input, out EntityUid? product)
+    public string Process(EntityUid uid, EntityUid input, out EntityUid? product, EntityUid? user = null)
     {
         product = null;
         if (!TryComp<DreamFallForgeComponent>(uid, out var forge) ||
@@ -39,6 +39,8 @@ public sealed partial class DreamFallForgeSystem : EntitySystem
             if (!_stacks.TryUse((input, stack), 1))
                 return "dreamfall-forge-help";
             forge.Heat = 2;
+            if (TryComp<Combat.DreamFallFighterComponent>(user, out var smith))
+                forge.Heat += Math.Clamp(smith.Skills.GetValueOrDefault("blacksmithing") / 30, 0, 2);
             return "dreamfall-forge-lit";
         }
 
@@ -51,6 +53,8 @@ public sealed partial class DreamFallForgeSystem : EntitySystem
             return "dreamfall-forge-help";
 
         forge.Heat--;
+        EntityManager.System<Robust.Shared.Audio.Systems.SharedAudioSystem>()
+            .PlayPvs(new Robust.Shared.Audio.SoundPathSpecifier("/Audio/_DreamFall/grind.ogg"), uid);
         EntProtoId result = smelting ? Content.Shared._DreamFall.Crafting.DreamFallRecipes.Steel : Content.Shared._DreamFall.Crafting.DreamFallRecipes.Dagger;
         product = SpawnAtPosition(result, Transform(uid).Coordinates);
         return smelting ? "dreamfall-forge-steel" : "dreamfall-forge-blade";

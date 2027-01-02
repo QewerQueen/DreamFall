@@ -30,7 +30,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: -10
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -58,7 +58,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: -10
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -86,7 +86,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: -10
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -257,7 +257,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -282,7 +282,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -306,7 +306,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -333,7 +333,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: -10
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -406,6 +406,8 @@
     damage:
       types:
         Blunt: 10.0
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: examination hammer
 - type: entity
   id: DreamFallGearFullReanimationElixirBottle
@@ -809,7 +811,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -1149,7 +1151,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:
@@ -1173,7 +1175,7 @@
     selfHealPenaltyMultiplier: 1.5
     bloodlossModifier: 0
     healingBeginSound:
-      path: /Audio/Items/Medical/brutepack_begin.ogg
+      path: /Audio/_DreamFall/bandage.ogg
     healingEndSound:
       path: /Audio/Items/Medical/brutepack_end.ogg
     damage:

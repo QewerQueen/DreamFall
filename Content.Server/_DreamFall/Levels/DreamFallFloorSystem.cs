@@ -226,7 +226,11 @@ public sealed partial class DreamFallFloorSystem : EntitySystem
 
         _transform.SetCoordinates(subject, landing);
         if (HasComp<Content.Shared.Movement.Components.InputMoverComponent>(subject))
+        {
             _stuns.TryKnockdown(subject, TimeSpan.FromSeconds(Math.Min(6, 2 * depth)), force: true);
+            EntityManager.System<Robust.Shared.Audio.Systems.SharedAudioSystem>()
+                .PlayPvs(new Robust.Shared.Audio.SoundPathSpecifier("/Audio/_DreamFall/fall.ogg"), subject);
+        }
         if (TryComp<DamageableComponent>(subject, out var body) &&
             _damage.TryChangeDamage((subject, body),
                 new DamageSpecifier(_prototypes.Index(Blunt), 12 * depth), out var actual))

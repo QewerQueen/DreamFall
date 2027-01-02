@@ -227,13 +227,13 @@ namespace Content.Client.UserInterface.Controls
         /// <summary>
         /// Causes the control to display a placeholder prototype, optionally faded
         /// </summary>
-        internal void UseCompactLayout()
+        internal void UseCompactLayout(float side = 40f)
         {
-            MinSize = SetSize = new Vector2(40);
-            ButtonRect.TextureScale = HighlightRect.TextureScale = BlockedRect.TextureScale = new Vector2(1.25f);
-            SpriteView.Scale = ProtoView.Scale = HoverSpriteView.Scale = new Vector2(1.25f);
-            SpriteView.SetSize = ProtoView.SetSize = HoverSpriteView.SetSize = new Vector2(40);
-            StorageButton.Scale = new Vector2(0.55f);
+            MinSize = SetSize = new Vector2(side);
+            ButtonRect.TextureScale = HighlightRect.TextureScale = BlockedRect.TextureScale = new Vector2(side / 32f);
+            SpriteView.Scale = ProtoView.Scale = HoverSpriteView.Scale = new Vector2(side / 32f);
+            SpriteView.SetSize = ProtoView.SetSize = HoverSpriteView.SetSize = new Vector2(side);
+            StorageButton.Scale = new Vector2(side / 72f);
         }
 
         public void SetEntity(EntityUid? ent)

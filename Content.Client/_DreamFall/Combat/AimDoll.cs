@@ -24,7 +24,36 @@ public sealed partial class AimDoll : Control
     private readonly TextureRect _left = new();
     private readonly TextureRect _right = new();
     private readonly Dictionary<int, Texture> _frames = new();
+    private readonly TargetMarker _marker = new() { MouseFilter = MouseFilterMode.Ignore };
     private (bool, StrikeZone)? _last;
+    private EntityUid? _actor;
+    private float _preview;
+    private StrikeZone _pending;
+
+    private sealed partial class TargetMarker : Control
+    {
+        public StrikeZone Zone;
+
+        protected override void Draw(DrawingHandleScreen handle)
+        {
+            var point = Zone switch
+            {
+                StrikeZone.Head => new Vector2(32, 18),
+                StrikeZone.LeftArm => new Vector2(45, 35),
+                StrikeZone.RightArm => new Vector2(19, 35),
+                StrikeZone.LeftLeg => new Vector2(39, 52),
+                StrikeZone.RightLeg => new Vector2(25, 52),
+                StrikeZone.Legs => new Vector2(32, 52),
+                _ => new Vector2(32, 31),
+            };
+            var scale = Size * UIScale / 64f;
+            var center = point * scale;
+            var radius = 3.75f * scale.X;
+            handle.DrawCircle(center, radius + 1, Color.Black, false);
+            handle.DrawCircle(center, radius, Color.FromHex("#FFD078"), false);
+            handle.DrawCircle(center, radius * 0.55f, Color.FromHex("#E65539"));
+        }
+    }
 
     public AimDoll()
     {
@@ -35,9 +64,11 @@ public sealed partial class AimDoll : Control
         foreach (var rect in new[] { _body, _left, _right })
         {
             rect.MouseFilter = MouseFilterMode.Ignore;
+            rect.CanShrink = true;
             rect.Stretch = TextureRect.StretchMode.Scale;
             AddChild(rect);
         }
+        AddChild(_marker);
         OnKeyBindDown += args =>
         {
             if (args.Function != EngineKeyFunctions.UIClick || Width <= 0 || Height <= 0)
@@ -47,6 +78,8 @@ public sealed partial class AimDoll : Control
             var zone = Pick(x, y);
             if (zone == null)
                 return;
+            _pending = zone.Value;
+            _preview = 0.5f;
             _console.ExecuteCommand("dfcombat " + zone.Value);
             args.Handle();
         };
@@ -81,12 +114,26 @@ public sealed partial class AimDoll : Control
         base.FrameUpdate(args);
         if (_player.LocalEntity is not { } uid || !_entities.TryGetComponent<HumanoidProfileComponent>(uid, out var body))
         {
-            _body.Visible = _left.Visible = _right.Visible = false;
+            _actor = null;
+            _marker.Visible = _body.Visible = _left.Visible = _right.Visible = false;
             _last = null;
             return;
         }
         var female = body.Sex == Sex.Female;
-        _entities.System<SharedAppearanceSystem>().TryGetData<StrikeZone>(uid, DreamFallCombatVisual.Aim, out var zone);
+        if (_actor != uid)
+        {
+            _actor = uid;
+            _preview = 0f;
+        }
+        var zone = _entities.TryGetComponent<DreamFallStanceComponent>(uid, out var stance)
+            ? stance.Aim : StrikeZone.Torso;
+        _preview -= args.DeltaSeconds;
+        if (zone == _pending)
+            _preview = 0f;
+        if (_preview > 0)
+            zone = _pending;
+        _marker.Visible = true;
+        _marker.Zone = zone;
         if (_last == (female, zone))
             return;
         _last = (female, zone);
@@ -102,6 +149,7 @@ public sealed partial class AimDoll : Control
             StrikeZone.LeftLeg => 6,
             _ => 2,
         };
+        _left.Modulate = _right.Modulate = new Color(3.8f, 2.1f, 1.1f);
         _left.Texture = Frame(start + index);
         _right.Visible = zone is StrikeZone.Arms or StrikeZone.Legs;
         if (_right.Visible)

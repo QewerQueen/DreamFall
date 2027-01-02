@@ -172,6 +172,8 @@
     damage:
       types:
         Blunt: 10.0
+  - type: DreamFallWeaponSkill
+    skill: polearms
   name: court magician staff
 - type: entity
   id: DreamFallGearCultAbsorbingSword
@@ -199,6 +201,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: cult absorbing sword
 - type: entity
   id: DreamFallGearCultAlloyIngot
@@ -234,6 +238,8 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/axes/battle_axe_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: cult battle axe
 - type: entity
   id: DreamFallGearCultCorruptedHeart
@@ -265,6 +271,8 @@
   - type: DreamFallParry
     staminaCost: 18
     recovery: 0.8
+  - type: DreamFallWeaponSkill
+    skill: knives
   name: cult dagger
 - type: entity
   id: DreamFallGearCultGreatAxe
@@ -289,6 +297,8 @@
         Slash: 20.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/axes/blacksteel_axe_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: cult great axe
 - type: entity
   id: DreamFallGearCultLongswordWeapon
@@ -313,6 +323,8 @@
         Slash: 25.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/swords/longsword_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: swords
   name: cult longsword weapon
 - type: entity
   id: DreamFallGearCultMaceWeapon
@@ -337,6 +349,8 @@
         Blunt: 30.0
   - type: Item
     sprite: _DreamFall/Objects/Weapons/Melee/maces/steel_mace_inhands.rsi
+  - type: DreamFallWeaponSkill
+    skill: axesmaces
   name: cult mace weapon
 - type: entity
   id: DreamFallGearCultNeant
@@ -474,6 +488,8 @@
   - type: HeldSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.9
+  - type: DreamFallWeaponSkill
+    skill: shields
   name: cult tower shield
 - type: entity
   id: DreamFallGearCultWardCross
